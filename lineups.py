@@ -63,6 +63,14 @@ def palier_en_cours(tableau: list[dict]) -> tuple[int, int] | None:
     return None
 
 
+def engagees(tableau: list[dict]) -> int:
+    """Équipes déjà engagées au palier en cours, pas encore résolues (l'outil ne voit pas leurs joueurs)."""
+    for s in tableau:
+        if s["state"] not in ("CLAIMED", "LOCKED"):
+            return s.get("pendingLineupsCount", 0)
+    return 0
+
+
 def afficher_lineup(rang: int, l: dict) -> None:
     print("   lineup %d : q = %s   total projeté %.1f   écart-type %.1f   %.1f étoiles" % (
         rang, pct(l["q"]), l["total"], l["ecart_type"], l["etoiles"]))

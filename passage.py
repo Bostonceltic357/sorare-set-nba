@@ -27,7 +27,7 @@ import journal
 import modele
 import strategie
 from faisabilite import CIBLES, Client, iso, lire_etat, lire_galerie, lire_joueurs, lire_matchs
-from lineups import palier_en_cours
+from lineups import engagees, palier_en_cours
 
 RACINE = os.path.dirname(os.path.abspath(__file__))
 SORTIE = os.path.join(RACINE, "site", "donnees.json")
@@ -163,7 +163,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     return {
         "plans_b": plans,
         "alias": alias,
-        "etat_lu": {"palier": lu[0], "vies": lu[1]} if lu else None,
+        "etat_lu": {"palier": lu[0], "vies": lu[1], "engagees": engagees(tableau)} if lu else None,
         "nb_cartes": len(cartes),
         "ce_soir": ce_soir,
         "nb_matchs": len({c["match"] for c in cands}), "nb_jouables": len(cands),

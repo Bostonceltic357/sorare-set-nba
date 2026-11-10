@@ -76,10 +76,20 @@ def section_compte(c: dict, d: dict) -> list[str]:
     if not c["etat_lu"]:
         out += ["État du tableau non lu dans Sorare.", ""]
         return out
-    palier, vies = c["etat_lu"]["palier"], max(1, c["etat_lu"]["vies"])
+    palier, libres = c["etat_lu"]["palier"], c["etat_lu"]["vies"]
+    engagees = c["etat_lu"].get("engagees", 0)
+    vies = max(1, libres)
     cible = d["cibles"][str(palier)]
     e = c["etats"]["%d-%d" % (palier, vies)]
-    out += ["Palier **%d** (cible %d) · **%d** vie%s · %d cartes" % (palier, cible, vies, "s" if vies > 1 else "", c["nb_cartes"]), ""]
+    out += ["Palier **%d** (cible %d) · **%d** vie%s libre%s%s · %d cartes" % (
+        palier, cible, libres, "s" if libres > 1 else "", "s" if libres > 1 else "",
+        " · **%d** équipe%s déjà en jeu" % (engagees, "s" if engagees > 1 else "") if engagees else "", c["nb_cartes"]), ""]
+    if engagees:
+        out += ["> Le conseil porte sur les vies libres. Si une équipe en jeu passe le palier, celle-ci sera annulée "
+                "sans coût. L'outil ne voit pas les joueurs déjà engagés : choisis des remplaçants s'ils sont dans la liste.", ""]
+    if libres == 0:
+        out += ["### Rien à engager : toutes les vies sont en jeu", ""]
+        return out
     out += ["### %s" % titre_decision(e), ""]
     if e["n"]:
         out += ["**%s** de passer%s · seuil de réserve %s" % (
@@ -131,9 +141,11 @@ def etat_des_troupes(d: dict) -> list[str]:
             continue
         e = c["etats"]["%d-%d" % (c["etat_lu"]["palier"], max(1, c["etat_lu"]["vies"]))]
         euros[c["alias"]] = e["euros"]
-        lignes.append("| %s | P%d · %d vie%s | %s | %s € | %s |" % (
-            c["alias"].replace("Compte ", ""), c["etat_lu"]["palier"], max(1, c["etat_lu"]["vies"]),
-            "s" if c["etat_lu"]["vies"] > 1 else "", nombre(e["gemmes"]), nombre(e["euros"], 1), pct(e["palier5"])))
+        engagees = c["etat_lu"].get("engagees", 0)
+        lignes.append("| %s | P%d · %d libre%s%s | %s | %s € | %s |" % (
+            c["alias"], c["etat_lu"]["palier"], c["etat_lu"]["vies"], "s" if c["etat_lu"]["vies"] > 1 else "",
+            " + %d en jeu" % engagees if engagees else "",
+            nombre(e["gemmes"]), nombre(e["euros"], 1), pct(e["palier5"])))
     if not lignes:
         return []
     out = ["## État des troupes", "", "D'ici la fin du set, depuis l'état actuel de chaque compte :", "",

@@ -1,6 +1,6 @@
 # Conseil Set NBA
 
-Calculé le **mardi 10 novembre à 23:59** (heure de Paris) · 47 soirs de match restants
+Calculé le **mercredi 11 novembre à 00:14** (heure de Paris) · 47 soirs de match restants
 
 > Si cette heure date de plus de 12 heures, le dernier passage a échoué : onglet Actions.
 
@@ -10,19 +10,21 @@ D'ici la fin du set, depuis l'état actuel de chaque compte :
 
 | Compte | État | Gemmes | Euros | Palier 5 |
 | --- | --- | --- | --- | --- |
-| A | P4 · 1 vie | 39 | 3,8 € | 3,5 % |
-| B | P2 · 1 vie | 73 | 34,7 € | 21 % |
-| C | P1 · 1 vie | 45 | 1,8 € | 1,8 % |
+| William | P4 · 1 libre + 2 en jeu | 39 | 4,0 € | 3,7 % |
+| Martin | P2 · 1 libre + 3 en jeu | 73 | 30,3 € | 21 % |
+| Marie | P1 · 1 libre + 3 en jeu | 44 | 1,3 € | 1,3 % |
 
-Compte B porte 86 % de l'espérance en euros des comptes.
+Martin porte 85 % de l'espérance en euros des comptes.
 
-## Compte A
+## William
 
-Palier **4** (cible 240) · **1** vie · 344 cartes
+Palier **4** (cible 240) · **1** vie libre · **2** équipes déjà en jeu · 344 cartes
+
+> Le conseil porte sur les vies libres. Si une équipe en jeu passe le palier, celle-ci sera annulée sans coût. L'outil ne voit pas les joueurs déjà engagés : choisis des remplaçants s'ils sont dans la liste.
 
 ### Équipe sur 4 soirs · résultat vendredi 13
 
-**11 %** de passer, absences comprises · seuil de réserve 4,8 %
+**11 %** de passer, absences comprises · seuil de réserve 4,7 %
 
 Équipe résolue vendredi 13 soir : 10,9 %, risque d'absence compris, contre 4,5 % en la résolvant cette nuit.
 
@@ -50,19 +52,21 @@ Aucun joueur douteux ne changerait cette équipe de façon notable.
 
 </details>
 
-**D'ici la fin du set** : 39 gemmes, 25 949 essences, 3,83 € espérés · palier 5 au moins une fois : 3,5 %
+**D'ici la fin du set** : 39 gemmes, 25 793 essences, 4,00 € espérés · palier 5 au moins une fois : 3,7 %
 
 Douteux écartés ce soir : Tristan da Silva (GTD), Kel'el Ware (GTD).
 
-## Compte B
+## Martin
 
-Palier **2** (cible 180) · **1** vie · 389 cartes
+Palier **2** (cible 180) · **1** vie libre · **3** équipes déjà en jeu · 389 cartes
+
+> Le conseil porte sur les vies libres. Si une équipe en jeu passe le palier, celle-ci sera annulée sans coût. L'outil ne voit pas les joueurs déjà engagés : choisis des remplaçants s'ils sont dans la liste.
 
 ### Jouer cette nuit · 1 lineup
 
-**47 %** de passer · seuil de réserve 18 %
+**47 %** de passer · seuil de réserve 17 %
 
-46,8 % cette nuit, au-dessus du seuil de 18,1 %.
+46,8 % cette nuit, au-dessus du seuil de 17,1 %.
 
 **Lineup 1 · 47 %**
 
@@ -90,13 +94,15 @@ Palier **2** (cible 180) · **1** vie · 389 cartes
 
 </details>
 
-**D'ici la fin du set** : 73 gemmes, 26 748 essences, 34,70 € espérés · palier 5 au moins une fois : 21 %
+**D'ici la fin du set** : 73 gemmes, 26 444 essences, 30,30 € espérés · palier 5 au moins une fois : 21 %
 
 Douteux écartés ce soir : Giannis Antetokounmpo (GTD), Tristan da Silva (GTD).
 
-## Compte C
+## Marie
 
-Palier **1** (cible 150) · **1** vie · 361 cartes
+Palier **1** (cible 150) · **1** vie libre · **3** équipes déjà en jeu · 361 cartes
+
+> Le conseil porte sur les vies libres. Si une équipe en jeu passe le palier, celle-ci sera annulée sans coût. L'outil ne voit pas les joueurs déjà engagés : choisis des remplaçants s'ils sont dans la liste.
 
 ### Jouer cette nuit · 1 lineup
 
@@ -128,7 +134,7 @@ Aucun joueur douteux ne changerait cette équipe de façon notable.
 
 </details>
 
-**D'ici la fin du set** : 45 gemmes, 34 907 essences, 1,83 € espérés · palier 5 au moins une fois : 1,8 %
+**D'ici la fin du set** : 44 gemmes, 35 403 essences, 1,33 € espérés · palier 5 au moins une fois : 1,3 %
 
 Douteux écartés ce soir : Giannis Antetokounmpo (GTD), Tristan da Silva (GTD), Kel'el Ware (GTD).
 

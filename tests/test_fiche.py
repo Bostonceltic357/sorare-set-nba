@@ -87,3 +87,12 @@ def test_fiche_affiche_les_plans_b():
                      "sortants": ["Desmond Bane"], "entrants": ["Giannis Antetokounmpo"], "lineup": {}}]
     texte = fiche.ecrire(d)
     assert "**Giannis Antetokounmpo** (GTD) : remplace Desmond Bane par Giannis Antetokounmpo → **15 %** au lieu de 12 %" in texte
+
+
+def test_vies_libres_et_equipes_en_jeu():
+    d = donnees()
+    texte = fiche.ecrire(d)
+    assert "déjà en jeu" in texte and "en jeu |" in texte
+    c = d["comptes"][0]
+    c["etat_lu"]["vies"] = 0
+    assert "Rien à engager : toutes les vies sont en jeu" in "\n".join(fiche.section_compte(c, d))

@@ -2,9 +2,9 @@
 # séparés par des virgules, dans le même ordre que les alias ci-dessous.
 
 comptes:
-  - Compte A
-  - Compte B
-  - Compte C
+  - William
+  - Martin
+  - Marie
 
 # Valeur des récompenses, en euros.
 # Gemme : estimée à 0,02-0,03 € par valeur_gemme.py sur le compte A (10 novembre 2026).
