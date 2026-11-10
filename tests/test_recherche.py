@@ -157,3 +157,49 @@ def test_temps_sur_400_cartes(residus):
     duree = time.time() - debut
     print("400 cartes, 6 cibles, 4 lineups : %.1f s" % duree)
     assert duree < 120
+
+
+# --- équipes sur plusieurs soirs ---
+
+def test_fenetre_chaque_joueur_sur_son_prochain_match(donnees):
+    jours = sorted({modele.soir_de(m["date"]) for m in donnees["matchs"] if m["date"] > donnees["lu_le"]})
+    cands, _ = modele.candidats_fenetre(donnees["cartes"], donnees["joueurs"], donnees["matchs"], jours[:3],
+                                        apres=donnees["lu_le"])
+    slugs = [c["joueur"] for c in cands]
+    assert len(slugs) == len(set(slugs))                     # un joueur une seule fois
+    premier = {}
+    for m in sorted(donnees["matchs"], key=lambda m: m["date"]):
+        if m["date"] > donnees["lu_le"]:
+            for s in m["projections"]:
+                premier.setdefault(s, m["id"])
+    assert all(c["match"] == premier[c["joueur"]] for c in cands)
+    ce_soir, _ = modele.candidats_du_soir(donnees["cartes"], donnees["joueurs"], donnees["matchs"], jours[0], donnees["lu_le"])
+    assert {c["joueur"] for c in ce_soir} <= set(slugs)    # tous les joueurs du soir restent disponibles
+    assert all(c["absence"] == 0 for c in cands if c["rang_soir"] == 0)
+    assert all(c["absence"] > 0 for c in cands if c["jours"] > 0)
+
+
+def test_proba_absence():
+    assert modele.proba_absence(0) == 0
+    assert modele.proba_absence(2, 0.02) == pytest.approx(1 - 0.98 ** 2)
+
+
+def test_proba_avec_absences_exacte():
+    """Deux joueurs, cible 100 : il faut les deux. Si l'un peut manquer à 10 %, q baisse de 10 %."""
+    mus, sigmas = [60.0, 60.0], [1e-6, 1e-6]
+    assert modele.proba_avec_absences(mus, sigmas, [0, 0], 100) == pytest.approx(1.0)
+    assert modele.proba_avec_absences(mus, sigmas, [0, 0.1], 100) == pytest.approx(0.9)
+    assert modele.proba_avec_absences(mus, sigmas, [0.1, 0.1], 100) == pytest.approx(0.81)
+    assert modele.proba_avec_absences(mus, sigmas, [0.1, 0.1], 50) == pytest.approx(0.99)   # un seul suffit
+
+
+def test_equipe_mixte_au_moins_aussi_bonne_hors_absences(donnees, residus):
+    """Une fenêtre plus large ne retire aucun joueur du soir : sans risque d'absence, q ne peut que monter."""
+    jours = sorted({modele.soir_de(m["date"]) for m in donnees["matchs"] if m["date"] > donnees["lu_le"]})
+    soir, _ = modele.candidats_du_soir(donnees["cartes"], donnees["joueurs"], donnees["matchs"], jours[0], donnees["lu_le"])
+    fen, _ = modele.candidats_fenetre(donnees["cartes"], donnees["joueurs"], donnees["matchs"], jours[:3],
+                                      apres=donnees["lu_le"], par_jour=0.0)
+    for cible in (240, 270):
+        q_soir = modele.meilleures_lineups(soir, cible, residus, nombre=1)[0]["q"]
+        q_fen = modele.meilleures_lineups(fen, cible, residus, nombre=1)[0]["q"]
+        assert q_fen >= q_soir - 1e-9

@@ -283,23 +283,29 @@ def meilleures_lineups(candidats: Sequence[dict], cible: float, residus: np.ndar
     mu = np.array([c["mu"] for c in candidats], float)
     sigma = np.array([c["sigma"] for c in candidats], float)
     demi = np.array([c["demi"] for c in candidats], int)
+    absence = np.array([c.get("absence", 0.0) for c in candidats], float)
+    # Un joueur absent marque 0 : moyenne et variance de son score, absence comprise
+    m_eff = mu + decalage * sigma
+    mu_r = (1 - absence) * m_eff
+    var_r = (1 - absence) * (echelle * sigma) ** 2 + absence * (1 - absence) * m_eff ** 2
     libres = np.arange(len(candidats))
     lineups = []
     while len(lineups) < nombre and len(libres) >= TAILLE_LINEUP:
-        choix, _ = recherche_lineup(mu[libres] + decalage * sigma[libres], (echelle * sigma[libres]) ** 2,
-                                    demi[libres], cible)
+        choix, _ = recherche_lineup(mu_r[libres], var_r[libres], demi[libres], cible)
         if choix is None:
             break
         indices = libres[list(choix)]
-        q = (proba_empirique(mu[indices], sigma[indices], cible, residus) if residus is not None
-             else proba_normale(mu[indices], sigma[indices], cible))
+        q = proba_avec_absences(mu[indices], sigma[indices], absence[indices], cible, residus)
         lineups.append({
             "cartes": [candidats[i] for i in sorted(indices, key=lambda i: -mu[i])],
             "q": q,
-            "q_normale": proba_normale(mu[indices], sigma[indices], cible),
+            "q_normale": proba_normale(mu[indices], sigma[indices], cible) * float(np.prod(1 - absence[indices])),
             "total": float(mu[indices].sum()),
             "ecart_type": float(math.sqrt((sigma[indices] ** 2).sum())),
             "etoiles": float(demi[indices].sum() / 2),
+            "presence": float(np.prod(1 - absence[indices])),
+            "rang_dernier_soir": max(candidats[i].get("rang_soir", 0) for i in indices),
+            "dernier_soir": max(soir_de(candidats[i]["date"]) for i in indices) if "date" in candidats[0] else None,
         })
         libres = np.setdiff1d(libres, indices)
     return lineups
@@ -354,3 +360,71 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
             else:
                 retenus.append(ligne)
     return retenus, ecartes
+
+
+# --------------------------------------------------------------------------
+# Équipes sur plusieurs soirs : chaque joueur sur son prochain match, avec un risque d'absence
+# --------------------------------------------------------------------------
+
+PROBA_ABSENCE_PAR_JOUR = 0.02   # hypothèse : chance qu'un joueur soit déclaré absent, par jour d'écart avant son match
+
+
+def proba_absence(jours: int, par_jour: float = PROBA_ABSENCE_PAR_JOUR) -> float:
+    """Chance qu'un joueur aujourd'hui disponible soit absent à un match situé `jours` jours plus tard."""
+    return 1.0 - (1.0 - par_jour) ** max(0, jours)
+
+
+def ecart_jours(soir_a: str, soir_b: str) -> int:
+    from datetime import date
+    return (date.fromisoformat(soir_b) - date.fromisoformat(soir_a)).days
+
+
+def candidats_fenetre(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: Sequence[dict],
+                      soirs: Sequence[str], apres: str = "", inclure_douteux: bool = False,
+                      par_jour: float = PROBA_ABSENCE_PAR_JOUR) -> tuple[list[dict], list[dict]]:
+    """Joueurs jouables pour une équipe engagée le premier des `soirs` et résolue au plus tard le dernier.
+
+    Une carte engagée compte sur le prochain match de son joueur : chaque joueur n'apparaît donc qu'une
+    fois, sur son premier match après `apres`, et seulement si ce match tombe dans la fenêtre.
+    Chaque candidat reçoit `rang_soir` (0 pour le premier soir), `jours` (écart en jours) et `absence`.
+    """
+    prochain: dict[str, str] = {}
+    for m in sorted(matchs, key=lambda m: m["date"]):
+        if m["date"] > apres:
+            for slug in m["projections"]:
+                prochain.setdefault(slug, m["id"])
+    retenus, ecartes = [], []
+    for rang, soir in enumerate(soirs):
+        r, e = candidats_du_soir(cartes, joueurs, matchs, soir, apres=apres, inclure_douteux=inclure_douteux)
+        jours = ecart_jours(soirs[0], soir)
+        for c in r:
+            if prochain.get(c["joueur"]) == c["match"]:
+                retenus.append({**c, "rang_soir": rang, "jours": jours, "absence": proba_absence(jours, par_jour)})
+        ecartes += [c for c in e if prochain.get(c["joueur"]) == c["match"]]
+    return retenus, ecartes
+
+
+def proba_avec_absences(mus: Sequence[float], sigmas: Sequence[float], absences: Sequence[float],
+                        cible: float, residus: np.ndarray | None = None) -> float:
+    """q quand certains joueurs peuvent être absents (score 0) : moyenne sur les combinaisons de présents."""
+    from itertools import product
+    mus, sigmas, absences = list(mus), list(sigmas), list(absences)
+    risque = [i for i, p in enumerate(absences) if p > 0]
+
+    def q_de(indices):
+        if not indices:
+            return 1.0 if cible <= 0 else 0.0
+        m, s = [mus[i] for i in indices], [sigmas[i] for i in indices]
+        return proba_empirique(m, s, cible, residus) if residus is not None else proba_normale(m, s, cible)
+
+    total = 0.0
+    for presences in product((True, False), repeat=len(risque)):
+        poids, absents = 1.0, set()
+        for i, present in zip(risque, presences):
+            poids *= (1 - absences[i]) if present else absences[i]
+            if not present:
+                absents.add(i)
+        if poids < 1e-4:        # trois absents ou plus : négligeable
+            continue
+        total += poids * q_de([i for i in range(len(mus)) if i not in absents])
+    return total

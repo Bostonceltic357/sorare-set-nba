@@ -46,21 +46,6 @@ def debut_du_soir(maintenant: datetime) -> datetime:
     return borne if borne <= maintenant else borne - timedelta(days=1)
 
 
-def calculer_compte(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, residus) -> dict:
-    """Pour chaque soir de l'horizon : premier match, effectifs, et les 4 lineups de chaque palier."""
-    resultat = {}
-    for soir in sorted({modele.soir_de(m["date"]) for m in matchs})[:faisabilite.HORIZON_JOURS]:
-        du_soir = [m for m in matchs if modele.soir_de(m["date"]) == soir]
-        cands, ecartes = modele.candidats_du_soir(cartes, joueurs, matchs, soir, apres=lu_le)
-        resultat[soir] = {
-            "premier_match": min(m["date"] for m in du_soir),
-            "nb_matchs": len({c["match"] for c in cands}),
-            "candidats": cands, "ecartes": ecartes,
-            "par_palier": {p: (cible, modele.meilleures_lineups(cands, cible, residus)) for p, cible in CIBLES.items()},
-        }
-    return resultat
-
-
 def nom_equipe(slug: str | None) -> str:
     return " ".join("LA" if m == "la" else m.capitalize() for m in (slug or "").split("-"))
 
@@ -86,7 +71,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                   jours_de_match: list[str], lu_le: str, h: dict, cfg: dict) -> dict:
     """Tout ce que la page affiche pour un compte, pour les 24 états. Ni identifiant de compte, ni identifiant de carte."""
     d = {"cartes": cartes, "joueurs": joueurs, "matchs": matchs, "lu_le": lu_le, "jours_de_match": jours_de_match}
-    p = conseil.preparer(d, h, cfg["decote_par_jour"])
+    p = conseil.preparer(d, h, cfg["absence_par_jour"])
     r = strategie.recompenses(cfg["valeur_gemme"], cfg["valeur_essence"])
     v = strategie.calculer(p["connues"], p["tirage"], p["nb_soirs"], r)
     matchs_par_id = {m["id"]: m for m in matchs}
@@ -95,11 +80,14 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     etats = {}
     for palier in CIBLES:
         for vies in range(1, 5):
-            dec = strategie.decision(p["connues"][0], v[1], r, palier, vies)
+            dec = strategie.decision(p["connues"], v, r, palier, vies)
             sim = strategie.simuler(p["connues"], p["tirage"], p["nb_soirs"], r, v, palier, vies,
                                     EDITIONS_PAR_ETAT, graine=palier * 10 + vies)
             etats["%d-%d" % (palier, vies)] = {
+                "type": dec["type"], "fenetre": dec.get("fenetre"), "duree": dec.get("duree"),
+                "fin": p["soirs"][dec["duree"] - 1] if dec["type"] == "mixte" else ce_soir,
                 "n": dec["n"], "libelle": dec["libelle"], "seuil": dec["seuil"], "passe": dec["passe"],
+                "q1": dec["q1"],
                 "raison": conseil.raison(dec, p, palier),
                 "gain": float(v[0, palier - 1, vies]),
                 "euros": sim["euros"], "gemmes": sim["gemmes"], "essences": sim["essences"],
@@ -126,14 +114,18 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
         "nb_matchs": len({c["match"] for c in cands}), "nb_jouables": len(cands),
         "lineups": {str(palier): [lineup_pour_la_page(l, joueurs, matchs_par_id) for l in p["lineups"][ce_soir][palier]]
                     for palier in CIBLES},
+        "mixtes": {str(f): {str(palier): [lineup_pour_la_page(l, joueurs, matchs_par_id) for l in par_palier[palier]]
+                            for palier in CIBLES}
+                   for f, par_palier in p["mixtes"][ce_soir].items()},
         "etats": etats,
         "soirs": [{"soir": s, "nb_matchs": len({m["id"] for m in matchs if modele.soir_de(m["date"]) == s and m["date"] > lu_le}),
-                   "q": [float(x) for x in p["connues"][i, :, 0]]} for i, s in enumerate(p["soirs"])],
+                   "q": [float(x) for x in p["connues"].nuit[i, :, 0]]} for i, s in enumerate(p["soirs"])],
         "douteux": [{"nom": c["nom"], "etoiles": c["etoiles"], "points": round(c["mu"], 1), "statut": c["statut"]}
                     for c in douteux[:12]],
         "q_avec_douteux": q_avec,
         "nb_soirs_observes": p["nb_soirs_observes"],
-    }
+        "absence_par_jour": cfg["absence_par_jour"],
+    }, p
 
 
 def main() -> int:
@@ -168,14 +160,17 @@ def main() -> int:
         cartes = lire_galerie(c, slug, etat["set"]["slug"])
         joueurs = lire_joueurs(c, sorted({x["joueur"] for x in cartes}))
         changements = journal.noter_etoiles(joueurs, lu_le)
-        calcul = calculer_compte(cartes, joueurs, matchs, lu_le, residus)
+        sortie, p = sortie_compte(alias[rang], etat["compte"]["setBoard"]["steps"],
+                                  [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"]} for x in cartes],
+                                  joueurs, matchs, jours_de_match, lu_le, h, cfg)
+        comptes.append(sortie)
         ecrites = 0
-        for soir, res in calcul.items():
-            ecrites += journal.inscrire_soir(lignes, alias[rang], soir, lu_le, res["premier_match"], res["par_palier"],
-                                             res["nb_matchs"], len(res["candidats"]))
-        comptes.append(sortie_compte(alias[rang], etat["compte"]["setBoard"]["steps"],
-                                     [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"]} for x in cartes],
-                                     joueurs, matchs, jours_de_match, lu_le, h, cfg))
+        for i, soir in enumerate(p["soirs"]):
+            du_soir = [m for m in matchs if modele.soir_de(m["date"]) == soir]
+            par_palier = {pal: (cible, p["lineups"][soir][pal]) for pal, cible in CIBLES.items()}
+            mixtes = {f: {pal: (CIBLES[pal], l) for pal, l in mp.items()} for f, mp in p["mixtes"][soir].items()} if i == 0 else {}
+            ecrites += journal.inscrire_soir(lignes, alias[rang], soir, lu_le, min(m["date"] for m in du_soir), par_palier,
+                                             len({m["id"] for m in du_soir}), 0, mixtes)
         print("%s : %d cartes, %d lignes de journal écrites, %d changements d'étoiles." % (
             alias[rang], len(cartes), ecrites, changements))
 

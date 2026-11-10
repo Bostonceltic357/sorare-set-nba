@@ -18,7 +18,7 @@ CHEMIN_ETOILES = os.path.join(RACINE, "donnees", "etoiles.csv")
 
 COLONNES = ["soir", "compte", "palier", "cible", "rang", "lu_le", "q", "q_normale",
             "total_projete", "ecart_type", "etoiles", "nb_matchs", "nb_jouables",
-            "joueurs", "matchs", "bonus", "score_reel", "atteint", "resolu_le"]
+            "joueurs", "matchs", "bonus", "score_reel", "atteint", "resolu_le", "soirs"]
 
 
 def lire(chemin: str = CHEMIN) -> list[dict]:
@@ -29,7 +29,7 @@ def lire(chemin: str = CHEMIN) -> list[dict]:
 
 
 def ecrire(lignes: list[dict], chemin: str = CHEMIN) -> None:
-    lignes = sorted(lignes, key=lambda l: (l["soir"], l["compte"], int(l["palier"]), int(l["rang"])))
+    lignes = sorted(lignes, key=lambda l: (l["soir"], l["compte"], int(l["palier"]), int(l.get("soirs") or 1), int(l["rang"])))
     with open(chemin, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, COLONNES, delimiter=";")
         w.writeheader()
@@ -37,10 +37,13 @@ def ecrire(lignes: list[dict], chemin: str = CHEMIN) -> None:
 
 
 def inscrire_soir(lignes: list[dict], compte: str, soir: str, lu_le: str, premier_match: str,
-                  par_palier: dict[int, tuple[float, list[dict]]], nb_matchs: int, nb_jouables: int) -> int:
+                  par_palier: dict[int, tuple[float, list[dict]]], nb_matchs: int, nb_jouables: int,
+                  mixtes: dict[int, dict[int, tuple[float, list[dict]]]] | None = None) -> int:
     """Inscrit ou remplace les prévisions d'un soir pour un compte. Renvoie le nombre de lignes écrites.
 
-    `par_palier` : palier -> (cible, lineups de modele.meilleures_lineups).
+    `par_palier` : palier -> (cible, lineups de modele.meilleures_lineups) ;
+    `mixtes`     : fenêtre en soirs -> palier -> (cible, lineups) pour les équipes engagées ce soir
+                   et résolues plus tard (colonne `soirs`).
     Rien n'est écrit si le soir a commencé (`lu_le` après le premier match) : la dernière
     prévision d'avant-match est celle qui compte. Les lignes déjà résolues ne sont jamais touchées.
     """
@@ -50,21 +53,24 @@ def inscrire_soir(lignes: list[dict], compte: str, soir: str, lu_le: str, premie
         return 0
     lignes[:] = [l for l in lignes if not (l["soir"] == soir and l["compte"] == compte)]
     ecrites = 0
-    for palier, (cible, lineups) in par_palier.items():
-        for rang, lineup in enumerate(lineups, 1):
-            lignes.append({
-                "soir": soir, "compte": compte, "palier": str(palier), "cible": str(cible), "rang": str(rang),
-                "lu_le": lu_le,
-                "q": "%.6f" % lineup["q"], "q_normale": "%.6f" % lineup["q_normale"],
-                "total_projete": "%.2f" % lineup["total"], "ecart_type": "%.2f" % lineup["ecart_type"],
-                "etoiles": "%.1f" % lineup["etoiles"],
-                "nb_matchs": str(nb_matchs), "nb_jouables": str(nb_jouables),
-                "joueurs": "|".join(c["joueur"] for c in lineup["cartes"]),
-                "matchs": "|".join(c["match"] for c in lineup["cartes"]),
-                "bonus": "|".join("%.2f" % c["bonus"] for c in lineup["cartes"]),
-                "score_reel": "", "atteint": "", "resolu_le": "",
-            })
-            ecrites += 1
+    blocs = [(1, par_palier)] + sorted((mixtes or {}).items())
+    a_ecrire = [(fenetre, palier, cible, rang, lineup)
+                for fenetre, bloc in blocs for palier, (cible, lineups) in bloc.items()
+                for rang, lineup in enumerate(lineups, 1)]
+    for fenetre, palier, cible, rang, lineup in a_ecrire:
+        lignes.append({
+            "soir": soir, "compte": compte, "palier": str(palier), "cible": str(cible), "rang": str(rang),
+            "lu_le": lu_le,
+            "q": "%.6f" % lineup["q"], "q_normale": "%.6f" % lineup["q_normale"],
+            "total_projete": "%.2f" % lineup["total"], "ecart_type": "%.2f" % lineup["ecart_type"],
+            "etoiles": "%.1f" % lineup["etoiles"],
+            "nb_matchs": str(nb_matchs), "nb_jouables": str(nb_jouables),
+            "joueurs": "|".join(c["joueur"] for c in lineup["cartes"]),
+            "matchs": "|".join(c["match"] for c in lineup["cartes"]),
+            "bonus": "|".join("%.2f" % c["bonus"] for c in lineup["cartes"]),
+            "score_reel": "", "atteint": "", "resolu_le": "", "soirs": str(fenetre),
+        })
+        ecrites += 1
     return ecrites
 
 

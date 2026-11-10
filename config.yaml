@@ -11,9 +11,9 @@ comptes:
 valeur_gemme: 0.02
 valeur_essence: 0.0
 
-# Les soirs à venir sont moins sûrs que ce soir (blessures pas encore connues) :
-# leur probabilité est réduite de cette part par jour d'écart.
-decote_par_jour: 0.10
+# Chance qu'un joueur aujourd'hui disponible soit déclaré absent, par jour d'écart avant son match.
+# Hypothèse à mesurer avec le journal. Sert aux équipes sur plusieurs soirs et aux soirs à venir.
+absence_par_jour: 0.02
 
 # Nombre de soirs calculés à l'avance.
 horizon_jours: 4

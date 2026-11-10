@@ -16,6 +16,7 @@
   --jouer: #17794a; --jouer-fond: #e2f4ea;
   --attendre: #8a5a00; --attendre-fond: #fbefd2;
   --bruler: #a8321f; --bruler-fond: #fbe4df;
+  --mixte: #2443a8; --mixte-fond: #e3e9fb;
   --alerte: #c0281b;
 }
 @media (prefers-color-scheme: dark) {
@@ -25,6 +26,7 @@
     --jouer: #6fdba3; --jouer-fond: #12301f;
     --attendre: #f1c765; --attendre-fond: #33280c;
     --bruler: #ff9c8a; --bruler-fond: #3a1711;
+    --mixte: #9fb6ff; --mixte-fond: #17224a;
     --alerte: #ff7a6b;
   }
 }
@@ -55,6 +57,7 @@ h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: 
 .bandeau.jouer { background: var(--jouer-fond); color: var(--jouer); }
 .bandeau.attendre { background: var(--attendre-fond); color: var(--attendre); }
 .bandeau.bruler { background: var(--bruler-fond); color: var(--bruler); }
+.bandeau.mixte { background: var(--mixte-fond); color: var(--mixte); }
 .bandeau .titre { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
 .bandeau .sous { font-size: 16px; font-weight: 600; margin-top: 4px; }
 .bandeau .raison { font-size: 14px; margin-top: 8px; color: var(--texte); }
@@ -115,6 +118,7 @@ const pct = q => {
 const nombre = (x, d = 0) => x.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
 const heure = iso => new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
 const jour = soir => new Intl.DateTimeFormat("fr-FR", { timeZone: "UTC", weekday: "short", day: "numeric", month: "short" }).format(new Date(soir + "T12:00:00Z"));
+const jourLong = soir => new Intl.DateTimeFormat("fr-FR", { timeZone: "UTC", weekday: "long", day: "numeric" }).format(new Date(soir + "T12:00:00Z"));
 const etoiles = n => nombre(n, n % 1 ? 1 : 0) + " ★";
 
 function memoire(alias, valeur) {
@@ -196,7 +200,9 @@ function afficher() {
 
   const c = donnees.comptes[compte];
   const e = c.etats[palier + "-" + vies];
-  const lineups = c.lineups[palier] || [];
+  const mixte = e.type === "mixte";
+  const nuit = c.lineups[palier] || [];
+  const lineups = mixte ? ((c.mixtes[e.fenetre] || {})[palier] || []) : nuit;
   const z = document.getElementById("contenu");
   z.replaceChildren();
 
@@ -206,13 +212,13 @@ function afficher() {
   z.appendChild(rangee([1, 2, 3, 4], vies, c.etat_lu && palier === c.etat_lu.palier ? c.etat_lu.vies : null, "Vies restantes", v => choisirEtat(palier, v)));
 
   // Décision
-  const classe = e.n === 0 ? "attendre" : e.libelle === "Jouer" ? "jouer" : "bruler";
+  const classe = mixte ? "mixte" : e.n === 0 ? "attendre" : e.libelle === "Jouer" ? "jouer" : "bruler";
   const bandeau = el("div", "bandeau " + classe);
-  bandeau.appendChild(el("div", "titre", e.n === 0 ? "Attendre" : e.libelle === "Jouer" ? "Jouer ce soir" : "Brûler les vies"));
-  bandeau.appendChild(el("div", "sous", e.n === 0 ? "Aucune lineup ce soir" : e.n + (e.n > 1 ? " lineups à engager" : " lineup à engager")));
+  bandeau.appendChild(el("div", "titre", mixte ? "Équipe sur " + e.duree + " soirs" : e.n === 0 ? "Attendre" : e.libelle === "Jouer" ? "Jouer cette nuit" : "Brûler les vies"));
+  bandeau.appendChild(el("div", "sous", mixte ? "1 lineup à engager ce soir, résultat " + jourLong(e.fin) : e.n === 0 ? "Aucune lineup ce soir" : e.n + (e.n > 1 ? " lineups résolues cette nuit" : " lineup résolue cette nuit")));
   bandeau.appendChild(el("div", "raison", e.raison.charAt(0).toUpperCase() + e.raison.slice(1) + "."));
   const ch = el("div", "chiffres");
-  [[e.n ? pct(e.passe) : pct(lineups.length ? lineups[0].q : 0), e.n ? "de passer ce soir" : "meilleure lineup"],
+  [[e.n ? pct(e.passe) : pct(lineups.length ? lineups[0].q : 0), mixte ? "de passer, absences comprises" : e.n ? "de passer cette nuit" : "meilleure lineup"],
    [pct(e.seuil), "seuil de réserve"],
    [donnees.cibles[palier] + " pts", "cible"]].forEach(([v, t]) => {
     const d = el("div"); d.appendChild(el("b", "", v)); d.appendChild(el("span", "", t)); ch.appendChild(d);
@@ -222,13 +228,14 @@ function afficher() {
 
   // Lineups
   if (lineups.length) {
-    z.appendChild(el("h2", "", e.n ? (e.n > 1 ? "Lineups à engager" : "Lineup à engager") : "Meilleure lineup du soir, non conseillée"));
-    lineups.slice(0, Math.max(e.n, 1)).forEach((l, i) => z.appendChild(blocLineup(l, "Lineup " + (i + 1))));
-    const autres = lineups.slice(Math.max(e.n, 1));
+    z.appendChild(el("h2", "", mixte ? "Équipe à engager ce soir" : e.n ? (e.n > 1 ? "Lineups à engager" : "Lineup à engager") : "Meilleure lineup du soir, non conseillée"));
+    lineups.slice(0, Math.max(e.n, 1)).forEach((l, i) => z.appendChild(blocLineup(l, mixte ? "Sur " + e.duree + " soirs" : "Lineup " + (i + 1))));
+    if (mixte) z.appendChild(el("div", "note", "Chaque joueur compte sur son prochain match. Risque d'absence pris en compte : " + nombre(100 * c.absence_par_jour, 0) + " % par jour d'écart et par joueur (hypothèse)."));
+    const autres = mixte ? nuit : lineups.slice(Math.max(e.n, 1));
     if (autres.length) {
       const d = el("details");
-      d.appendChild(el("summary", "", "Autres lineups du soir (" + autres.length + ")"));
-      autres.forEach((l, i) => d.appendChild(blocLineup(l, "Lineup " + (Math.max(e.n, 1) + i + 1) + " · non retenue")));
+      d.appendChild(el("summary", "", mixte ? "Lineups résolues cette nuit, non retenues (" + autres.length + ")" : "Autres lineups du soir (" + autres.length + ")"));
+      autres.forEach((l, i) => d.appendChild(blocLineup(l, "Lineup " + (mixte ? i + 1 : Math.max(e.n, 1) + i + 1) + " · non retenue")));
       z.appendChild(d);
     }
   } else {
@@ -269,7 +276,7 @@ function afficher() {
       tb.appendChild(tr);
     });
     b.appendChild(tb);
-    b.appendChild(el("div", "note", "Probabilités des soirs à venir réduites de 10 % par jour d'écart : les blessures ne sont pas encore connues."));
+    b.appendChild(el("div", "note", "Lineups résolues dans la nuit de chaque soir. Probabilités réduites selon le risque d'absence : les blessures ne sont pas encore connues."));
     z.appendChild(b);
   }
 
