@@ -1,0 +1,356 @@
+"""Modèle de décision — étape 2 : probabilité qu'une lineup atteigne sa cible.
+
+Fonctions pures : mêmes entrées, même sortie, aucun accès réseau ni hasard caché.
+
+Deux façons de calculer q, la probabilité que le total des 5 cartes atteigne la cible :
+  - proba_normale    : formule de la section 3.2 (total supposé gaussien) ;
+  - proba_empirique  : chaque carte suit la distribution des écarts réellement
+                       observés entre score et projection (banque de résidus),
+                       et le total est obtenu par convolution exacte.
+"""
+
+from __future__ import annotations
+
+import math
+from typing import Iterable, Sequence
+
+import numpy as np
+
+PLANCHER_SIGMA = 6.0       # points, avant bonus (section 3.1)
+SCORES_MINIMUM = 5         # en dessous, l'écart-type des scores passés n'est pas fiable
+SIGMA_PAR_DEFAUT = 0.4     # part de la projection, quand il y a trop peu de scores
+PAS = 0.1                  # pas de la grille de points pour la convolution
+PROJECTION_MIN_BANQUE = 15.0
+
+
+# --------------------------------------------------------------------------
+# Par carte (section 3.1)
+# --------------------------------------------------------------------------
+
+def moyenne_carte(projection: float, bonus: float = 1.0) -> float:
+    """Moyenne du score de la carte. `bonus` est le multiplicateur d'édition (1.05 pour +5 %)."""
+    return projection * bonus
+
+
+def dispersion_brute(scores: Sequence[float], projection: float) -> float:
+    """Écart-type du joueur avant bonus : celui de ses derniers scores, avec un plancher."""
+    if len(scores) >= SCORES_MINIMUM:
+        ecart = float(np.std(np.asarray(scores, dtype=float)))
+    else:
+        ecart = SIGMA_PAR_DEFAUT * projection
+    return max(PLANCHER_SIGMA, ecart)
+
+
+def dispersion_carte(scores: Sequence[float], projection: float, bonus: float = 1.0) -> float:
+    """Écart-type du score de la carte, bonus inclus."""
+    return dispersion_brute(scores, projection) * bonus
+
+
+# --------------------------------------------------------------------------
+# Par lineup : formule normale (section 3.2)
+# --------------------------------------------------------------------------
+
+def phi(x: float) -> float:
+    """Fonction de répartition de la loi normale centrée réduite."""
+    return 0.5 * math.erfc(-x / math.sqrt(2))
+
+
+def proba_normale(mus: Iterable[float], sigmas: Iterable[float], cible: float) -> float:
+    """q = 1 - Phi((cible - somme des moyennes) / racine(somme des variances))."""
+    mu = float(sum(mus))
+    variance = float(sum(s * s for s in sigmas))
+    if variance <= 0:
+        return 1.0 if mu >= cible else 0.0
+    return 0.5 * math.erfc((cible - mu) / math.sqrt(2 * variance))
+
+
+def proba_simulee_normale(mus: Sequence[float], sigmas: Sequence[float], cible: float,
+                          tirages: int = 1_000_000, graine: int = 0) -> float:
+    """Contrôle de la formule : tirages gaussiens indépendants, carte par carte."""
+    rng = np.random.default_rng(graine)
+    total = np.zeros(tirages)
+    for mu, sigma in zip(mus, sigmas):
+        total += rng.normal(mu, sigma, tirages)
+    return float(np.mean(total >= cible))
+
+
+# --------------------------------------------------------------------------
+# Par lineup : distribution réelle des écarts à la projection
+# --------------------------------------------------------------------------
+
+def banque_residus(lignes: Iterable[dict], scores15: dict[str, Sequence[float]],
+                   projection_min: float = PROJECTION_MIN_BANQUE) -> np.ndarray:
+    """Écarts réduits z = (score réel - projection) / dispersion, sur les matchs joués.
+
+    `lignes` : relevé de historique.py (joueur, projection, score, a_joue).
+    Les joueurs projetés qui n'ont finalement pas joué comptent, avec un score de 0 :
+    c'est un risque réel au moment d'engager la lineup.
+    """
+    z = []
+    for l in lignes:
+        scores = scores15.get(l["joueur"], ())
+        if l["projection"] < projection_min or len(scores) < SCORES_MINIMUM:
+            continue
+        z.append((l["score"] - l["projection"]) / dispersion_brute(scores, l["projection"]))
+    return np.sort(np.asarray(z, dtype=float))
+
+
+def _loi_carte(mu: float, sigma: float, residus: np.ndarray) -> np.ndarray:
+    """Loi du score d'une carte sur la grille : mu + sigma * z, jamais sous zéro."""
+    valeurs = np.maximum(0.0, mu + sigma * residus)
+    indices = np.rint(valeurs / PAS).astype(int)
+    return np.bincount(indices) / len(indices)
+
+
+def loi_total(mus: Sequence[float], sigmas: Sequence[float], residus: np.ndarray) -> np.ndarray:
+    """Loi du total de la lineup sur la grille de pas PAS (cartes indépendantes)."""
+    loi = np.array([1.0])
+    for mu, sigma in zip(mus, sigmas):
+        loi = np.convolve(loi, _loi_carte(mu, sigma, residus))
+    return loi
+
+
+def proba_empirique(mus: Sequence[float], sigmas: Sequence[float], cible: float,
+                    residus: np.ndarray) -> float:
+    """q avec la distribution réelle des écarts. Calcul exact, sans tirage."""
+    loi = loi_total(mus, sigmas, residus)
+    premier = max(0, math.ceil(cible / PAS - 1e-9))
+    return float(loi[premier:].sum())
+
+
+def proba_simulee_empirique(mus: Sequence[float], sigmas: Sequence[float], cible: float,
+                            residus: np.ndarray, tirages: int = 1_000_000, graine: int = 0) -> float:
+    """Contrôle de proba_empirique par tirage dans la banque de résidus."""
+    rng = np.random.default_rng(graine)
+    total = np.zeros(tirages)
+    for mu, sigma in zip(mus, sigmas):
+        total += np.maximum(0.0, mu + sigma * rng.choice(residus, tirages))
+    return float(np.mean(total >= cible))
+
+
+# --------------------------------------------------------------------------
+# Entrée commode : une liste de cartes
+# --------------------------------------------------------------------------
+
+def parametres(cartes: Iterable[dict]) -> tuple[list[float], list[float]]:
+    """Moyennes et écarts-types d'une liste de cartes {projection, bonus, scores15}."""
+    mus, sigmas = [], []
+    for c in cartes:
+        bonus = c.get("bonus", 1.0)
+        mus.append(moyenne_carte(c["projection"], bonus))
+        sigmas.append(dispersion_carte(c.get("scores15", ()), c["projection"], bonus))
+    return mus, sigmas
+
+
+def proba_lineup(cartes: Iterable[dict], cible: float, residus: np.ndarray | None = None) -> float:
+    """q pour 5 cartes et une cible. Avec une banque de résidus, calcul empirique ; sinon formule normale."""
+    mus, sigmas = parametres(cartes)
+    if residus is None:
+        return proba_normale(mus, sigmas, cible)
+    return proba_empirique(mus, sigmas, cible, residus)
+
+
+# --------------------------------------------------------------------------
+# Étape 3 : recherche des meilleures lineups d'un soir
+# --------------------------------------------------------------------------
+
+ETOILES_MAX = 16
+TAILLE_LINEUP = 5
+LAMBDAS = np.linspace(-0.10, 0.20, 61)   # grille du sac à dos : valeur d'un joueur = mu + lambda * variance
+DEPARTS = 8                               # lineups issues du sac à dos, affinées ensuite par échanges
+
+
+def moments_residus(residus: np.ndarray | None) -> tuple[float, float]:
+    """Moyenne et écart-type des écarts réduits. Sans banque : 0 et 1 (formule normale brute)."""
+    if residus is None or len(residus) == 0:
+        return 0.0, 1.0
+    return float(np.mean(residus)), float(np.std(residus))
+
+
+def objectif(mu_total, var_total, cible: float):
+    """Écart réduit entre le total attendu et la cible : le maximiser revient à maximiser q (formule normale)."""
+    return (mu_total - cible) / np.sqrt(var_total)
+
+
+def force_brute(mu: np.ndarray, var: np.ndarray, demi: np.ndarray, cible: float,
+                budget: int = 2 * ETOILES_MAX) -> tuple[tuple[int, ...] | None, float]:
+    """Toutes les combinaisons de 5 joueurs. Référence pour contrôler la recherche ; à réserver à 40 joueurs."""
+    from itertools import combinations
+    n = len(mu)
+    combis = np.fromiter((i for c in combinations(range(n), TAILLE_LINEUP) for i in c), dtype=np.int32)
+    combis = combis.reshape(-1, TAILLE_LINEUP)
+    valides = demi[combis].sum(axis=1) <= budget
+    if not valides.any():
+        return None, -math.inf
+    z = np.where(valides, objectif(mu[combis].sum(axis=1), var[combis].sum(axis=1), cible), -np.inf)
+    k = int(np.argmax(z))
+    return tuple(int(i) for i in combis[k]), float(z[k])
+
+
+def _sac_a_dos(mu: np.ndarray, var: np.ndarray, demi: np.ndarray, cible: float, budget: int) -> list[tuple[int, ...]]:
+    """Sac à dos sur les demi-étoiles, pour toute la grille de lambda à la fois. Renvoie les meilleures lineups distinctes."""
+    n, nl, t = len(mu), len(LAMBDAS), TAILLE_LINEUP
+    valeur = np.full((nl, t + 1, budget + 1), -np.inf)
+    valeur[:, 0, 0] = 0.0
+    som_mu = np.zeros_like(valeur)
+    som_var = np.zeros_like(valeur)
+    pris = np.zeros((n, nl, t + 1, budget + 1), dtype=bool)
+    gain = mu[None, :] + LAMBDAS[:, None] * var[None, :]
+    for i in range(n):
+        d = int(demi[i])
+        if d > budget:
+            continue
+        for k in range(t - 1, -1, -1):      # k décroissant : chaque joueur n'est pris qu'une fois
+            candidat = valeur[:, k, :budget + 1 - d] + gain[:, i, None]
+            mieux = candidat > valeur[:, k + 1, d:]
+            valeur[:, k + 1, d:][mieux] = candidat[mieux]
+            som_mu[:, k + 1, d:][mieux] = (som_mu[:, k, :budget + 1 - d] + mu[i])[mieux]
+            som_var[:, k + 1, d:][mieux] = (som_var[:, k, :budget + 1 - d] + var[i])[mieux]
+            pris[i, :, k + 1, d:] = mieux
+    atteint = np.isfinite(valeur[:, t, :])
+    if not atteint.any():
+        return []
+    z = np.where(atteint, objectif(som_mu[:, t, :], np.where(atteint, som_var[:, t, :], 1.0), cible), -np.inf)
+    lineups: list[tuple[int, ...]] = []
+    for plat in np.argsort(z, axis=None)[::-1]:
+        il, h = divmod(int(plat), budget + 1)
+        if not atteint[il, h] or len(lineups) >= DEPARTS:
+            break
+        choix, k = [], t
+        for i in range(n - 1, -1, -1):
+            if k and pris[i, il, k, h]:
+                choix.append(i)
+                h -= int(demi[i])
+                k -= 1
+        lineup = tuple(sorted(choix))
+        if lineup not in lineups:
+            lineups.append(lineup)
+    return lineups
+
+
+def _affiner(lineup: tuple[int, ...], mu: np.ndarray, var: np.ndarray, demi: np.ndarray,
+             cible: float, budget: int) -> tuple[tuple[int, ...], float]:
+    """Remplace un ou deux joueurs tant que l'objectif progresse (tous les échanges possibles sont essayés)."""
+    n = len(mu)
+    choix = list(lineup)
+    z = float(objectif(mu[choix].sum(), var[choix].sum(), cible))
+    paires_mu = mu[:, None] + mu[None, :]
+    paires_var = var[:, None] + var[None, :]
+    paires_demi = demi[:, None] + demi[None, :]
+    triangle = np.triu(np.ones((n, n), dtype=bool), 1)
+    while True:
+        meilleur = None
+        for a in range(TAILLE_LINEUP):
+            for b in range(a + 1, TAILLE_LINEUP):
+                gardes = [choix[k] for k in range(TAILLE_LINEUP) if k not in (a, b)]
+                possible = triangle & (paires_demi <= budget - demi[gardes].sum())
+                possible[gardes, :] = False
+                possible[:, gardes] = False
+                zs = np.where(possible, objectif(mu[gardes].sum() + paires_mu, var[gardes].sum() + paires_var, cible), -np.inf)
+                k = int(np.argmax(zs))
+                if zs.flat[k] > (meilleur[0] if meilleur else z) + 1e-12:
+                    meilleur = (float(zs.flat[k]), gardes + list(divmod(k, n)))
+        if meilleur is None:
+            return tuple(sorted(choix)), z
+        z, choix = meilleur
+
+
+def recherche_lineup(mu: Sequence[float], var: Sequence[float], demi: Sequence[int], cible: float,
+                     budget: int = 2 * ETOILES_MAX) -> tuple[tuple[int, ...] | None, float]:
+    """Meilleure lineup de 5 joueurs sous le budget d'étoiles, au sens de la formule normale.
+
+    `mu`, `var` : moyenne et variance du score de chaque joueur ; `demi` : ses demi-étoiles.
+    Renvoie les indices des 5 joueurs et la valeur de l'objectif, ou (None, -inf) si rien n'est possible.
+    """
+    mu, var, demi = np.asarray(mu, float), np.asarray(var, float), np.asarray(demi, int)
+    resultat: tuple[tuple[int, ...] | None, float] = (None, -math.inf)
+    for depart in _sac_a_dos(mu, var, demi, cible, budget):
+        lineup, z = _affiner(depart, mu, var, demi, cible, budget)
+        if z > resultat[1]:
+            resultat = (lineup, z)
+    return resultat
+
+
+def meilleures_lineups(candidats: Sequence[dict], cible: float, residus: np.ndarray | None = None,
+                       nombre: int = 4) -> list[dict]:
+    """Les `nombre` meilleures lineups d'un soir, sans joueur commun : la meilleure, puis la meilleure du reste.
+
+    `candidats` : un joueur par entrée, avec mu, sigma et demi (voir candidats_du_soir).
+    La recherche utilise la formule normale corrigée du biais et de la dispersion réels ;
+    le q annoncé est recalculé avec la distribution réelle des écarts.
+    """
+    decalage, echelle = moments_residus(residus)
+    mu = np.array([c["mu"] for c in candidats], float)
+    sigma = np.array([c["sigma"] for c in candidats], float)
+    demi = np.array([c["demi"] for c in candidats], int)
+    libres = np.arange(len(candidats))
+    lineups = []
+    while len(lineups) < nombre and len(libres) >= TAILLE_LINEUP:
+        choix, _ = recherche_lineup(mu[libres] + decalage * sigma[libres], (echelle * sigma[libres]) ** 2,
+                                    demi[libres], cible)
+        if choix is None:
+            break
+        indices = libres[list(choix)]
+        q = (proba_empirique(mu[indices], sigma[indices], cible, residus) if residus is not None
+             else proba_normale(mu[indices], sigma[indices], cible))
+        lineups.append({
+            "cartes": [candidats[i] for i in sorted(indices, key=lambda i: -mu[i])],
+            "q": q,
+            "q_normale": proba_normale(mu[indices], sigma[indices], cible),
+            "total": float(mu[indices].sum()),
+            "ecart_type": float(math.sqrt((sigma[indices] ** 2).sum())),
+            "etoiles": float(demi[indices].sum() / 2),
+        })
+        libres = np.setdiff1d(libres, indices)
+    return lineups
+
+
+# --------------------------------------------------------------------------
+# Étape 3 : découpage en soirs et choix des cartes jouables
+# --------------------------------------------------------------------------
+
+def soir_de(date_iso: str) -> str:
+    """Jour du soir NBA auquel appartient un match : un soir va de 11:00 UTC à 11:00 UTC le lendemain."""
+    from datetime import datetime, timedelta
+    d = datetime.fromisoformat(date_iso.replace("Z", "+00:00"))
+    return (d - timedelta(hours=11)).strftime("%Y-%m-%d")
+
+
+def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: Iterable[dict],
+                      soir: str, apres: str = "", inclure_douteux: bool = False) -> tuple[list[dict], list[dict]]:
+    """Joueurs jouables un soir donné : une carte par joueur (plus fort bonus), match ce soir-là, projection non nulle.
+
+    `cartes`  : {joueur, edition, bonus} ; `joueurs` : slug -> {nom, etoiles, scores15, blessures} ;
+    `matchs`  : {id, date, domicile, exterieur, projections: {slug: projection}} ;
+    `apres`   : date ISO, les matchs déjà commencés à cette heure sont ignorés.
+    Renvoie (retenus, écartés). Un joueur avec une blessure active est écarté, sauf `inclure_douteux`
+    (les joueurs déclarés absents, statut OUT, restent écartés).
+    """
+    meilleure: dict[str, dict] = {}
+    for c in cartes:
+        if c["joueur"] not in meilleure or c["bonus"] > meilleure[c["joueur"]]["bonus"]:
+            meilleure[c["joueur"]] = c
+    retenus, ecartes = [], []
+    for m in matchs:
+        if soir_de(m["date"]) != soir or m["date"] <= apres:
+            continue
+        for slug, projection in m["projections"].items():
+            carte, j = meilleure.get(slug), joueurs.get(slug)
+            if carte is None or j is None or not j.get("etoiles"):
+                continue
+            statut = (j.get("blessures") or [{}])[0].get("status")
+            bonus = carte["bonus"]
+            ligne = {
+                "joueur": slug, "nom": j["nom"], "edition": carte["edition"], "bonus": bonus,
+                "etoiles": j["etoiles"], "demi": int(round(j["etoiles"] * 2)),
+                "projection": projection, "statut": statut,
+                "match": m["id"], "date": m["date"],
+                "affiche": "%s @ %s" % (m["exterieur"], m["domicile"]),
+                "mu": moyenne_carte(projection, bonus),
+                "sigma": dispersion_carte(j.get("scores15", ()), projection, bonus),
+            }
+            if not projection or statut == "OUT" or (statut and not inclure_douteux):
+                ecartes.append(ligne)
+            else:
+                retenus.append(ligne)
+    return retenus, ecartes

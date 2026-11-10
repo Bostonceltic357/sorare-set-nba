@@ -1,0 +1,357 @@
+# Assistant Sorare Set NBA — cahier des charges
+
+10 novembre 2026 · William
+
+## 1. Objectif et périmètre
+
+L'outil donne chaque jour, compte par compte, le coup qui rapporte le plus sur la durée du set : jouer pour passer le palier, attendre un meilleur soir, ou brûler ses vies pour redescendre et reprendre les récompenses du bas du tableau. Il sert le mode Set NBA (édition Divination), consulté sur téléphone.
+
+Le seul but est le gain total par compte d'ici la fin de l'édition. Les paliers payés en euros (5 et 6) sont un alignement de planètes : leur probabilité reste faible même les meilleurs soirs, et c'est voulu par Sorare. L'outil ne les attend donc pas indéfiniment. Il enchaîne les allers-retours qui rapportent des gemmes et tente les paliers 5 et 6 les soirs où la chance est la moins mauvaise.
+
+Ce document est destiné à Claude Code. Il décrit quoi construire, dans quel ordre, et ce qui doit être vérifié avant d'être tenu pour acquis.
+
+- **Utilisateur :** une seule personne, 3 comptes Sorare, environ 400 cartes Set NBA par compte. La galerie change tous les jours.
+- **Décision produite :** pour un palier et un nombre de vies donnés, « jouer ce soir », « attendre » ou « brûler les vies », avec le nombre de lineups à engager (0 à 4), les cartes à aligner et la probabilité d'atteindre la cible.
+- **Critère d'optimisation :** le gain espéré du compte d'ici la fin de l'édition, pas le score attendu d'une lineup ni la probabilité de passer un palier donné.
+- **Ce que l'outil ne fait pas :** il ne soumet aucune lineup, ne se connecte à aucun compte et ne construit pas son propre modèle de projection. Il réutilise la projection fournie par Sorare.
+- **Langue :** interface et commentaires de code en français.
+
+## 2. Règles du Set NBA
+
+Le tableau compte 6 paliers à franchir dans l'ordre, avec 4 vies par palier. Les règles marquées « joueur » viennent de l'utilisateur, qui joue le mode. Celles marquées « tiers » viennent du dépôt [Grooverbeck/nba-optimizer](https://github.com/Grooverbeck/nba-optimizer) et sont à confirmer.
+
+| Palier | Cible (points) | Récompense | Points par joueur | Points par étoile à 16 étoiles |
+| --- | --- | --- | --- | --- |
+| 1 | 150 | 2 000 essences | 30 | 9,4 |
+| 2 | 180 | 5 000 essences | 36 | 11,3 |
+| 3 | 210 | 10 gemmes | 42 | 13,1 |
+| 4 | 240 | 30 gemmes | 48 | 15,0 |
+| 5 | 270 | 100 € | 54 | 16,9 |
+| 6 | 290 | 1 000 € | 58 | 18,1 |
+
+**Composition (tiers, sauf mention)**
+
+- 5 joueurs, sans contrainte de poste, pas de capitaine.
+- 16 étoiles au maximum par lineup (joueur). Chaque joueur vaut de 1 à 5 étoiles, par demi-étoile. Les étoiles reposent sur la moyenne des 10 derniers matchs et sont recalculées à chaque début de Game Week, soit a priori le lundi et le vendredi (sources tierces sur le mode Pro, non confirmé pour le Set).
+- Bonus d'édition appliqué au score de la carte : shiny +5 %, holo +10 %, shiny variant +15 %, holo variant +20 %, full art +30 %.
+- Seules les cartes du Set en cours sont éligibles.
+
+**Déroulement (joueur)**
+
+- Un palier est franchi dès qu'une lineup atteint la cible. On reçoit alors 4 vies neuves pour le palier suivant.
+- Chaque lineup jouée sans atteindre la cible coûte une vie. À 4 échecs sur un palier, retour au palier 1.
+- On peut engager jusqu'à 4 lineups en même temps. Quatre lineups perdues le même soir font retomber directement au palier 1. Dès qu'une lineup valide le palier, les autres lineups engagées sont annulées et leurs cartes libérées aussitôt.
+- Une carte engagée compte sur le prochain match de son joueur. Elle redevient disponible une fois ce match joué. Un joueur ne peut donc figurer que dans une lineup par match.
+- Les cartes sont réutilisables sans limite d'un palier à l'autre.
+- Toutes les récompenses sont versées à chaque franchissement, autant de fois que le tableau est remonté pendant l'édition, qui se termine le 6 janvier 2027.
+- Les gemmes achètent des packs de 4 cartes : argent à 10 gemmes, or à 50 gemmes (probabilités ci-dessous).
+
+**Packs achetés en gemmes (relevé dans Sorare le 10 novembre 2026)**
+
+Niveaux de joueurs : Icon 5 étoiles, Star+ 4,5, Star 4, Key+ 3,5, Key 3, Roster+ 2,5, Roster 2, Reserve+ 1,5, Reserve 1. Les quatre Icons sont Antetokounmpo, Dončić, Jokić et Wembanyama.
+
+| Niveau | Argent, cartes 1 à 3 | Argent, carte 4 | Or, cartes 1 et 2 | Or, carte 3 | Or, carte 4 |
+| --- | --- | --- | --- | --- | --- |
+| Icon | 0 % | 3,5 % | 1,5 % | 6 % | 14 % |
+| Star+ | 0 % | 1,5 % | 1,5 % | 3 % | 8 % |
+| Star | 0,5 % | 13 % | 7 % | 19 % | 50 % |
+| Key+ | 1 % | 24 % | 7 % | 17 % | 13 % |
+| Key | 7,5 % | 58 % | 14 % | 25 % | 15 % |
+| Roster+ | 18 % | 0 % | 24 % | 15 % | 0 % |
+| Roster | 45 % | 0 % | 45 % | 15 % | 0 % |
+| Reserve+ | 10 % | 0 % | 0 % | 0 % | 0 % |
+| Reserve | 18 % | 0 % | 0 % | 0 % | 0 % |
+
+| Pour 50 gemmes | 5 packs argent | 1 pack or |
+| --- | --- | --- |
+| Nombre moyen d'Icons | 0,18 | 0,23 |
+| Nombre moyen de Star+ | 0,08 | 0,14 |
+| Nombre moyen de Stars | 0,73 | 0,83 |
+| Nombre moyen de Key et Key+ | 5,4 | 1,1 |
+| Au moins un Icon | 16,3 % | 21,6 % |
+| Au moins un joueur 4 étoiles ou plus | 65,6 % | 83,7 % |
+
+Répartition des éditions relevée sur un Icon du pack argent : standard 85 %, shiny 13 %, holo 2 %.
+
+**Pack bronze acheté en essences (relevé dans Sorare le 10 novembre 2026)**
+
+1 000 essences, 4 cartes. Un tour des paliers 1 et 2 rapporte 7 000 essences, soit 7 packs bronze et 28 cartes.
+
+| Niveau | Carte 1 | Carte 2 | Carte 3 | Carte 4 | Nombre moyen par pack |
+| --- | --- | --- | --- | --- | --- |
+| Icon | 0 % | 0 % | 0 % | 0,1 % | 0,001 |
+| Star+ | 0 % | 0 % | 0 % | 0,4 % | 0,004 |
+| Star | 0 % | 0 % | 0 % | 1,5 % | 0,015 |
+| Key+ | 0 % | 0 % | 1,2 % | 2,76 % | 0,04 |
+| Key | 0 % | 0 % | 6,8 % | 15,64 % | 0,22 |
+| Roster+ | 4,5 % | 6 % | 13,8 % | 11,94 % | 0,36 |
+| Roster | 25,5 % | 34 % | 78,2 % | 67,66 % | 2,05 |
+| Reserve+ | 10,5 % | 9 % | 0 % | 0 % | 0,20 |
+| Reserve | 59,5 % | 51 % | 0 % | 0 % | 1,11 |
+
+**Fin d'édition (joueur) :** les cartes sont perdues, les gemmes sont conservées pour le set suivant. Les gemmes ne servent qu'à acheter des packs argent et or.
+
+Une lineup se résout au dernier match de ses 5 joueurs. Mélanger un match de ce soir et un match à J+2 bloque donc le résultat jusqu'à J+2.
+
+## 3. Modèle de décision
+
+Le jeu est à seuils : il faut maximiser la probabilité d'atteindre la cible, pas le total attendu. Le modèle a trois étages : la carte, la lineup, puis la décision de jouer ou d'attendre.
+
+### 3.1 Par carte
+
+- **Moyenne :** projection affichée par Sorare (fournie par RotoWire) × (1 + bonus d'édition). Confirmé par le joueur : la projection affichée n'inclut pas le bonus.
+- **Dispersion :** écart-type des 15 derniers scores du joueur × (1 + bonus), avec un plancher de 6 points.
+- **Statut incertain :** un joueur douteux a une distribution à deux bosses (0 ou son score normal). En version 1, l'exclure par défaut et l'afficher à part, avec une option pour l'inclure. Sorare affiche un indicateur de blessure ou d'incertitude sur la carte : retrouver ce champ dans l'API.
+- **Doublons :** si plusieurs cartes du même joueur existent, ne garder que celle au plus fort bonus.
+
+### 3.2 Par lineup
+
+Le total des 5 cartes est approché par une loi normale. La probabilité q d'atteindre la cible T vaut :
+
+```latex
+q = 1 - \Phi\left(\frac{T - \sum_i \mu_i}{\sqrt{\sum_i \sigma_i^2}}\right)
+```
+
+- Version 1 : joueurs supposés indépendants. Les corrélations (coéquipiers, même match) sont un raffinement ultérieur, à n'ajouter que si le contrôle de calibrage de l'étape 4 le justifie.
+- Contraintes : 5 joueurs distincts, 16 étoiles au maximum, tous disponibles (non engagés ailleurs).
+- Recherche : 400 cartes donnent environ 83 milliards de combinaisons, donc pas de force brute. Approche recommandée : un sac à dos sur le budget d'étoiles (32 demi-étoiles, 5 objets) qui maximise la somme des μ + λ·σ², répété pour une grille de λ ; on retient la lineup de plus forte probabilité q. Vérifier le résultat contre une force brute sur un sous-ensemble de 40 cartes.
+- Plusieurs lineups le même soir : la meilleure, puis la meilleure parmi les joueurs restants, et ainsi de suite. Les lineups suivantes sont donc moins bonnes que la première ; l'outil calcule les 4 pour chaque soir.
+- **Précision dans la queue :** aux paliers 5 et 6, q est de l'ordre de 0,1 % à 2 % (mesuré à l'étape 1). À ce niveau, la loi normale peut se tromper d'un facteur 2 ou plus, parce que les scores réels ont une queue haute plus épaisse. L'étape 2 doit donc comparer la formule à une simulation qui tire dans les scores réels des joueurs, et retenir la méthode la plus juste pour les faibles probabilités. Ce qui compte est l'erreur relative sur q, pas l'erreur en points.
+- **Méthode retenue à l'étape 2 :** q se calcule avec la distribution réelle des écarts entre score et projection, relevée sur les matchs joués du set (`historique.py`, `modele.proba_empirique`). Chaque carte vaut sa moyenne plus sa dispersion multipliée par un écart réduit tiré de cette banque, plancher à zéro ; le total des 5 cartes s'obtient par convolution exacte, sans tirage. La formule normale reste utilisée pour la recherche de l'étape 3, parce qu'elle est rapide, puis les lineups retenues sont réévaluées avec la distribution réelle.
+- **Pourquoi :** sur 83 matchs (30 octobre au 10 novembre 2026), les projections Sorare sont optimistes d'environ 2,3 points par joueur projeté entre 15 et 45, joueurs finalement absents compris (1 à 3 % des cas), et l'écart-type réel dépasse de 15 % celui des 15 derniers scores. La formule normale ignore ces deux effets et donne un q environ deux fois trop élevé aux paliers 4 à 6. La banque de résidus est à reconstruire à chaque passage ; le calibrage de l'étape 4 dira si elle suffit.
+
+### 3.3 Jouer, attendre ou brûler les vies
+
+**Principe.** Chaque compte suit sa propre stratégie, calculée sur sa propre galerie. La stratégie est une règle qui dit, pour chaque état et chaque soir, combien de lineups engager. Elle est choisie pour maximiser le gain espéré jusqu'à la fin de l'édition. Trois comportements en découlent :
+
+- **Jouer pour passer :** la lineup a une chance réelle, on l'engage.
+- **Attendre :** un soir nettement meilleur est proche, et la vie vaut plus que le jour perdu.
+- **Brûler les vies :** le palier est hors de portée ou trop lent à franchir. Chaque jour passé dessus est un jour sans gain : on engage plusieurs lineups le même soir (jusqu'à 4) pour tenter sa chance une dernière fois et redescendre au palier 1, où les récompenses des paliers 1 à 4 se regagnent.
+
+Un tour complet des paliers 1 à 4 rapporte 40 gemmes et 7 000 essences. Le nombre de tours possibles d'ici la fin de l'édition est donc une grandeur centrale, au même titre que la chance de toucher les 100 € ou les 1 000 €.
+
+**État et décision.** L'état est le triplet (jours restants d, palier k, vies restantes v). La décision du soir est le nombre n de lineups engagées, de 0 à min(4, v). Avec des lineups de probabilités q₁ à qₙ, la probabilité de franchir le palier ce soir est :
+
+```latex
+P_n = 1 - \prod_{i=1}^{n} (1 - q_i)
+```
+
+**Valeur.** On note V(d, k, v) le gain espéré restant. Elle se calcule en remontant le temps depuis la fin de l'édition, où V(0, k, v) = 0 :
+
+```latex
+V(d, k, v) = \mathbb{E}\left[\max_{0 \le n \le \min(4, v)} \Big( P_n \cdot \big(r_k + V(d-1, k+1, 4)\big) + (1 - P_n) \cdot V(d-1, k, v-n) \Big)\right]
+```
+
+- r_k est la récompense du palier k, convertie en euros.
+- Zéro vie ramène au bas du tableau : V(d, k, 0) = V(d, 1, 4). Après le palier 6, on repart aussi de (1, 4).
+- L'espérance porte sur ce que le soir peut offrir : les probabilités q₁ à q₄ varient d'un soir à l'autre selon les matchs et les blessures.
+- n = 0 correspond à « attendre ». Un n supérieur à ce que la seule chance de passer justifierait correspond à « brûler ».
+
+Ce calcul remplace la recherche d'un gain moyen par jour constant : il tient compte de la fin de l'édition sans réglage à part. Le gain moyen par jour, V(d, 1, 4) / d, reste affiché comme indicateur.
+
+**Seuil de réserve.** Pour une seule lineup, jouer vaut mieux qu'attendre si q dépasse :
+
+```latex
+q^*(d, k, v) = \frac{V(d-1, k, v) - V(d-1, k, v-1)}{r_k + V(d-1, k+1, 4) - V(d-1, k, v-1)}
+```
+
+Le numérateur est la valeur d'une vie, le dénominateur ce que rapporte un succès par rapport à un échec. Quand la vie ne vaut rien ou moins que rien (rester coûte plus que redescendre), le seuil tombe à zéro : c'est le signal de brûler.
+
+**Entrées et réglages**
+
+- **Ce que les soirs offrent :** pour chaque palier, la distribution des probabilités q₁ à q₄ observées soir après soir pour ce compte (journal de l'étape 4 ; au démarrage, les soirs de l'horizon visible). Les 3 à 4 prochains soirs sont connus et entrent dans le calcul avec leurs valeurs propres, décotées parce que les blessures ne sont pas encore connues (décote réglable, défaut 10 % par jour d'écart). Au-delà, on tire dans la distribution.
+- **Valeur des récompenses :** tout est converti en euros, dans un fichier de configuration. La valeur de la gemme est le réglage le plus sensible : c'est elle qui arbitre entre tourner sur les paliers 1 à 4 et viser l'argent. Les gemmes achètent des packs qui améliorent la galerie, donc les probabilités futures ; cette valeur se mesure selon la méthode de la section 8. Défauts provisoires : gemme 1 €, essence 0 €.
+- **Lineups qui se partagent un match :** deux lineups du même soir ne sont pas indépendantes si elles ont des joueurs dans le même match. En version 1, on applique la formule ci-dessus telle quelle et on note l'approximation.
+- **Durée d'une tentative :** une lineup se résout au dernier match de ses 5 joueurs. Le modèle compte en soirs et ne retient que des lineups dont tous les matchs sont le même soir.
+- **Cartes déjà engagées :** elles ne sont pas lisibles sans connexion (section 4). L'outil suppose que toutes les cartes sont libres au moment de la décision et l'indique à l'écran.
+- **Fin d'édition :** le 6 janvier 2027, dernier match à 03:00 UTC. Un palier qui ne peut plus être franchi avant la fin ne vaut rien ; le calcul le traite sans cas particulier.
+
+### 3.4 Ce que le modèle doit reproduire
+
+- Paliers 1 à 3 : jouer tout de suite, uniquement des joueurs dont le match est le soir même. La vitesse prime.
+- Paliers 5 et 6 : une probabilité faible est la situation normale, pas une anomalie. Le modèle ne doit ni attendre sans fin un soir qui ne viendra pas, ni gaspiller les vies un soir quelconque : il choisit les meilleurs soirs proches, puis redescend.
+- Plus la gemme vaut cher, plus le modèle brûle vite ses vies aux paliers 5 et 6. À gemme nulle, il attend davantage. Ce sens de variation doit se retrouver.
+- À l'approche de la fin de l'édition, les seuils baissent : une vie non jouée ne vaut plus rien.
+- Sur le premier compte lu (10 novembre 2026), les ordres de grandeur du meilleur soir sont 96 %, 73 %, 34 %, 8 %, 0,8 % et 0,1 % pour les paliers 1 à 6. Une stratégie qui prévoit de franchir souvent le palier 5 sur ce compte est fausse.
+- Si le modèle sort autre chose, c'est un signal d'erreur à examiner avant toute mise en service.
+
+## 4. Données
+
+Tout vient de l'API GraphQL de Sorare (`https://api.sorare.com/graphql`), en lecture seule et sans connexion. L'étape 1 l'a vérifié le 10 novembre 2026 sur un compte de 344 cartes, avec le script `faisabilite.py`.
+
+| Donnée | Usage | Statut (vérifié en anonyme) |
+| --- | --- | --- |
+| Cartes Set NBA d'un compte (par identifiant public) | Galerie du jour | Lisible : `user.cards`, pages de 50 |
+| Édition de chaque carte | Bonus de score | Lisible : `cardEditionName` et `skinEdition.bonus` |
+| Étoiles de chaque joueur | Contrainte des 16 étoiles | Lisible : `gameplayTierStars(gameMode: SET)` |
+| Projection Sorare par match | Moyenne du modèle | Lisible, match par match : `anyGame.playerGameScores.projectedScore` |
+| Date et heure des matchs | Choix du soir | Lisible : `cardSet.currentSet.competitionGames`, fenêtre de 2 jours |
+| 15 derniers scores du joueur | Dispersion | Lisible : `rawPlayerGameScores` (matchs non joués vides) |
+| Statut de blessure ou d'incertitude | Exclusion des douteux | Lisible : `activeInjuries.status`, valeurs `OUT`, `GTD` (« DMM » à l'écran), `OFS` |
+| Palier et vies en cours du compte | Présélection de l'état | Lisible : `user.setBoard(mode: CAREER).steps` ; la saisie manuelle reste possible pour corriger |
+| Cartes engagées dans une lineup | Disponibilité | **Non lisible** sans connexion |
+
+**Contraintes constatées**
+
+- L'introspection est refusée. Le schéma complet est publié à `https://api.sorare.com/graphql/schema` : s'y référer plutôt que de deviner les noms de champs.
+- Complexité maximale de 500 par requête, 50 cartes par page, un seul match par requête. Le champ `totalCount` coûte à lui seul environ 1 500 : ne pas l'utiliser.
+- Un passage coûte 17 requêtes par compte et une requête par match de l'horizon (31 pour 4 jours), ces dernières étant communes aux trois comptes. Mesuré : 48 requêtes en 20 secondes pour un compte.
+- Ne pas lire la « projection de la prochaine Game Week » d'un joueur : elle ne porte pas forcément sur son prochain match.
+- Respecter les limites de débit : pause entre requêtes, nouvelle tentative avec attente croissante en cas d'erreur 429. Aucune erreur 429 rencontrée à 0,3 seconde de pause ; la limite exacte n'est pas connue.
+
+**Si l'accès anonyme ne suffit plus** (non nécessaire à ce jour)
+
+- Sorare délivre des clés d'API sur demande, qui relèvent les limites. La clé irait dans les secrets du dépôt GitHub, jamais dans le code.
+- Ne jamais stocker de mot de passe ni de jeton de session d'un compte.
+- OAuth (« Se connecter avec Sorare ») : à vérifier dans la documentation de l'API, il faut a priori demander des identifiants d'application à Sorare. Un passage planifié sans personne devant l'écran suppose alors de conserver un jeton de renouvellement dans les secrets du dépôt, ce qui est plus lourd et plus sensible. À n'envisager que si les deux autres voies échouent.
+
+**Configuration**
+
+Un fichier `config.yaml` porte les alias des 3 comptes (leurs identifiants publics restent dans les secrets du dépôt), les valeurs des récompenses, la décote par jour et l'horizon en jours.
+
+## 5. Architecture
+
+Un script Python tourne trois fois par jour sur GitHub Actions et publie une page web statique, lue sur téléphone. Il n'y a ni serveur, ni base de données, ni appel à une IA à l'exécution.
+
+1. **Collecte** (`collecte.py`) : lit la galerie de chaque compte et les données joueurs via l'API Sorare.
+2. **Calcul** (`modele.py`) : applique la section 3 et produit, par compte, par palier et par nombre de vies, la décision et les lineups.
+3. **Sortie** (`donnees.json`) : un seul fichier, horodaté, lu par la page.
+4. **Journal** (`journal.csv`) : une ligne par compte, par palier et par soir avec la meilleure probabilité calculée, puis le score réel une fois les matchs joués. Il alimente le calibrage et le calcul des seuils.
+5. **Page** (`index.html`) : statique, sans dépendance lourde, publiée par GitHub Pages et installable sur l'écran d'accueil du téléphone (manifeste d'application web).
+
+**Passages planifiés (heure de Paris)**
+
+| Heure | Jours | Rôle |
+| --- | --- | --- |
+| 08:00 | Tous les jours | Galerie du jour, résultats de la nuit versés au journal |
+| 18:00 | Tous les jours | Projections et statuts mis à jour |
+| 22:30 | Soirs de lundi, mardi et mercredi | Dernier passage, à l'heure du coucher en semaine |
+| 00:30 | Soirs de jeudi, vendredi, samedi et dimanche (donc dans la nuit qui suit) | Dernier passage, plus proche des premiers matchs |
+
+- La planification de GitHub est en UTC et peut partir avec retard : prévoir aussi un déclenchement manuel, et afficher l'heure du dernier calcul sur la page.
+- Les week-ends, certains matchs débutent en soirée, heure de Paris : le passage de 18:00 doit le signaler.
+
+**Confidentialité**
+
+- Les identifiants des comptes vont dans les secrets du dépôt. Ils n'apparaissent ni dans le code, ni dans `donnees.json`, ni sur la page, où les comptes portent un alias (« Compte A », « Compte B »).
+- La page demande aux moteurs de recherche de ne pas l'indexer. Son adresse reste accessible à qui la connaît.
+- À vérifier : GitHub Pages sur un dépôt privé suppose une formule payante. À défaut, dépôt public avec les précautions ci-dessus.
+
+**Technique**
+
+- Python 3.12, `requests`, `numpy`, `scipy`. Tests avec `pytest`.
+- Le modèle est une fonction pure : mêmes données d'entrée, même sortie. Il se teste sans réseau, sur des données enregistrées.
+- Durée visée : moins de 2 minutes par compte et par passage.
+
+## 6. Écran mobile
+
+Une seule page, pensée pour un téléphone tenu d'une main : on choisit le compte, on touche son palier et ses vies, et la décision s'affiche. Tout est précalculé pour les 24 états possibles (6 paliers × 4 vies), donc l'affichage est instantané et fonctionne hors connexion après chargement.
+
+**De haut en bas**
+
+1. **Compte :** onglets par alias. Heure du dernier calcul, en rouge si elle date de plus de 12 heures.
+2. **État :** deux rangées de boutons, palier (1 à 6) et vies restantes (1 à 4), présélectionnées sur l'état lu dans Sorare au dernier calcul. Un choix manuel est mémorisé par compte sur l'appareil.
+3. **Décision :** un bandeau « Jouer ce soir », « Attendre » ou « Brûler les vies », avec le nombre de lineups à engager, la probabilité de franchir le palier ce soir, le seuil de réserve et une phrase de raison (par exemple « meilleur soir d'ici 4 jours » ou « redescendre rapporte plus que rester »).
+4. **Lineups à engager :** pour chacune, 5 cartes avec le joueur, l'adversaire, l'heure du match en heure de Paris, les étoiles, la projection bonus inclus et l'édition. En pied : total d'étoiles, total projeté, cible. Rappel : l'outil ne sait pas quelles cartes sont déjà engagées.
+5. **Autres lineups du soir :** celles que la stratégie ne retient pas, repliées, avec leur probabilité.
+6. **Stratégie du compte :** gain espéré d'ici la fin de l'édition, gain moyen par jour, nombre de tours des paliers 1 à 4 attendus, chance de toucher au moins une fois le palier 5 et le palier 6.
+7. **Soirs suivants :** une ligne par soir sur 3 à 4 jours, avec la meilleure probabilité décotée et le nombre de matchs.
+8. **Joueurs douteux :** liste des joueurs exclus pour statut incertain, avec ce que deviendrait la probabilité s'ils jouaient.
+
+**Règles d'affichage**
+
+- Texte lisible sans zoom, boutons d'au moins 44 px, aucun défilement horizontal, thème clair et sombre.
+- Les probabilités sont affichées en pourcentage entier. Sous 1 %, afficher « < 1 % ».
+- Aux paliers 1 à 3, si une lineup dépasse 90 %, ne pas afficher les soirs suivants : ils n'apportent rien.
+- Aucune action vers Sorare depuis la page, hormis un lien d'ouverture de l'application.
+
+## 7. Étapes de réalisation
+
+Six étapes, dans cet ordre. Ne pas passer à la suivante tant que le critère de validation n'est pas rempli, et s'arrêter pour rendre compte à la fin de chacune.
+
+| Étape | Livrable | Critère de validation |
+| --- | --- | --- |
+| 1. Faisabilité des données | Script qui lit la galerie Set NBA d'un compte et, pour chaque carte, les champs de la section 4 | Le nombre de cartes lues égale celui affiché dans Sorare ; 10 cartes tirées au hasard ont les bonnes étoiles, édition et projection |
+| 2. Probabilité d'une lineup | Fonction qui renvoie q pour 5 cartes et une cible | Tests unitaires ; résultat conforme à une simulation à 1 000 000 de tirages, à 1 point près quand q dépasse 10 % et à 25 % près en valeur relative en dessous ; comparaison chiffrée entre la loi normale et un tirage dans les scores réels pour les cibles 270 et 290 |
+| 3. Recherche de la meilleure lineup | Les 4 meilleures lineups par soir sous 16 étoiles, sans joueur commun, pour les 6 cibles | Identique à la force brute sur 40 cartes ; moins de 2 minutes sur 400 cartes |
+| 4. Journal et calibrage | Journal alimenté à chaque passage, rapport de calibrage | Le journal se remplit à chaque passage (suffit pour continuer). Contrôle différé après 2 semaines : les lineups annoncées à 20 % passent entre 10 % et 30 % du temps ; sinon corriger la dispersion |
+| 5. Stratégie du compte | Pour les 24 états : nombre de lineups à engager ce soir, seuil de réserve, gain espéré d'ici la fin de l'édition | Le modèle reproduit les comportements de la section 3.4 ; une simulation de 10 000 éditions jouées avec la stratégie retrouve le gain espéré calculé, à 5 % près |
+| 6. Page et planification | Page mobile, trois passages par jour, déclenchement manuel | La page s'ouvre sur téléphone, s'installe sur l'écran d'accueil et affiche un calcul de moins de 12 heures |
+
+**À la fin de l'étape 1, rendre compte de ce qui suit avant de continuer**
+
+- Ce qui est lisible en anonyme et ce qui ne l'est pas.
+- Le nombre de requêtes par compte et le temps total.
+- Les valeurs réelles de q de la meilleure lineup du soir pour les paliers 4, 5 et 6. Si elles sont sous 3 % au palier 6, le dire clairement : l'intérêt de tout l'outil est à réévaluer.
+
+**Résultat de l'étape 1 (10 novembre 2026) :** validée, 344 cartes lues sur 344 et 10 cartes contrôlées conformes. Estimation provisoire de q ce soir-là : 7,8 % au palier 4, 0,8 % au palier 5, 0,1 % au palier 6. Réévaluation faite avec le joueur : l'outil garde son intérêt, mais son but devient la stratégie de gain sur la durée du set (sections 1 et 3.3), où les paliers 5 et 6 sont des tentatives à faible probabilité entre deux tours des paliers 1 à 4.
+
+**Résultat de l'étape 2 (10 novembre 2026) :** 25 tests passent ; la formule normale et la convolution sont conformes à une simulation à un million de tirages pour les 6 cibles. Sur la lineup de l'étape 1, la distribution réelle donne 3,8 % au palier 4, 0,36 % au palier 5 et 0,05 % au palier 6, contre 7,8 %, 0,78 % et 0,10 % avec la formule normale. Réserve : 10 soirs de recul seulement ; un contrôle sur des lineups tirées au hasard dans le passé situe la réalité entre les deux méthodes, sans pouvoir trancher à mieux qu'un facteur 2. `scipy` n'est pas utilisé : `numpy` et la bibliothèque standard suffisent.
+
+**Résultat de l'étape 3 (10 novembre 2026) :** la recherche (sac à dos sur une grille de lambda, puis échanges d'un ou deux joueurs) donne le même résultat que la force brute sur 40 cartes dans les 312 cas essayés, galeries réelles et inventées, pour les 6 cibles. Sur 400 cartes : 12 secondes pour 6 cibles et 4 lineups. Sur le compte réel : 2 secondes pour 4 soirs. La recherche maximise la formule normale corrigée du biais et de la dispersion mesurés à l'étape 2 ; le q affiché est recalculé avec la distribution réelle. Le script `lineups.py` est la livraison intermédiaire ci-dessous. Constat : la deuxième lineup d'un soir est déjà 2 à 10 fois moins probable que la première, et les suivantes davantage ; engager 4 lineups sert surtout à redescendre.
+
+**Résultat de l'étape 4 (10 novembre 2026) :** `passage.py` enchaîne relevé des matchs joués, lecture des comptes, calcul et journal : 54 requêtes et 25 secondes pour un compte. `journal.csv` reçoit 96 lignes par compte et par passage (4 soirs, 6 paliers, 4 lineups), remplacées tant que le soir n'a pas commencé, puis complétées du score réel. Deux passages de suite ne créent aucun doublon. `donnees/etoiles.csv` note les changements d'étoiles. Le contrôle différé à deux semaines reste à faire avec `calibrage.py`. En attendant, un contrôle rétrospectif sur les 10 soirs déjà joués (240 lineups rejouées avec la galerie du compte 1) donne 36 passages réels pour 38,3 annoncés avec la distribution réelle, contre 53,2 annoncés par la formule normale ; les lineups annoncées entre 15 % et 30 % sont passées 21 % du temps. La méthode retenue à l'étape 2 est confirmée, sous réserve des limites de ce contrôle (galerie et étoiles d'aujourd'hui appliquées au passé).
+
+**Résultat de l'étape 5 (10 novembre 2026) :** `strategie.py` calcule la valeur des 24 états en remontant depuis la fin de l'édition, `conseil.py` l'affiche. 82 tests passent. Les comportements de la section 3.4 sont reproduits : jeu immédiat aux paliers 1 à 3, davantage de vies engagées en haut quand la gemme vaut plus cher, seuils qui tombent à zéro le dernier soir. La simulation de 10 000 éditions retrouve le gain calculé à 5 % près, ou à 3 erreurs-types près quand le gain tient surtout à l'événement rare du palier 5. Sur le compte 1, avec 47 soirs restants : environ 45 gemmes, 40 000 essences, 1 € d'espérance en euros, 0,5 palier 4 franchi et 1 % de chance de toucher le palier 5. Le goulot est le palier 4 (3,7 % en moyenne, 7 % les meilleurs soirs), pas le palier 5. `valeur_gemme.py` chiffre la gemme par ouvertures de packs simulées : environ 0,02 à 0,03 € sur ce compte (pack or), 0,01 € en packs argent, et une essence environ 0,00003 € hors missions de collection. À cette valeur, la stratégie attend les meilleurs soirs aux paliers 5 et 6 ; elle ne brûle les vies en haut qu'à partir d'une gemme autour de 0,20 €. Non modélisé : les missions de collection, les essences des paliers 5 et 6, les cartes déjà engagées.
+
+**État de l'étape 6 (10 novembre 2026) :** construite, pas encore en ligne. `passage.py` écrit `site/donnees.json` pour les 24 états de chaque compte (45 secondes par compte). La page `site/index.html` a été vérifiée dans un navigateur en largeur de téléphone (375 px) : aucun défilement horizontal, boutons d'au moins 44 px, thèmes clair et sombre, choix d'état mémorisé, manifeste et icônes présents, copie hors connexion. La planification est dans `.github/workflows/passage.yml`, la marche à suivre dans `README.md`. Restent à faire, avec un dépôt GitHub : le premier passage automatique, l'ouverture sur un vrai téléphone et l'installation sur l'écran d'accueil. Écarts assumés par rapport à la section 6 : les probabilités sous 10 % sont affichées avec une décimale (aux paliers 4 à 6 tout se joue sous 10 %), et la page est publiée depuis le dossier `site/` seul, pour que le code et le journal ne soient pas servis avec elle.
+
+**Livraison intermédiaire utile**
+
+Dès l'étape 3, un script en ligne de commande qui affiche les meilleures lineups du soir par palier est déjà utilisable. Le livrer tel quel, sans attendre la page.
+
+## 8. Hors périmètre et points ouverts
+
+La version 1 s'arrête à la recommandation : aucune action automatique sur Sorare, aucun modèle de projection maison, pas de marché ni d'achat de cartes.
+
+**Hors périmètre**
+
+- Soumission automatique des lineups, ou toute connexion à un compte.
+- Projection maison des scores, analyse d'adversaire ajoutée à la main : la projection Sorare les intègre déjà.
+- Mode football, autres compétitions NBA (Champion, Contender), tableau des Squads.
+- Notifications, comptes utilisateurs, base de données.
+
+**Points ouverts, à trancher pendant la réalisation**
+
+- [ ] **Prioritaire.** Valeur en euros d'une gemme : le défaut de 1 € est provisoire, et c'est le réglage qui pèse le plus sur la stratégie (section 3.3). Méthode : à l'étape 3, mesurer pour chaque niveau de joueur ce qu'une carte de plus ajoute à la probabilité de franchir les paliers 5 et 6 (meilleure lineup avec et sans elle), le convertir en euros sur les cycles restants, puis pondérer par le contenu moyen d'un pack or (section 2) et diviser par 50.
+- [ ] Jour et heure exacts du recalcul des étoiles dans le Set : a priori lundi et vendredi. Le journal enregistre les étoiles de chaque joueur à chaque passage, ce qui permet de le constater. Un joueur dont le rôle vient de changer reste sous-coté en étoiles jusqu'au recalcul : l'afficher comme opportunité.
+- [x] Heure exacte de fin de l'édition : 6 janvier 2027 à 22:59:59 UTC, dernier match jouable à 03:00 UTC le même jour (lu dans l'API).
+- [ ] Conditions d'utilisation de l'API Sorare pour un usage personnel en lecture : les lire avant la mise en service.
+- [ ] Bonus de l'édition « holo variant 2 » : l'API liste 7 éditions pour Divination, la section 2 n'en compte que 5 avec bonus. Vérifiés dans l'API : standard ×1,00, shiny ×1,05, holo ×1,10, shiny variant ×1,15. Le script lit le bonus dans l'API plutôt que dans un tableau figé.
+- [ ] Cartes engagées : non lisibles sans connexion. À voir à l'usage si une saisie manuelle des cartes prises est nécessaire.
+- [ ] Valeur des essences : 7 000 par tour des paliers 1 à 4. Elles achètent des packs bronze, dont les cartes font avancer les missions de collection, qui rapportent des gemmes (voir ci-dessous). Leur valeur se déduit donc de celle de la gemme : gemmes de mission gagnées par pack bronze, divisées par le prix du pack. Elle baisse à mesure que la collection se remplit (doublons) et tombe à zéro une fois les missions terminées. Le contenu du pack bronze est en section 2. Reste à lister, par compte, les joueurs manquants de chaque mission et leur niveau : un pack bronze ne donne un joueur 4 étoiles ou plus que 2 fois sur 100, donc une mission qui exige les Icons n'est pas atteignable par cette voie.
+- [ ] La valeur de la gemme ne se fixe pas à la main : les gemmes ne se convertissent pas en euros, elles ne valent que par ce que les packs ajoutent aux chances de toucher les paliers 5 et 6. À l'étape 5, la calculer en simulant des ouvertures de packs sur la galerie réelle du compte et en mesurant l'écart de gain espéré en euros. D'ici là, faire tourner la stratégie pour plusieurs valeurs (0,05 €, 0,20 €, 1 €) et montrer où la décision change. Les gemmes se gardent d'un set à l'autre, les cartes non : une gemme a donc une valeur plancher, celle d'un pack ouvert au premier jour du set suivant, où les cartes servent toute l'édition. Conséquences : le résultat d'un compte s'exprime en deux quantités, euros espérés et gemmes en fin d'édition ; et passé une certaine date, garder ses gemmes vaut mieux que les dépenser. L'outil doit indiquer cette date.
+
+**Missions de collection (relevé du joueur, compte 1, 10 novembre 2026)**
+
+Récompenses versées une seule fois, quand la mission est complète. Elles ne se regagnent pas à chaque tour du tableau.
+
+| Mission | Avancement | Récompense |
+| --- | --- | --- |
+| Collectionne des joueurs (niveau 15, le dernier) | 348 / 402 | 75 gemmes |
+| Collectionne des joueurs US | 277 / 309 | 50 gemmes |
+| Collectionne des pivots | 68 / 92 | 30 gemmes |
+| Top 4 de la Conférence Est | 45 / 60 | 25 gemmes |
+| Top 4 de la Conférence Ouest | 44 / 60 | 25 gemmes |
+| Collectionne des cartes Shiny | 47 / 48 | 2 000 essences |
+| Collectionne des Shiny Four Suits | 3 / 4 | 2 500 essences |
+| Collectionne des cartes Holo | 9 / 18 | 1 000 essences |
+| Collectionne des cartes Légendaires | 0 / 1 | 2 500 essences |
+| Complète des collections | 0 / 1 | 2 500 essences |
+
+Soit 205 gemmes encore à prendre sur ce compte dans les missions visibles, l'équivalent de 5 tours des paliers 1 à 4. La liste relevée est incomplète (missions plus bas dans l'écran).
+
+**Points tranchés par le joueur le 10 novembre 2026**
+
+- La projection affichée n'inclut pas le bonus d'édition : il faut l'appliquer.
+- Une lineup qui valide le palier annule les autres et libère leurs cartes aussitôt.
+- Il n'y a pas de « 100 Club » en NBA : rien à intégrer.
+- Quatre lineups perdues le même soir font retomber au palier 1.
+- Trois comptes à suivre.
+- Le but est le gain total par compte sur la durée du set, rien d'autre. Les paliers en euros sont un alignement de planètes : on va le chercher sans l'attendre, en optimisant le nombre d'allers-retours qui rapportent des gemmes, quitte à redescendre vite.
+
+**Évolutions possibles après la version 1**
+
+- Corrélations entre joueurs d'un même match.
+- Distribution à deux bosses pour les joueurs douteux, au lieu de leur exclusion.
+- Comparaison de la projection Sorare avec les lignes de paris joueurs, pour repérer les écarts.

@@ -1,0 +1,117 @@
+{
+ "origine": "Meilleure lineup du soir relevée à l'étape 1, le 2026-11-10T11:33:03Z",
+ "cartes": [
+  {
+   "joueur": "bam-adebayo-19970718",
+   "nom": "Bam Adebayo",
+   "etoiles": 3.5,
+   "edition": "shiny_base",
+   "bonus": 1.05,
+   "projection": 41.16,
+   "scores15": [
+    41.6,
+    37.0,
+    56.0,
+    39.8,
+    47.3,
+    42.3,
+    32.1,
+    35.6,
+    19.7,
+    35.4,
+    20.8,
+    14.2
+   ]
+  },
+  {
+   "joueur": "karl-anthony-towns-19951115",
+   "nom": "Karl-Anthony Towns",
+   "etoiles": 3.5,
+   "edition": "standard_base",
+   "bonus": 1.0,
+   "projection": 42.52,
+   "scores15": [
+    58.1,
+    36.9,
+    31.7,
+    43.9,
+    41.1,
+    43.5,
+    43.8,
+    33.5,
+    39.9,
+    41.5,
+    17.4,
+    18.9,
+    11.0,
+    17.5
+   ]
+  },
+  {
+   "joueur": "devin-booker-19961030",
+   "nom": "Devin Booker",
+   "etoiles": 3.5,
+   "edition": "standard_base",
+   "bonus": 1.0,
+   "projection": 40.28,
+   "scores15": [
+    49.4,
+    33.9,
+    50.2,
+    35.2,
+    35.1,
+    30.9,
+    15.9,
+    58.9,
+    32.8,
+    24.6,
+    8.5,
+    18.1,
+    25.0
+   ]
+  },
+  {
+   "joueur": "anthony-black-20040120",
+   "nom": "Anthony Black",
+   "etoiles": 2.5,
+   "edition": "holo_base",
+   "bonus": 1.1,
+   "projection": 32.55,
+   "scores15": [
+    55.6,
+    21.4,
+    36.1,
+    44.2,
+    9.9,
+    40.1,
+    31.5,
+    14.1
+   ]
+  },
+  {
+   "joueur": "donovan-clingan-20040223",
+   "nom": "Donovan Clingan",
+   "etoiles": 3.0,
+   "edition": "shiny_base",
+   "bonus": 1.05,
+   "projection": 33.82,
+   "scores15": [
+    12.0,
+    38.7,
+    44.7,
+    53.1,
+    17.8,
+    37.1,
+    25.5,
+    33.5,
+    22.4,
+    16.7,
+    26.8,
+    24.0,
+    25.0,
+    14.2,
+    24.2
+   ]
+  }
+ ]
+}

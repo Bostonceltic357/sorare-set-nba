@@ -1,0 +1,19 @@
+# Réglages de l'outil. Aucun identifiant de compte ici : ils sont dans le secret SORARE_SLUGS,
+# séparés par des virgules, dans le même ordre que les alias ci-dessous.
+
+comptes:
+  - Compte A
+  - Compte B
+  - Compte C
+
+# Valeur des récompenses, en euros.
+# Gemme : estimée à 0,02-0,03 € par valeur_gemme.py sur le compte A (10 novembre 2026).
+valeur_gemme: 0.02
+valeur_essence: 0.0
+
+# Les soirs à venir sont moins sûrs que ce soir (blessures pas encore connues) :
+# leur probabilité est réduite de cette part par jour d'écart.
+decote_par_jour: 0.10
+
+# Nombre de soirs calculés à l'avance.
+horizon_jours: 4

@@ -1,0 +1,52 @@
+# Assistant Sorare Set NBA
+
+Dit chaque jour, compte par compte, s'il faut jouer, attendre ou brûler ses vies au mode Set NBA de Sorare,
+pour maximiser le gain sur la durée du set. Le détail est dans [CAHIER_DES_CHARGES.md](CAHIER_DES_CHARGES.md).
+
+L'outil lit l'API publique de Sorare sans connexion. Il ne soumet aucune lineup.
+
+## Utilisation à la main
+
+```bash
+pip install -r requirements.txt
+```
+
+| Commande | Rôle |
+| --- | --- |
+| `python passage.py ID1 ID2 ID3` | Passage complet : relevés, calcul, journal, `site/donnees.json` |
+| `python conseil.py ID` | Conseil du soir pour un compte, pour plusieurs valeurs de la gemme |
+| `python lineups.py ID` | Les 4 meilleures lineups du soir par palier |
+| `python calibrage.py` | Les probabilités annoncées se réalisent-elles ? |
+| `python valeur_gemme.py ID` | Valeur d'une gemme par ouvertures de packs simulées (6 minutes) |
+| `python -m pytest -q` | Tests, sans réseau |
+
+`ID` est l'identifiant public du compte. Il peut aussi venir de la variable `SORARE_SLUG`
+(`SORARE_SLUGS`, séparés par des virgules, pour `passage.py`). Il n'est écrit dans aucun fichier.
+
+Les réglages sont dans [config.yaml](config.yaml) : alias des comptes, valeur de la gemme, décote, horizon.
+
+## Mise en ligne
+
+1. Créer un dépôt GitHub et y pousser ce dossier.
+2. Dans *Settings > Secrets and variables > Actions*, créer le secret `SORARE_SLUGS` :
+   les identifiants publics des comptes, séparés par des virgules, dans l'ordre des alias de `config.yaml`.
+3. Dans *Settings > Pages*, choisir la source *GitHub Actions*.
+4. Dans l'onglet *Actions*, lancer le flux *Passage* à la main une première fois.
+   L'adresse de la page s'affiche à la fin du passage.
+5. Sur le téléphone, ouvrir la page puis « Ajouter à l'écran d'accueil ».
+
+Les passages suivants partent seuls : 08:00 et 18:00 tous les jours, 22:30 du lundi au mercredi,
+00:30 les nuits du jeudi au dimanche (heure de Paris). GitHub peut les lancer avec retard.
+
+## Confidentialité
+
+- Les identifiants ne figurent que dans le secret du dépôt. Les comptes portent un alias partout ailleurs.
+- La page demande aux moteurs de ne pas l'indexer, mais son adresse reste ouverte à qui la connaît.
+- Sur un dépôt public, le journal et la composition des galeries (noms de joueurs, sans identifiant) sont visibles.
+  GitHub Pages sur un dépôt privé demande une formule payante.
+
+## Fichiers
+
+- `faisabilite.py` : accès à l'API Sorare. `historique.py` : matchs joués, projection et score réel.
+- `modele.py` : probabilité d'une lineup, recherche des meilleures lineups. `strategie.py` : jouer, attendre ou brûler.
+- `journal.py`, `journal.csv` : prévisions et résultats. `donnees/` : relevés. `site/` : la page.

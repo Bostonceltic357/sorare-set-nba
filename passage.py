@@ -1,0 +1,202 @@
+"""Un passage complet : relevé des matchs joués, lecture des comptes, calcul, journal, sortie pour la page.
+
+Usage :
+    SORARE_SLUGS="identifiant1,identifiant2,identifiant3" python passage.py
+    python passage.py identifiant1 identifiant2
+
+Les comptes portent les alias de config.yaml, dans l'ordre des identifiants.
+Les identifiants ne sont écrits dans aucun fichier.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+
+import numpy as np
+import yaml
+
+import conseil
+import faisabilite
+import historique
+import journal
+import modele
+import strategie
+from faisabilite import CIBLES, Client, iso, lire_etat, lire_galerie, lire_joueurs, lire_matchs
+from lineups import palier_en_cours
+
+RACINE = os.path.dirname(os.path.abspath(__file__))
+SORTIE = os.path.join(RACINE, "site", "donnees.json")
+EDITIONS_PAR_ETAT = 3000
+
+Q_JOURS = '{ cardSet { currentSet(sport: NBA) { gameDays(timeZone: "America/New_York") { date } } } }'
+
+
+def lire_config() -> dict:
+    with open(os.path.join(RACINE, "config.yaml"), encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def debut_du_soir(maintenant: datetime) -> datetime:
+    """Dernier 11:00 UTC passé : début du soir NBA en cours."""
+    borne = maintenant.replace(hour=11, minute=0, second=0, microsecond=0)
+    return borne if borne <= maintenant else borne - timedelta(days=1)
+
+
+def calculer_compte(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, residus) -> dict:
+    """Pour chaque soir de l'horizon : premier match, effectifs, et les 4 lineups de chaque palier."""
+    resultat = {}
+    for soir in sorted({modele.soir_de(m["date"]) for m in matchs})[:faisabilite.HORIZON_JOURS]:
+        du_soir = [m for m in matchs if modele.soir_de(m["date"]) == soir]
+        cands, ecartes = modele.candidats_du_soir(cartes, joueurs, matchs, soir, apres=lu_le)
+        resultat[soir] = {
+            "premier_match": min(m["date"] for m in du_soir),
+            "nb_matchs": len({c["match"] for c in cands}),
+            "candidats": cands, "ecartes": ecartes,
+            "par_palier": {p: (cible, modele.meilleures_lineups(cands, cible, residus)) for p, cible in CIBLES.items()},
+        }
+    return resultat
+
+
+def nom_equipe(slug: str | None) -> str:
+    return " ".join("LA" if m == "la" else m.capitalize() for m in (slug or "").split("-"))
+
+
+def carte_pour_la_page(c: dict, joueurs: dict, matchs_par_id: dict) -> dict:
+    m = matchs_par_id[c["match"]]
+    a_domicile = joueurs[c["joueur"]].get("equipe") == m["domicile"]
+    return {
+        "nom": c["nom"], "etoiles": c["etoiles"], "points": round(c["mu"], 1),
+        "edition": c["edition"].replace("_base", "").replace("_", " "),
+        "bonus": round(100 * (c["bonus"] - 1)), "date": c["date"],
+        "adversaire": ("vs " if a_domicile else "@ ") + nom_equipe(m["exterieur"] if a_domicile else m["domicile"]),
+        "statut": c["statut"],
+    }
+
+
+def lineup_pour_la_page(l: dict, joueurs: dict, matchs_par_id: dict) -> dict:
+    return {"q": l["q"], "total": round(l["total"], 1), "etoiles": l["etoiles"],
+            "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
+
+
+def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: dict, matchs: list[dict],
+                  jours_de_match: list[str], lu_le: str, h: dict, cfg: dict) -> dict:
+    """Tout ce que la page affiche pour un compte, pour les 24 états. Ni identifiant de compte, ni identifiant de carte."""
+    d = {"cartes": cartes, "joueurs": joueurs, "matchs": matchs, "lu_le": lu_le, "jours_de_match": jours_de_match}
+    p = conseil.preparer(d, h, cfg["decote_par_jour"])
+    r = strategie.recompenses(cfg["valeur_gemme"], cfg["valeur_essence"])
+    v = strategie.calculer(p["connues"], p["tirage"], p["nb_soirs"], r)
+    matchs_par_id = {m["id"]: m for m in matchs}
+    ce_soir = p["soirs"][0]
+
+    etats = {}
+    for palier in CIBLES:
+        for vies in range(1, 5):
+            dec = strategie.decision(p["connues"][0], v[1], r, palier, vies)
+            sim = strategie.simuler(p["connues"], p["tirage"], p["nb_soirs"], r, v, palier, vies,
+                                    EDITIONS_PAR_ETAT, graine=palier * 10 + vies)
+            etats["%d-%d" % (palier, vies)] = {
+                "n": dec["n"], "libelle": dec["libelle"], "seuil": dec["seuil"], "passe": dec["passe"],
+                "raison": conseil.raison(dec, p, palier),
+                "gain": float(v[0, palier - 1, vies]),
+                "euros": sim["euros"], "gemmes": sim["gemmes"], "essences": sim["essences"],
+                "tours": sim["tours"], "palier5": sim["palier5"], "palier6": sim["palier6"],
+            }
+
+    # Joueurs douteux de ce soir, et ce que deviendrait la meilleure lineup s'ils jouaient
+    residus = modele.banque_residus(h["lignes"], h["scores15"])
+    cands, ecartes = modele.candidats_du_soir(cartes, joueurs, matchs, ce_soir, apres=lu_le)
+    avec, _ = modele.candidats_du_soir(cartes, joueurs, matchs, ce_soir, apres=lu_le, inclure_douteux=True)
+    douteux = sorted((c for c in ecartes if c["statut"] and c["statut"] != "OUT" and c["projection"]), key=lambda c: -c["mu"])
+    q_avec = {}
+    if douteux:
+        for palier, cible in CIBLES.items():
+            meilleures = modele.meilleures_lineups(avec, cible, residus, nombre=1)
+            q_avec[str(palier)] = meilleures[0]["q"] if meilleures else 0.0
+
+    lu = palier_en_cours(tableau)
+    return {
+        "alias": alias,
+        "etat_lu": {"palier": lu[0], "vies": lu[1]} if lu else None,
+        "nb_cartes": len(cartes),
+        "ce_soir": ce_soir,
+        "nb_matchs": len({c["match"] for c in cands}), "nb_jouables": len(cands),
+        "lineups": {str(palier): [lineup_pour_la_page(l, joueurs, matchs_par_id) for l in p["lineups"][ce_soir][palier]]
+                    for palier in CIBLES},
+        "etats": etats,
+        "soirs": [{"soir": s, "nb_matchs": len({m["id"] for m in matchs if modele.soir_de(m["date"]) == s and m["date"] > lu_le}),
+                   "q": [float(x) for x in p["connues"][i, :, 0]]} for i, s in enumerate(p["soirs"])],
+        "douteux": [{"nom": c["nom"], "etoiles": c["etoiles"], "points": round(c["mu"], 1), "statut": c["statut"]}
+                    for c in douteux[:12]],
+        "q_avec_douteux": q_avec,
+        "nb_soirs_observes": p["nb_soirs_observes"],
+    }
+
+
+def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    slugs = sys.argv[1:] or [s.strip() for s in os.environ.get("SORARE_SLUGS", "").split(",") if s.strip()]
+    if not slugs:
+        print("Identifiants manquants : arguments ou variable SORARE_SLUGS.", file=sys.stderr)
+        return 2
+    cfg = lire_config()
+    faisabilite.HORIZON_JOURS = int(cfg["horizon_jours"])      # l'horizon du fichier de configuration fait foi
+    alias = list(cfg["comptes"]) + ["Compte %d" % (i + 1) for i in range(len(cfg["comptes"]), len(slugs))]
+
+    debut = time.time()
+    c = Client()
+    maintenant = datetime.now(timezone.utc)
+    lu_le = iso(maintenant)
+
+    h = historique.mettre_a_jour(c, maintenant=maintenant)
+    residus = modele.banque_residus(h["lignes"], h["scores15"])
+    print("Relevé historique : %d nouveaux matchs, %d écarts réels en banque." % (h["nouveaux_matchs"], len(residus)))
+
+    # Communs à tous les comptes : matchs depuis le début du soir en cours, et calendrier du set
+    matchs = lire_matchs(c, debut_du_soir(maintenant))
+    jours_de_match = [j["date"] for j in c.appel(Q_JOURS)["cardSet"]["currentSet"]["gameDays"]]
+
+    lignes = journal.lire()
+    comptes, fin_edition = [], None
+    for rang, slug in enumerate(slugs):
+        etat = lire_etat(c, slug)
+        fin_edition = etat["set"]["endDate"]
+        cartes = lire_galerie(c, slug, etat["set"]["slug"])
+        joueurs = lire_joueurs(c, sorted({x["joueur"] for x in cartes}))
+        changements = journal.noter_etoiles(joueurs, lu_le)
+        calcul = calculer_compte(cartes, joueurs, matchs, lu_le, residus)
+        ecrites = 0
+        for soir, res in calcul.items():
+            ecrites += journal.inscrire_soir(lignes, alias[rang], soir, lu_le, res["premier_match"], res["par_palier"],
+                                             res["nb_matchs"], len(res["candidats"]))
+        comptes.append(sortie_compte(alias[rang], etat["compte"]["setBoard"]["steps"],
+                                     [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"]} for x in cartes],
+                                     joueurs, matchs, jours_de_match, lu_le, h, cfg))
+        print("%s : %d cartes, %d lignes de journal écrites, %d changements d'étoiles." % (
+            alias[rang], len(cartes), ecrites, changements))
+
+    resolues = journal.resoudre(lignes, h["lignes"], lu_le)
+    journal.ecrire(lignes)
+    print("Journal : %d lignes, dont %d résolues à ce passage et %d en attente de résultat." % (
+        len(lignes), resolues, sum(1 for l in lignes if l["score_reel"] == "")))
+
+    os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
+    with open(SORTIE, "w", encoding="utf-8") as f:
+        json.dump({
+            "calcule_le": lu_le, "fin_edition": fin_edition,
+            "soirs_restants": sum(1 for j in jours_de_match if j >= modele.soir_de(lu_le)),
+            "valeur_gemme": cfg["valeur_gemme"], "cibles": CIBLES,
+            "recompenses": {str(p): {"euros": e, "gemmes": g, "essences": s} for p, (e, g, s) in strategie.RECOMPENSES.items()},
+            "comptes": comptes,
+        }, f, ensure_ascii=False)
+    print("Page : %s écrit pour %d compte(s)." % (os.path.relpath(SORTIE, RACINE), len(comptes)))
+    print("Passage : %d requêtes, %.0f s, erreurs 429 : %d." % (c.requetes, time.time() - debut, c.tentatives_429))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
