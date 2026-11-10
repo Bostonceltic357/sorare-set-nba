@@ -10,11 +10,6 @@ on:
     - cron: "30 23 * * 4-6,0"  # 00:30 Paris, nuits qui suivent jeudi, vendredi, samedi et dimanche
   workflow_dispatch:           # déclenchement manuel depuis l'onglet Actions
 
-permissions:
-  contents: write    # enregistrer le journal et le relevé historique
-  pages: write       # publier la page
-  id-token: write
-
 concurrency:
   group: passage
   cancel-in-progress: false
@@ -22,9 +17,8 @@ concurrency:
 jobs:
   passage:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.publication.outputs.page_url }}
+    permissions:
+      contents: write          # enregistrer le journal et les relevés
     steps:
       - uses: actions/checkout@v4
 
@@ -56,13 +50,28 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add journal.csv donnees/historique.json donnees/etoiles.csv site/donnees.json
           git diff --cached --quiet || git commit -m "Passage du $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase
           git push
 
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
+      # La page n'est publiée que si la variable de dépôt PUBLIER_PAGE vaut « oui »
+      # (Settings > Secrets and variables > Actions > Variables). Attention : une page GitHub Pages
+      # est lisible par quiconque connaît son adresse, même quand le dépôt est privé.
+      - if: vars.PUBLIER_PAGE == 'oui'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
+  publication:
+    if: vars.PUBLIER_PAGE == 'oui'
+    needs: passage
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
       - id: publication
         uses: actions/deploy-pages@v4

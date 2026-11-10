@@ -30,10 +30,12 @@ Les réglages sont dans [config.yaml](config.yaml) : alias des comptes, valeur d
 1. Créer un dépôt GitHub et y pousser ce dossier.
 2. Dans *Settings > Secrets and variables > Actions*, créer le secret `SORARE_SLUGS` :
    les identifiants publics des comptes, séparés par des virgules, dans l'ordre des alias de `config.yaml`.
-3. Dans *Settings > Pages*, choisir la source *GitHub Actions*.
-4. Dans l'onglet *Actions*, lancer le flux *Passage* à la main une première fois.
-   L'adresse de la page s'affiche à la fin du passage.
-5. Sur le téléphone, ouvrir la page puis « Ajouter à l'écran d'accueil ».
+3. Dans l'onglet *Actions*, lancer le flux *Passage* à la main une première fois.
+4. Facultatif, publier la page : *Settings > Pages*, source *GitHub Actions*, puis créer la variable
+   de dépôt `PUBLIER_PAGE` avec la valeur `oui`. Sans elle, le passage tourne et enregistre le journal,
+   mais aucune page n'est publiée. Une page GitHub Pages est lisible par quiconque connaît son adresse,
+   même si le dépôt est privé, et Pages sur un dépôt privé demande une formule payante.
+5. Si la page est publiée : sur le téléphone, l'ouvrir puis « Ajouter à l'écran d'accueil ».
 
 Les passages suivants partent seuls : 08:00 et 18:00 tous les jours, 22:30 du lundi au mercredi,
 00:30 les nuits du jeudi au dimanche (heure de Paris). GitHub peut les lancer avec retard.

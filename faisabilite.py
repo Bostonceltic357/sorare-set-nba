@@ -34,7 +34,8 @@ from datetime import datetime, timedelta, timezone
 
 URL = "https://api.sorare.com/graphql"
 AGENT = "sorare-set-nba/0.1 (usage personnel, lecture seule)"
-PAUSE = 0.3            # secondes entre deux requêtes
+PAUSE = 0.6            # secondes entre deux requêtes : au plus ~85 appels par minute, la documentation
+                       # de l'API fixe 150 appels par minute pour les requêtes NBA
 TAILLE_PAGE = 50       # maximum accepté par l'API pour la galerie
 LOT_JOUEURS = 40       # joueurs par requête (complexité ≈ 10 par joueur)
 HORIZON_JOURS = 4
