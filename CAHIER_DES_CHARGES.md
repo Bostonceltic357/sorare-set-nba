@@ -101,7 +101,7 @@ Le jeu est à seuils : il faut maximiser la probabilité d'atteindre la cible, p
 
 - **Moyenne :** projection affichée par Sorare (fournie par RotoWire) × (1 + bonus d'édition). Confirmé par le joueur : la projection affichée n'inclut pas le bonus.
 - **Dispersion :** écart-type des 15 derniers scores du joueur × (1 + bonus), avec un plancher de 6 points.
-- **Statut incertain :** un joueur douteux a une distribution à deux bosses (0 ou son score normal). En version 1, l'exclure par défaut et l'afficher à part, avec une option pour l'inclure. Sorare affiche un indicateur de blessure ou d'incertitude sur la carte : retrouver ce champ dans l'API.
+- **Statut incertain :** un joueur douteux a une distribution à deux bosses (0 ou son score normal). En version 1, l'exclure par défaut et l'afficher à part, avec une option pour l'inclure. Ajouté le 11 novembre 2026 : pour l'état lu de chaque compte, la fiche conseil donne un plan B par joueur douteux qui relèverait la probabilité d'au moins 10 % s'il était confirmé (joueurs à remplacer et nouvelle probabilité). Le joueur vérifie l'annonce dans Sorare avant d'engager : l'outil ne soumet rien et un passage GitHub peut partir en retard. Sorare affiche un indicateur de blessure ou d'incertitude sur la carte : retrouver ce champ dans l'API.
 - **Doublons :** si plusieurs cartes du même joueur existent, ne garder que celle au plus fort bonus.
 
 ### 3.2 Par lineup

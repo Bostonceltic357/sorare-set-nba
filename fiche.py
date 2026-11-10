@@ -96,6 +96,18 @@ def section_compte(c: dict, d: dict) -> list[str]:
             titre = "Meilleure lineup du soir, non conseillée · %s" % pct(l["q"])
         out += ["**%s**" % titre, ""] + tableau_lineup(l) + [""]
 
+    # Plans B : si un joueur douteux est confirmé avant son match
+    plans = c.get("plans_b", [])
+    if plans:
+        out += ["**Si un douteux est confirmé** (vérifie l'annonce dans Sorare avant d'engager) :", ""]
+        for pl in plans:
+            out.append("- **%s** (%s) : remplace %s par %s → **%s** au lieu de %s" % (
+                pl["joueur"], pl["statut"], ", ".join(pl["sortants"]), ", ".join(pl["entrants"]),
+                pct(pl["q"]), pct(pl["q_sans"])))
+        out.append("")
+    elif c["douteux"] and e["n"]:
+        out += ["Aucun joueur douteux ne changerait cette équipe de façon notable.", ""]
+
     # Les autres nombres de vies au même palier : utile si l'état lu est en retard sur le jeu
     out += ["<details><summary>Si tu as un autre nombre de vies au palier %d</summary>" % palier, "",
             "| Vies | Conseil | Chance |", "| --- | --- | --- |"]

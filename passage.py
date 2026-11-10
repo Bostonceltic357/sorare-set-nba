@@ -68,6 +68,39 @@ def lineup_pour_la_page(l: dict, joueurs: dict, matchs_par_id: dict) -> dict:
             "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
 
 
+PLAN_B_GAIN_RELATIF = 1.10    # un plan B n'est montré que s'il relève q d'au moins 10 %…
+PLAN_B_GAIN_ABSOLU = 0.003    # … et d'au moins 0,3 point
+PLAN_B_DOUTEUX_MAX = 6
+
+
+def plans_b(base: list[dict], douteux: list[dict], reference: dict | None, cible: float, residus) -> list[dict]:
+    """Pour chaque joueur douteux, la meilleure équipe s'il est confirmé, quand elle change vraiment la donne.
+
+    `base` : candidats sans les douteux ; `douteux` : joueurs au statut incertain (pas OUT), jouables ;
+    `reference` : l'équipe conseillée sans eux. Le joueur confirmé est supposé jouer à coup sûr.
+    """
+    if reference is None:
+        return []
+    actuels = {c["joueur"] for c in reference["cartes"]}
+    plans = []
+    for x in sorted(douteux, key=lambda c: -c["mu"])[:PLAN_B_DOUTEUX_MAX]:
+        confirme = {**x, "absence": 0.0}
+        meilleures = modele.meilleures_lineups(base + [confirme], cible, residus, nombre=1)
+        if not meilleures:
+            continue
+        l = meilleures[0]
+        nouveaux = {c["joueur"] for c in l["cartes"]}
+        if (x["joueur"] in nouveaux and l["q"] >= PLAN_B_GAIN_RELATIF * reference["q"]
+                and l["q"] - reference["q"] >= PLAN_B_GAIN_ABSOLU):
+            plans.append({
+                "joueur": x["nom"], "statut": x["statut"], "q": l["q"], "q_sans": reference["q"],
+                "sortants": [c["nom"] for c in reference["cartes"] if c["joueur"] not in nouveaux],
+                "entrants": [c["nom"] for c in l["cartes"] if c["joueur"] not in actuels],
+                "lineup": l,
+            })
+    return plans
+
+
 def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: dict, matchs: list[dict],
                   jours_de_match: list[str], lu_le: str, h: dict, cfg: dict) -> dict:
     """Tout ce que la page affiche pour un compte, pour les 24 états. Ni identifiant de compte, ni identifiant de carte."""
@@ -107,7 +140,28 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
             q_avec[str(palier)] = meilleures[0]["q"] if meilleures else 0.0
 
     lu = palier_en_cours(tableau)
+
+    # Plans B pour l'état lu : l'équipe si tel douteux est confirmé, quand elle change la donne
+    plans = []
+    if lu:
+        palier = lu[0]
+        e = etats["%d-%d" % (palier, max(1, lu[1]))]
+        cible = CIBLES[palier]
+        if e["type"] == "mixte":
+            fen = p["soirs"][:e["fenetre"]]
+            base, _ = modele.candidats_fenetre(cartes, joueurs, matchs, fen, apres=lu_le, par_jour=cfg["absence_par_jour"])
+            tous, _ = modele.candidats_fenetre(cartes, joueurs, matchs, fen, apres=lu_le, inclure_douteux=True,
+                                               par_jour=cfg["absence_par_jour"])
+            ref = (p["mixtes"][ce_soir].get(e["fenetre"], {}).get(palier) or [None])[0]
+        else:
+            base, tous = cands, avec
+            ref = (p["lineups"][ce_soir][palier] or [None])[0]
+        douteux_ici = [x for x in tous if x["statut"] and x["statut"] != "OUT"]
+        plans = [{**pl, "lineup": lineup_pour_la_page(pl["lineup"], joueurs, matchs_par_id)}
+                 for pl in plans_b(base, douteux_ici, ref, cible, residus)]
+
     return {
+        "plans_b": plans,
         "alias": alias,
         "etat_lu": {"palier": lu[0], "vies": lu[1]} if lu else None,
         "nb_cartes": len(cartes),
