@@ -101,3 +101,38 @@ def test_etoiles_notees_seulement_quand_elles_changent(tmp_path):
         contenu = f.read().split()
     assert contenu == ["joueur;vu_le;etoiles", "a;2026-11-10T08:00:00Z;3.0", "b;2026-11-10T08:00:00Z;1.5",
                        "a;2026-11-13T08:00:00Z;3.5"]
+
+
+# --- risque d'absence mesuré sur l'historique ---
+
+import historique as releve  # noqa: E402  (le nom « historique » sert déjà de fonction ici)
+
+
+def match(joueur, jour, a_joue, projection=30.0):
+    return {"joueur": joueur, "date": "2026-11-%02dT01:00:00Z" % jour, "a_joue": a_joue, "projection": projection}
+
+
+def test_mesure_absence():
+    lignes = []
+    for j in range(10):                      # 10 joueurs, matchs tous les 2 jours, un seul absent une fois
+        lignes += [match("j%d" % j, 1, True), match("j%d" % j, 3, not (j == 0)), match("j%d" % j, 5, True)]
+    m = releve.mesurer_absence(lignes)
+    assert m["cas"] == 19                    # le match qui suit une absence ne compte pas
+    assert m["absents"] == 1
+    assert m["par_match"] == pytest.approx(1 / 19)
+    assert m["par_jour"] == pytest.approx(1 - (1 - 1 / 19) ** 0.5)
+
+
+def test_mesure_absence_ignore_les_remplacants_et_les_pauses():
+    lignes = [match("a", 1, True, projection=5.0), match("a", 3, False),       # trop peu projeté
+              match("b", 1, True), match("b", 9, False)]                         # pause de 8 jours
+    assert releve.mesurer_absence(lignes)["cas"] == 0
+
+
+def test_risque_absence_impose_ou_mesure():
+    assert releve.risque_absence({"lignes": []}, 0.05) == (0.05, "imposé dans config.yaml")
+    p, origine = releve.risque_absence({"lignes": []}, "mesure")
+    assert p == 0.02 and "trop courte" in origine
+    h = releve.charger(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tests", "donnees", "historique.json"))
+    p, origine = releve.risque_absence(h, "mesure")
+    assert 0.02 < p < 0.05 and origine.startswith("mesuré")

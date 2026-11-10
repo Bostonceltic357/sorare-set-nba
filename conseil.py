@@ -123,7 +123,8 @@ def main() -> int:
 
     lu = palier_en_cours(d["tableau"]) or (1, 4)
     palier, vies = args.palier or lu[0], args.vies or lu[1]
-    p = preparer(d, h, cfg["absence_par_jour"])
+    absence, origine = historique.risque_absence(h, cfg["absence_par_jour"])
+    p = preparer(d, h, absence)
     valeurs_gemme = [float(x) for x in args.gemme.split(",")] if args.gemme else [cfg["valeur_gemme"]]
     essence = cfg["valeur_essence"] if args.essence is None else args.essence
 
@@ -147,6 +148,7 @@ def main() -> int:
         print("     D'ici la fin du set : %.0f gemmes, %.0f essences, %.2f € espérés ; palier 5 au moins une fois : %s." % (
             sim["gemmes"], sim["essences"], sim["euros"], pct(sim["palier5"])))
     print()
+    print("  Risque d'absence : %.1f %% par jour et par joueur, %s." % (100 * absence, origine))
     print("  Rappel : l'outil ne voit pas les cartes déjà engagées dans une lineup.")
     return 0
 

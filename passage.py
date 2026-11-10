@@ -147,6 +147,8 @@ def main() -> int:
     h = historique.mettre_a_jour(c, maintenant=maintenant)
     residus = modele.banque_residus(h["lignes"], h["scores15"])
     print("Relevé historique : %d nouveaux matchs, %d écarts réels en banque." % (h["nouveaux_matchs"], len(residus)))
+    cfg["absence_par_jour"], origine = historique.risque_absence(h, cfg["absence_par_jour"])
+    print("Risque d'absence : %.1f %% par jour, %s." % (100 * cfg["absence_par_jour"], origine))
 
     # Communs à tous les comptes : matchs depuis le début du soir en cours, et calendrier du set
     matchs = lire_matchs(c, debut_du_soir(maintenant))
@@ -185,6 +187,7 @@ def main() -> int:
             "calcule_le": lu_le, "fin_edition": fin_edition,
             "soirs_restants": sum(1 for j in jours_de_match if j >= modele.soir_de(lu_le)),
             "valeur_gemme": cfg["valeur_gemme"], "cibles": CIBLES,
+            "absence_par_jour": cfg["absence_par_jour"], "absence_origine": origine,
             "recompenses": {str(p): {"euros": e, "gemmes": g, "essences": s} for p, (e, g, s) in strategie.RECOMPENSES.items()},
             "comptes": comptes,
         }, f, ensure_ascii=False)

@@ -12,8 +12,10 @@ valeur_gemme: 0.02
 valeur_essence: 0.0
 
 # Chance qu'un joueur aujourd'hui disponible soit déclaré absent, par jour d'écart avant son match.
-# Hypothèse à mesurer avec le journal. Sert aux équipes sur plusieurs soirs et aux soirs à venir.
-absence_par_jour: 0.02
+# Sert aux équipes sur plusieurs soirs et aux soirs à venir.
+# « mesure » : recalculé à chaque passage sur les matchs joués du set (environ 3 % le 10 novembre).
+# Un nombre (par exemple 0.02) l'impose à la place.
+absence_par_jour: mesure
 
 # Nombre de soirs calculés à l'avance.
 horizon_jours: 4

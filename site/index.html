@@ -230,7 +230,7 @@ function afficher() {
   if (lineups.length) {
     z.appendChild(el("h2", "", mixte ? "Équipe à engager ce soir" : e.n ? (e.n > 1 ? "Lineups à engager" : "Lineup à engager") : "Meilleure lineup du soir, non conseillée"));
     lineups.slice(0, Math.max(e.n, 1)).forEach((l, i) => z.appendChild(blocLineup(l, mixte ? "Sur " + e.duree + " soirs" : "Lineup " + (i + 1))));
-    if (mixte) z.appendChild(el("div", "note", "Chaque joueur compte sur son prochain match. Risque d'absence pris en compte : " + nombre(100 * c.absence_par_jour, 0) + " % par jour d'écart et par joueur (hypothèse)."));
+    if (mixte) z.appendChild(el("div", "note", "Chaque joueur compte sur son prochain match. Risque d'absence pris en compte : " + nombre(100 * donnees.absence_par_jour, 1) + " % par jour d'écart et par joueur, " + donnees.absence_origine + "."));
     const autres = mixte ? nuit : lineups.slice(Math.max(e.n, 1));
     if (autres.length) {
       const d = el("details");
