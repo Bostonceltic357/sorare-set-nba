@@ -25,6 +25,12 @@ pip install -r requirements.txt
 
 Les réglages sont dans [config.yaml](config.yaml) : alias des comptes, valeur de la gemme, décote, horizon.
 
+## Lire le conseil sur le téléphone
+
+Chaque passage écrit [CONSEIL.md](CONSEIL.md) à la racine du dépôt : pour chaque compte, l'état lu dans Sorare,
+la décision, les joueurs à aligner et ce que rapporte la stratégie. Dans l'appli GitHub, ouvrir le dépôt
+puis ce fichier. Le dépôt reste privé, rien n'est publié.
+
 ## Mise en ligne
 
 1. Créer un dépôt GitHub et y pousser ce dossier.

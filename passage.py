@@ -21,6 +21,7 @@ import yaml
 
 import conseil
 import faisabilite
+import fiche
 import historique
 import journal
 import modele
@@ -192,6 +193,11 @@ def main() -> int:
             "comptes": comptes,
         }, f, ensure_ascii=False)
     print("Page : %s écrit pour %d compte(s)." % (os.path.relpath(SORTIE, RACINE), len(comptes)))
+    with open(SORTIE, encoding="utf-8") as f:
+        texte = fiche.ecrire(json.load(f))
+    with open(os.path.join(RACINE, "CONSEIL.md"), "w", encoding="utf-8") as f:
+        f.write(texte)
+    print("Fiche : CONSEIL.md écrite.")
     print("Passage : %d requêtes, %.0f s, erreurs 429 : %d." % (c.requetes, time.time() - debut, c.tentatives_429))
     return 0
 
