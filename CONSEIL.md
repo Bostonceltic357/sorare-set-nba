@@ -4,6 +4,18 @@ Calculé le **mardi 10 novembre à 19:14** (heure de Paris) · 47 soirs de match
 
 > Si cette heure date de plus de 12 heures, le dernier passage a échoué : onglet Actions.
 
+## État des troupes
+
+D'ici la fin du set, depuis l'état actuel de chaque compte :
+
+| Compte | État | Gemmes | Euros | Palier 5 |
+| --- | --- | --- | --- | --- |
+| A | P4 · 1 vie | 39 | 3,8 € | 3,1 % |
+| B | P2 · 1 vie | 73 | 34,4 € | 22 % |
+| C | P1 · 3 vies | 44 | 1,5 € | 1,5 % |
+
+Compte B porte 87 % de l'espérance en euros des comptes.
+
 ## Compte A
 
 Palier **4** (cible 240) · **1** vie · 344 cartes

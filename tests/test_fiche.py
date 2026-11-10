@@ -41,3 +41,12 @@ def test_formats():
     assert fiche.quand("2026-11-11T00:30:00Z") == "mer. 01:30"      # heure de Paris, UTC+1 en novembre
     assert fiche.nom_du_soir("2026-11-13") == "vendredi 13"
     assert fiche.nombre(25927) == "25 927"
+
+
+def test_etat_des_troupes():
+    d = donnees()
+    texte = fiche.ecrire(d)
+    assert texte.index("## État des troupes") < texte.index("## %s" % d["comptes"][0]["alias"])
+    bloc = fiche.etat_des_troupes(d)
+    assert sum(1 for l in bloc if l.startswith("| ") and "P" in l.split("|")[2]) == len(d["comptes"])
+    assert any("de l'espérance en euros" in l for l in bloc)

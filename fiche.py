@@ -111,12 +111,35 @@ def section_compte(c: dict, d: dict) -> list[str]:
     return out
 
 
+def etat_des_troupes(d: dict) -> list[str]:
+    """Un tableau des comptes : ce que chacun peut espérer d'ici la fin du set, depuis son état actuel."""
+    lignes, euros = [], {}
+    for c in d["comptes"]:
+        if not c["etat_lu"]:
+            continue
+        e = c["etats"]["%d-%d" % (c["etat_lu"]["palier"], max(1, c["etat_lu"]["vies"]))]
+        euros[c["alias"]] = e["euros"]
+        lignes.append("| %s | P%d · %d vie%s | %s | %s € | %s |" % (
+            c["alias"].replace("Compte ", ""), c["etat_lu"]["palier"], max(1, c["etat_lu"]["vies"]),
+            "s" if c["etat_lu"]["vies"] > 1 else "", nombre(e["gemmes"]), nombre(e["euros"], 1), pct(e["palier5"])))
+    if not lignes:
+        return []
+    out = ["## État des troupes", "", "D'ici la fin du set, depuis l'état actuel de chaque compte :", "",
+           "| Compte | État | Gemmes | Euros | Palier 5 |", "| --- | --- | --- | --- | --- |"] + lignes + [""]
+    total = sum(euros.values())
+    if total > 0:
+        meilleur = max(euros, key=euros.get)
+        out += ["%s porte %d %% de l'espérance en euros des comptes." % (meilleur, round(100 * euros[meilleur] / total)), ""]
+    return out
+
+
 def ecrire(d: dict) -> str:
     calcul = paris(d["calcule_le"])
     out = ["# Conseil Set NBA", "",
            "Calculé le **%s %d %s à %s** (heure de Paris) · %d soirs de match restants" % (
                JOURS[calcul.weekday()], calcul.day, MOIS[calcul.month - 1], calcul.strftime("%H:%M"), d["soirs_restants"]),
            "", "> Si cette heure date de plus de 12 heures, le dernier passage a échoué : onglet Actions.", ""]
+    out += etat_des_troupes(d)
     for c in d["comptes"]:
         out += section_compte(c, d)
     out += ["---", "",
