@@ -505,7 +505,7 @@ function ouvrirSelection(c) {
   const boutonsJour = [];
   [[null, "maintenant"], [1, "hier"], [2, "avant-hier"], [3, "il y a 3 j"], [4, "il y a 4 j"]].forEach(([n, txt]) => {
     const b = el("button", "", txt); b.setAttribute("aria-pressed", n === null);
-    b.onclick = () => { engagee = n; boutonsJour.forEach(x => x.setAttribute("aria-pressed", x === b)); };
+    b.onclick = () => { engagee = n; boutonsJour.forEach(x => x.setAttribute("aria-pressed", x === b)); dessiner(); };
     boutonsJour.push(b); jours.appendChild(b);
   });
   v.appendChild(jours);
@@ -523,8 +523,12 @@ function ouvrirSelection(c) {
   function dessiner() {
     const somme = prises.reduce((s, x) => s + x.etoiles, 0);
     compteur.textContent = prises.length + " / 5 · " + nb(somme, somme % 1 ? 1 : 0) + " ★ sur 16";
-    compteur.style.color = somme > 16 ? "var(--rouge)" : "";
-    valider.disabled = prises.length !== 5 || somme > 16;
+    // Les étoiles sont recalculées en cours de set : une équipe engagée il y a quelques jours peut dépasser 16 ★
+    // aujourd'hui. Le plafond n'est donc imposé qu'aux équipes engagées maintenant.
+    const trop = somme > 16 && engagee === null;
+    compteur.style.color = trop ? "var(--rouge)" : "";
+    compteur.textContent += somme > 16 && engagee !== null ? " (étoiles recalculées depuis : accepté)" : "";
+    valider.disabled = prises.length !== 5 || trop;
     choisies.replaceChildren();
     for (let i = 0; i < 5; i++) {
       if (prises[i]) { const k = carteJeu(prises[i], { score: false, nom: true }); k.onclick = () => { prises.splice(i, 1); dessiner(); }; choisies.appendChild(k); }
