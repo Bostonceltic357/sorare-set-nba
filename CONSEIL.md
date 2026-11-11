@@ -1,12 +1,12 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 18:13** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 18:17** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 jouer · 0,2 % | ⚪ tout est en jeu | 🟢 jouer ×4 · 90 % |
+| 🔥 Hot Streak | 🔵 3 soirs · 3,5 % | ⚪ tout est en jeu | 🟢 jouer ×4 · 90 % |
 | 👥 Squad | 178 pts | 191 pts | 195 pts |
 | 🎯 Défi +7 | Collier · 48 % | Cain · 47 % | Cain · 47 % |
 
@@ -16,11 +16,11 @@ Mis à jour **mercredi 11 novembre à 18:13** · 46 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 17 | 0,2 € | 0,2 % |
+| William | P4 · 1 libre + 1 en jeu | 28 | 0,7 € | 0,7 % |
 | Martin | P2 · 0 libre + 1 en jeu | 65 | 41,7 € | 26 % |
 | Marie | P2 · 4 libres | 43 | 1,3 € | 1,3 % |
 
-Martin porte 97 % de l'espérance en euros des comptes.
+Martin porte 95 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,31 +30,37 @@ Martin porte 97 % de l'espérance en euros des comptes.
 
 ❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-🔒 Écartés car déjà engagés : Karl-Anthony Towns, LaMelo Ball, Donovan Clingan, Walker Kessler, Devin Booker, Jalen Johnson, Bam Adebayo, Deni Avdija, Paul Reed, Anthony Black
+🔒 Écartés car déjà engagés : Karl-Anthony Towns, LaMelo Ball, Donovan Clingan, Walker Kessler, Devin Booker
 
-**🟢 Jouer cette nuit · 1 lineup**
+**🔵 Équipe sur 3 soirs · résultat vendredi 13**
 
-**0,2 %** de passer · seuil de réserve 0,1 %
+**3,5 %** de passer (absences comprises) · seuil de réserve 1,3 %
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell | jeu. 01:00 | 4 | 39,3 |
-| Julius Randle | jeu. 02:00 | 3 | 37,2 |
-| Austin Reaves | jeu. 02:00 | 3,5 | 36,6 |
-| Wendell Carter Jr. | jeu. 03:00 | 3 | 34,0 |
-| Isaiah Hartenstein ✨ | jeu. 04:00 | 2,5 | 33,9 |
-| | | **16** | **181,0** |
+| Jalen Johnson | sam. 02:00 | 4 | 47,0 |
+| Bam Adebayo ✨ | sam. 02:00 | 3,5 | 41,2 |
+| Paul Reed | ven. 01:00 | 2,5 | 39,4 |
+| Anthony Black ✨ | jeu. 03:00 | 2,5 | 39,1 |
+| Deni Avdija ✨ | jeu. 04:00 | 3,5 | 39,0 |
+| | | **16** | **205,8** |
 
-> 0,2 % cette nuit, au-dessus du seuil de 0,1 %.
+> Équipe résolue vendredi 13 soir : 3,5 %, risque d'absence compris, contre 1,0 % en la résolvant cette nuit.
+
+<details><summary>🔁 Plans B si un douteux est confirmé</summary>
+
+- **Brandon Miller** (GTD) : remplace Deni Avdija par Brandon Miller → **5,6 %** au lieu de 3,5 %
+
+</details>
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
 | Vies | Conseil | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 Jouer cette nuit · 1 lineup | 0,2 % |
-| 2 | 🟡 Attendre | — |
-| 3 | 🟡 Attendre | — |
-| 4 | 🟡 Attendre | — |
+| 1 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 3,5 % |
+| 2 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 3,5 % |
+| 3 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 3,5 % |
+| 4 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 3,5 % |
 
 </details>
 
@@ -83,7 +89,7 @@ Martin porte 97 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **17 💎**, 28 715 essences, **0,2 €** espérés · palier 5 : 0,2 %
+📈 D'ici la fin du set : **28 💎**, 30 330 essences, **0,7 €** espérés · palier 5 : 0,7 %
 
 ---
 
