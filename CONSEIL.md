@@ -1,12 +1,12 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 12:33** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 13:08** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 jouer · 0,2 % | ⚪ tout est en jeu | 🟢 jouer ×4 · 93 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | ⚪ tout est en jeu | 🟢 jouer ×4 · 93 % |
 | 👥 Squad | 179 pts | 194 pts | 204 pts |
 | 🎯 Défi +7 | Collier · 80 % | Cain · 62 % | Cain · 62 % |
 
@@ -16,7 +16,7 @@ Mis à jour **mercredi 11 novembre à 12:33** · 46 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 2 en jeu | 17 | 0,0 € | < 0,1 % |
+| William | P4 · 0 libre + 3 en jeu | 17 | 0,0 € | < 0,1 % |
 | Martin | P2 · 0 libre + 1 en jeu | 65 | 39,8 € | 24 % |
 | Marie | P2 · 4 libres | 43 | 1,8 € | 1,8 % |
 
@@ -28,35 +28,11 @@ Martin porte 96 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 0 vie libre · ⏳ 3 équipes déjà en jeu
 
 🔒 Écartés car déjà engagés : Karl-Anthony Towns, LaMelo Ball, Donovan Clingan, Walker Kessler, Devin Booker, Jalen Johnson, Bam Adebayo, Deni Avdija, Paul Reed, Anthony Black
 
-**🟢 Jouer cette nuit · 1 lineup**
-
-**0,2 %** de passer · seuil de réserve < 0,1 %
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Donovan Mitchell | jeu. 01:00 | 4 | 39,2 |
-| Julius Randle | jeu. 02:00 | 3 | 37,0 |
-| Austin Reaves | jeu. 02:00 | 3,5 | 36,7 |
-| Paul George | jeu. 01:00 | 3,5 | 33,8 |
-| Day'Ron Sharpe | jeu. 02:00 | 2 | 33,6 |
-| | | **16** | **180,2** |
-
-> 0,2 % cette nuit, au-dessus du seuil de 0,1 %.
-
-<details><summary>❤️ Avec un autre nombre de vies</summary>
-
-| Vies | Conseil | Chance |
-| :-- | :-- | --: |
-| 1 | 🟢 Jouer cette nuit · 1 lineup | 0,2 % |
-| 2 | 🟡 Attendre | — |
-| 3 | 🟡 Attendre | — |
-| 4 | 🟡 Attendre | — |
-
-</details>
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 ### 👥 Squad · mercredi 11 · 179 pts attendus
 
