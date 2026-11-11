@@ -1,12 +1,12 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 18:17** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 18:23** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 3 soirs · 3,5 % | ⚪ tout est en jeu | 🟢 jouer ×4 · 90 % |
+| 🔥 Hot Streak | 🔵 3 soirs · 8,2 % | ⚪ tout est en jeu | 🟢 jouer ×4 · 90 % |
 | 👥 Squad | 178 pts | 191 pts | 195 pts |
 | 🎯 Défi +7 | Collier · 48 % | Cain · 47 % | Cain · 47 % |
 
@@ -16,11 +16,11 @@ Mis à jour **mercredi 11 novembre à 18:17** · 46 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 28 | 0,7 € | 0,7 % |
+| William | P4 · 1 libre + 1 en jeu | 42 | 2,8 € | 2,8 % |
 | Martin | P2 · 0 libre + 1 en jeu | 65 | 41,7 € | 26 % |
 | Marie | P2 · 4 libres | 43 | 1,3 € | 1,3 % |
 
-Martin porte 95 % de l'espérance en euros des comptes.
+Martin porte 91 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,26 +30,26 @@ Martin porte 95 % de l'espérance en euros des comptes.
 
 ❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-🔒 Écartés car déjà engagés : Karl-Anthony Towns, LaMelo Ball, Donovan Clingan, Walker Kessler, Devin Booker
-
 **🔵 Équipe sur 3 soirs · résultat vendredi 13**
 
-**3,5 %** de passer (absences comprises) · seuil de réserve 1,3 %
+**8,2 %** de passer (absences comprises) · seuil de réserve 2,7 %
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 47,2 |
 | Jalen Johnson | sam. 02:00 | 4 | 47,0 |
-| Bam Adebayo ✨ | sam. 02:00 | 3,5 | 41,2 |
+| Karl-Anthony Towns | jeu. 01:00 | 3,5 | 42,5 |
 | Paul Reed | ven. 01:00 | 2,5 | 39,4 |
 | Anthony Black ✨ | jeu. 03:00 | 2,5 | 39,1 |
-| Deni Avdija ✨ | jeu. 04:00 | 3,5 | 39,0 |
-| | | **16** | **205,8** |
+| | | **15,5** | **215,1** |
 
-> Équipe résolue vendredi 13 soir : 3,5 %, risque d'absence compris, contre 1,0 % en la résolvant cette nuit.
+> Équipe résolue vendredi 13 soir : 8,2 %, risque d'absence compris, contre 1,8 % en la résolvant cette nuit.
+
+> ⚠️ 1 équipe en jeu, mais aucun joueur signalé dans engages.yaml : remplace ceux qui sont déjà pris.
 
 <details><summary>🔁 Plans B si un douteux est confirmé</summary>
 
-- **Brandon Miller** (GTD) : remplace Deni Avdija par Brandon Miller → **5,6 %** au lieu de 3,5 %
+- **Brandon Miller** (GTD) : remplace Paul Reed par Brandon Miller → **11 %** au lieu de 8,2 %
 
 </details>
 
@@ -57,10 +57,10 @@ Martin porte 95 % de l'espérance en euros des comptes.
 
 | Vies | Conseil | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 3,5 % |
-| 2 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 3,5 % |
-| 3 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 3,5 % |
-| 4 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 3,5 % |
+| 1 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 8,2 % |
+| 2 | 🔵 Équipe sur 2 soirs · résultat jeudi 12 | 5,6 % |
+| 3 | 🔵 Équipe sur 2 soirs · résultat jeudi 12 | 5,6 % |
+| 4 | 🔵 Équipe sur 2 soirs · résultat jeudi 12 | 5,6 % |
 
 </details>
 
@@ -89,7 +89,7 @@ Martin porte 95 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 30 330 essences, **0,7 €** espérés · palier 5 : 0,7 %
+📈 D'ici la fin du set : **42 💎**, 27 464 essences, **2,8 €** espérés · palier 5 : 2,8 %
 
 ---
 
