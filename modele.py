@@ -428,3 +428,48 @@ def proba_avec_absences(mus: Sequence[float], sigmas: Sequence[float], absences:
             continue
         total += poids * q_de([i for i in range(len(mus)) if i not in absents])
     return total
+
+
+# --------------------------------------------------------------------------
+# Mode Squad : la meilleure équipe de la journée, au total attendu
+# --------------------------------------------------------------------------
+
+def meilleure_moyenne(candidats: Sequence[dict], residus: np.ndarray | None = None,
+                      budget: int = 2 * ETOILES_MAX) -> dict | None:
+    """Équipe de 5 joueurs, 16 étoiles au plus, au total attendu maximal (sac à dos exact).
+
+    Le total attendu tient compte de l'écart moyen réel entre score et projection (banque de résidus).
+    Sert au mode Squad, où compte le score de la journée et non une cible fixe.
+    """
+    decalage, echelle = moments_residus(residus)
+    valeur = [c["mu"] + decalage * c["sigma"] for c in candidats]
+    # meilleur[(nombre, demi-étoiles)] = (total, indices)
+    meilleur: dict[tuple[int, int], tuple[float, tuple[int, ...]]] = {(0, 0): (0.0, ())}
+    for i, c in enumerate(candidats):
+        for (k, b), (v, choix) in list(meilleur.items()):
+            if k < TAILLE_LINEUP and b + c["demi"] <= budget:
+                cle = (k + 1, b + c["demi"])
+                if cle not in meilleur or meilleur[cle][0] < v + valeur[i]:
+                    meilleur[cle] = (v + valeur[i], choix + (i,))
+    complets = [x for (k, _), x in meilleur.items() if k == TAILLE_LINEUP]
+    if not complets:
+        return None
+    total, choix = max(complets)
+    cartes = sorted((candidats[i] for i in choix), key=lambda c: -c["mu"])
+    return {"cartes": cartes, "total": float(total),
+            "ecart_type": float(math.sqrt(sum((echelle * c["sigma"]) ** 2 for c in cartes))),
+            "etoiles": float(sum(c["demi"] for c in cartes) / 2)}
+
+
+def journee_squad(matchs: Iterable[dict], apres: str) -> str | None:
+    """Prochaine journée Squad (de 8 h à 8 h, heure de Paris) dont aucun match n'a commencé.
+
+    Les matchs NBA se jouent entre la fin d'après-midi et le petit matin, heure de Paris :
+    une journée Squad couvre donc exactement un soir NBA (voir soir_de).
+    """
+    debuts: dict[str, str] = {}
+    for m in matchs:
+        s = soir_de(m["date"])
+        debuts[s] = min(debuts.get(s, m["date"]), m["date"])
+    a_venir = sorted(s for s, d in debuts.items() if d > apres)
+    return a_venir[0] if a_venir else None

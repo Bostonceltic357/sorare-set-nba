@@ -160,7 +160,18 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
         plans = [{**pl, "lineup": lineup_pour_la_page(pl["lineup"], joueurs, matchs_par_id)}
                  for pl in plans_b(base, douteux_ici, ref, cible, residus)]
 
+    # Mode Squad : indépendant du Hot Streak, mêmes cartes possibles, meilleur total attendu de la journée
+    squad = None
+    jour = modele.journee_squad(matchs, lu_le)
+    if jour:
+        cands_squad, _ = modele.candidats_du_soir(cartes, joueurs, matchs, jour, apres=lu_le)
+        l = modele.meilleure_moyenne(cands_squad, residus)
+        if l:
+            squad = {"journee": jour, "total": l["total"], "ecart_type": l["ecart_type"], "etoiles": l["etoiles"],
+                     "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
+
     return {
+        "squad": squad,
         "plans_b": plans,
         "alias": alias,
         "etat_lu": {"palier": lu[0], "vies": lu[1], "engagees": engagees(tableau)} if lu else None,

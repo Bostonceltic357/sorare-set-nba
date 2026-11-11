@@ -96,3 +96,13 @@ def test_vies_libres_et_equipes_en_jeu():
     c = d["comptes"][0]
     c["etat_lu"]["vies"] = 0
     assert "Rien à engager : toutes les vies sont en jeu" in "\n".join(fiche.section_compte(c, d))
+
+
+def test_squad_affichee_meme_sans_vie_libre():
+    d = donnees()
+    c = d["comptes"][0]
+    c["squad"] = {"journee": "2026-11-11", "total": 195.2, "ecart_type": 30.0, "etoiles": 16.0,
+                  "cartes": c["lineups"]["4"][0]["cartes"]}
+    assert "### Squad · journée de mercredi 11 : 195 points attendus" in fiche.ecrire(d)
+    c["etat_lu"]["vies"] = 0
+    assert "### Squad" in "\n".join(fiche.section_compte(c, d))

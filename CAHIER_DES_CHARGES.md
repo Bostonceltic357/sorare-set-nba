@@ -300,6 +300,8 @@ Six étapes, dans cet ordre. Ne pas passer à la suivante tant que le critère d
 
 **Équipes sur plusieurs soirs (10 novembre 2026) :** ajoutées au modèle, à la stratégie, au journal (colonne `soirs`) et à la page. 93 tests passent. Sur les 3 comptes, le passage dure 155 secondes (90 requêtes). Gain espéré d'ici la fin, gemme à 0,02 €, compte A au palier 4 avec 1 vie : 4,06 € avec ces équipes contre 2,04 € sans, la chance de toucher le palier 5 passant de 1,2 % à 3,2 %. Le compte B (Jokić) est de loin le mieux placé : environ 22 % de chance de toucher le palier 5 au moins une fois d'ici la fin. Ces chiffres reposaient sur 2 % d'absence par jour ; le risque est désormais mesuré à chaque passage (3,3 % par jour le 10 novembre).
 
+**Mode Squad (ajouté le 11 novembre 2026) :** chaque jour, de 8 h à 8 h (heure de Paris), chaque compte aligne une équipe de 5 joueurs, 16 étoiles au plus ; la squad de 10 membres garde ses 3 meilleures équipes de la journée pour atteindre un palier. Indépendant du Hot Streak : les mêmes cartes peuvent servir aux deux. Les 3 comptes sont dans la même squad. La fiche donne, pour chaque compte, l'équipe au meilleur total attendu de la prochaine journée (sac à dos exact, projections corrigées de l'écart moyen réel). Non lisible sans connexion : le tableau Squad (cibles, récompenses, scores des autres membres). Raffinement possible : viser la chance d'être dans les 3 meilleures plutôt que le total attendu.
+
 **Livraison intermédiaire utile**
 
 Dès l'étape 3, un script en ligne de commande qui affiche les meilleures lineups du soir par palier est déjà utilisable. Le livrer tel quel, sans attendre la page.
@@ -312,7 +314,7 @@ La version 1 s'arrête à la recommandation : aucune action automatique sur Sora
 
 - Soumission automatique des lineups, ou toute connexion à un compte.
 - Projection maison des scores, analyse d'adversaire ajoutée à la main : la projection Sorare les intègre déjà.
-- Mode football, autres compétitions NBA (Champion, Contender), tableau des Squads.
+- Mode football, autres compétitions NBA (Champion, Contender).
 - Notifications, comptes utilisateurs, base de données.
 
 **Points ouverts, à trancher pendant la réalisation**

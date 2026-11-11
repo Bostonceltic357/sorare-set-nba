@@ -71,6 +71,15 @@ def tableau_lineup(l: dict) -> list[str]:
     return lignes
 
 
+def bloc_squad(c: dict) -> list[str]:
+    """Mode Squad, indépendant du Hot Streak : la meilleure équipe de la journée, au total attendu."""
+    sq = c.get("squad")
+    if not sq:
+        return []
+    return (["### Squad · journée de %s : %s points attendus" % (nom_du_soir(sq["journee"]), nombre(sq["total"], 0)), ""]
+            + tableau_lineup({"cartes": sq["cartes"], "etoiles": sq["etoiles"], "total": sq["total"]}) + [""])
+
+
 def section_compte(c: dict, d: dict) -> list[str]:
     out = ["## %s" % c["alias"], ""]
     if not c["etat_lu"]:
@@ -89,7 +98,7 @@ def section_compte(c: dict, d: dict) -> list[str]:
                 "sans coût. L'outil ne voit pas les joueurs déjà engagés : choisis des remplaçants s'ils sont dans la liste.", ""]
     if libres == 0:
         out += ["### Rien à engager : toutes les vies sont en jeu", ""]
-        return out
+        return out + bloc_squad(c)
     out += ["### %s" % titre_decision(e), ""]
     if e["n"]:
         out += ["**%s** de passer%s · seuil de réserve %s" % (
@@ -117,6 +126,8 @@ def section_compte(c: dict, d: dict) -> list[str]:
         out.append("")
     elif c["douteux"] and e["n"]:
         out += ["Aucun joueur douteux ne changerait cette équipe de façon notable.", ""]
+
+    out += bloc_squad(c)
 
     # Les autres nombres de vies au même palier : utile si l'état lu est en retard sur le jeu
     out += ["<details><summary>Si tu as un autre nombre de vies au palier %d</summary>" % palier, "",

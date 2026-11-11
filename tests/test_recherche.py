@@ -203,3 +203,29 @@ def test_equipe_mixte_au_moins_aussi_bonne_hors_absences(donnees, residus):
         q_soir = modele.meilleures_lineups(soir, cible, residus, nombre=1)[0]["q"]
         q_fen = modele.meilleures_lineups(fen, cible, residus, nombre=1)[0]["q"]
         assert q_fen >= q_soir - 1e-9
+
+
+# --- mode Squad ---
+
+def test_meilleure_moyenne_identique_a_la_force_brute():
+    from itertools import combinations
+    rng = np.random.default_rng(11)
+    for _ in range(5):
+        demi = rng.integers(2, 11, 25)
+        cands = [{"mu": float(d * rng.uniform(4, 8)), "sigma": 8.0, "demi": int(d), "joueur": str(i)} for i, d in enumerate(demi)]
+        meilleur = max(sum(cands[i]["mu"] for i in c) for c in combinations(range(25), 5)
+                       if sum(cands[i]["demi"] for i in c) <= 32)
+        l = modele.meilleure_moyenne(cands)
+        assert l["total"] == pytest.approx(meilleur)
+        assert l["etoiles"] <= 16 and len(l["cartes"]) == 5
+
+
+def test_meilleure_moyenne_impossible():
+    assert modele.meilleure_moyenne([{"mu": 50.0, "sigma": 8.0, "demi": 10}] * 5) is None
+
+
+def test_journee_squad():
+    matchs = [{"date": "2026-11-11T00:30:00Z"}, {"date": "2026-11-11T03:00:00Z"}, {"date": "2026-11-12T01:00:00Z"}]
+    assert modele.journee_squad(matchs, "2026-11-10T20:00:00Z") == "2026-11-10"   # avant le premier match du soir
+    assert modele.journee_squad(matchs, "2026-11-11T01:00:00Z") == "2026-11-11"   # le soir a commencé : journée suivante
+    assert modele.journee_squad(matchs, "2026-11-13T00:00:00Z") is None
