@@ -46,18 +46,9 @@ jobs:
           SORARE_SLUGS: ${{ secrets.SORARE_SLUGS }}
         run: python passage.py
 
-      - name: Enregistrer le journal et les relevés
-        run: |
-          git config user.name "passage-automatique"
-          git config user.email "actions@users.noreply.github.com"
-          git add journal.csv donnees/historique.json donnees/etoiles.csv site/donnees.json CONSEIL.md
-          git diff --cached --quiet || git commit -m "Passage du $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git pull --rebase
-          git push
-
-      # Publication de la page sur Cloudflare Pages, données chiffrées par le mot de passe PAGE_MOT_DE_PASSE.
-      # Ne s'active que si la variable de dépôt PUBLIER_CLOUDFLARE vaut « oui ». Sans mot de passe,
-      # chiffrer.py s'arrête en erreur : les données ne partent jamais en clair.
+      # Publication d'abord : elle ne dépend pas de l'enregistrement dans le dépôt.
+      # Données chiffrées par le mot de passe PAGE_MOT_DE_PASSE ; ne s'active que si la variable de dépôt
+      # PUBLIER_CLOUDFLARE vaut « oui ». Sans mot de passe, chiffrer.py s'arrête : jamais de données en clair.
       - name: Publier la page chiffrée (Cloudflare Pages)
         if: vars.PUBLIER_CLOUDFLARE == 'oui'
         env:
@@ -68,3 +59,20 @@ jobs:
           python chiffrer.py site publie
           test ! -e publie/donnees.json
           npx --yes wrangler@4 pages deploy publie --project-name sorare-set-nba --branch main --commit-dirty=true
+
+      # Si un autre passage ou une modification a été poussé entre-temps, les fichiers produits par
+      # ce passage-ci (plus récents) l'emportent ; trois tentatives.
+      - name: Enregistrer le journal et les relevés
+        if: always()
+        run: |
+          git config user.name "passage-automatique"
+          git config user.email "actions@users.noreply.github.com"
+          git add journal.csv donnees/historique.json donnees/etoiles.csv site/donnees.json CONSEIL.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Passage du $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for essai in 1 2 3; do
+            if git pull --rebase -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((essai * 10))
+          done
+          exit 1
