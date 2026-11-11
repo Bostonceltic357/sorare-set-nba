@@ -85,7 +85,7 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
     for e in equipes:
         cartes, total, mus, sigmas, absences, dernier = [], 0.0, [], [], [], ""
         for c in e["cartes"]:
-            joue, prevu = match_compte(c["joueur"], e["le"], joues, a_venir)
+            joue, prevu = match_compte(c["joueur"], max(e["le"], c.get("apres") or ""), joues, a_venir)
             j = joueurs.get(c["joueur"], {})
             ligne = {**c, "nom": j.get("nom", c.get("nom", c["joueur"])), "etoiles": j.get("etoiles"), "photo": c.get("photo")}
             if joue:
@@ -170,9 +170,9 @@ FENETRE_MAX = 4
 
 
 def _meilleure(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, cible: float, residus,
-               absence_par_jour: float) -> dict | None:
-    """Meilleure équipe composable maintenant, résolue cette nuit ou sur 2 à 4 soirs."""
-    soirs = sorted({modele.soir_de(m["date"]) for m in matchs if m["date"] > lu_le})[:FENETRE_MAX]
+               absence_par_jour: float, soirs_max: int = FENETRE_MAX) -> dict | None:
+    """Meilleure équipe composable maintenant, résolue cette nuit ou sur 2 à `soirs_max` soirs."""
+    soirs = sorted({modele.soir_de(m["date"]) for m in matchs if m["date"] > lu_le})[:soirs_max]
     meilleure = None
     for k in range(1, len(soirs) + 1):
         cands, _ = modele.candidats_fenetre(cartes, joueurs, matchs, soirs[:k], apres=lu_le, par_jour=absence_par_jour)
@@ -205,25 +205,36 @@ def arbitrer(suivies: list[dict], cartes: list[dict], joueurs: dict, matchs: lis
         return 1 - rate
 
     actuel = chance([e["q"] for e in en_cours + en_attente])
-    options = []
-    for n in range(len(en_cours) + 1):
-        for annulees in combinations(en_cours, n):
-            gardees = [e for e in en_cours if e not in annulees]
-            reserve = retirer(cartes, [(c["joueur"], c["edition"]) for e in gardees for c in e["cartes"]])
-            nouvelles = []
-            for _ in range(places):
-                l = _meilleure(reserve, joueurs, matchs, lu_le, cible, residus, absence_par_jour)
-                if l is None:
-                    break
-                nouvelles.append(l)
-                reserve = retirer(reserve, [(c["joueur"], c["edition"]) for c in l["cartes"]])
-            options.append({"annuler": [e["id"] for e in annulees], "garder": [e["id"] for e in gardees],
-                            "nouvelles": nouvelles, "chance": chance([e["q"] for e in gardees] + [l["q"] for l in nouvelles])})
-    meilleure = max(options, key=lambda o: o["chance"])
-    sans_annuler = next(o for o in options if not o["annuler"])
-    if meilleure["annuler"] and meilleure["chance"] - sans_annuler["chance"] < GAIN_MINIMUM:
-        meilleure = sans_annuler                       # annuler ne vaut pas le coup pour si peu
+
+    def evaluer(soirs_max):
+        options = []
+        for n in range(len(en_cours) + 1):
+            for annulees in combinations(en_cours, n):
+                gardees = [e for e in en_cours if e not in annulees]
+                reserve = retirer(cartes, [(c["joueur"], c["edition"]) for e in gardees for c in e["cartes"]])
+                nouvelles = []
+                for _ in range(places):
+                    l = _meilleure(reserve, joueurs, matchs, lu_le, cible, residus, absence_par_jour, soirs_max)
+                    if l is None:
+                        break
+                    nouvelles.append(l)
+                    reserve = retirer(reserve, [(c["joueur"], c["edition"]) for c in l["cartes"]])
+                options.append({"annuler": [e["id"] for e in annulees], "garder": [e["id"] for e in gardees],
+                                "nouvelles": nouvelles, "chance": chance([e["q"] for e in gardees] + [l["q"] for l in nouvelles])})
+        meilleure = max(options, key=lambda o: o["chance"])
+        sans_annuler = next(o for o in options if not o["annuler"])
+        if meilleure["annuler"] and meilleure["chance"] - sans_annuler["chance"] < GAIN_MINIMUM:
+            meilleure = sans_annuler                   # annuler ne vaut pas le coup pour si peu
+        return meilleure, sans_annuler, options
+
+    meilleure, sans_annuler, options = evaluer(FENETRE_MAX)
     changer = meilleure["chance"] - actuel >= GAIN_MINIMUM
+    # Variante rapide : uniquement des équipes résolues cette nuit, utile quand attendre plusieurs soirs coûte cher
+    rapide = None
+    if changer and any(l.get("soirs", 1) > 1 for l in meilleure["nouvelles"]):
+        r, _, _ = evaluer(1)
+        if r["chance"] - actuel >= GAIN_MINIMUM:
+            rapide = r
     return {"actuel": actuel, "places": places, "en_attente": [e["id"] for e in en_attente],
-            "conseil": meilleure if changer else None, "sans_annuler": sans_annuler["chance"],
+            "conseil": meilleure if changer else None, "rapide": rapide, "sans_annuler": sans_annuler["chance"],
             "options": sorted(({"annuler": o["annuler"], "chance": o["chance"]} for o in options), key=lambda o: -o["chance"])}

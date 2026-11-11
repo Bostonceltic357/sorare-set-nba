@@ -102,3 +102,16 @@ def test_arbitrage_annule_une_equipe_sans_espoir():
     calme = equipes.arbitrer([equipe("bonne", "en_cours", 0.6, ["star1", "star2", "a", "b", "c"])], cartes, joueurs, matchs,
                              "2026-11-11T12:00:00Z", 200, 0, None, 0.03)
     assert calme["places"] == 0 and calme["conseil"] is None
+
+
+def test_carte_reportee_compte_sur_un_match_plus_tardif():
+    lignes = [{"joueur": "a", "match": "M1", "date": "2026-11-10T01:00:00Z", "score": 40.0}]
+    matchs = [{"id": "M2", "date": "2026-11-13T01:00:00Z", "projections": {"a": 30.0}}]
+    joueurs = {"a": {"nom": "A", "etoiles": 3, "scores15": [30] * 10}}
+    base = {"id": "x", "le": "2026-11-08T07:00:00Z", "palier": 4, "cible": 240,
+            "cartes": [{"joueur": "a", "edition": "holo_base", "bonus": 1.1}]}
+    sans = equipes.suivre([base], lignes, matchs, joueurs, "2026-11-10T12:00:00Z", None, 0.03)[0]
+    assert sans["cartes"][0]["joue"] and sans["total"] == 44.0
+    reporte = {**base, "cartes": [{**base["cartes"][0], "apres": "2026-11-11T12:00:00Z"}]}
+    avec = equipes.suivre([reporte], lignes, matchs, joueurs, "2026-11-11T12:00:00Z", None, 0.03)[0]
+    assert not avec["cartes"][0]["joue"] and avec["total"] == 0.0 and avec["cartes"][0]["date"] == "2026-11-13T01:00:00Z"

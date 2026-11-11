@@ -213,14 +213,16 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                                cfg["absence_par_jour"])
         if arb:
             noms = {e["id"]: ", ".join(c["nom"].split(" ")[-1] for c in e["cartes"]) for e in suivies}
-            conseil_arb = None
-            if arb["conseil"]:
-                conseil_arb = {"annuler": arb["conseil"]["annuler"], "chance": arb["conseil"]["chance"],
-                               "nouvelles": [{"q": l["q"], "soirs": l["soirs"], "total": l["total"], "etoiles": l["etoiles"],
-                                              "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
-                                             for l in arb["conseil"]["nouvelles"]]}
+            def pour_la_page(o):
+                return None if not o else {
+                    "annuler": o["annuler"], "chance": o["chance"],
+                    "nouvelles": [{"q": l["q"], "soirs": l["soirs"], "total": l["total"], "etoiles": l["etoiles"],
+                                   "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
+                                  for l in o["nouvelles"]]}
+            conseil_arb = pour_la_page(arb["conseil"])
             arbitrage = {"actuel": arb["actuel"], "places": arb["places"], "en_attente": arb["en_attente"],
-                         "sans_annuler": arb["sans_annuler"], "conseil": conseil_arb, "noms": noms,
+                         "sans_annuler": arb["sans_annuler"], "conseil": conseil_arb, "rapide": pour_la_page(arb["rapide"]),
+                         "noms": noms,
                          "options": arb["options"][:6]}
 
     return {

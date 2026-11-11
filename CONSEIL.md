@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 18:29** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 18:51** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
@@ -17,10 +17,10 @@ Mis à jour **mercredi 11 novembre à 18:29** · 46 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 0 libre + 2 en jeu | 42 | 2,8 € | 2,8 % |
-| Martin | P2 · 0 libre + 1 en jeu | 64 | 21,6 € | 18 % |
+| Martin | P2 · 0 libre + 1 en jeu | 65 | 41,7 € | 26 % |
 | Marie | P2 · 4 libres | 43 | 1,3 € | 1,3 % |
 
-Martin porte 84 % de l'espérance en euros des comptes.
+Martin porte 91 % de l'espérance en euros des comptes.
 
 ---
 
@@ -67,11 +67,7 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 ❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**
-
-**⚖️ Arbitrage des équipes en jeu** : 64 % → **75 %** de passer le palier
-
-- Modifier l'équipe en attente Jokić, Davis, Sharpe, Bane, Buzelis : Nikola Jokić, LaMelo Ball, Paul Reed, Desmond Bane, Darius Garland (75 %)
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 ### 👥 Squad · mercredi 11 · 191 pts attendus
 
@@ -98,7 +94,7 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **64 💎**, 25 086 essences, **21,6 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **65 💎**, 22 866 essences, **41,7 €** espérés · palier 5 : 26 %
 
 ---
 

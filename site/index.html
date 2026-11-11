@@ -447,6 +447,13 @@ function vueEquipes(c, z) {
       sl.appendChild(el("span", "", "palier " + (s.palier || "?") + " · engagée " + quand(s.le)));
       bloc.appendChild(sl);
     } else bloc.appendChild(el("div", "note", "Suivie dès le prochain passage : scores, chance de passer, joueurs écartés des conseils."));
+    if (SERVICE === "ok" && e && e.cartes.some(x => x.joue)) {
+      const d = el("details"); d.appendChild(el("summary", "", "Un score ne correspond pas à Sorare ?"));
+      d.appendChild(el("div", "note", "Si Sorare compte le prochain match d'un joueur et pas celui affiché ici, touche son nom :"));
+      e.cartes.filter(x => x.joue).forEach(x => { const bt = el("button", "lien-texte", x.nom + " (" + nb(x.points, 0) + " pts) : son match compte plus tard");
+        bt.onclick = () => reporterCarte(c, s.id, x.joueur); d.appendChild(bt); d.appendChild(el("br")); });
+      bloc.appendChild(d);
+    }
     if (SERVICE === "ok") { const rt = el("button", "lien-texte", "Retirer cette équipe"); rt.onclick = () => retirerEquipe(c, s.id); bloc.appendChild(rt); }
     p.appendChild(bloc);
   });
@@ -460,37 +467,64 @@ function vueArbitrage(c, p, liste) {
   const ids = new Set(liste.map(e => e.id));
   // L'arbitrage date du dernier passage : s'il porte sur des équipes qui ont changé depuis, on ne l'affiche pas
   if (a.noms && Object.keys(a.noms).some(id => !ids.has(id))) return;
-  const k = el("div", "arbitrage" + (a.conseil ? "" : " calme"));
+  const cleGarde = "arb-garde:" + c.alias + ":" + D.calcule_le;
   if (!a.conseil) {
+    const k = el("div", "arbitrage calme");
     k.appendChild(el("div", "titre", "⚖️ Garde tes équipes telles quelles"));
     const g = el("div", "gain"); g.appendChild(el("b", "", pct(a.actuel))); g.appendChild(el("span", "", "de passer le palier : aucun changement ne fait mieux"));
     k.appendChild(g); p.appendChild(k); return;
   }
-  k.appendChild(el("div", "titre", "⚖️ Change tes équipes pour mieux passer le palier"));
-  const g = el("div", "gain"); g.appendChild(el("span", "", pct(a.actuel) + " →")); g.appendChild(el("b", "", pct(a.conseil.chance))); g.appendChild(el("span", "", "de passer le palier"));
-  k.appendChild(g);
+  if (memo(cleGarde)) {
+    const k = el("div", "arbitrage calme");
+    k.appendChild(el("div", "titre", "⚖️ Tu gardes tes équipes (" + pct(a.actuel) + " de passer le palier)"));
+    const r = el("button", "lien-texte", "Revoir la contre-proposition"); r.onclick = () => { memo(cleGarde, null); afficher(); }; k.appendChild(r);
+    p.appendChild(k); return;
+  }
+  const k = el("div", "arbitrage");
+  k.appendChild(el("div", "titre", "⚖️ Contre-proposition pour tes équipes en jeu"));
+  k.appendChild(el("div", "note", "Tes équipes actuelles : " + pct(a.actuel) + " de passer le palier."));
+  const options = [["Pour passer le plus souvent", a.conseil]];
+  if (a.rapide) options.push(["Option rapide : résultat cette nuit", a.rapide]);
+  options.forEach(([titre, o]) => k.appendChild(blocOption(c, a, liste, titre, o)));
+  const garder = el("button", "bouton", "Je garde mes équipes"); garder.style.width = "100%"; garder.style.marginTop = "12px";
+  garder.onclick = () => { memo(cleGarde, true); flash = "C'est noté : tu gardes tes équipes. Nouvelle analyse au prochain passage."; afficher(); };
+  k.appendChild(garder);
+  p.appendChild(k);
+}
+function blocOption(c, a, liste, titre, o) {
+  const b = el("div"); b.style.marginTop = "12px"; b.style.paddingTop = "10px"; b.style.borderTop = "1px solid var(--bord)";
+  const g = el("div", "gain"); g.appendChild(el("span", "", titre + " :")); g.appendChild(el("b", "", pct(o.chance))); b.appendChild(g);
   const ol = el("ol");
-  a.conseil.annuler.forEach(id => ol.appendChild(el("li", "", "Annule l'équipe en cours " + (a.noms[id] || "") + " : sa chance est trop faible, et ses cartes servent mieux ailleurs.")));
+  o.annuler.forEach(id => ol.appendChild(el("li", "", "Annule l'équipe en cours " + (a.noms[id] || "") + ".")));
   const enAttente = a.en_attente.map(id => a.noms[id]).filter(Boolean);
-  a.conseil.nouvelles.forEach((l, i) => ol.appendChild(el("li", "",
+  o.nouvelles.forEach((l, i) => ol.appendChild(el("li", "",
     (enAttente[i] ? "Modifie l'équipe en attente (" + enAttente[i] + ")" : "Engage une nouvelle équipe avec ta vie libre") +
-    " : " + pct(l.q) + (l.soirs > 1 ? ", sur " + l.soirs + " soirs" : ", cette nuit") + ".")));
-  k.appendChild(ol);
-  a.conseil.nouvelles.forEach(l => { const r = rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }); r.style.marginTop = "10px"; k.appendChild(r); });
+    " : " + pct(l.q) + (l.soirs > 1 ? ", résultat dans " + l.soirs + " soirs" : ", résultat cette nuit") + ".")));
+  b.appendChild(ol);
+  o.nouvelles.forEach(l => { const r = rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }); r.style.marginTop = "10px"; b.appendChild(r); });
   if (SERVICE === "ok") {
-    const b = el("button", "bouton plein", "✓ C'est fait dans Sorare"); b.style.width = "100%"; b.style.marginTop = "12px";
-    b.onclick = async () => {
+    const bt = el("button", "bouton plein", "✓ J'ai fait ça dans Sorare"); bt.style.width = "100%"; bt.style.marginTop = "10px";
+    bt.onclick = async () => {
       const maintenant = new Date().toISOString().replace(/\.\d+Z$/, "Z"), st = etat(c);
-      const garde = liste.filter(e => !a.conseil.annuler.includes(e.id) && !a.en_attente.includes(e.id));
-      const neuves = a.conseil.nouvelles.map(l => ({ id: nouvelId(), le: maintenant, palier: st.palier, cible: D.cibles[st.palier],
+      const garde = liste.filter(e => !o.annuler.includes(e.id) && !a.en_attente.includes(e.id));
+      const neuves = o.nouvelles.map(l => ({ id: nouvelId(), le: maintenant, palier: st.palier, cible: D.cibles[st.palier],
         cartes: l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })) }));
-      try { await enregistrer(c, garde.concat(neuves)); flash = "✓ Équipes mises à jour. L'arbitrage sera recalculé au prochain passage."; }
+      try { await enregistrer(c, garde.concat(neuves)); flash = "✓ Équipes mises à jour. Nouvelle analyse au prochain passage."; }
       catch (e) { flash = "⚠️ Mise à jour impossible (" + e.message + ")."; }
       c.arbitrage = null; afficher();
     };
-    k.appendChild(b);
+    b.appendChild(bt);
   }
-  p.appendChild(k);
+  return b;
+}
+
+/* ---------- Corriger le match compté d'une carte ---------- */
+async function reporterCarte(c, idEquipe, joueur) {
+  const liste = listeSaisie(c).map(e => e.id !== idEquipe ? e : { ...e, cartes: e.cartes.map(x => x.joueur !== joueur ? x
+    : { ...x, apres: new Date().toISOString().replace(/\.\d+Z$/, "Z") }) });
+  try { await enregistrer(c, liste); flash = "✓ Corrigé : cette carte comptera sur son prochain match, dès le prochain passage."; }
+  catch (e) { flash = "⚠️ Correction impossible (" + e.message + ")."; }
+  afficher();
 }
 
 /* ---------- Composer une équipe avec sa galerie ---------- */
