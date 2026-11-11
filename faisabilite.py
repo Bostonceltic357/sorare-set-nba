@@ -104,7 +104,7 @@ Q_GALERIE = """
 query($slug: String!, $apres: String) { user(slug: $slug) {
   cards(sport: NBA, rarities: [common], first: %d, after: $apres) {
     pageInfo { endCursor hasNextPage }
-    nodes { slug cardEditionName ... on NBACard { skinEdition { bonus } usedIn { __typename } } anyPlayer { slug } }
+    nodes { slug cardEditionName pictureUrl ... on NBACard { skinEdition { bonus } usedIn { __typename } } anyPlayer { slug } }
 } } }
 """ % TAILLE_PAGE
 
@@ -149,6 +149,7 @@ def lire_galerie(c: Client, slug: str, set_slug: str) -> list[dict]:
                 "edition": edition[len(set_slug) + 1:],
                 "bonus": (n.get("skinEdition") or {}).get("bonus") or 1.0,
                 "engagee_api": n.get("usedIn") is not None,
+                "photo": n.get("pictureUrl"),       # visuel générique du joueur dans cette édition, sans lien avec le compte
             })
         if not page["pageInfo"]["hasNextPage"]:
             return cartes

@@ -60,7 +60,7 @@ def carte_pour_la_page(c: dict, joueurs: dict, matchs_par_id: dict) -> dict:
         "edition": c["edition"].replace("_base", "").replace("_", " "),
         "bonus": round(100 * (c["bonus"] - 1)), "date": c["date"],
         "adversaire": ("vs " if a_domicile else "@ ") + nom_equipe(m["exterieur"] if a_domicile else m["domicile"]),
-        "statut": c["statut"],
+        "statut": c["statut"], "photo": c.get("photo"),
     }
 
 
@@ -184,9 +184,12 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
             m = matchs_par_id[x["match"]]
             defi.append({"nom": x["nom"], "l10": x["l10"], "seuil": x["seuil"], "projection": round(x["projection"], 1),
                          "proba": x["proba"], "date": x["date"],
-                         "adversaire": carte_pour_la_page(x, joueurs, matchs_par_id)["adversaire"]})
+                         "adversaire": carte_pour_la_page(x, joueurs, matchs_par_id)["adversaire"], "photo": x.get("photo")})
 
     return {
+        "tableau": [{"palier": s["level"] + 1, "cible": s["target"], "etat": s["state"],
+                     "restantes": s.get("remainingLineupsCount", 0), "en_jeu": s.get("pendingLineupsCount", 0),
+                     "max": s.get("maxLineupsCount", 4)} for s in tableau],
         "engages": {"reconnus": engages_reconnus, "inconnus": engages_inconnus},
         "defi": defi,
         "squad": squad,
@@ -248,7 +251,7 @@ def main() -> int:
         joueurs = lire_joueurs(c, sorted({x["joueur"] for x in cartes}))
         changements = journal.noter_etoiles(joueurs, lu_le)
         sortie, p = sortie_compte(alias[rang], etat["compte"]["setBoard"]["steps"],
-                                  [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"]} for x in cartes],
+                                  [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"], "photo": x.get("photo")} for x in cartes],
                                   joueurs, matchs, jours_de_match, lu_le, h, cfg, tous_engages.get(alias[rang]))
         comptes.append(sortie)
         ecrites = 0

@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 14:07** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 14:16** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
@@ -17,10 +17,10 @@ Mis à jour **mercredi 11 novembre à 14:07** · 46 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 0 libre + 3 en jeu | 17 | 0,0 € | < 0,1 % |
-| Martin | P2 · 0 libre + 1 en jeu | 65 | 43,4 € | 27 % |
+| Martin | P2 · 0 libre + 1 en jeu | 66 | 41,2 € | 26 % |
 | Marie | P2 · 4 libres | 43 | 2,0 € | 2,0 % |
 
-Martin porte 96 % de l'espérance en euros des comptes.
+Martin porte 95 % de l'espérance en euros des comptes.
 
 ---
 
@@ -42,8 +42,8 @@ Martin porte 96 % de l'espérance en euros des comptes.
 | Anthony Black ✨ | jeu. 03:00 | 2,5 | 40,2 |
 | Deni Avdija ✨ | jeu. 04:00 | 3,5 | 39,8 |
 | Julius Randle | jeu. 02:00 | 3 | 36,9 |
-| Austin Reaves | jeu. 02:00 | 3,5 | 36,7 |
-| | | **16** | **178,5** |
+| Austin Reaves | jeu. 02:00 | 3,5 | 36,6 |
+| | | **16** | **178,4** |
 
 ### 🎯 Défi +7 · Isaiah Collier
 
@@ -79,7 +79,7 @@ Martin porte 96 % de l'espérance en euros des comptes.
 | Anthony Davis ✨ | jeu. 01:00 | 4 | 47,9 |
 | Desmond Bane ✨ | jeu. 03:00 | 3 | 43,0 |
 | Day'Ron Sharpe | jeu. 02:00 | 2 | 33,5 |
-| Ryan Rollins | jeu. 02:00 | 2 | 30,5 |
+| Matas Buzelis ✨ | jeu. 02:00 | 2 | 31,0 |
 | | | **16** | **194,3** |
 
 ### 🎯 Défi +7 · Jamal Cain
@@ -96,7 +96,7 @@ Martin porte 96 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **65 💎**, 23 092 essences, **43,4 €** espérés · palier 5 : 27 %
+📈 D'ici la fin du set : **66 💎**, 23 194 essences, **41,2 €** espérés · palier 5 : 26 %
 
 ---
 
@@ -141,7 +141,7 @@ Lineup 3 · 29 %
 | James Harden ✨ | jeu. 01:00 | 3 | 36,2 |
 | Amen Thompson | jeu. 03:30 | 3 | 35,9 |
 | Day'Ron Sharpe | jeu. 02:00 | 2 | 33,5 |
-| | | **15** | **179,7** |
+| | | **15** | **179,8** |
 
 Lineup 4 · 9,6 %
 

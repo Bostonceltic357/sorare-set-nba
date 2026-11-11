@@ -133,6 +133,30 @@ details[open] summary::after { transform: rotate(90deg); }
 .choix button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
 .choix button .lu { position: absolute; top: 3px; right: 5px; font-size: 9px; opacity: .8; }
 
+/* Cartes en vignettes, comme dans Sorare */
+.cartes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 2px 0 12px; }
+.vignette { position: relative; aspect-ratio: 5 / 8; border-radius: 9px; overflow: hidden; background: var(--surface-2); border: 1px solid var(--trait); }
+.vignette img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vignette .pts { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); background: rgba(10, 14, 24, .82); color: #fff;
+  font-size: 11px; font-weight: 800; border-radius: 99px; padding: 1px 7px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.vignette .sans { display: grid; place-items: center; height: 100%; font-weight: 800; color: var(--accent); }
+.avatar img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; border-radius: 50%; }
+.avatar { overflow: hidden; }
+
+/* Tableau des paliers */
+.paliers { display: grid; gap: 6px; }
+.etape { display: grid; grid-template-columns: 30px 1fr auto; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 12px; }
+.etape .num { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 13px;
+  background: var(--surface-2); color: var(--doux); border: 1px solid var(--trait); }
+.etape.fait .num { background: var(--vert); color: #fff; border-color: var(--vert); }
+.etape.encours { background: var(--surface-2); outline: 2px solid var(--accent); }
+.etape.encours .num { background: var(--accent); color: #fff; border-color: var(--accent); }
+.etape.verrou { opacity: .55; }
+.etape .cible { font-weight: 750; }
+.etape .lot { font-size: 12.5px; color: var(--doux); }
+.etape .vies { font-size: 13px; letter-spacing: 1px; white-space: nowrap; }
+.legende { font-size: 11.5px; color: var(--doux); margin-top: 8px; }
+
 .pied { font-size: 12px; color: var(--doux); text-align: center; margin: 22px 8px 0; }
 .lien { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 16px; border-radius: 14px;
   background: var(--texte); color: var(--fond); font-weight: 750; text-decoration: none; }
@@ -188,7 +212,10 @@ function couleur(e, libres) { return libres === 0 ? "gris" : (e.type === "mixte"
 /* ---------- Joueurs ---------- */
 function ligneJoueur(c, droiteHaut, droiteBas) {
   const j = el("div", "joueur");
-  j.appendChild(el("div", "avatar", initiales(c.nom)));
+  const av = el("div", "avatar");
+  if (c.photo) { const im = el("img"); im.src = c.photo; im.alt = ""; im.loading = "lazy"; im.onerror = () => { av.replaceChildren(document.createTextNode(initiales(c.nom))); }; av.appendChild(im); }
+  else av.textContent = initiales(c.nom);
+  j.appendChild(av);
   const m = el("div");
   const n = el("div", "nom", c.nom);
   if (c.bonus) n.appendChild(el("span", "badge bonus", c.edition + " +" + c.bonus + " %"));
@@ -202,8 +229,20 @@ function ligneJoueur(c, droiteHaut, droiteBas) {
   j.appendChild(d);
   return j;
 }
+function vignettes(cartes) {
+  const g = el("div", "cartes");
+  cartes.forEach(c => {
+    const v = el("div", "vignette");
+    if (c.photo) { const im = el("img"); im.src = c.photo; im.alt = c.nom; im.loading = "lazy"; im.onerror = () => v.replaceChildren(el("div", "sans", initiales(c.nom))); v.appendChild(im); }
+    else v.appendChild(el("div", "sans", initiales(c.nom)));
+    v.appendChild(el("span", "pts", nb(c.points, 0)));
+    g.appendChild(v);
+  });
+  return g;
+}
 function listeJoueurs(cartes, total, nbEtoiles, cible) {
   const f = document.createDocumentFragment();
+  if (cartes.some(c => c.photo)) f.appendChild(vignettes(cartes));
   cartes.forEach(c => f.appendChild(ligneJoueur(c)));
   const t = el("div", "total");
   t.appendChild(el("span", "", etoiles(nbEtoiles) + " sur 16"));
@@ -284,6 +323,34 @@ function vueHotStreak(c, z) {
 }
 function choisir(c, palier, vies) { etatChoisi[c.alias] = { palier, vies }; memo("etat:" + c.alias, etatChoisi[c.alias]); afficher(); }
 
+/* ---------- Tableau des paliers ---------- */
+const LOTS = { 1: "2 000 essences", 2: "5 000 essences", 3: "10 gemmes", 4: "30 gemmes", 5: "100 €", 6: "1 000 €" };
+function vueTableau(c, z) {
+  const t = c.tableau; if (!t || !t.length) return;
+  const k = el("details", "carte"); k.style.paddingTop = "4px"; k.style.paddingBottom = "4px";
+  const courant = t.find(s => s.etat !== "CLAIMED" && s.etat !== "LOCKED");
+  const resume = el("summary");
+  resume.appendChild(el("span", "", "🏆 Tableau · palier " + (courant ? courant.palier : "—") + " sur 6"));
+  k.appendChild(resume);
+  const liste = el("div", "paliers");
+  t.forEach(s => {
+    const fait = s.etat === "CLAIMED", enCours = s === courant;
+    const e = el("div", "etape " + (fait ? "fait" : enCours ? "encours" : "verrou"));
+    e.appendChild(el("div", "num", fait ? "✓" : String(s.palier)));
+    const m = el("div"); m.appendChild(el("div", "cible", s.cible + " pts")); m.appendChild(el("div", "lot", LOTS[s.palier] || "")); e.appendChild(m);
+    if (enCours) {
+      const perdues = Math.max(0, (s.max || 4) - s.restantes - s.en_jeu);
+      e.appendChild(el("div", "vies", "❤️".repeat(s.restantes) + "⏳".repeat(s.en_jeu) + "🖤".repeat(perdues)));
+    } else e.appendChild(el("div", "vies", fait ? "" : "🔒"));
+    liste.appendChild(e);
+  });
+  k.appendChild(liste);
+  k.appendChild(el("div", "legende", "❤️ vie libre · ⏳ équipe en jeu · 🖤 vie perdue — d'après Sorare au moment du calcul."));
+  if (memo("tableau-ouvert")) k.open = true;
+  k.ontoggle = () => memo("tableau-ouvert", k.open);
+  z.appendChild(k);
+}
+
 /* ---------- Squad ---------- */
 function vueSquad(c, z) {
   const s = c.squad; if (!s) return;
@@ -302,6 +369,7 @@ function vueDefi(c, z) {
   const h = el("div", "entete-carte"); h.appendChild(el("h2", "", "🎯 Joueur du jour")); h.appendChild(el("span", "etiquette", "défi +7 · 2 000 essences")); k.appendChild(h);
   const g = el("div", "defi");
   const gauche = el("div");
+  if (x.photo) { const v = el("div", "vignette"); v.style.width = "64px"; v.style.float = "left"; v.style.marginRight = "12px"; const im = el("img"); im.src = x.photo; im.alt = x.nom; v.appendChild(im); gauche.appendChild(v); }
   gauche.appendChild(el("div", "qui", x.nom));
   gauche.appendChild(el("div", "sous", quand(x.date) + " · " + x.adversaire));
   const o = el("div", "objectif");
@@ -363,6 +431,7 @@ function afficher() {
   const c = D.comptes[compte];
   const z = document.getElementById("vue");
   z.replaceChildren();
+  vueTableau(c, z);
   vueHotStreak(c, z);
   vueSquad(c, z);
   vueDefi(c, z);

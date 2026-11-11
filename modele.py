@@ -347,7 +347,7 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
             statut = (j.get("blessures") or [{}])[0].get("status")
             bonus = carte["bonus"]
             ligne = {
-                "joueur": slug, "nom": j["nom"], "edition": carte["edition"], "bonus": bonus,
+                "joueur": slug, "nom": j["nom"], "edition": carte["edition"], "bonus": bonus, "photo": carte.get("photo"),
                 "etoiles": j["etoiles"], "demi": int(round(j["etoiles"] * 2)),
                 "projection": projection, "statut": statut,
                 "match": m["id"], "date": m["date"],
