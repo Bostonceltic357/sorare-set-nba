@@ -31,7 +31,16 @@ Chaque passage écrit [CONSEIL.md](CONSEIL.md) à la racine du dépôt : pour ch
 la décision, les joueurs à aligner et ce que rapporte la stratégie. Dans l'appli GitHub, ouvrir le dépôt
 puis ce fichier. Le dépôt reste privé, rien n'est publié.
 
-## Signaler les joueurs déjà engagés
+## Tes équipes, comme dans Sorare
+
+Dans la page, sous l'équipe conseillée : « ✓ Je l'ai faite », ou « J'en ai fait une autre » pour la composer
+avec tes cartes (chaque version, avec son bonus). Les équipes sont gardées par un petit service Cloudflare
+(`functions/api/equipes.js`, stockage KV), protégé par le mot de passe de la page. À chaque passage, le robot
+les relit (`equipes.py`), écarte leurs cartes des conseils et affiche où elles en sont : score des joueurs
+qui ont joué, ce qu'il reste à faire, chance de passer. Le jeton Cloudflare doit avoir le droit
+« Workers KV Storage : Edit » en plus de « Cloudflare Pages : Edit ».
+
+## Signaler les joueurs déjà engagés (ancienne méthode)
 
 Sorare ne montre pas les équipes Hot Streak en cours sans connexion. Pour que l'outil ne propose pas un joueur
 déjà pris, l'ajouter dans [engages.yaml](engages.yaml), sous le compte, avec le jour où son équipe se termine :

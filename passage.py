@@ -21,6 +21,7 @@ import yaml
 
 import conseil
 import engages
+import equipes
 import faisabilite
 import fiche
 import historique
@@ -61,6 +62,7 @@ def carte_pour_la_page(c: dict, joueurs: dict, matchs_par_id: dict) -> dict:
         "bonus": round(100 * (c["bonus"] - 1)), "date": c["date"],
         "adversaire": ("vs " if a_domicile else "@ ") + nom_equipe(m["exterieur"] if a_domicile else m["domicile"]),
         "statut": c["statut"], "photo": c.get("photo"),
+        "joueur": c["joueur"], "edition_brute": c["edition"], "bonus_brut": c["bonus"],
     }
 
 
@@ -103,13 +105,21 @@ def plans_b(base: list[dict], douteux: list[dict], reference: dict | None, cible
 
 
 def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: dict, matchs: list[dict],
-                  jours_de_match: list[str], lu_le: str, h: dict, cfg: dict, entrees_engages: dict | None = None) -> dict:
+                  jours_de_match: list[str], lu_le: str, h: dict, cfg: dict, entrees_engages: dict | None = None,
+                  equipes_saisies: list[dict] | None = None) -> dict:
     """Tout ce que la page affiche pour un compte, pour les 24 états. Ni identifiant de compte, ni identifiant de carte.
 
     `entrees_engages` : joueurs signalés dans engages.yaml, écartés du Hot Streak seulement.
     """
     exclus, engages_reconnus, engages_inconnus = engages.exclus(entrees_engages, joueurs, modele.soir_de(lu_le))
     toutes_cartes = cartes
+    # Équipes saisies dans la page : où elles en sont, et leurs cartes retirées du Hot Streak
+    residus = modele.banque_residus(h["lignes"], h["scores15"])
+    photos = {(c["joueur"], c["edition"]): c.get("photo") for c in toutes_cartes}
+    saisies = [{**e, "cartes": [{**c, "photo": photos.get((c["joueur"], c["edition"]))} for c in e["cartes"]]}
+               for e in (equipes_saisies or [])]
+    suivies = equipes.suivre(saisies, h["lignes"], matchs, joueurs, lu_le, residus, cfg["absence_par_jour"])
+    cartes = equipes.retirer(cartes, equipes.cartes_engagees(suivies))
     cartes = [c for c in cartes if c["joueur"] not in exclus]          # Hot Streak : sans les joueurs engagés
     d = {"cartes": cartes, "joueurs": joueurs, "matchs": matchs, "lu_le": lu_le, "jours_de_match": jours_de_match}
     p = conseil.preparer(d, h, cfg["absence_par_jour"])
@@ -186,7 +196,18 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                          "proba": x["proba"], "date": x["date"],
                          "adversaire": carte_pour_la_page(x, joueurs, matchs_par_id)["adversaire"], "photo": x.get("photo")})
 
+    galerie = {}
+    for c in toutes_cartes:
+        cle = (c["joueur"], c["edition"])
+        if cle not in galerie and joueurs.get(c["joueur"], {}).get("etoiles"):
+            j = joueurs[c["joueur"]]
+            galerie[cle] = {"joueur": c["joueur"], "nom": j["nom"], "edition": c["edition"], "bonus": c["bonus"],
+                            "etoiles": j["etoiles"], "photo": c.get("photo"), "l10": j.get("l10"), "nombre": 0}
+        if cle in galerie:
+            galerie[cle]["nombre"] += 1
     return {
+        "galerie": sorted(galerie.values(), key=lambda g: (-g["etoiles"], g["nom"], -g["bonus"])),
+        "equipes": suivies,
         "tableau": [{"palier": s["level"] + 1, "cible": s["target"], "etat": s["state"],
                      "restantes": s.get("remainingLineupsCount", 0), "en_jeu": s.get("pendingLineupsCount", 0),
                      "max": s.get("maxLineupsCount", 4)} for s in tableau],
@@ -242,6 +263,7 @@ def main() -> int:
     jours_de_match = [j["date"] for j in c.appel(Q_JOURS)["cardSet"]["currentSet"]["gameDays"]]
 
     tous_engages = engages.lire()
+    toutes_saisies = equipes.charger()
     lignes = journal.lire()
     comptes, fin_edition = [], None
     for rang, slug in enumerate(slugs):
@@ -252,7 +274,8 @@ def main() -> int:
         changements = journal.noter_etoiles(joueurs, lu_le)
         sortie, p = sortie_compte(alias[rang], etat["compte"]["setBoard"]["steps"],
                                   [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"], "photo": x.get("photo")} for x in cartes],
-                                  joueurs, matchs, jours_de_match, lu_le, h, cfg, tous_engages.get(alias[rang]))
+                                  joueurs, matchs, jours_de_match, lu_le, h, cfg, tous_engages.get(alias[rang]),
+                                  toutes_saisies.get(alias[rang]))
         comptes.append(sortie)
         ecrites = 0
         for i, soir in enumerate(p["soirs"]):

@@ -43,3 +43,38 @@ def test_dossier_publie_sans_donnees_en_clair(tmp_path):
 def test_refus_sans_mot_de_passe(tmp_path):
     with pytest.raises(SystemExit):
         chiffrer.preparer("site", str(tmp_path / "publie"), "")
+
+
+# --- équipes saisies dans la page ---
+
+import equipes  # noqa: E402
+
+
+def test_jeton_et_empreinte():
+    j = equipes.jeton_ecriture("essai")
+    assert len(j) == 64 and j == equipes.jeton_ecriture("essai") != equipes.jeton_ecriture("autre")
+    assert equipes.empreinte(j) != j and len(equipes.empreinte(j)) == 64
+
+
+def test_retirer_une_carte_par_engagement():
+    cartes = [{"joueur": "ball", "edition": "holo_base"}, {"joueur": "ball", "edition": "standard_base"},
+              {"joueur": "ball", "edition": "standard_base"}, {"joueur": "towns", "edition": "standard_base"}]
+    reste = equipes.retirer(cartes, [("ball", "standard_base"), ("towns", "standard_base")])
+    assert reste == [{"joueur": "ball", "edition": "holo_base"}, {"joueur": "ball", "edition": "standard_base"}]
+
+
+def test_suivre_score_et_chance():
+    lignes = [{"joueur": "a", "match": "M1", "date": "2026-11-11T01:00:00Z", "score": 40.0},
+              {"joueur": "a", "match": "M0", "date": "2026-11-09T01:00:00Z", "score": 99.0}]   # avant l'engagement : ignoré
+    matchs = [{"id": "M2", "date": "2026-11-12T01:00:00Z", "projections": {"b": 30.0}}]
+    joueurs = {"a": {"nom": "A", "etoiles": 3, "scores15": [30] * 10}, "b": {"nom": "B", "etoiles": 2, "scores15": [30] * 10}}
+    e = {"id": "x", "le": "2026-11-10T12:00:00Z", "palier": 1, "cible": 60,
+         "cartes": [{"joueur": "a", "edition": "holo_base", "bonus": 1.1}, {"joueur": "b", "edition": "standard_base", "bonus": 1.0}]}
+    s = equipes.suivre([e], lignes, matchs, joueurs, "2026-11-11T12:00:00Z", None, 0.03)[0]
+    assert s["etat"] == "en_cours" and s["total"] == 44.0 and s["reste"] == 16.0
+    assert 0.5 < s["q"] < 1.0                                       # 30 projetés pour 16 à faire
+    assert equipes.cartes_engagees([s]) == [("a", "holo_base"), ("b", "standard_base")]
+    fini = equipes.suivre([e], lignes + [{"joueur": "b", "match": "M2", "date": "2026-11-12T01:00:00Z", "score": 10.0}],
+                          [], joueurs, "2026-11-12T12:00:00Z", None, 0.03)[0]
+    assert fini["etat"] == "terminee" and not fini["reussie"] and equipes.cartes_engagees([fini]) == []
+    assert equipes.suivre([e], lignes, [], joueurs, "2026-11-20T12:00:00Z", None, 0.03)[0]["etat"] == "en_cours"

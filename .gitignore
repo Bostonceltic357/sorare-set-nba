@@ -5,3 +5,6 @@ __pycache__/
 attente/
 attente.zip
 publie/
+donnees/equipes_saisies.json
+.wrangler/
+wrangler.toml

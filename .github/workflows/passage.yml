@@ -41,6 +41,13 @@ jobs:
             [ -n "$s" ] && echo "::add-mask::$s"
           done
 
+      - name: Lire les équipes saisies dans la page
+        if: vars.PUBLIER_CLOUDFLARE == 'oui'
+        continue-on-error: true
+        env:
+          PAGE_MOT_DE_PASSE: ${{ secrets.PAGE_MOT_DE_PASSE }}
+        run: python equipes.py https://set-nba-l14r8b.pages.dev
+
       - name: Passage
         env:
           SORARE_SLUGS: ${{ secrets.SORARE_SLUGS }}
@@ -56,11 +63,7 @@ jobs:
           PAGE_MOT_DE_PASSE: ${{ secrets.PAGE_MOT_DE_PASSE }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          python chiffrer.py site publie
-          test ! -e publie/donnees.json
-          npx --yes wrangler@4 pages project create set-nba-l14r8b --production-branch main 2>/dev/null || true
-          npx --yes wrangler@4 pages deploy publie --project-name set-nba-l14r8b --branch main --commit-dirty=true
+        run: PROJET=set-nba-l14r8b bash publier.sh
 
       # Si un autre passage ou une modification a été poussé entre-temps, les fichiers produits par
       # ce passage-ci (plus récents) l'emportent ; trois tentatives.

@@ -511,3 +511,10 @@ def candidats_defi(candidats: Iterable[dict], joueurs: dict[str, dict], residus:
         seuil = seuil_defi(l10)
         liste.append({**c, "l10": l10, "seuil": seuil, "proba": proba_seuil(c["projection"], sigma, seuil, residus)})
     return sorted(liste, key=lambda x: -x["proba"])
+
+
+def iso_moins(iso: str, ecart) -> str:
+    """Date ISO (UTC, suffixe Z) diminuée d'un timedelta, au même format."""
+    from datetime import datetime
+    d = datetime.fromisoformat(iso.replace("Z", "+00:00")) - ecart
+    return d.strftime("%Y-%m-%dT%H:%M:%SZ")
