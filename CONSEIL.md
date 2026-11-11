@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 19:06** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 19:21** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
@@ -16,11 +16,11 @@ Mis à jour **mercredi 11 novembre à 19:06** · 46 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 26 | 0,5 € | 0,5 % |
-| Martin | P2 · 0 libre + 1 en jeu | 64 | 21,6 € | 18 % |
-| Marie | P2 · 4 libres | 43 | 1,3 € | 1,3 % |
+| William | P4 · 0 libre + 2 en jeu | 19 | 0,2 € | 0,2 % |
+| Martin | P2 · 0 libre + 1 en jeu | 64 | 22,1 € | 16 % |
+| Marie | P2 · 4 libres | 44 | 0,9 € | 0,9 % |
 
-Martin porte 92 % de l'espérance en euros des comptes.
+Martin porte 95 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,11 +32,7 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-**⚖️ Arbitrage des équipes en jeu** : 12 % → **15 %** de passer le palier
-
-- Modifier l'équipe en attente Johnson, Adebayo, Reed, Black, Avdija : Jalen Johnson, LaMelo Ball, Bam Adebayo, Paul Reed, Anthony Black (5,9 %)
-
-### 👥 Squad · mercredi 11 · 178 pts attendus
+### 👥 Squad · mercredi 11 · 174 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -61,7 +57,7 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **26 💎**, 27 703 essences, **0,5 €** espérés · palier 5 : 0,5 %
+📈 D'ici la fin du set : **19 💎**, 32 305 essences, **0,2 €** espérés · palier 5 : 0,2 %
 
 ---
 
@@ -71,7 +67,11 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 ❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**
+
+**⚖️ Arbitrage des équipes en jeu** : 64 % → **75 %** de passer le palier
+
+- Modifier l'équipe en attente Jokić, Davis, Sharpe, Bane, Buzelis : Nikola Jokić, LaMelo Ball, Paul Reed, Desmond Bane, Darius Garland (75 %)
 
 ### 👥 Squad · mercredi 11 · 191 pts attendus
 
@@ -98,7 +98,7 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **65 💎**, 22 929 essences, **41,0 €** espérés · palier 5 : 26 %
+📈 D'ici la fin du set : **64 💎**, 25 218 essences, **22,1 €** espérés · palier 5 : 16 %
 
 ---
 
