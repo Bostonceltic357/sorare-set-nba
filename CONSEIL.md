@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 18:57** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 19:06** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
@@ -16,11 +16,11 @@ Mis à jour **mercredi 11 novembre à 18:57** · 46 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 34 | 1,3 € | 1,3 % |
+| William | P4 · 0 libre + 2 en jeu | 26 | 0,5 € | 0,5 % |
 | Martin | P2 · 0 libre + 1 en jeu | 64 | 21,6 € | 18 % |
 | Marie | P2 · 4 libres | 43 | 1,3 € | 1,3 % |
 
-Martin porte 89 % de l'espérance en euros des comptes.
+Martin porte 92 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,9 +32,9 @@ Martin porte 89 % de l'espérance en euros des comptes.
 
 **⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**
 
-**⚖️ Arbitrage des équipes en jeu** : 3,5 % → **8,2 %** de passer le palier
+**⚖️ Arbitrage des équipes en jeu** : 12 % → **15 %** de passer le palier
 
-- Modifier l'équipe en attente Johnson, Adebayo, Reed, Black, Avdija : LaMelo Ball, Jalen Johnson, Karl-Anthony Towns, Paul Reed, Anthony Black (8,2 %)
+- Modifier l'équipe en attente Johnson, Adebayo, Reed, Black, Avdija : Jalen Johnson, LaMelo Ball, Bam Adebayo, Paul Reed, Anthony Black (5,9 %)
 
 ### 👥 Squad · mercredi 11 · 178 pts attendus
 
@@ -61,7 +61,7 @@ Martin porte 89 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 27 771 essences, **1,3 €** espérés · palier 5 : 1,3 %
+📈 D'ici la fin du set : **26 💎**, 27 703 essences, **0,5 €** espérés · palier 5 : 0,5 %
 
 ---
 
