@@ -646,9 +646,13 @@ async function demarrer(d) {
 function ecranMotDePasse(paquet, message) {
   document.getElementById("maj").textContent = "🔒 protégé";
   const z = document.getElementById("vue"); z.replaceChildren();
-  const v = el("form", "verrou-page");
+  const v = el("form", "verrou-page"); v.method = "post"; v.action = "#";
   v.appendChild(el("div", "cadenas", "🔒")); v.appendChild(el("h2", "", "Mot de passe"));
   v.appendChild(el("p", "", "Les données sont chiffrées. Le mot de passe reste sur cet appareil."));
+  // Identifiant fixe, discret : sans lui, Safari et le trousseau iCloud ne proposent pas d'enregistrer le mot de passe
+  const ident = el("input"); ident.type = "text"; ident.name = "username"; ident.autocomplete = "username"; ident.value = "set-nba";
+  ident.readOnly = true; ident.setAttribute("aria-hidden", "true"); ident.tabIndex = -1;
+  ident.style.cssText = "position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"; v.appendChild(ident);
   const champ = el("input"); champ.type = "password"; champ.autocomplete = "current-password"; champ.name = "password"; champ.placeholder = "Mot de passe"; v.appendChild(champ);
   const bouton = el("button", "bouton plein", "Ouvrir"); bouton.type = "submit"; v.appendChild(bouton);
   const err = el("div", "erreur", message || ""); v.appendChild(err);
