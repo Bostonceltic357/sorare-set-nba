@@ -43,8 +43,9 @@ puis ce fichier. Le dépôt reste privé, rien n'est publié.
    même si le dépôt est privé, et Pages sur un dépôt privé demande une formule payante.
 5. Si la page est publiée : sur le téléphone, l'ouvrir puis « Ajouter à l'écran d'accueil ».
 
-Les passages suivants partent seuls : 08:00 et 18:00 tous les jours, 22:30 du lundi au mercredi,
-00:30 les nuits du jeudi au dimanche (heure de Paris). GitHub peut les lancer avec retard.
+Les passages suivants partent seuls, deux fois de suite à chaque fois (heure de Paris) : 06:37 et 07:37,
+17:43 et 18:43 tous les jours, 22:17 et 22:47 du lundi au mercredi, 00:13 et 00:43 les nuits du jeudi au dimanche.
+GitHub retarde ou saute parfois ses passages planifiés : le second sert de secours. L'heure du calcul est en tête de la fiche.
 
 ## Confidentialité
 
