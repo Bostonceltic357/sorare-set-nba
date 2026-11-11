@@ -132,6 +132,12 @@ summary::-webkit-details-marker { display: none; }
 summary::after { content: "›"; font-size: 20px; color: var(--doux); transition: transform .15s; }
 details[open] summary::after { transform: rotate(90deg); }
 
+/* Recalcul en cours */
+.recalcul { position: sticky; top: 108px; z-index: 4; margin-top: 10px; border-radius: 12px; padding: 10px 12px; font-size: 13px; font-weight: 750;
+  background: rgba(89, 167, 255, .18); border: 1px solid rgba(89, 167, 255, .45); color: #cfe3ff; display: flex; gap: 8px; align-items: center; }
+.recalcul .roue { width: 14px; height: 14px; border-radius: 50%; border: 2px solid rgba(207, 227, 255, .35); border-top-color: #cfe3ff; animation: tourne 1s linear infinite; flex: none; }
+@keyframes tourne { to { transform: rotate(360deg); } }
+
 /* Arbitrage */
 .arbitrage { border-radius: 14px; padding: 12px; margin-top: 4px; margin-bottom: 4px; background: linear-gradient(135deg, rgba(255, 159, 67, .22), rgba(255, 93, 143, .14)); border: 1px solid rgba(255, 159, 67, .45); }
 .arbitrage.calme { background: rgba(255,255,255,.05); border-color: var(--bord); }
@@ -306,6 +312,44 @@ async function enregistrer(c, liste) {
     method: "PUT", headers: { Authorization: "Bearer " + jeton, "content-type": "application/json" }, body: JSON.stringify(liste) });
   if (!r.ok) throw new Error(r.status === 401 ? "mot de passe refusé" : "erreur " + r.status);
   SAISIES = SAISIES || {}; SAISIES[c.alias] = liste;
+  const rep = await r.json().catch(() => ({}));
+  if (rep.recalcul) { memo("recalcul", { depuis: Date.now(), avant: D.calcule_le, compte: c.alias }); surveiller(); }
+}
+
+/* ---------- Recalcul déclenché par un enregistrement : on attend le nouveau calcul ---------- */
+let minuterie = null;
+function bandeauRecalcul() {
+  const ancien = document.getElementById("recalcul"); if (ancien) ancien.remove();
+  const r = memo("recalcul"); if (!r || !D) return;
+  const minutes = Math.floor((Date.now() - r.depuis) / 60000);
+  const b = el("div", "recalcul"); b.id = "recalcul";
+  b.appendChild(el("span", "roue"));
+  b.appendChild(el("span", "", "Recalcul en cours pour " + r.compte + " (" + (minutes < 1 ? "moins d'une minute" : minutes + " min") + ", environ 3 à 4 min en tout)…"));
+  const v = document.getElementById("vue"); v.parentNode.insertBefore(b, v);
+}
+async function surveiller() {
+  clearTimeout(minuterie);
+  const r = memo("recalcul"); if (!r) return;
+  if (Date.now() - r.depuis > 12 * 60000) {
+    memo("recalcul", null); bandeauRecalcul(); flash = "⚠️ Le recalcul n'est pas arrivé : il se fera au prochain passage planifié."; afficher(); return;
+  }
+  bandeauRecalcul();
+  try {
+    const nouveau = await lireDonnees();
+    if (nouveau && nouveau.calcule_le !== r.avant) {
+      memo("recalcul", null); flash = "✓ Recalcul terminé : conseils et équipes à jour."; SAISIES = null;
+      await demarrer(nouveau); return;
+    }
+  } catch (e) { /* réseau : on réessaie */ }
+  minuterie = setTimeout(surveiller, 20000);
+}
+async function lireDonnees() {
+  const clair = await fetch("donnees.json", { cache: "no-store" });
+  if (clair.ok && (clair.headers.get("content-type") || "").includes("json")) return clair.json();
+  const rep = await fetch("donnees.chiffrees.json", { cache: "no-store" });
+  if (!rep.ok) return null;
+  const mdp = memo("motdepasse"); if (!mdp) return null;
+  return dechiffrer(await rep.json(), mdp);
 }
 function listeSaisie(c) {
   if (SAISIES) return SAISIES[c.alias] || [];
@@ -317,7 +361,7 @@ async function ajouterEquipe(c, cartes, le) {
   const st = etat(c);
   const liste = listeSaisie(c).concat([{ id: nouvelId(), le: le || new Date().toISOString().replace(/\.\d+Z$/, "Z"), palier: st.palier,
     cible: D.cibles[st.palier], cartes: cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }]);
-  try { await enregistrer(c, liste); flash = "✓ Équipe enregistrée. Ses joueurs seront écartés des conseils au prochain passage."; }
+  try { await enregistrer(c, liste); flash = "✓ Équipe enregistrée."; }
   catch (e) { flash = "⚠️ Enregistrement impossible (" + e.message + ")."; }
   afficher();
   const m = document.getElementById("mes-equipes"); if (m) m.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -509,7 +553,7 @@ function blocOption(c, a, liste, titre, o) {
       const garde = liste.filter(e => !o.annuler.includes(e.id) && !a.en_attente.includes(e.id));
       const neuves = o.nouvelles.map(l => ({ id: nouvelId(), le: maintenant, palier: st.palier, cible: D.cibles[st.palier],
         cartes: l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })) }));
-      try { await enregistrer(c, garde.concat(neuves)); flash = "✓ Équipes mises à jour. Nouvelle analyse au prochain passage."; }
+      try { await enregistrer(c, garde.concat(neuves)); flash = "✓ Équipes mises à jour."; }
       catch (e) { flash = "⚠️ Mise à jour impossible (" + e.message + ")."; }
       c.arbitrage = null; afficher();
     };
@@ -522,7 +566,7 @@ function blocOption(c, a, liste, titre, o) {
 async function reporterCarte(c, idEquipe, joueur) {
   const liste = listeSaisie(c).map(e => e.id !== idEquipe ? e : { ...e, cartes: e.cartes.map(x => x.joueur !== joueur ? x
     : { ...x, apres: new Date().toISOString().replace(/\.\d+Z$/, "Z") }) });
-  try { await enregistrer(c, liste); flash = "✓ Corrigé : cette carte comptera sur son prochain match, dès le prochain passage."; }
+  try { await enregistrer(c, liste); flash = "✓ Corrigé : cette carte comptera sur son prochain match."; }
   catch (e) { flash = "⚠️ Correction impossible (" + e.message + ")."; }
   afficher();
 }
@@ -675,9 +719,13 @@ async function demarrer(d) {
   const pied = document.getElementById("pied");
   pied.replaceChildren(document.createTextNode("Gemme comptée " + nb(D.valeur_gemme, 2) + " € · risque d'absence " + pct(D.absence_par_jour) + " par jour · l'outil ne soumet rien à Sorare."));
   if (memo("motdepasse")) { const b = el("button", "lien-texte", "Oublier le mot de passe sur cet appareil"); b.onclick = () => { memo("motdepasse", null); location.reload(); }; pied.appendChild(el("br")); pied.appendChild(b); }
+  const message = flash;
   afficher();
   await lireSaisies();
+  flash = message;
   afficher();
+  bandeauRecalcul();
+  if (memo("recalcul")) surveiller();
 }
 function ecranMotDePasse(paquet, message) {
   document.getElementById("maj").textContent = "🔒 protégé";

@@ -32,7 +32,21 @@ function valide(equipes) {
       && c.edition.length <= 40 && typeof c.bonus === "number" && c.bonus >= 1 && c.bonus <= 2));
 }
 
-export async function onRequest({ request, env }) {
+// Après un enregistrement, relance le robot GitHub pour ce compte (secret GITHUB_JETON : jeton limité au dépôt,
+// droit « Actions : écriture » seulement). GitHub ne garde qu'un passage en attente : des enregistrements
+// rapprochés ne lancent pas des passages en rafale.
+async function relancer(env, compte) {
+  if (!env.GITHUB_JETON) return false;
+  const r = await fetch("https://api.github.com/repos/Bostonceltic357/sorare-set-nba/actions/workflows/passage.yml/dispatches", {
+    method: "POST",
+    headers: { Authorization: "Bearer " + env.GITHUB_JETON, Accept: "application/vnd.github+json",
+               "User-Agent": "set-nba-page", "X-GitHub-Api-Version": "2022-11-28", "content-type": "application/json" },
+    body: JSON.stringify({ ref: "main", inputs: { compte } }),
+  });
+  return r.status === 204;
+}
+
+export async function onRequest({ request, env, waitUntil }) {
   if (!env.EQUIPES || !env.ECRITURE_EMPREINTE) return reponse("service non configuré", 503);
   const jeton = (request.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
   if (!jeton) return reponse("refusé", 401);
@@ -55,7 +69,9 @@ export async function onRequest({ request, env }) {
     try { equipes = JSON.parse(texte); } catch (e) { return reponse("JSON invalide", 400); }
     if (!valide(equipes)) return reponse("équipes invalides", 400);
     await env.EQUIPES.put("equipes:" + compte, JSON.stringify(equipes));
-    return reponse({ ok: true, compte, nombre: equipes.length });
+    const relance = env.GITHUB_JETON ? relancer(env, compte).catch(() => false) : Promise.resolve(false);
+    if (waitUntil) waitUntil(relance);
+    return reponse({ ok: true, compte, nombre: equipes.length, recalcul: !!env.GITHUB_JETON });
   }
 
   return reponse("méthode non permise", 405);

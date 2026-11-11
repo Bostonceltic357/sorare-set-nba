@@ -7,7 +7,7 @@ Mis à jour **mercredi 11 novembre à 19:06** · 46 soirs de match avant la fin 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | ⚪ tout est en jeu | ⚪ tout est en jeu | 🟢 jouer ×4 · 90 % |
-| 👥 Squad | 178 pts | 191 pts | 195 pts |
+| 👥 Squad | 174 pts | 191 pts | 195 pts |
 | 🎯 Défi +7 | Collier · 48 % | Cain · 47 % | Cain · 47 % |
 
 🟢 jouer cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · 🔴 brûler les vies · ✨ édition à bonus
@@ -30,7 +30,7 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 ❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
 
-**⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 **⚖️ Arbitrage des équipes en jeu** : 12 % → **15 %** de passer le palier
 
@@ -40,12 +40,12 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Karl-Anthony Towns | jeu. 01:00 | 3,5 | 42,5 |
-| Anthony Black ✨ | jeu. 03:00 | 2,5 | 39,1 |
+| Donovan Mitchell | jeu. 01:00 | 4 | 39,3 |
 | Deni Avdija ✨ | jeu. 04:00 | 3,5 | 39,0 |
+| Anthony Black ✨ | jeu. 03:00 | 2,5 | 39,0 |
 | Julius Randle | jeu. 02:00 | 3 | 37,2 |
-| Austin Reaves | jeu. 02:00 | 3,5 | 36,6 |
-| | | **16** | **178,1** |
+| Stephon Castle | jeu. 02:00 | 3 | 34,8 |
+| | | **16** | **174,4** |
 
 ### 🎯 Défi +7 · Isaiah Collier
 
@@ -57,7 +57,7 @@ Martin porte 92 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Day'Ron Sharpe | 31 | 32,4 | 45 % |
 | Nic Claxton | 27 | 28,6 | 44 % |
-| Ja'Kobe Walter | 33 | 32,8 | 39 % |
+| Baylor Scheierman | 21 | 21,8 | 43 % |
 
 </details>
 
@@ -71,11 +71,7 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 ❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**
-
-**⚖️ Arbitrage des équipes en jeu** : 64 % → **75 %** de passer le palier
-
-- Modifier l'équipe en attente Jokić, Davis, Sharpe, Bane, Buzelis : Nikola Jokić, LaMelo Ball, Paul Reed, Desmond Bane, Darius Garland (75 %)
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 ### 👥 Squad · mercredi 11 · 191 pts attendus
 
@@ -83,10 +79,10 @@ Martin porte 92 % de l'espérance en euros des comptes.
 | :-- | :-- | --: | --: |
 | Nikola Jokić | jeu. 02:00 | 5 | 56,4 |
 | Anthony Davis ✨ | jeu. 01:00 | 4 | 48,0 |
-| Desmond Bane ✨ | jeu. 03:00 | 3 | 40,6 |
+| Desmond Bane ✨ | jeu. 03:00 | 3 | 40,5 |
 | Day'Ron Sharpe | jeu. 02:00 | 2 | 32,4 |
 | Matas Buzelis ✨ | jeu. 02:00 | 2 | 31,0 |
-| | | **16** | **191,0** |
+| | | **16** | **190,9** |
 
 ### 🎯 Défi +7 · Jamal Cain
 
@@ -96,13 +92,13 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Desmond Bane | 37 | 38,7 | 45 % |
 | Day'Ron Sharpe | 31 | 32,4 | 45 % |
+| Desmond Bane | 37 | 38,6 | 45 % |
 | Nic Claxton | 27 | 28,6 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **64 💎**, 25 086 essences, **21,6 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **65 💎**, 22 929 essences, **41,0 €** espérés · palier 5 : 26 %
 
 ---
 
@@ -121,11 +117,11 @@ Lineup 1 · 70 %
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | jeu. 04:00 | 4,5 | 47,6 |
-| Franz Wagner | jeu. 03:00 | 3,5 | 45,3 |
+| Franz Wagner | jeu. 03:00 | 3,5 | 45,2 |
 | Desmond Bane ✨ | jeu. 03:00 | 3 | 42,5 |
 | Julius Randle ✨ | jeu. 02:00 | 3 | 40,9 |
 | Aaron Gordon ✨ | jeu. 02:00 | 2 | 35,4 |
-| | | **16** | **211,8** |
+| | | **16** | **211,6** |
 
 Lineup 2 · 47 %
 
@@ -138,7 +134,7 @@ Lineup 2 · 47 %
 | De'Aaron Fox ✨ | jeu. 02:00 | 2,5 | 34,3 |
 | | | **16** | **192,2** |
 
-Lineup 3 · 30 %
+Lineup 3 · 29 %
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -147,7 +143,7 @@ Lineup 3 · 30 %
 | Amen Thompson | jeu. 03:30 | 3 | 35,7 |
 | Anthony Black | jeu. 03:00 | 2,5 | 35,5 |
 | OG Anunoby ✨ | jeu. 01:00 | 3 | 33,3 |
-| | | **16** | **180,2** |
+| | | **16** | **180,1** |
 
 Lineup 4 · 9,0 %
 
@@ -158,9 +154,9 @@ Lineup 4 · 9,0 %
 | Andrew Nembhard | jeu. 01:00 | 3 | 31,8 |
 | Darryn Peterson | jeu. 03:00 | 3 | 31,4 |
 | Yaxel Lendeborg | jeu. 03:30 | 3,5 | 31,2 |
-| | | **14** | **159,1** |
+| | | **14** | **159,0** |
 
-> 70,0 % cette nuit, au-dessus du seuil de 10,0 %.
+> 69,8 % cette nuit, au-dessus du seuil de 10,0 %.
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
@@ -178,11 +174,11 @@ Lineup 4 · 9,0 %
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | jeu. 04:00 | 4,5 | 47,6 |
-| Franz Wagner | jeu. 03:00 | 3,5 | 45,3 |
+| Franz Wagner | jeu. 03:00 | 3,5 | 45,2 |
 | Desmond Bane ✨ | jeu. 03:00 | 3 | 42,5 |
 | Julius Randle ✨ | jeu. 02:00 | 3 | 40,9 |
 | Aaron Gordon ✨ | jeu. 02:00 | 2 | 35,4 |
-| | | **16** | **195,3** |
+| | | **16** | **195,1** |
 
 ### 🎯 Défi +7 · Jamal Cain
 
@@ -192,13 +188,13 @@ Lineup 4 · 9,0 %
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Desmond Bane | 37 | 38,7 | 45 % |
 | Day'Ron Sharpe | 31 | 32,4 | 45 % |
+| Desmond Bane | 37 | 38,6 | 45 % |
 | Nic Claxton | 27 | 28,6 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 33 856 essences, **1,3 €** espérés · palier 5 : 1,3 %
+📈 D'ici la fin du set : **44 💎**, 33 577 essences, **0,9 €** espérés · palier 5 : 0,9 %
 
 ---
 

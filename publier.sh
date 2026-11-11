@@ -41,6 +41,10 @@ if [ -n "$ID" ]; then
   # Le service ne connaît que l'empreinte du jeton tiré du mot de passe
   python equipes.py --empreinte | $WR pages secret put ECRITURE_EMPREINTE --project-name "$PROJET" >/dev/null
   echo "Service des équipes : stockage $ID, prêt."
+  if [ -n "${GITHUB_JETON_PAGE:-}" ]; then
+    printf '%s' "$GITHUB_JETON_PAGE" | $WR pages secret put GITHUB_JETON --project-name "$PROJET" >/dev/null
+    echo "Recalcul après enregistrement : activé."
+  fi
 else
   echo "::warning::Stockage KV indisponible (droit « Workers KV Storage : Edit » manquant sur le jeton ?) : page publiée sans la saisie des équipes."
 fi

@@ -287,7 +287,19 @@ def main() -> int:
     toutes_saisies = equipes.charger()
     lignes = journal.lire()
     comptes, fin_edition = [], None
+    # Recalcul d'un seul compte (déclenché par la page après un enregistrement) : les autres sont repris tels quels
+    seul = os.environ.get("COMPTE_SEUL", "").strip()
+    precedent = {}
+    if seul and seul in alias[:len(slugs)] and os.path.exists(SORTIE):
+        with open(SORTIE, encoding="utf-8") as f:
+            precedent = {x["alias"]: x for x in json.load(f).get("comptes", [])}
+        print("Recalcul du seul compte %s ; les autres sont repris du dernier passage." % seul)
+    else:
+        seul = ""
     for rang, slug in enumerate(slugs):
+        if seul and alias[rang] != seul and alias[rang] in precedent:
+            comptes.append(precedent[alias[rang]])
+            continue
         etat = lire_etat(c, slug)
         fin_edition = etat["set"]["endDate"]
         cartes = lire_galerie(c, slug, etat["set"]["slug"])
