@@ -55,14 +55,16 @@ jobs:
           git pull --rebase
           git push
 
-      # Publication de la page sur Cloudflare Pages, protégée par Cloudflare Access.
-      # Ne s'active que si la variable de dépôt PUBLIER_CLOUDFLARE vaut « oui » : à ne régler
-      # qu'une fois la protection Access en place, sinon la page serait lisible par tous.
-      - name: Publier la page (Cloudflare Pages)
+      # Publication de la page sur Cloudflare Pages, données chiffrées par le mot de passe PAGE_MOT_DE_PASSE.
+      # Ne s'active que si la variable de dépôt PUBLIER_CLOUDFLARE vaut « oui ». Sans mot de passe,
+      # chiffrer.py s'arrête en erreur : les données ne partent jamais en clair.
+      - name: Publier la page chiffrée (Cloudflare Pages)
         if: vars.PUBLIER_CLOUDFLARE == 'oui'
         env:
+          PAGE_MOT_DE_PASSE: ${{ secrets.PAGE_MOT_DE_PASSE }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          npx --yes wrangler@4 pages project create sorare-set-nba --production-branch main 2>/dev/null || true
-          npx --yes wrangler@4 pages deploy site --project-name sorare-set-nba --branch main --commit-dirty=true
+          python chiffrer.py site publie
+          test ! -e publie/donnees.json
+          npx --yes wrangler@4 pages deploy publie --project-name sorare-set-nba --branch main --commit-dirty=true

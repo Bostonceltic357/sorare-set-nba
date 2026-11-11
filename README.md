@@ -47,9 +47,11 @@ Une ligne dont le jour est passé est ignorée. Le Squad et le défi +7 n'en tie
 ## La page sur le téléphone (Cloudflare)
 
 La page `site/index.html` (un onglet par compte : Hot Streak, Squad, joueur du jour) est publiée sur
-Cloudflare Pages, derrière Cloudflare Access (code reçu par e-mail). Réglages côté GitHub :
-secrets `CLOUDFLARE_API_TOKEN` et `CLOUDFLARE_ACCOUNT_ID`, puis variable `PUBLIER_CLOUDFLARE` = `oui`,
-**seulement une fois la protection Access en place** pour `sorare-set-nba.pages.dev` et `*.sorare-set-nba.pages.dev`.
+Cloudflare Pages à `sorare-set-nba.pages.dev`. Les données y sont **chiffrées** (AES-GCM, clé tirée d'un
+mot de passe) par `chiffrer.py` : la page demande le mot de passe une fois et le garde sur l'appareil.
+Réglages côté GitHub : secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `PAGE_MOT_DE_PASSE`,
+puis variable `PUBLIER_CLOUDFLARE` = `oui`. Pour changer de mot de passe, changer le secret : la page
+redemandera le nouveau au prochain chargement.
 
 ## Mise en ligne
 

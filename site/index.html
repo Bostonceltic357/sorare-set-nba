@@ -137,6 +137,15 @@ details[open] summary::after { transform: rotate(90deg); }
 .lien { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 16px; border-radius: 14px;
   background: var(--texte); color: var(--fond); font-weight: 750; text-decoration: none; }
 .vide { padding: 60px 0; text-align: center; color: var(--doux); }
+.verrou-page { margin-top: 40px; text-align: center; }
+.verrou-page h2 { font-size: 20px; margin: 10px 0 6px; }
+.verrou-page p { color: var(--doux); font-size: 14px; margin: 0 0 18px; }
+.verrou-page input { width: 100%; min-height: 48px; border-radius: 12px; border: 1px solid var(--trait); background: var(--surface);
+  color: var(--texte); font: inherit; font-size: 16px; padding: 0 14px; }
+.verrou-page button { width: 100%; min-height: 48px; margin-top: 10px; border: 0; border-radius: 12px; background: var(--accent);
+  color: #fff; font: inherit; font-weight: 750; cursor: pointer; }
+.verrou-page .erreur { color: var(--rouge); font-size: 13px; min-height: 18px; margin-top: 8px; }
+.oublier { background: none; border: 0; color: var(--doux); font: inherit; font-size: 12px; text-decoration: underline; cursor: pointer; padding: 10px; }
 </style>
 </head>
 <body>
@@ -361,20 +370,68 @@ function afficher() {
   const a = el("a", "lien", "Ouvrir Sorare"); a.href = "https://sorare.com/fr/nba"; a.rel = "noopener"; z.appendChild(a);
 }
 
-fetch("donnees.json", { cache: "no-store" })
-  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => {
-    D = d;
-    const quandCalc = new Date(D.calcule_le), age = (Date.now() - quandCalc) / 36e5;
-    const m = document.getElementById("maj");
-    m.textContent = (age > 12 ? "⚠️ " : "") + "maj " + fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(quandCalc);
-    m.classList.toggle("vieux", age > 12);
-    D.comptes.forEach(c => { const s = memo("etat:" + c.alias); if (s && c.etats[s.palier + "-" + s.vies]) etatChoisi[c.alias] = s; });
-    const o = memo("onglet"); if (o !== null && o < D.comptes.length) compte = o;
-    document.getElementById("pied").textContent = "Gemme comptée " + nb(D.valeur_gemme, 2) + " € · risque d'absence " + pct(D.absence_par_jour) + " par jour · l'outil ne soumet rien à Sorare.";
-    afficher();
-  })
-  .catch(() => { document.getElementById("maj").textContent = "Données indisponibles"; document.getElementById("vue").appendChild(el("div", "vide", "Impossible de charger le calcul.")); });
+/* ---------- Chargement : données en clair en local, chiffrées en ligne ---------- */
+const b64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+async function dechiffrer(paquet, motDePasse) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(motDePasse), "PBKDF2", false, ["deriveKey"]);
+  const cle = await crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt: b64(paquet.sel), iterations: paquet.iterations },
+    base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+  const clair = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(paquet.iv) }, cle, b64(paquet.donnees));
+  return JSON.parse(new TextDecoder().decode(clair));
+}
+function demarrer(d) {
+  D = d;
+  const quandCalc = new Date(D.calcule_le), age = (Date.now() - quandCalc) / 36e5;
+  const m = document.getElementById("maj");
+  m.textContent = (age > 12 ? "⚠️ " : "") + "maj " + fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(quandCalc);
+  m.classList.toggle("vieux", age > 12);
+  D.comptes.forEach(c => { const s = memo("etat:" + c.alias); if (s && c.etats[s.palier + "-" + s.vies]) etatChoisi[c.alias] = s; });
+  const o = memo("onglet"); if (o !== null && o < D.comptes.length) compte = o;
+  const pied = document.getElementById("pied");
+  pied.replaceChildren(document.createTextNode("Gemme comptée " + nb(D.valeur_gemme, 2) + " € · risque d'absence " + pct(D.absence_par_jour) + " par jour · l'outil ne soumet rien à Sorare."));
+  if (memo("motdepasse")) {
+    const b = el("button", "oublier", "Oublier le mot de passe sur cet appareil");
+    b.onclick = () => { memo("motdepasse", null); location.reload(); };
+    pied.appendChild(el("br")); pied.appendChild(b);
+  }
+  afficher();
+}
+function ecranMotDePasse(paquet, message) {
+  document.getElementById("maj").textContent = "🔒 protégé";
+  const z = document.getElementById("vue"); z.replaceChildren();
+  const v = el("form", "verrou-page");
+  v.appendChild(el("div", "", "🔒"));
+  v.appendChild(el("h2", "", "Mot de passe"));
+  v.appendChild(el("p", "", "Les données sont chiffrées. Le mot de passe reste sur cet appareil."));
+  const champ = el("input"); champ.type = "password"; champ.autocomplete = "current-password"; champ.name = "password";
+  champ.placeholder = "Mot de passe"; v.appendChild(champ);
+  const bouton = el("button", "", "Ouvrir"); bouton.type = "submit"; v.appendChild(bouton);
+  const err = el("div", "erreur", message || ""); v.appendChild(err);
+  v.onsubmit = async ev => {
+    ev.preventDefault(); bouton.disabled = true; err.textContent = "";
+    try { const d = await dechiffrer(paquet, champ.value); memo("motdepasse", champ.value); demarrer(d); }
+    catch (e) { err.textContent = "Mot de passe incorrect."; bouton.disabled = false; champ.select(); }
+  };
+  z.appendChild(v);
+  setTimeout(() => champ.focus(), 50);
+}
+async function charger() {
+  const echec = () => { document.getElementById("maj").textContent = "Données indisponibles"; document.getElementById("vue").replaceChildren(el("div", "vide", "Impossible de charger le calcul.")); };
+  try {
+    const clair = await fetch("donnees.json", { cache: "no-store" });
+    if (clair.ok) return demarrer(await clair.json());
+    const rep = await fetch("donnees.chiffrees.json", { cache: "no-store" });
+    if (!rep.ok) return echec();
+    const paquet = await rep.json();
+    const garde = memo("motdepasse");
+    if (garde) {
+      try { return demarrer(await dechiffrer(paquet, garde)); }
+      catch (e) { memo("motdepasse", null); return ecranMotDePasse(paquet, "Le mot de passe a changé : saisis le nouveau."); }
+    }
+    ecranMotDePasse(paquet);
+  } catch (e) { echec(); }
+}
+charger();
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
