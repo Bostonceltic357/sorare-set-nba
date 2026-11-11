@@ -41,7 +41,7 @@ Le tableau compte 6 paliers à franchir dans l'ordre, avec 4 vies par palier. Le
 - Un palier est franchi dès qu'une lineup atteint la cible. On reçoit alors 4 vies neuves pour le palier suivant.
 - Chaque lineup jouée sans atteindre la cible coûte une vie. À 4 échecs sur un palier, retour au palier 1.
 - On peut engager jusqu'à 4 lineups en même temps. Quatre lineups perdues le même soir font retomber directement au palier 1. Dès qu'une lineup valide le palier, les autres lineups engagées sont annulées et leurs cartes libérées aussitôt.
-- Une carte engagée compte sur le prochain match de son joueur. Elle redevient disponible une fois ce match joué. Un joueur ne peut donc figurer que dans une lineup par match.
+- Une carte engagée compte sur le prochain match de son joueur. Elle reste bloquée dans son équipe jusqu'à la résolution de celle-ci (dernier match de ses 5 joueurs) ou son annulation, même si son propre match est déjà joué (constaté par le joueur le 11 novembre 2026). Une équipe sur plusieurs soirs immobilise donc ses 5 cartes jusqu'à son dernier match.
 - Les cartes sont réutilisables sans limite d'un palier à l'autre.
 - Toutes les récompenses sont versées à chaque franchissement, autant de fois que le tableau est remonté pendant l'édition, qui se termine le 6 janvier 2027.
 - Les gemmes achètent des packs de 4 cartes : argent à 10 gemmes, or à 50 gemmes (probabilités ci-dessous).
