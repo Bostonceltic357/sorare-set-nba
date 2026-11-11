@@ -20,6 +20,7 @@ import numpy as np
 import yaml
 
 import conseil
+import engages
 import faisabilite
 import fiche
 import historique
@@ -102,8 +103,14 @@ def plans_b(base: list[dict], douteux: list[dict], reference: dict | None, cible
 
 
 def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: dict, matchs: list[dict],
-                  jours_de_match: list[str], lu_le: str, h: dict, cfg: dict) -> dict:
-    """Tout ce que la page affiche pour un compte, pour les 24 états. Ni identifiant de compte, ni identifiant de carte."""
+                  jours_de_match: list[str], lu_le: str, h: dict, cfg: dict, entrees_engages: dict | None = None) -> dict:
+    """Tout ce que la page affiche pour un compte, pour les 24 états. Ni identifiant de compte, ni identifiant de carte.
+
+    `entrees_engages` : joueurs signalés dans engages.yaml, écartés du Hot Streak seulement.
+    """
+    exclus, engages_reconnus, engages_inconnus = engages.exclus(entrees_engages, joueurs, modele.soir_de(lu_le))
+    toutes_cartes = cartes
+    cartes = [c for c in cartes if c["joueur"] not in exclus]          # Hot Streak : sans les joueurs engagés
     d = {"cartes": cartes, "joueurs": joueurs, "matchs": matchs, "lu_le": lu_le, "jours_de_match": jours_de_match}
     p = conseil.preparer(d, h, cfg["absence_par_jour"])
     r = strategie.recompenses(cfg["valeur_gemme"], cfg["valeur_essence"])
@@ -164,7 +171,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     squad = None
     jour = modele.journee_squad(matchs, lu_le)
     if jour:
-        cands_squad, _ = modele.candidats_du_soir(cartes, joueurs, matchs, jour, apres=lu_le)
+        cands_squad, _ = modele.candidats_du_soir(toutes_cartes, joueurs, matchs, jour, apres=lu_le)
         l = modele.meilleure_moyenne(cands_squad, residus)
         if l:
             squad = {"journee": jour, "total": l["total"], "ecart_type": l["ecart_type"], "etoiles": l["etoiles"],
@@ -180,6 +187,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                          "adversaire": carte_pour_la_page(x, joueurs, matchs_par_id)["adversaire"]})
 
     return {
+        "engages": {"reconnus": engages_reconnus, "inconnus": engages_inconnus},
         "defi": defi,
         "squad": squad,
         "plans_b": plans,
@@ -230,6 +238,7 @@ def main() -> int:
     matchs = lire_matchs(c, debut_du_soir(maintenant))
     jours_de_match = [j["date"] for j in c.appel(Q_JOURS)["cardSet"]["currentSet"]["gameDays"]]
 
+    tous_engages = engages.lire()
     lignes = journal.lire()
     comptes, fin_edition = [], None
     for rang, slug in enumerate(slugs):
@@ -240,7 +249,7 @@ def main() -> int:
         changements = journal.noter_etoiles(joueurs, lu_le)
         sortie, p = sortie_compte(alias[rang], etat["compte"]["setBoard"]["steps"],
                                   [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"]} for x in cartes],
-                                  joueurs, matchs, jours_de_match, lu_le, h, cfg)
+                                  joueurs, matchs, jours_de_match, lu_le, h, cfg, tous_engages.get(alias[rang]))
         comptes.append(sortie)
         ecrites = 0
         for i, soir in enumerate(p["soirs"]):

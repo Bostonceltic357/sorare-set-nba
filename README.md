@@ -31,6 +31,19 @@ Chaque passage écrit [CONSEIL.md](CONSEIL.md) à la racine du dépôt : pour ch
 la décision, les joueurs à aligner et ce que rapporte la stratégie. Dans l'appli GitHub, ouvrir le dépôt
 puis ce fichier. Le dépôt reste privé, rien n'est publié.
 
+## Signaler les joueurs déjà engagés
+
+Sorare ne montre pas les équipes Hot Streak en cours sans connexion. Pour que l'outil ne propose pas un joueur
+déjà pris, l'ajouter dans [engages.yaml](engages.yaml), sous le compte, avec le jour où son équipe se termine :
+
+```yaml
+William:
+  Karl-Anthony Towns: 13/11
+```
+
+Sur le téléphone : ouvrir engages.yaml dans GitHub, toucher le crayon, modifier, puis « Commit changes ».
+Une ligne dont le jour est passé est ignorée. Le Squad et le défi +7 n'en tiennent pas compte.
+
 ## Mise en ligne
 
 1. Créer un dépôt GitHub et y pousser ce dossier.

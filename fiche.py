@@ -174,6 +174,11 @@ def bloc_hot_streak(c: dict, d: dict) -> list[str]:
     out = ["### 🔥 Hot Streak · palier %d (%d pts)" % (palier, cible), "",
            "❤️ %d vie%s libre%s%s" % (libres, "s" if libres > 1 else "", "s" if libres > 1 else "",
                                       " · ⏳ %d équipe%s déjà en jeu" % (engagees, "s" if engagees > 1 else "") if engagees else ""), ""]
+    eng = c.get("engages") or {}
+    if eng.get("reconnus"):
+        out += ["🔒 Écartés car déjà engagés : %s" % ", ".join(eng["reconnus"]), ""]
+    if eng.get("inconnus"):
+        out += ["> ⚠️ Non reconnus dans engages.yaml : %s. Vérifie l'orthographe." % ", ".join(eng["inconnus"]), ""]
     if libres == 0:
         return out + ["**⚪ Rien à engager : toutes les vies sont en jeu**", ""]
 
@@ -193,8 +198,9 @@ def bloc_hot_streak(c: dict, d: dict) -> list[str]:
             out += ["Meilleure lineup du soir, non conseillée · %s" % pct(l["q"]), ""]
         out += tableau_joueurs(l["cartes"], l["total"], l["etoiles"]) + [""]
     out += ["> %s." % (e["raison"][0].upper() + e["raison"][1:]), ""]
-    if engagees:
-        out += ["> L'outil ne voit pas les joueurs déjà engagés : remplace-les s'ils sont dans la liste.", ""]
+    if engagees and not eng.get("reconnus"):
+        out += ["> ⚠️ %d équipe%s en jeu, mais aucun joueur signalé dans engages.yaml : remplace ceux qui sont déjà pris." % (
+            engagees, "s" if engagees > 1 else ""), ""]
 
     plans = c.get("plans_b", [])
     if plans:

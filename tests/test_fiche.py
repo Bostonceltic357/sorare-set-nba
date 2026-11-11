@@ -151,3 +151,16 @@ def test_candidats_defi_classes_par_chance():
     liste = modele.candidats_defi(cands, joueurs, None)
     assert [x["joueur"] for x in liste] == ["b", "a"]                  # b : objectif 20 pour 28 projetés ; a : 37 pour 33
     assert liste[0]["seuil"] == 20 and liste[1]["seuil"] == 37
+
+
+def test_fiche_joueurs_engages():
+    d = donnees()
+    c = d["comptes"][0]
+    c["etat_lu"]["vies"] = max(1, c["etat_lu"]["vies"])
+    c["etat_lu"]["engagees"] = 2
+    c["engages"] = {"reconnus": ["Karl-Anthony Towns", "LaMelo Ball"], "inconnus": ["Wembanyama"]}
+    texte = fiche.ecrire(d)
+    assert "🔒 Écartés car déjà engagés : Karl-Anthony Towns, LaMelo Ball" in texte
+    assert "Non reconnus dans engages.yaml : Wembanyama" in texte
+    c["engages"] = {"reconnus": [], "inconnus": []}
+    assert "aucun joueur signalé dans engages.yaml" in fiche.ecrire(d)
