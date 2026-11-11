@@ -4,12 +4,7 @@
 # Une ligne dont le jour est passé est ignorée : inutile de la supprimer.
 # Le nom de famille suffit s'il n'y a pas d'ambiguïté. Squad et défi +7 n'en tiennent pas compte.
 
-William:
-  Karl-Anthony Towns: 13/11
-  LaMelo Ball: 13/11
-  Donovan Clingan: 13/11
-  Walker Kessler: 13/11
-  Devin Booker: 13/11
+William: {}
 
 Martin: {}
 
