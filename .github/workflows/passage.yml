@@ -47,6 +47,7 @@ jobs:
         run: python passage.py
 
       # Publication d'abord : elle ne dépend pas de l'enregistrement dans le dépôt.
+      # Adresse : https://set-nba-l14r8b.pages.dev (nom tiré au hasard, protégé par le seul chiffrement).
       # Données chiffrées par le mot de passe PAGE_MOT_DE_PASSE ; ne s'active que si la variable de dépôt
       # PUBLIER_CLOUDFLARE vaut « oui ». Sans mot de passe, chiffrer.py s'arrête : jamais de données en clair.
       - name: Publier la page chiffrée (Cloudflare Pages)
@@ -58,7 +59,8 @@ jobs:
         run: |
           python chiffrer.py site publie
           test ! -e publie/donnees.json
-          npx --yes wrangler@4 pages deploy publie --project-name sorare-set-nba --branch main --commit-dirty=true
+          npx --yes wrangler@4 pages project create set-nba-l14r8b --production-branch main 2>/dev/null || true
+          npx --yes wrangler@4 pages deploy publie --project-name set-nba-l14r8b --branch main --commit-dirty=true
 
       # Si un autre passage ou une modification a été poussé entre-temps, les fichiers produits par
       # ce passage-ci (plus récents) l'emportent ; trois tentatives.
