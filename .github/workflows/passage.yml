@@ -55,25 +55,14 @@ jobs:
           git pull --rebase
           git push
 
-      # La page n'est publiée que si la variable de dépôt PUBLIER_PAGE vaut « oui »
-      # (Settings > Secrets and variables > Actions > Variables). Attention : une page GitHub Pages
-      # est lisible par quiconque connaît son adresse, même quand le dépôt est privé.
-      - if: vars.PUBLIER_PAGE == 'oui'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-  publication:
-    if: vars.PUBLIER_PAGE == 'oui'
-    needs: passage
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.publication.outputs.page_url }}
-    steps:
-      - uses: actions/configure-pages@v5
-      - id: publication
-        uses: actions/deploy-pages@v4
+      # Publication de la page sur Cloudflare Pages, protégée par Cloudflare Access.
+      # Ne s'active que si la variable de dépôt PUBLIER_CLOUDFLARE vaut « oui » : à ne régler
+      # qu'une fois la protection Access en place, sinon la page serait lisible par tous.
+      - name: Publier la page (Cloudflare Pages)
+        if: vars.PUBLIER_CLOUDFLARE == 'oui'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx --yes wrangler@4 pages project create sorare-set-nba --production-branch main 2>/dev/null || true
+          npx --yes wrangler@4 pages deploy site --project-name sorare-set-nba --branch main --commit-dirty=true

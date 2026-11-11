@@ -1,5 +1,5 @@
 // Réseau d'abord, copie locale en secours : la page reste lisible hors connexion avec le dernier calcul chargé.
-const CACHE = "set-nba-v1";
+const CACHE = "set-nba-v2";
 const FICHIERS = ["./", "index.html", "donnees.json", "manifest.webmanifest", "icone-192.png", "icone-512.png"];
 
 self.addEventListener("install", e => {

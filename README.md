@@ -44,6 +44,13 @@ William:
 Sur le téléphone : ouvrir engages.yaml dans GitHub, toucher le crayon, modifier, puis « Commit changes ».
 Une ligne dont le jour est passé est ignorée. Le Squad et le défi +7 n'en tiennent pas compte.
 
+## La page sur le téléphone (Cloudflare)
+
+La page `site/index.html` (un onglet par compte : Hot Streak, Squad, joueur du jour) est publiée sur
+Cloudflare Pages, derrière Cloudflare Access (code reçu par e-mail). Réglages côté GitHub :
+secrets `CLOUDFLARE_API_TOKEN` et `CLOUDFLARE_ACCOUNT_ID`, puis variable `PUBLIER_CLOUDFLARE` = `oui`,
+**seulement une fois la protection Access en place** pour `sorare-set-nba.pages.dev` et `*.sorare-set-nba.pages.dev`.
+
 ## Mise en ligne
 
 1. Créer un dépôt GitHub et y pousser ce dossier.

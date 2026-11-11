@@ -1,12 +1,12 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 11:13** · 47 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 12:33** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 3 soirs · 4,0 % | ⚪ tout est en jeu | 🟢 jouer ×4 · 93 % |
+| 🔥 Hot Streak | 🟢 jouer · 0,2 % | ⚪ tout est en jeu | 🟢 jouer ×4 · 93 % |
 | 👥 Squad | 179 pts | 194 pts | 204 pts |
 | 🎯 Défi +7 | Collier · 80 % | Cain · 62 % | Cain · 62 % |
 
@@ -16,11 +16,11 @@ Mis à jour **mercredi 11 novembre à 11:13** · 47 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 2 en jeu | 28 | 0,6 € | 0,6 % |
-| Martin | P2 · 0 libre + 1 en jeu | 67 | 16,6 € | 14 % |
-| Marie | P2 · 4 libres | 44 | 1,2 € | 1,2 % |
+| William | P4 · 1 libre + 2 en jeu | 17 | 0,0 € | < 0,1 % |
+| Martin | P2 · 0 libre + 1 en jeu | 65 | 39,8 € | 24 % |
+| Marie | P2 · 4 libres | 43 | 1,8 € | 1,8 % |
 
-Martin porte 90 % de l'espérance en euros des comptes.
+Martin porte 96 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,37 +30,31 @@ Martin porte 90 % de l'espérance en euros des comptes.
 
 ❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-🔒 Écartés car déjà engagés : Karl-Anthony Towns, LaMelo Ball, Donovan Clingan, Walker Kessler, Devin Booker
+🔒 Écartés car déjà engagés : Karl-Anthony Towns, LaMelo Ball, Donovan Clingan, Walker Kessler, Devin Booker, Jalen Johnson, Bam Adebayo, Deni Avdija, Paul Reed, Anthony Black
 
-**🔵 Équipe sur 3 soirs · résultat vendredi 13**
+**🟢 Jouer cette nuit · 1 lineup**
 
-**4,0 %** de passer (absences comprises) · seuil de réserve 1,2 %
+**0,2 %** de passer · seuil de réserve < 0,1 %
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson | sam. 02:00 | 4 | 47,0 |
-| Bam Adebayo ✨ | sam. 02:00 | 3,5 | 41,2 |
-| Anthony Black ✨ | jeu. 03:00 | 2,5 | 40,2 |
-| Deni Avdija ✨ | jeu. 04:00 | 3,5 | 39,8 |
-| Paul Reed | ven. 01:00 | 2,5 | 39,3 |
-| | | **16** | **207,5** |
+| Donovan Mitchell | jeu. 01:00 | 4 | 39,2 |
+| Julius Randle | jeu. 02:00 | 3 | 37,0 |
+| Austin Reaves | jeu. 02:00 | 3,5 | 36,7 |
+| Paul George | jeu. 01:00 | 3,5 | 33,8 |
+| Day'Ron Sharpe | jeu. 02:00 | 2 | 33,6 |
+| | | **16** | **180,2** |
 
-> Équipe résolue vendredi 13 soir : 4,0 %, risque d'absence compris, contre 1,1 % en la résolvant cette nuit.
-
-<details><summary>🔁 Plans B si un douteux est confirmé</summary>
-
-- **Brandon Miller** (GTD) : remplace Deni Avdija par Brandon Miller → **5,9 %** au lieu de 4,0 %
-
-</details>
+> 0,2 % cette nuit, au-dessus du seuil de 0,1 %.
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
 | Vies | Conseil | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 4,0 % |
-| 2 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 4,0 % |
-| 3 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 4,0 % |
-| 4 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 4,0 % |
+| 1 | 🟢 Jouer cette nuit · 1 lineup | 0,2 % |
+| 2 | 🟡 Attendre | — |
+| 3 | 🟡 Attendre | — |
+| 4 | 🟡 Attendre | — |
 
 </details>
 
@@ -89,7 +83,7 @@ Martin porte 90 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 29 726 essences, **0,6 €** espérés · palier 5 : 0,6 %
+📈 D'ici la fin du set : **17 💎**, 28 895 essences, **0,0 €** espérés · palier 5 : < 0,1 %
 
 ---
 
@@ -126,7 +120,7 @@ Martin porte 90 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **67 💎**, 27 060 essences, **16,6 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **65 💎**, 23 531 essences, **39,8 €** espérés · palier 5 : 24 %
 
 ---
 
@@ -138,7 +132,7 @@ Martin porte 90 % de l'espérance en euros des comptes.
 
 **🟢 Jouer cette nuit · 4 lineups**
 
-**93 %** de passer · seuil de réserve 10 %
+**93 %** de passer · seuil de réserve 10,0 %
 
 Lineup 1 · 79 %
 
@@ -157,21 +151,21 @@ Lineup 2 · 48 %
 | :-- | :-- | --: | --: |
 | Alperen Şengün | jeu. 03:30 | 4 | 42,9 |
 | Julius Randle ✨ | jeu. 02:00 | 3 | 40,6 |
-| Jalen Brunson | jeu. 01:00 | 4 | 39,2 |
-| James Harden ✨ | jeu. 01:00 | 3 | 36,2 |
-| Day'Ron Sharpe | jeu. 02:00 | 2 | 33,6 |
-| | | **16** | **192,6** |
+| Jalen Brunson | jeu. 01:00 | 4 | 39,3 |
+| Anthony Black | jeu. 03:00 | 2,5 | 36,6 |
+| De'Aaron Fox ✨ | jeu. 02:00 | 2,5 | 34,4 |
+| | | **16** | **193,8** |
 
-Lineup 3 · 30 %
+Lineup 3 · 29 %
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Zion Williamson | jeu. 02:00 | 3,5 | 37,1 |
 | Trae Young | jeu. 01:00 | 3,5 | 37,0 |
-| Anthony Black | jeu. 03:00 | 2,5 | 36,6 |
+| James Harden ✨ | jeu. 01:00 | 3 | 36,2 |
 | Amen Thompson | jeu. 03:30 | 3 | 35,9 |
-| De'Aaron Fox ✨ | jeu. 02:00 | 2,5 | 34,4 |
-| | | **15** | **180,9** |
+| Day'Ron Sharpe | jeu. 02:00 | 2 | 33,6 |
+| | | **15** | **179,7** |
 
 Lineup 4 · 9,6 %
 
@@ -184,7 +178,7 @@ Lineup 4 · 9,6 %
 | Yaxel Lendeborg | jeu. 03:30 | 3,5 | 31,3 |
 | | | **14,5** | **160,4** |
 
-> 79,1 % cette nuit, au-dessus du seuil de 10,2 %.
+> 79,1 % cette nuit, au-dessus du seuil de 10,0 %.
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
@@ -222,7 +216,7 @@ Lineup 4 · 9,6 %
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 31 679 essences, **1,2 €** espérés · palier 5 : 1,2 %
+📈 D'ici la fin du set : **43 💎**, 31 380 essences, **1,8 €** espérés · palier 5 : 1,8 %
 
 ---
 

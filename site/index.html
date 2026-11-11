@@ -4,319 +4,377 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#101522">
+<meta name="theme-color" content="#0b0f1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Set NBA</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icone-192.png">
 <link rel="apple-touch-icon" href="icone-192.png">
 <style>
 :root {
-  --fond: #f4f5f8; --carte: #ffffff; --texte: #141824; --doux: #5d6577; --trait: #dfe2ea;
-  --accent: #2f55d4; --accent-texte: #ffffff;
-  --jouer: #17794a; --jouer-fond: #e2f4ea;
-  --attendre: #8a5a00; --attendre-fond: #fbefd2;
-  --bruler: #a8321f; --bruler-fond: #fbe4df;
-  --mixte: #2443a8; --mixte-fond: #e3e9fb;
-  --alerte: #c0281b;
+  --fond: #f2f3f7; --surface: #ffffff; --surface-2: #f6f7fb; --texte: #121624; --doux: #667085; --trait: #e3e6ee;
+  --accent: #5b5bf0;
+  --vert: #16a36a; --bleu: #3b6cf6; --jaune: #d99a06; --rouge: #e0473a; --gris: #8a93a6;
+  --ombre: 0 1px 2px rgba(16, 24, 40, .06), 0 6px 18px rgba(16, 24, 40, .06);
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --fond: #0c101a; --carte: #171c2a; --texte: #eef0f6; --doux: #9aa3b8; --trait: #2a3144;
-    --accent: #7d9bff; --accent-texte: #0c101a;
-    --jouer: #6fdba3; --jouer-fond: #12301f;
-    --attendre: #f1c765; --attendre-fond: #33280c;
-    --bruler: #ff9c8a; --bruler-fond: #3a1711;
-    --mixte: #9fb6ff; --mixte-fond: #17224a;
-    --alerte: #ff7a6b;
+    --fond: #0b0f1a; --surface: #141a2a; --surface-2: #1b2235; --texte: #eef1f8; --doux: #98a2b8; --trait: #262f45;
+    --accent: #8b8bff;
+    --vert: #34d399; --bleu: #7aa2ff; --jaune: #fbbf24; --rouge: #fb7185; --gris: #8a93a6;
+    --ombre: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .35);
   }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--fond); color: var(--texte);
-  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  padding: env(safe-area-inset-top) 0 calc(24px + env(safe-area-inset-bottom));
-  overflow-x: hidden;
+  font: 15px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  padding-bottom: calc(28px + env(safe-area-inset-bottom)); overflow-x: hidden;
 }
 main { max-width: 560px; margin: 0 auto; padding: 0 16px; }
-header { padding: 16px 0 8px; }
-h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
-h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--doux); margin: 22px 0 8px; font-weight: 600; }
-.maj { font-size: 14px; color: var(--doux); margin-top: 2px; }
-.maj.vieux { color: var(--alerte); font-weight: 600; }
-.rangee { display: flex; gap: 8px; }
-.rangee button {
-  flex: 1; min-height: 44px; min-width: 44px; border: 1px solid var(--trait); border-radius: 10px;
-  background: var(--carte); color: var(--texte); font: inherit; font-weight: 600; cursor: pointer; padding: 0 4px;
-}
-.rangee button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-texte); }
-.rangee button .lu { display: block; font-size: 10px; font-weight: 500; line-height: 1; opacity: 0.85; }
-.etiquette { font-size: 14px; color: var(--doux); margin: 10px 0 6px; }
-.bloc { background: var(--carte); border: 1px solid var(--trait); border-radius: 14px; padding: 14px; }
-.bandeau { border-radius: 14px; padding: 16px; margin-top: 18px; }
-.bandeau.jouer { background: var(--jouer-fond); color: var(--jouer); }
-.bandeau.attendre { background: var(--attendre-fond); color: var(--attendre); }
-.bandeau.bruler { background: var(--bruler-fond); color: var(--bruler); }
-.bandeau.mixte { background: var(--mixte-fond); color: var(--mixte); }
-.bandeau .titre { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
-.bandeau .sous { font-size: 16px; font-weight: 600; margin-top: 4px; }
-.bandeau .raison { font-size: 14px; margin-top: 8px; color: var(--texte); }
-.chiffres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
-.chiffres div { background: var(--carte); border-radius: 10px; padding: 8px; text-align: center; color: var(--texte); }
-.chiffres b { display: block; font-size: 18px; font-variant-numeric: tabular-nums; }
-.chiffres span { font-size: 12px; color: var(--doux); }
-.lineup { margin-top: 10px; }
-.lineup .tete { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-weight: 700; }
-.lineup .tete .q { font-variant-numeric: tabular-nums; }
-.joueur { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 9px 0; border-top: 1px solid var(--trait); }
-.joueur .nom { font-weight: 600; overflow-wrap: anywhere; }
-.joueur .pts { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
-.joueur .detail { font-size: 13px; color: var(--doux); }
-.joueur .droite { font-size: 13px; color: var(--doux); text-align: right; white-space: nowrap; }
-.pastille { display: inline-block; font-size: 11px; font-weight: 700; border: 1px solid currentColor; border-radius: 6px; padding: 0 5px; margin-left: 4px; color: var(--accent); }
-.pied { display: flex; justify-content: space-between; gap: 8px; border-top: 1px solid var(--trait); padding-top: 9px; font-size: 14px; color: var(--doux); font-variant-numeric: tabular-nums; }
-details { margin-top: 10px; }
-summary { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 8px; cursor: pointer; font-weight: 600; list-style: none; }
+
+/* En-tête et onglets */
+.haut { position: sticky; top: 0; z-index: 5; background: var(--fond); padding: calc(12px + env(safe-area-inset-top)) 0 10px; }
+.titre-app { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+h1 { font-size: 22px; margin: 0; letter-spacing: -.02em; }
+.maj { font-size: 12px; color: var(--doux); white-space: nowrap; }
+.maj.vieux { color: var(--rouge); font-weight: 700; }
+.onglets { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 12px;
+  background: var(--surface-2); border: 1px solid var(--trait); border-radius: 14px; padding: 4px; }
+.onglets button { min-height: 44px; border: 0; border-radius: 10px; background: transparent; color: var(--doux);
+  font: inherit; font-weight: 650; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 7px; }
+.onglets button[aria-selected="true"] { background: var(--surface); color: var(--texte); box-shadow: var(--ombre); }
+.point { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+
+/* Cartes */
+.carte { background: var(--surface); border: 1px solid var(--trait); border-radius: 18px; box-shadow: var(--ombre);
+  padding: 16px; margin-top: 14px; }
+.entete-carte { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.entete-carte h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--doux); margin: 0; font-weight: 700; }
+.etiquette { font-size: 12px; color: var(--doux); }
+
+/* Décision */
+.decision { border-radius: 18px; padding: 18px 16px; margin-top: 14px; color: #fff; position: relative; overflow: hidden; box-shadow: var(--ombre); }
+.decision.vert { background: linear-gradient(135deg, #0f9f68, #18c47f); }
+.decision.bleu { background: linear-gradient(135deg, #2f5be7, #5a83ff); }
+.decision.jaune { background: linear-gradient(135deg, #c98a00, #f0b429); }
+.decision.rouge { background: linear-gradient(135deg, #d23a2e, #f06a5b); }
+.decision.gris { background: linear-gradient(135deg, #586078, #7a839a); }
+.decision .sur { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; opacity: .85; }
+.decision .action { font-size: 26px; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; margin-top: 4px; }
+.decision .detail { font-size: 14px; margin-top: 6px; opacity: .95; }
+.decision .chance { position: absolute; right: 16px; top: 16px; text-align: right; }
+.decision .chance b { display: block; font-size: 30px; font-weight: 800; letter-spacing: -.02em; line-height: 1; }
+.decision .chance span { display: block; font-size: 11px; opacity: .85; max-width: 84px; margin-left: auto; line-height: 1.2; margin-top: 3px; }
+.puces { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.puce { font-size: 12px; font-weight: 650; background: rgba(255, 255, 255, .2); border-radius: 999px; padding: 4px 10px; }
+.decision .action { padding-right: 100px; }
+.decision .detail { padding-right: 96px; }
+
+/* Joueurs */
+.joueur { display: grid; grid-template-columns: 38px 1fr auto; gap: 10px; align-items: center; padding: 10px 0; border-top: 1px solid var(--trait); }
+.joueur:first-of-type { border-top: 0; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-weight: 750; font-size: 13px;
+  background: var(--surface-2); color: var(--accent); border: 1px solid var(--trait); }
+.nom { font-weight: 650; overflow-wrap: anywhere; }
+.sous { font-size: 12.5px; color: var(--doux); margin-top: 1px; }
+.droite { text-align: right; }
+.points { font-weight: 800; font-size: 17px; font-variant-numeric: tabular-nums; }
+.etoiles { font-size: 12px; color: var(--jaune); font-weight: 700; }
+.badge { display: inline-block; font-size: 10.5px; font-weight: 750; border-radius: 6px; padding: 1px 6px; margin-left: 6px; vertical-align: 2px; }
+.badge.bonus { background: rgba(91, 91, 240, .14); color: var(--accent); }
+.badge.statut { background: rgba(224, 71, 58, .14); color: var(--rouge); }
+.badge.jour { background: var(--surface-2); color: var(--doux); border: 1px solid var(--trait); }
+.total { display: flex; justify-content: space-between; font-size: 13px; color: var(--doux); border-top: 1px dashed var(--trait); padding-top: 10px; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.total b { color: var(--texte); }
+.sous-titre { font-weight: 750; font-size: 14px; margin: 14px 0 4px; display: flex; justify-content: space-between; }
+.sous-titre:first-child { margin-top: 0; }
+
+/* Note, repli */
+.note { font-size: 13px; color: var(--doux); margin-top: 10px; }
+.alerte { font-size: 13px; color: var(--rouge); margin-top: 10px; font-weight: 600; }
+.verrous { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.verrou { font-size: 12px; background: var(--surface-2); border: 1px solid var(--trait); border-radius: 999px; padding: 3px 9px; color: var(--doux); }
+details { margin-top: 12px; border-top: 1px solid var(--trait); }
+summary { min-height: 44px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; font-weight: 650; list-style: none; font-size: 14px; }
 summary::-webkit-details-marker { display: none; }
-summary::after { content: "＋"; color: var(--doux); }
-details[open] summary::after { content: "－"; }
-table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
-td, th { padding: 7px 4px; border-top: 1px solid var(--trait); text-align: right; }
-td:first-child, th:first-child { text-align: left; }
-th { font-weight: 600; color: var(--doux); border-top: 0; }
-tr.ce-soir td { font-weight: 700; }
-.note { font-size: 13px; color: var(--doux); margin-top: 8px; }
-.lien { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 22px; border-radius: 12px; background: var(--accent); color: var(--accent-texte); font-weight: 700; text-decoration: none; }
-.vide { padding: 40px 0; text-align: center; color: var(--doux); }
+summary::after { content: "›"; font-size: 20px; color: var(--doux); transition: transform .15s; }
+details[open] summary::after { transform: rotate(90deg); }
+
+/* Défi */
+.defi { display: grid; grid-template-columns: 1fr 92px; gap: 12px; align-items: center; }
+.defi .qui { font-size: 21px; font-weight: 800; letter-spacing: -.01em; }
+.anneau { width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center; }
+.anneau > div { width: 74px; height: 74px; border-radius: 50%; background: var(--surface); display: grid; place-items: center; text-align: center; }
+.anneau b { display: block; font-size: 21px; font-weight: 800; line-height: 1; }
+.anneau span { display: block; }
+.anneau span { font-size: 10px; color: var(--doux); margin-top: 2px; }
+.objectif { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.objectif .badge { margin: 0; font-size: 12px; padding: 3px 8px; }
+
+/* Chiffres */
+.tuiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.tuile { background: var(--surface-2); border-radius: 12px; padding: 10px 12px; }
+.tuile b { display: block; font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.tuile span { font-size: 12px; color: var(--doux); }
+.barres { display: grid; gap: 8px; }
+.barre { display: grid; grid-template-columns: 74px 1fr 52px; gap: 8px; align-items: center; font-size: 13px; }
+.barre .piste { height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.barre .piste i { display: block; height: 100%; border-radius: 99px; background: var(--accent); }
+.barre .val { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* Sélecteur d'état */
+.choix { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 6px; }
+.choix.vies { grid-template-columns: repeat(4, 1fr); }
+.choix button { min-height: 44px; border-radius: 10px; border: 1px solid var(--trait); background: var(--surface-2); color: var(--texte);
+  font: inherit; font-weight: 700; cursor: pointer; position: relative; }
+.choix button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.choix button .lu { position: absolute; top: 3px; right: 5px; font-size: 9px; opacity: .8; }
+
+.pied { font-size: 12px; color: var(--doux); text-align: center; margin: 22px 8px 0; }
+.lien { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 16px; border-radius: 14px;
+  background: var(--texte); color: var(--fond); font-weight: 750; text-decoration: none; }
+.vide { padding: 60px 0; text-align: center; color: var(--doux); }
 </style>
 </head>
 <body>
 <main>
-  <header>
-    <h1>Set NBA · Divination</h1>
-    <div class="maj" id="maj">Chargement…</div>
-  </header>
-  <div class="rangee" id="comptes" role="group" aria-label="Compte"></div>
-  <div id="contenu"></div>
+  <div class="haut">
+    <div class="titre-app"><h1>🏀 Set NBA</h1><div class="maj" id="maj">Chargement…</div></div>
+    <div class="onglets" id="onglets" role="tablist"></div>
+  </div>
+  <div id="vue"></div>
+  <div class="pied" id="pied"></div>
 </main>
 <script>
 "use strict";
-let donnees = null, compte = 0, palier = 1, vies = 4;
+let D = null, compte = 0;
+const etatChoisi = {};      // par compte : {palier, vies} choisis à la main
 
-const el = (balise, classe, texte) => {
-  const e = document.createElement(balise);
-  if (classe) e.className = classe;
-  if (texte !== undefined) e.textContent = texte;
-  return e;
-};
-// Pourcentage entier à partir de 10 %, une décimale en dessous : aux paliers 4 à 6 tout se joue sous 10 %.
-const pct = q => {
-  if (q < 0.001) return "< 0,1 %";
-  const v = 100 * q;
-  return (v >= 10 ? Math.round(v).toString() : v.toFixed(1).replace(".", ",")) + " %";
-};
-const nombre = (x, d = 0) => x.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
-const heure = iso => new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
-const jour = soir => new Intl.DateTimeFormat("fr-FR", { timeZone: "UTC", weekday: "short", day: "numeric", month: "short" }).format(new Date(soir + "T12:00:00Z"));
-const jourLong = soir => new Intl.DateTimeFormat("fr-FR", { timeZone: "UTC", weekday: "long", day: "numeric" }).format(new Date(soir + "T12:00:00Z"));
-const etoiles = n => nombre(n, n % 1 ? 1 : 0) + " ★";
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; };
+const pct = q => q < 0.001 ? "< 0,1 %" : (100 * q >= 10 ? Math.round(100 * q) + " %" : (100 * q).toFixed(1).replace(".", ",") + " %");
+const nb = (x, d = 0) => x.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
+const fmt = (o) => new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", ...o });
+const quand = iso => fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(iso)).replace(" ", " · ");
+const soirLong = s => new Intl.DateTimeFormat("fr-FR", { timeZone: "UTC", weekday: "long", day: "numeric" }).format(new Date(s + "T12:00:00Z"));
+const soirCourt = s => new Intl.DateTimeFormat("fr-FR", { timeZone: "UTC", weekday: "short", day: "numeric" }).format(new Date(s + "T12:00:00Z"));
+const etoiles = n => nb(n, n % 1 ? 1 : 0) + " ★";
+const initiales = nom => nom.split(/[\s-]+/).filter(Boolean).map(m => m[0]).slice(0, 2).join("").toUpperCase();
+const COULEUR = { mixte: "bleu", Jouer: "vert", Attendre: "jaune", "Brûler les vies": "rouge" };
 
-function memoire(alias, valeur) {
-  try {
-    if (valeur === undefined) return JSON.parse(localStorage.getItem("etat:" + alias) || "null");
-    localStorage.setItem("etat:" + alias, JSON.stringify(valeur));
-  } catch (e) { /* stockage indisponible : la page marche sans */ }
+function memo(cle, val) {
+  try { if (val === undefined) return JSON.parse(localStorage.getItem(cle) || "null"); localStorage.setItem(cle, JSON.stringify(val)); }
+  catch (e) { /* stockage indisponible : la page marche sans */ }
   return null;
 }
 
-function choisirCompte(i) {
-  compte = i;
-  const c = donnees.comptes[i];
-  const lu = c.etat_lu ? c.etat_lu.palier + "-" + c.etat_lu.vies : "";
-  const garde = memoire(c.alias);
-  // Un choix manuel ne vaut que tant que l'état lu dans Sorare n'a pas changé
-  if (garde && garde.lu === lu) { palier = garde.palier; vies = garde.vies; }
-  else if (c.etat_lu) { palier = c.etat_lu.palier; vies = Math.max(1, c.etat_lu.vies); }
-  else { palier = 1; vies = 4; }
-  afficher();
+function etat(c) {
+  const lu = c.etat_lu ? { palier: c.etat_lu.palier, vies: Math.max(1, c.etat_lu.vies) } : { palier: 1, vies: 4 };
+  return etatChoisi[c.alias] || lu;
+}
+function couleur(e, libres) { return libres === 0 ? "gris" : (e.type === "mixte" ? "bleu" : COULEUR[e.libelle]); }
+
+/* ---------- Joueurs ---------- */
+function ligneJoueur(c, droiteHaut, droiteBas) {
+  const j = el("div", "joueur");
+  j.appendChild(el("div", "avatar", initiales(c.nom)));
+  const m = el("div");
+  const n = el("div", "nom", c.nom);
+  if (c.bonus) n.appendChild(el("span", "badge bonus", c.edition + " +" + c.bonus + " %"));
+  if (c.statut) n.appendChild(el("span", "badge statut", c.statut));
+  m.appendChild(n);
+  m.appendChild(el("div", "sous", quand(c.date) + (c.adversaire ? " · " + c.adversaire : "")));
+  j.appendChild(m);
+  const d = el("div", "droite");
+  d.appendChild(el("div", "points", droiteHaut !== undefined ? droiteHaut : nb(c.points, 1)));
+  d.appendChild(el("div", "etoiles", droiteBas !== undefined ? droiteBas : etoiles(c.etoiles)));
+  j.appendChild(d);
+  return j;
+}
+function listeJoueurs(cartes, total, nbEtoiles, cible) {
+  const f = document.createDocumentFragment();
+  cartes.forEach(c => f.appendChild(ligneJoueur(c)));
+  const t = el("div", "total");
+  t.appendChild(el("span", "", etoiles(nbEtoiles) + " sur 16"));
+  const droite = el("span"); droite.appendChild(document.createTextNode("Projeté ")); droite.appendChild(el("b", "", nb(total, 1)));
+  if (cible) droite.appendChild(document.createTextNode(" / " + cible));
+  t.appendChild(droite);
+  f.appendChild(t);
+  return f;
 }
 
-function choisirEtat(p, v) {
-  palier = p; vies = v;
-  const c = donnees.comptes[compte];
-  memoire(c.alias, { palier, vies, lu: c.etat_lu ? c.etat_lu.palier + "-" + c.etat_lu.vies : "" });
-  afficher();
-}
-
-function rangee(valeurs, actif, lu, libelle, action) {
-  const r = el("div", "rangee");
-  r.setAttribute("role", "group");
-  r.setAttribute("aria-label", libelle);
-  valeurs.forEach(v => {
-    const b = el("button", "", String(v));
-    b.type = "button";
-    b.setAttribute("aria-pressed", v === actif ? "true" : "false");
-    if (v === lu) b.appendChild(el("span", "lu", "lu"));
-    b.onclick = () => action(v);
-    r.appendChild(b);
-  });
-  return r;
-}
-
-function blocLineup(l, titre) {
-  const b = el("div", "bloc lineup");
-  const tete = el("div", "tete");
-  tete.appendChild(el("span", "", titre));
-  tete.appendChild(el("span", "q", pct(l.q)));
-  b.appendChild(tete);
-  l.cartes.forEach(c => {
-    const j = el("div", "joueur");
-    const nom = el("div", "nom", c.nom);
-    if (c.bonus) nom.appendChild(el("span", "pastille", c.edition + " +" + c.bonus + " %"));
-    if (c.statut) nom.appendChild(el("span", "pastille", c.statut));
-    j.appendChild(nom);
-    j.appendChild(el("div", "pts", nombre(c.points, 1)));
-    j.appendChild(el("div", "detail", c.adversaire + " · " + heure(c.date)));
-    j.appendChild(el("div", "droite", etoiles(c.etoiles)));
-    b.appendChild(j);
-  });
-  const pied = el("div", "pied");
-  pied.appendChild(el("span", "", etoiles(l.etoiles) + " sur 16"));
-  pied.appendChild(el("span", "", "projeté " + nombre(l.total, 1) + " · cible " + donnees.cibles[palier]));
-  b.appendChild(pied);
-  return b;
-}
-
-function afficher() {
-  const boutons = document.getElementById("comptes");
-  boutons.replaceChildren();
-  donnees.comptes.forEach((c, i) => {
-    const b = el("button", "", c.alias);
-    b.type = "button";
-    b.setAttribute("aria-pressed", i === compte ? "true" : "false");
-    b.onclick = () => choisirCompte(i);
-    boutons.appendChild(b);
-  });
-
-  const c = donnees.comptes[compte];
+/* ---------- Hot Streak ---------- */
+function vueHotStreak(c, z) {
+  const st = etat(c), palier = st.palier, vies = st.vies;
+  const lu = c.etat_lu;
+  const libres = lu && !etatChoisi[c.alias] ? lu.vies : vies;
   const e = c.etats[palier + "-" + vies];
+  const cible = D.cibles[palier];
   const mixte = e.type === "mixte";
-  const nuit = c.lineups[palier] || [];
-  const lineups = mixte ? ((c.mixtes[e.fenetre] || {})[palier] || []) : nuit;
-  const z = document.getElementById("contenu");
-  z.replaceChildren();
 
-  z.appendChild(el("div", "etiquette", "Palier"));
-  z.appendChild(rangee([1, 2, 3, 4, 5, 6], palier, c.etat_lu && c.etat_lu.palier, "Palier", p => choisirEtat(p, vies)));
-  z.appendChild(el("div", "etiquette", "Vies restantes"));
-  z.appendChild(rangee([1, 2, 3, 4], vies, c.etat_lu && palier === c.etat_lu.palier ? c.etat_lu.vies : null, "Vies restantes", v => choisirEtat(palier, v)));
+  const b = el("div", "decision " + couleur(e, libres));
+  b.appendChild(el("div", "sur", "Hot Streak · palier " + palier));
+  let action, detail;
+  if (libres === 0) { action = "Tout est en jeu"; detail = "Aucune vie libre : rien à engager ce soir."; }
+  else if (mixte) { action = "Équipe sur " + e.duree + " soirs"; detail = "Résultat " + soirLong(e.fin) + " · contre " + pct(e.q1) + " en la résolvant cette nuit"; }
+  else if (e.n === 0) { action = "Attendre"; detail = e.raison.charAt(0).toUpperCase() + e.raison.slice(1); }
+  else { action = (e.libelle === "Jouer" ? "Jouer cette nuit" : "Brûler les vies") + (e.n > 1 ? " · " + e.n + " lineups" : ""); detail = "Seuil de réserve " + pct(e.seuil); }
+  b.appendChild(el("div", "action", action));
+  b.appendChild(el("div", "detail", detail));
+  if (libres > 0 && e.n > 0) {
+    const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(e.passe))); ch.appendChild(el("span", "", mixte ? "absences comprises" : "de passer")); b.appendChild(ch);
+  }
+  const puces = el("div", "puces");
+  [cible + " pts à faire", "❤️ " + libres + " vie" + (libres > 1 ? "s" : "") + " libre" + (libres > 1 ? "s" : "")]
+    .concat(lu && lu.engagees && !etatChoisi[c.alias] ? ["⏳ " + lu.engagees + " en jeu"] : [])
+    .concat(etatChoisi[c.alias] ? ["état choisi à la main"] : [])
+    .forEach(t => puces.appendChild(el("span", "puce", t)));
+  b.appendChild(puces);
+  z.appendChild(b);
 
-  // Décision
-  const classe = mixte ? "mixte" : e.n === 0 ? "attendre" : e.libelle === "Jouer" ? "jouer" : "bruler";
-  const bandeau = el("div", "bandeau " + classe);
-  bandeau.appendChild(el("div", "titre", mixte ? "Équipe sur " + e.duree + " soirs" : e.n === 0 ? "Attendre" : e.libelle === "Jouer" ? "Jouer cette nuit" : "Brûler les vies"));
-  bandeau.appendChild(el("div", "sous", mixte ? "1 lineup à engager ce soir, résultat " + jourLong(e.fin) : e.n === 0 ? "Aucune lineup ce soir" : e.n + (e.n > 1 ? " lineups résolues cette nuit" : " lineup résolue cette nuit")));
-  bandeau.appendChild(el("div", "raison", e.raison.charAt(0).toUpperCase() + e.raison.slice(1) + "."));
-  const ch = el("div", "chiffres");
-  [[e.n ? pct(e.passe) : pct(lineups.length ? lineups[0].q : 0), mixte ? "de passer, absences comprises" : e.n ? "de passer cette nuit" : "meilleure lineup"],
-   [pct(e.seuil), "seuil de réserve"],
-   [donnees.cibles[palier] + " pts", "cible"]].forEach(([v, t]) => {
-    const d = el("div"); d.appendChild(el("b", "", v)); d.appendChild(el("span", "", t)); ch.appendChild(d);
-  });
-  bandeau.appendChild(ch);
-  z.appendChild(bandeau);
-
-  // Lineups
+  if (libres === 0) return;
+  const lineups = mixte ? (((c.mixtes[e.fenetre] || {})[palier]) || []).slice(0, 1) : (c.lineups[palier] || []).slice(0, Math.max(e.n, 1));
   if (lineups.length) {
-    z.appendChild(el("h2", "", mixte ? "Équipe à engager ce soir" : e.n ? (e.n > 1 ? "Lineups à engager" : "Lineup à engager") : "Meilleure lineup du soir, non conseillée"));
-    lineups.slice(0, Math.max(e.n, 1)).forEach((l, i) => z.appendChild(blocLineup(l, mixte ? "Sur " + e.duree + " soirs" : "Lineup " + (i + 1))));
-    if (mixte) z.appendChild(el("div", "note", "Chaque joueur compte sur son prochain match. Risque d'absence pris en compte : " + nombre(100 * donnees.absence_par_jour, 1) + " % par jour d'écart et par joueur, " + donnees.absence_origine + "."));
-    const autres = mixte ? nuit : lineups.slice(Math.max(e.n, 1));
-    if (autres.length) {
-      const d = el("details");
-      d.appendChild(el("summary", "", mixte ? "Lineups résolues cette nuit, non retenues (" + autres.length + ")" : "Autres lineups du soir (" + autres.length + ")"));
-      autres.forEach((l, i) => d.appendChild(blocLineup(l, "Lineup " + (mixte ? i + 1 : Math.max(e.n, 1) + i + 1) + " · non retenue")));
-      z.appendChild(d);
-    }
-  } else {
-    z.appendChild(el("div", "vide", "Aucune lineup possible ce soir."));
-  }
-  z.appendChild(el("div", "note", "L'outil ne voit pas les cartes déjà engagées dans une lineup : vérifiez qu'elles sont libres."));
-
-  // Stratégie
-  z.appendChild(el("h2", "", "Stratégie du compte, d'ici la fin du set"));
-  const s = el("div", "bloc");
-  const t = el("table");
-  [["Soirs de match restants", String(donnees.soirs_restants)],
-   ["Gemmes attendues", nombre(e.gemmes)],
-   ["Essences attendues", nombre(e.essences)],
-   ["Espérance en euros", nombre(e.euros, 2) + " €"],
-   ["Paliers 4 franchis", nombre(e.tours, 2)],
-   ["Au moins un palier 5", pct(e.palier5)],
-   ["Au moins un palier 6", pct(e.palier6)],
-   ["Gain espéré, gemme à " + nombre(donnees.valeur_gemme, 2) + " €", nombre(e.gain, 2) + " €"]].forEach(([a, b]) => {
-    const tr = el("tr"); tr.appendChild(el("td", "", a)); tr.appendChild(el("td", "", b)); t.appendChild(tr);
-  });
-  s.appendChild(t);
-  s.appendChild(el("div", "note", "Calculé sur ce que " + c.nb_soirs_observes + " soirs ont offert à cette galerie de " + c.nb_cartes + " cartes. Missions de collection non comptées."));
-  z.appendChild(s);
-
-  // Soirs suivants (inutiles quand un palier bas est presque acquis ce soir)
-  const acquis = palier <= 3 && lineups.length && lineups[0].q > 0.9;
-  if (!acquis && c.soirs.length > 1) {
-    z.appendChild(el("h2", "", "Soirs suivants"));
-    const b = el("div", "bloc");
-    const tb = el("table");
-    const th = el("tr"); ["Soir", "Matchs", "Meilleure lineup"].forEach(x => th.appendChild(el("th", "", x))); tb.appendChild(th);
-    c.soirs.forEach((x, i) => {
-      const tr = el("tr", i === 0 ? "ce-soir" : "");
-      tr.appendChild(el("td", "", i === 0 ? "Ce soir" : jour(x.soir)));
-      tr.appendChild(el("td", "", String(x.nb_matchs)));
-      tr.appendChild(el("td", "", pct(x.q[palier - 1])));
-      tb.appendChild(tr);
+    const k = el("div", "carte");
+    const h = el("div", "entete-carte"); h.appendChild(el("h2", "", e.n === 0 ? "Meilleure lineup, non conseillée" : mixte ? "Équipe à engager ce soir" : "À engager cette nuit")); k.appendChild(h);
+    lineups.forEach((l, i) => {
+      if (lineups.length > 1) { const s = el("div", "sous-titre"); s.appendChild(el("span", "", "Lineup " + (i + 1))); s.appendChild(el("span", "", pct(l.q))); k.appendChild(s); }
+      k.appendChild(listeJoueurs(l.cartes, l.total, l.etoiles, cible));
     });
-    b.appendChild(tb);
-    b.appendChild(el("div", "note", "Lineups résolues dans la nuit de chaque soir. Probabilités réduites selon le risque d'absence : les blessures ne sont pas encore connues."));
-    z.appendChild(b);
-  }
-
-  // Douteux
-  if (c.douteux.length) {
-    z.appendChild(el("h2", "", "Joueurs douteux, écartés ce soir"));
-    const b = el("div", "bloc");
-    c.douteux.forEach(d => {
-      const j = el("div", "joueur");
-      const nom = el("div", "nom", d.nom); nom.appendChild(el("span", "pastille", d.statut)); j.appendChild(nom);
-      j.appendChild(el("div", "pts", nombre(d.points, 1)));
-      j.appendChild(el("div", "detail", "projection s'il joue"));
-      j.appendChild(el("div", "droite", etoiles(d.etoiles)));
-      b.appendChild(j);
-    });
-    const avec = c.q_avec_douteux[palier];
-    if (avec !== undefined && lineups.length) {
-      b.appendChild(el("div", "note", "S'ils jouaient tous, la meilleure lineup de ce palier passerait de " + pct(lineups[0].q) + " à " + pct(avec) + "."));
+    if (mixte) k.appendChild(el("div", "note", "Chaque joueur compte sur son prochain match. Risque d'absence : " + pct(D.absence_par_jour) + " par jour d'écart et par joueur."));
+    const eng = c.engages || {};
+    if (eng.reconnus && eng.reconnus.length) {
+      const v = el("div", "verrous"); v.appendChild(el("span", "etiquette", "🔒 Écartés, déjà engagés :"));
+      eng.reconnus.forEach(n => v.appendChild(el("span", "verrou", n))); k.appendChild(v);
     }
-    z.appendChild(b);
+    if (eng.inconnus && eng.inconnus.length) k.appendChild(el("div", "alerte", "Non reconnus dans engages.yaml : " + eng.inconnus.join(", ")));
+    if (lu && lu.engagees && !(eng.reconnus && eng.reconnus.length))
+      k.appendChild(el("div", "alerte", lu.engagees + " équipe(s) en jeu, aucun joueur signalé : vérifie qu'aucun n'est déjà pris."));
+    if (c.plans_b && c.plans_b.length && !etatChoisi[c.alias]) {
+      const d = el("details"); d.appendChild(el("summary", "", "🔁 Si un douteux est confirmé"));
+      c.plans_b.forEach(p => d.appendChild(el("div", "note", p.joueur + " (" + p.statut + ") : remplace " + p.sortants.join(", ") + " par " + p.entrants.join(", ") + " → " + pct(p.q) + " au lieu de " + pct(p.q_sans))));
+      k.appendChild(d);
+    }
+    // Changer l'état à la main
+    const d = el("details"); d.appendChild(el("summary", "", "🎚️ Changer le palier ou les vies"));
+    d.appendChild(el("div", "etiquette", "Palier"));
+    const cp = el("div", "choix");
+    [1, 2, 3, 4, 5, 6].forEach(p => { const bt = el("button", "", String(p)); bt.setAttribute("aria-pressed", p === palier); if (lu && p === lu.palier) bt.appendChild(el("span", "lu", "lu")); bt.onclick = () => choisir(c, p, vies); cp.appendChild(bt); });
+    d.appendChild(cp);
+    d.appendChild(el("div", "etiquette", "Vies libres"));
+    const cv = el("div", "choix vies");
+    [1, 2, 3, 4].forEach(v => { const bt = el("button", "", String(v)); bt.setAttribute("aria-pressed", v === vies); bt.onclick = () => choisir(c, palier, v); cv.appendChild(bt); });
+    d.appendChild(cv);
+    if (etatChoisi[c.alias]) { const r = el("button", "", "Revenir à l'état lu dans Sorare"); r.className = "lien"; r.style.width = "100%"; r.style.border = "0"; r.onclick = () => { delete etatChoisi[c.alias]; memo("etat:" + c.alias, null); afficher(); }; d.appendChild(r); }
+    if (etatChoisi[c.alias]) d.open = true;
+    k.appendChild(d);
+    z.appendChild(k);
   }
+}
+function choisir(c, palier, vies) { etatChoisi[c.alias] = { palier, vies }; memo("etat:" + c.alias, etatChoisi[c.alias]); afficher(); }
 
-  const lien = el("a", "lien", "Ouvrir Sorare");
-  lien.href = "https://sorare.com/fr/nba"; lien.rel = "noopener";
-  z.appendChild(lien);
+/* ---------- Squad ---------- */
+function vueSquad(c, z) {
+  const s = c.squad; if (!s) return;
+  const k = el("div", "carte");
+  const h = el("div", "entete-carte"); h.appendChild(el("h2", "", "👥 Squad")); h.appendChild(el("span", "badge jour", soirLong(s.journee))); k.appendChild(h);
+  k.appendChild(listeJoueurs(s.cartes, s.total, s.etoiles));
+  k.appendChild(el("div", "note", "Meilleur total attendu de la journée (8 h → 8 h). Indépendant du Hot Streak : mêmes joueurs possibles."));
+  z.appendChild(k);
 }
 
-function horodatage() {
-  const maj = document.getElementById("maj");
-  const quand = new Date(donnees.calcule_le);
-  const ageH = (Date.now() - quand.getTime()) / 36e5;
-  const texte = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }).format(quand);
-  maj.textContent = "Calculé " + texte + (ageH > 12 ? " · il y a plus de 12 heures" : "");
-  maj.classList.toggle("vieux", ageH > 12);
+/* ---------- Joueur du jour (défi +7) ---------- */
+function vueDefi(c, z) {
+  const liste = c.defi || []; if (!liste.length) return;
+  const x = liste[0];
+  const k = el("div", "carte");
+  const h = el("div", "entete-carte"); h.appendChild(el("h2", "", "🎯 Joueur du jour")); h.appendChild(el("span", "etiquette", "défi +7 · 2 000 essences")); k.appendChild(h);
+  const g = el("div", "defi");
+  const gauche = el("div");
+  gauche.appendChild(el("div", "qui", x.nom));
+  gauche.appendChild(el("div", "sous", quand(x.date) + " · " + x.adversaire));
+  const o = el("div", "objectif");
+  [["Objectif " + nb(x.seuil) + " pts", "bonus"], ["L10 " + nb(x.l10), "jour"], ["Projeté " + nb(x.projection, 1), "jour"]].forEach(([t, cl]) => o.appendChild(el("span", "badge " + cl, t)));
+  gauche.appendChild(o);
+  g.appendChild(gauche);
+  const a = el("div", "anneau");
+  const deg = Math.round(360 * x.proba);
+  a.style.background = "conic-gradient(var(--vert) " + deg + "deg, var(--surface-2) 0)";
+  const ai = el("div"); const ab = el("div"); ab.appendChild(el("b", "", pct(x.proba))); ab.appendChild(el("span", "", "de réussir")); ai.appendChild(ab); a.appendChild(ai);
+  g.appendChild(a);
+  k.appendChild(g);
+  if (liste.length > 1) {
+    const d = el("details"); d.appendChild(el("summary", "", "Autres candidats"));
+    liste.slice(1).forEach(y => d.appendChild(ligneJoueur({ nom: y.nom, date: y.date, adversaire: y.adversaire }, pct(y.proba), "objectif " + nb(y.seuil))));
+    k.appendChild(d);
+  }
+  z.appendChild(k);
+}
+
+/* ---------- Bilan et soirs ---------- */
+function vueBilan(c, z) {
+  const st = etat(c); const e = c.etats[st.palier + "-" + st.vies];
+  const k = el("div", "carte");
+  const h = el("div", "entete-carte"); h.appendChild(el("h2", "", "📈 D'ici la fin du set")); h.appendChild(el("span", "etiquette", D.soirs_restants + " soirs")); k.appendChild(h);
+  const t = el("div", "tuiles");
+  [[nb(e.gemmes), "gemmes 💎"], [nb(e.euros, 1) + " €", "euros espérés"], [pct(e.palier5), "palier 5 au moins une fois"], [nb(e.essences), "essences"]]
+    .forEach(([v, l]) => { const d = el("div", "tuile"); d.appendChild(el("b", "", v)); d.appendChild(el("span", "", l)); t.appendChild(d); });
+  k.appendChild(t);
+  if (c.soirs && c.soirs.length > 1) {
+    k.appendChild(el("div", "sous-titre", "Meilleure lineup de la nuit, palier " + st.palier));
+    const br = el("div", "barres");
+    const max = Math.max(...c.soirs.map(s => s.q[st.palier - 1]), 0.0001);
+    c.soirs.forEach((s, i) => {
+      const r = el("div", "barre");
+      r.appendChild(el("span", "", i === 0 ? "Ce soir" : soirCourt(s.soir)));
+      const p = el("div", "piste"); const f = el("i"); f.style.width = Math.max(3, 100 * s.q[st.palier - 1] / max) + "%"; p.appendChild(f); r.appendChild(p);
+      r.appendChild(el("span", "val", pct(s.q[st.palier - 1])));
+      br.appendChild(r);
+    });
+    k.appendChild(br);
+  }
+  z.appendChild(k);
+}
+
+/* ---------- Page ---------- */
+function afficher() {
+  const ong = document.getElementById("onglets");
+  ong.replaceChildren();
+  D.comptes.forEach((c, i) => {
+    const st = etat(c); const e = c.etats[st.palier + "-" + st.vies];
+    const libres = c.etat_lu && !etatChoisi[c.alias] ? c.etat_lu.vies : st.vies;
+    const b = el("button"); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", i === compte);
+    const p = el("span", "point"); p.style.background = "var(--" + couleur(e, libres) + ")"; b.appendChild(p);
+    b.appendChild(document.createTextNode(c.alias));
+    b.onclick = () => { compte = i; memo("onglet", i); afficher(); window.scrollTo({ top: 0 }); };
+    ong.appendChild(b);
+  });
+  const c = D.comptes[compte];
+  const z = document.getElementById("vue");
+  z.replaceChildren();
+  vueHotStreak(c, z);
+  vueSquad(c, z);
+  vueDefi(c, z);
+  vueBilan(c, z);
+  const a = el("a", "lien", "Ouvrir Sorare"); a.href = "https://sorare.com/fr/nba"; a.rel = "noopener"; z.appendChild(a);
 }
 
 fetch("donnees.json", { cache: "no-store" })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { donnees = d; horodatage(); choisirCompte(0); })
-  .catch(() => { document.getElementById("maj").textContent = "Données indisponibles."; });
+  .then(d => {
+    D = d;
+    const quandCalc = new Date(D.calcule_le), age = (Date.now() - quandCalc) / 36e5;
+    const m = document.getElementById("maj");
+    m.textContent = (age > 12 ? "⚠️ " : "") + "maj " + fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(quandCalc);
+    m.classList.toggle("vieux", age > 12);
+    D.comptes.forEach(c => { const s = memo("etat:" + c.alias); if (s && c.etats[s.palier + "-" + s.vies]) etatChoisi[c.alias] = s; });
+    const o = memo("onglet"); if (o !== null && o < D.comptes.length) compte = o;
+    document.getElementById("pied").textContent = "Gemme comptée " + nb(D.valeur_gemme, 2) + " € · risque d'absence " + pct(D.absence_par_jour) + " par jour · l'outil ne soumet rien à Sorare.";
+    afficher();
+  })
+  .catch(() => { document.getElementById("maj").textContent = "Données indisponibles"; document.getElementById("vue").appendChild(el("div", "vide", "Impossible de charger le calcul.")); });
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
