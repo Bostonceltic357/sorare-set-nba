@@ -58,6 +58,9 @@ def preparer(source: str, destination: str, mot_de_passe: str) -> None:
         paquet = chiffrer(f.read(), mot_de_passe)
     with open(os.path.join(destination, SORTIE_CHIFFREE), "w", encoding="utf-8") as f:
         json.dump(paquet, f)
+    # Sans 404.html, Cloudflare Pages renvoie index.html pour tout fichier absent : on l'empêche
+    with open(os.path.join(destination, "404.html"), "w", encoding="utf-8") as f:
+        f.write("<!doctype html><meta charset=utf-8><title>Introuvable</title><p>Introuvable.</p>")
     # Garde-fou : aucun fichier de données en clair dans ce qui part en ligne
     publies = set(os.listdir(destination))
     assert "donnees.json" not in publies, "données en clair dans le dossier publié"

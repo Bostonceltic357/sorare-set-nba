@@ -418,8 +418,10 @@ function ecranMotDePasse(paquet, message) {
 async function charger() {
   const echec = () => { document.getElementById("maj").textContent = "Données indisponibles"; document.getElementById("vue").replaceChildren(el("div", "vide", "Impossible de charger le calcul.")); };
   try {
+    // En local, les données sont en clair. En ligne, Cloudflare renvoie la page elle-même pour un fichier
+    // absent (code 200, contenu HTML) : on ne retient la réponse que si c'est bien du JSON.
     const clair = await fetch("donnees.json", { cache: "no-store" });
-    if (clair.ok) return demarrer(await clair.json());
+    if (clair.ok && (clair.headers.get("content-type") || "").includes("json")) return demarrer(await clair.json());
     const rep = await fetch("donnees.chiffrees.json", { cache: "no-store" });
     if (!rep.ok) return echec();
     const paquet = await rep.json();
