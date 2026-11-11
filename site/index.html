@@ -92,8 +92,10 @@ button { font: inherit; color: inherit; }
   background: linear-gradient(160deg, #3a3170, #1c173d); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 6px 14px rgba(0,0,0,.45); }
 .visuel img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .visuel .sans { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 900; font-size: 18px; color: var(--violet-2); padding: 4px; text-align: center; }
-.visuel .ed { position: absolute; top: 4px; right: 4px; font-size: 9.5px; font-weight: 900; padding: 1px 5px; border-radius: 5px; background: rgba(124, 92, 255, .92); color: #fff; }
-.visuel .ed.fort { background: linear-gradient(135deg, #ff9f43, #ff5d8f); }
+/* Bonus d'édition : sous la carte, pour ne pas cacher le visuel */
+.ed { height: 15px; line-height: 15px; font-size: 10.5px; font-weight: 900; color: var(--violet-2); margin-top: -2px; }
+.ed.fort { color: #ff9f6b; }
+.ed:empty { visibility: hidden; }
 .score { min-width: 40px; text-align: center; font-weight: 900; font-size: 13px; border-radius: 99px; padding: 2px 8px; font-variant-numeric: tabular-nums; }
 .score.joue { background: var(--vert); color: #06210f; }
 .score.joue.faible { background: var(--vert-2); }
@@ -262,8 +264,8 @@ function carteJeu(c, opts = {}) {
     v.appendChild(im);
   } else v.appendChild(el("div", "sans", initiales(c.nom)));
   const b = bonusPct(c);
-  if (b > 0) v.appendChild(el("span", "ed" + (b >= 15 ? " fort" : ""), "+" + b + "%"));
   k.appendChild(v);
+  k.appendChild(el("div", "ed" + (b >= 15 ? " fort" : ""), b > 0 ? "+" + b + " %" : ""));
   if (opts.nom) k.appendChild(el("div", "nom-carte", c.nom));
   if (opts.score !== false) {
     if (c.joue) k.appendChild(el("div", "score joue" + (c.points < 20 ? " nul" : c.points < 35 ? " faible" : ""), nb(c.points, 0)));
