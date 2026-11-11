@@ -1,12 +1,12 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 18:23** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 18:29** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 3 soirs · 8,2 % | ⚪ tout est en jeu | 🟢 jouer ×4 · 90 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | ⚪ tout est en jeu | 🟢 jouer ×4 · 90 % |
 | 👥 Squad | 178 pts | 191 pts | 195 pts |
 | 🎯 Défi +7 | Collier · 48 % | Cain · 47 % | Cain · 47 % |
 
@@ -16,11 +16,11 @@ Mis à jour **mercredi 11 novembre à 18:23** · 46 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 42 | 2,8 € | 2,8 % |
-| Martin | P2 · 0 libre + 1 en jeu | 65 | 41,7 € | 26 % |
+| William | P4 · 0 libre + 2 en jeu | 42 | 2,8 € | 2,8 % |
+| Martin | P2 · 0 libre + 1 en jeu | 64 | 21,6 € | 18 % |
 | Marie | P2 · 4 libres | 43 | 1,3 € | 1,3 % |
 
-Martin porte 91 % de l'espérance en euros des comptes.
+Martin porte 84 % de l'espérance en euros des comptes.
 
 ---
 
@@ -28,41 +28,9 @@ Martin porte 91 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
+❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🔵 Équipe sur 3 soirs · résultat vendredi 13**
-
-**8,2 %** de passer (absences comprises) · seuil de réserve 2,7 %
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | ven. 02:00 | 3 | 47,2 |
-| Jalen Johnson | sam. 02:00 | 4 | 47,0 |
-| Karl-Anthony Towns | jeu. 01:00 | 3,5 | 42,5 |
-| Paul Reed | ven. 01:00 | 2,5 | 39,4 |
-| Anthony Black ✨ | jeu. 03:00 | 2,5 | 39,1 |
-| | | **15,5** | **215,1** |
-
-> Équipe résolue vendredi 13 soir : 8,2 %, risque d'absence compris, contre 1,8 % en la résolvant cette nuit.
-
-> ⚠️ 1 équipe en jeu, mais aucun joueur signalé dans engages.yaml : remplace ceux qui sont déjà pris.
-
-<details><summary>🔁 Plans B si un douteux est confirmé</summary>
-
-- **Brandon Miller** (GTD) : remplace Paul Reed par Brandon Miller → **11 %** au lieu de 8,2 %
-
-</details>
-
-<details><summary>❤️ Avec un autre nombre de vies</summary>
-
-| Vies | Conseil | Chance |
-| :-- | :-- | --: |
-| 1 | 🔵 Équipe sur 3 soirs · résultat vendredi 13 | 8,2 % |
-| 2 | 🔵 Équipe sur 2 soirs · résultat jeudi 12 | 5,6 % |
-| 3 | 🔵 Équipe sur 2 soirs · résultat jeudi 12 | 5,6 % |
-| 4 | 🔵 Équipe sur 2 soirs · résultat jeudi 12 | 5,6 % |
-
-</details>
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 ### 👥 Squad · mercredi 11 · 178 pts attendus
 
@@ -99,7 +67,11 @@ Martin porte 91 % de l'espérance en euros des comptes.
 
 ❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**
+
+**⚖️ Arbitrage des équipes en jeu** : 64 % → **75 %** de passer le palier
+
+- Modifier l'équipe en attente Jokić, Davis, Sharpe, Bane, Buzelis : Nikola Jokić, LaMelo Ball, Paul Reed, Desmond Bane, Darius Garland (75 %)
 
 ### 👥 Squad · mercredi 11 · 191 pts attendus
 
@@ -126,7 +98,7 @@ Martin porte 91 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **65 💎**, 22 866 essences, **41,7 €** espérés · palier 5 : 26 %
+📈 D'ici la fin du set : **64 💎**, 25 086 essences, **21,6 €** espérés · palier 5 : 18 %
 
 ---
 
