@@ -1,13 +1,13 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 13:08** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 13:17** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | ⚪ tout est en jeu | ⚪ tout est en jeu | 🟢 jouer ×4 · 93 % |
-| 👥 Squad | 179 pts | 194 pts | 204 pts |
+| 👥 Squad | 178 pts | 194 pts | 204 pts |
 | 🎯 Défi +7 | Collier · 80 % | Cain · 62 % | Cain · 62 % |
 
 🟢 jouer cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · 🔴 brûler les vies · ✨ édition à bonus
@@ -17,8 +17,8 @@ Mis à jour **mercredi 11 novembre à 13:08** · 46 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 0 libre + 3 en jeu | 17 | 0,0 € | < 0,1 % |
-| Martin | P2 · 0 libre + 1 en jeu | 65 | 39,8 € | 24 % |
-| Marie | P2 · 4 libres | 43 | 1,8 € | 1,8 % |
+| Martin | P2 · 0 libre + 1 en jeu | 65 | 43,4 € | 27 % |
+| Marie | P2 · 4 libres | 43 | 2,0 € | 2,0 % |
 
 Martin porte 96 % de l'espérance en euros des comptes.
 
@@ -34,14 +34,14 @@ Martin porte 96 % de l'espérance en euros des comptes.
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mercredi 11 · 179 pts attendus
+### 👥 Squad · mercredi 11 · 178 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Karl-Anthony Towns | jeu. 01:00 | 3,5 | 41,1 |
 | Anthony Black ✨ | jeu. 03:00 | 2,5 | 40,2 |
 | Deni Avdija ✨ | jeu. 04:00 | 3,5 | 39,8 |
-| Julius Randle | jeu. 02:00 | 3 | 37,0 |
+| Julius Randle | jeu. 02:00 | 3 | 36,9 |
 | Austin Reaves | jeu. 02:00 | 3,5 | 36,7 |
 | | | **16** | **178,5** |
 
@@ -53,13 +53,13 @@ Martin porte 96 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Day'Ron Sharpe | 31 | 33,6 | 51 % |
+| Day'Ron Sharpe | 31 | 33,5 | 51 % |
 | Keon Ellis | 23 | 25,1 | 50 % |
 | Miles McBride | 20 | 21,7 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **17 💎**, 28 895 essences, **0,0 €** espérés · palier 5 : < 0,1 %
+📈 D'ici la fin du set : **17 💎**, 28 830 essences, **0,0 €** espérés · palier 5 : < 0,1 %
 
 ---
 
@@ -76,11 +76,11 @@ Martin porte 96 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Nikola Jokić | jeu. 02:00 | 5 | 56,2 |
-| Anthony Davis ✨ | jeu. 01:00 | 4 | 47,8 |
+| Anthony Davis ✨ | jeu. 01:00 | 4 | 47,9 |
 | Desmond Bane ✨ | jeu. 03:00 | 3 | 43,0 |
-| Day'Ron Sharpe | jeu. 02:00 | 2 | 33,6 |
-| Matas Buzelis ✨ | jeu. 02:00 | 2 | 31,1 |
-| | | **16** | **194,2** |
+| Day'Ron Sharpe | jeu. 02:00 | 2 | 33,5 |
+| Ryan Rollins | jeu. 02:00 | 2 | 30,5 |
+| | | **16** | **194,3** |
 
 ### 🎯 Défi +7 · Jamal Cain
 
@@ -92,11 +92,11 @@ Martin porte 96 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Brice Sensabaugh | 20 | 23,7 | 61 % |
 | Desmond Bane | 37 | 40,9 | 53 % |
-| Day'Ron Sharpe | 31 | 33,6 | 51 % |
+| Day'Ron Sharpe | 31 | 33,5 | 51 % |
 
 </details>
 
-📈 D'ici la fin du set : **65 💎**, 23 531 essences, **39,8 €** espérés · palier 5 : 24 %
+📈 D'ici la fin du set : **65 💎**, 23 092 essences, **43,4 €** espérés · palier 5 : 27 %
 
 ---
 
@@ -119,7 +119,7 @@ Lineup 1 · 79 %
 | Desmond Bane ✨ | jeu. 03:00 | 3 | 45,0 |
 | Damian Lillard ✨ | jeu. 04:00 | 3 | 42,3 |
 | Aaron Gordon ✨ | jeu. 02:00 | 2 | 35,3 |
-| | | **16** | **220,1** |
+| | | **16** | **220,2** |
 
 Lineup 2 · 48 %
 
@@ -129,18 +129,18 @@ Lineup 2 · 48 %
 | Julius Randle ✨ | jeu. 02:00 | 3 | 40,6 |
 | Jalen Brunson | jeu. 01:00 | 4 | 39,3 |
 | Anthony Black | jeu. 03:00 | 2,5 | 36,6 |
-| De'Aaron Fox ✨ | jeu. 02:00 | 2,5 | 34,4 |
-| | | **16** | **193,8** |
+| De'Aaron Fox ✨ | jeu. 02:00 | 2,5 | 34,3 |
+| | | **16** | **193,7** |
 
 Lineup 3 · 29 %
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Zion Williamson | jeu. 02:00 | 3,5 | 37,1 |
-| Trae Young | jeu. 01:00 | 3,5 | 37,0 |
+| Trae Young | jeu. 01:00 | 3,5 | 37,1 |
+| Zion Williamson | jeu. 02:00 | 3,5 | 37,0 |
 | James Harden ✨ | jeu. 01:00 | 3 | 36,2 |
 | Amen Thompson | jeu. 03:30 | 3 | 35,9 |
-| Day'Ron Sharpe | jeu. 02:00 | 2 | 33,6 |
+| Day'Ron Sharpe | jeu. 02:00 | 2 | 33,5 |
 | | | **15** | **179,7** |
 
 Lineup 4 · 9,6 %
@@ -154,7 +154,7 @@ Lineup 4 · 9,6 %
 | Yaxel Lendeborg | jeu. 03:30 | 3,5 | 31,3 |
 | | | **14,5** | **160,4** |
 
-> 79,1 % cette nuit, au-dessus du seuil de 10,0 %.
+> 79,2 % cette nuit, au-dessus du seuil de 10,0 %.
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
@@ -188,11 +188,11 @@ Lineup 4 · 9,6 %
 | :-- | --: | --: | --: |
 | Brice Sensabaugh | 20 | 23,7 | 61 % |
 | Desmond Bane | 37 | 40,9 | 53 % |
-| Day'Ron Sharpe | 31 | 33,6 | 51 % |
+| Day'Ron Sharpe | 31 | 33,5 | 51 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 31 380 essences, **1,8 €** espérés · palier 5 : 1,8 %
+📈 D'ici la fin du set : **43 💎**, 31 326 essences, **2,0 €** espérés · palier 5 : 2,0 %
 
 ---
 
