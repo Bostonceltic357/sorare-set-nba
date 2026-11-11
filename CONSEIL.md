@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 11 novembre à 13:17** · 46 soirs de match avant la fin du set
+Mis à jour **mercredi 11 novembre à 13:52** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
