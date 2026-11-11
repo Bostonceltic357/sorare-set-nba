@@ -473,3 +473,41 @@ def journee_squad(matchs: Iterable[dict], apres: str) -> str | None:
         debuts[s] = min(debuts.get(s, m["date"]), m["date"])
     a_venir = sorted(s for s, d in debuts.items() if d > apres)
     return a_venir[0] if a_venir else None
+
+
+# --------------------------------------------------------------------------
+# Défi quotidien « +7 » : un joueur qui fait au moins son L10 + 7 points, et au moins 20 points
+# --------------------------------------------------------------------------
+
+DEFI_ECART = 7.0
+DEFI_MINIMUM = 20.0
+
+
+def seuil_defi(l10: float) -> float:
+    return max(DEFI_MINIMUM, l10 + DEFI_ECART)
+
+
+def proba_seuil(projection: float, sigma: float, seuil: float, residus: np.ndarray | None) -> float:
+    """Chance qu'un joueur marque au moins `seuil`, avec la distribution réelle des écarts à la projection.
+
+    Les écarts réels comprennent les joueurs projetés qui n'ont finalement pas joué : ce risque est inclus.
+    """
+    if sigma <= 0:
+        return float(projection >= seuil)
+    z = (seuil - projection) / sigma
+    if residus is None or len(residus) == 0:
+        return 0.5 * math.erfc(z / math.sqrt(2))
+    return float(np.mean(residus >= z))
+
+
+def candidats_defi(candidats: Iterable[dict], joueurs: dict[str, dict], residus: np.ndarray | None) -> list[dict]:
+    """Joueurs du jour classés par chance de réussir le défi. Le bonus d'édition ne compte pas : c'est le score du joueur."""
+    liste = []
+    for c in candidats:
+        l10 = (joueurs.get(c["joueur"]) or {}).get("l10")
+        if l10 is None or not c["projection"]:
+            continue
+        sigma = dispersion_brute((joueurs[c["joueur"]] or {}).get("scores15", ()), c["projection"])
+        seuil = seuil_defi(l10)
+        liste.append({**c, "l10": l10, "seuil": seuil, "proba": proba_seuil(c["projection"], sigma, seuil, residus)})
+    return sorted(liste, key=lambda x: -x["proba"])

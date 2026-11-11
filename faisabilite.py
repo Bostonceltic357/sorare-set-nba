@@ -111,7 +111,8 @@ query($slug: String!, $apres: String) { user(slug: $slug) {
 Q_JOUEURS = """
 query($slugs: [String!]) { players(slugs: $slugs) { slug displayName activeClub { slug }
   activeInjuries { status kind expectedEndDate }
-  ... on NBAPlayer { gameplayTierStars(gameMode: SET) rawPlayerGameScores(last: 15) } } }
+  ... on NBAPlayer { gameplayTierStars(gameMode: SET) rawPlayerGameScores(last: 15)
+    l10: averageScore(type: LAST_TEN_PLAYED_SO5_AVERAGE_SCORE) } } }
 """
 
 Q_CALENDRIER = """
@@ -164,6 +165,7 @@ def lire_joueurs(c: Client, slugs: list[str]) -> dict[str, dict]:
                 "etoiles": j.get("gameplayTierStars"),
                 "scores15": [s for s in (j.get("rawPlayerGameScores") or []) if s is not None],
                 "blessures": j.get("activeInjuries") or [],
+                "l10": j.get("l10"),
             }
     return joueurs
 

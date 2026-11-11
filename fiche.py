@@ -1,7 +1,8 @@
-"""Fiche conseil en Markdown, lisible dans l'appli GitHub sur téléphone (dépôt privé, rien de publié).
+"""Fiche conseil en Markdown, lisible dans l'appli GitHub ou Safari sur téléphone (dépôt privé, rien de publié).
 
 Écrite à chaque passage à partir de site/donnees.json : CONSEIL.md, à la racine du dépôt.
-Une section par compte, sur l'état lu dans Sorare. Tableaux étroits, pour un écran de téléphone.
+En tête, un tableau « ce soir en un coup d'œil » ; puis une section par compte : Hot Streak, Squad, défi +7.
+Tableaux étroits pour un écran de téléphone, détails repliés.
 
 Usage : python fiche.py [site/donnees.json] [CONSEIL.md]
 """
@@ -17,6 +18,7 @@ RACINE = os.path.dirname(os.path.abspath(__file__))
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
         "novembre", "décembre"]
+PASTILLES = {"mixte": "🔵", "Jouer": "🟢", "Attendre": "🟡", "Brûler les vies": "🔴", "rien": "⚪"}
 
 try:
     from zoneinfo import ZoneInfo
@@ -24,6 +26,10 @@ try:
 except Exception:                               # sans base de fuseaux : l'édition est entièrement à UTC+1
     PARIS = timezone(timedelta(hours=1))
 
+
+# --------------------------------------------------------------------------
+# Formats
+# --------------------------------------------------------------------------
 
 def paris(iso: str) -> datetime:
     return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(PARIS)
@@ -52,6 +58,20 @@ def nombre(x: float, decimales: int = 0) -> str:
     return ("{:,.%df}" % decimales).format(x).replace(",", " ").replace(".", ",")
 
 
+def etoiles(x: float) -> str:
+    return nombre(x, 1 if x % 1 else 0)
+
+
+# --------------------------------------------------------------------------
+# Décision Hot Streak
+# --------------------------------------------------------------------------
+
+def etat_courant(c: dict) -> dict | None:
+    if not c.get("etat_lu"):
+        return None
+    return c["etats"]["%d-%d" % (c["etat_lu"]["palier"], max(1, c["etat_lu"]["vies"]))]
+
+
 def titre_decision(e: dict) -> str:
     if e["type"] == "mixte":
         return "Équipe sur %d soirs · résultat %s" % (e["duree"], nom_du_soir(e["fin"]))
@@ -61,96 +81,74 @@ def titre_decision(e: dict) -> str:
     return "%s · %d lineup%s" % (libelle, e["n"], "s" if e["n"] > 1 else "")
 
 
-def tableau_lineup(l: dict) -> list[str]:
-    lignes = ["| Joueur | Match | ★ | Pts |", "| --- | --- | --- | --- |"]
-    for c in l["cartes"]:
-        nom = c["nom"] + (" (%s +%d %%)" % (c["edition"], c["bonus"]) if c["bonus"] else "")
-        lignes.append("| %s | %s %s | %s | %s |" % (nom, quand(c["date"]), c["adversaire"],
-                                                 nombre(c["etoiles"], 1 if c["etoiles"] % 1 else 0), nombre(c["points"], 1)))
-    lignes.append("| **Total** | | **%s** | **%s** |" % (nombre(l["etoiles"], 1 if l["etoiles"] % 1 else 0), nombre(l["total"], 1)))
+def pastille(e: dict | None, libres: int = 1) -> str:
+    if e is None or libres == 0:
+        return PASTILLES["rien"]
+    return PASTILLES["mixte"] if e["type"] == "mixte" else PASTILLES[e["libelle"]]
+
+
+def resume_decision(c: dict) -> str:
+    """Une cellule du tableau d'en tête : pastille, action, chance."""
+    e = etat_courant(c)
+    if e is None:
+        return "état non lu"
+    if c["etat_lu"]["vies"] == 0:
+        return "⚪ tout est en jeu"
+    if e["type"] == "mixte":
+        return "🔵 %d soirs · %s" % (e["duree"], pct(e["passe"]))
+    if e["n"] == 0:
+        return "🟡 attendre"
+    mot = "brûler" if e["libelle"] == "Brûler les vies" else "jouer"
+    return "%s %s%s · %s" % (pastille(e), mot, " ×%d" % e["n"] if e["n"] > 1 else "", pct(e["passe"]))
+
+
+def tableau_joueurs(cartes: list[dict], total: float | None = None, nb_etoiles: float | None = None) -> list[str]:
+    lignes = ["| Joueur | Quand | ★ | Pts |", "| :-- | :-- | --: | --: |"]
+    for c in cartes:
+        nom = c["nom"] + (" ✨" if c.get("bonus") else "")
+        lignes.append("| %s | %s | %s | %s |" % (nom, quand(c["date"]), etoiles(c["etoiles"]), nombre(c["points"], 1)))
+    if total is not None:
+        lignes.append("| | | **%s** | **%s** |" % (etoiles(nb_etoiles), nombre(total, 1)))
     return lignes
 
 
-def bloc_squad(c: dict) -> list[str]:
-    """Mode Squad, indépendant du Hot Streak : la meilleure équipe de la journée, au total attendu."""
-    sq = c.get("squad")
-    if not sq:
-        return []
-    return (["### Squad · journée de %s : %s points attendus" % (nom_du_soir(sq["journee"]), nombre(sq["total"], 0)), ""]
-            + tableau_lineup({"cartes": sq["cartes"], "etoiles": sq["etoiles"], "total": sq["total"]}) + [""])
+# --------------------------------------------------------------------------
+# Sections
+# --------------------------------------------------------------------------
+
+def en_tete(d: dict) -> list[str]:
+    calcul = paris(d["calcule_le"])
+    age = (datetime.now(timezone.utc) - datetime.fromisoformat(d["calcule_le"].replace("Z", "+00:00"))).total_seconds() / 3600
+    out = ["# 🏀 Sorare Set NBA", "",
+           "Mis à jour **%s %d %s à %s** · %d soirs de match avant la fin du set" % (
+               JOURS[calcul.weekday()], calcul.day, MOIS[calcul.month - 1], calcul.strftime("%H:%M"), d["soirs_restants"]), ""]
+    if age > 12:
+        out += ["> ⚠️ **Calcul vieux de plus de 12 heures** : un passage a raté. Onglet Actions → Passage → Run workflow.", ""]
+    return out
 
 
-def section_compte(c: dict, d: dict) -> list[str]:
-    out = ["## %s" % c["alias"], ""]
-    if not c["etat_lu"]:
-        out += ["État du tableau non lu dans Sorare.", ""]
-        return out
-    palier, libres = c["etat_lu"]["palier"], c["etat_lu"]["vies"]
-    engagees = c["etat_lu"].get("engagees", 0)
-    vies = max(1, libres)
-    cible = d["cibles"][str(palier)]
-    e = c["etats"]["%d-%d" % (palier, vies)]
-    out += ["Palier **%d** (cible %d) · **%d** vie%s libre%s%s · %d cartes" % (
-        palier, cible, libres, "s" if libres > 1 else "", "s" if libres > 1 else "",
-        " · **%d** équipe%s déjà en jeu" % (engagees, "s" if engagees > 1 else "") if engagees else "", c["nb_cartes"]), ""]
-    if engagees:
-        out += ["> Le conseil porte sur les vies libres. Si une équipe en jeu passe le palier, celle-ci sera annulée "
-                "sans coût. L'outil ne voit pas les joueurs déjà engagés : choisis des remplaçants s'ils sont dans la liste.", ""]
-    if libres == 0:
-        out += ["### Rien à engager : toutes les vies sont en jeu", ""]
-        return out + bloc_squad(c)
-    out += ["### %s" % titre_decision(e), ""]
-    if e["n"]:
-        out += ["**%s** de passer%s · seuil de réserve %s" % (
-            pct(e["passe"]), ", absences comprises" if e["type"] == "mixte" else "", pct(e["seuil"])), ""]
-    out += [e["raison"][0].upper() + e["raison"][1:] + ".", ""]
-
-    if e["type"] == "mixte":
-        lineups = c["mixtes"][str(e["fenetre"])][str(palier)][:1]
-    else:
-        lineups = c["lineups"][str(palier)][:max(e["n"], 1)]
-    for rang, l in enumerate(lineups, 1):
-        titre = "Lineup %d · %s" % (rang, pct(l["q"])) if e["type"] == "nuit" else "Équipe · %s" % pct(l["q"])
-        if e["n"] == 0:
-            titre = "Meilleure lineup du soir, non conseillée · %s" % pct(l["q"])
-        out += ["**%s**" % titre, ""] + tableau_lineup(l) + [""]
-
-    # Plans B : si un joueur douteux est confirmé avant son match
-    plans = c.get("plans_b", [])
-    if plans:
-        out += ["**Si un douteux est confirmé** (vérifie l'annonce dans Sorare avant d'engager) :", ""]
-        for pl in plans:
-            out.append("- **%s** (%s) : remplace %s par %s → **%s** au lieu de %s" % (
-                pl["joueur"], pl["statut"], ", ".join(pl["sortants"]), ", ".join(pl["entrants"]),
-                pct(pl["q"]), pct(pl["q_sans"])))
-        out.append("")
-    elif c["douteux"] and e["n"]:
-        out += ["Aucun joueur douteux ne changerait cette équipe de façon notable.", ""]
-
-    out += bloc_squad(c)
-
-    # Les autres nombres de vies au même palier : utile si l'état lu est en retard sur le jeu
-    out += ["<details><summary>Si tu as un autre nombre de vies au palier %d</summary>" % palier, "",
-            "| Vies | Conseil | Chance |", "| --- | --- | --- |"]
-    for v in range(1, 5):
-        x = c["etats"]["%d-%d" % (palier, v)]
-        out.append("| %d | %s | %s |" % (v, titre_decision(x), pct(x["passe"]) if x["n"] else "—"))
-    out += ["", "</details>", ""]
-
-    out += ["**D'ici la fin du set** : %s gemmes, %s essences, %s € espérés · palier 5 au moins une fois : %s" % (
-        nombre(e["gemmes"]), nombre(e["essences"]), nombre(e["euros"], 2), pct(e["palier5"])), ""]
-    if c["douteux"]:
-        out += ["Douteux écartés ce soir : " + ", ".join("%s (%s)" % (x["nom"], x["statut"]) for x in c["douteux"][:6]) + ".", ""]
+def coup_d_oeil(d: dict) -> list[str]:
+    comptes = d["comptes"]
+    out = ["## Ce soir en un coup d'œil", "",
+           "| | " + " | ".join(c["alias"] for c in comptes) + " |",
+           "| :-- |" + " :-- |" * len(comptes)]
+    out.append("| 🔥 Hot Streak | " + " | ".join(resume_decision(c) for c in comptes) + " |")
+    out.append("| 👥 Squad | " + " | ".join(
+        "%s pts" % nombre(c["squad"]["total"]) if c.get("squad") else "—" for c in comptes) + " |")
+    out.append("| 🎯 Défi +7 | " + " | ".join(
+        "%s · %s" % (c["defi"][0]["nom"].split(" ")[-1], pct(c["defi"][0]["proba"])) if c.get("defi") else "—"
+        for c in comptes) + " |")
+    out += ["", "🟢 jouer cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · 🔴 brûler les vies · ✨ édition à bonus", ""]
     return out
 
 
 def etat_des_troupes(d: dict) -> list[str]:
-    """Un tableau des comptes : ce que chacun peut espérer d'ici la fin du set, depuis son état actuel."""
+    """Ce que chaque compte peut espérer d'ici la fin du set, depuis son état actuel."""
     lignes, euros = [], {}
     for c in d["comptes"]:
-        if not c["etat_lu"]:
+        e = etat_courant(c)
+        if e is None:
             continue
-        e = c["etats"]["%d-%d" % (c["etat_lu"]["palier"], max(1, c["etat_lu"]["vies"]))]
         euros[c["alias"]] = e["euros"]
         engagees = c["etat_lu"].get("engagees", 0)
         lignes.append("| %s | P%d · %d libre%s%s | %s | %s € | %s |" % (
@@ -159,8 +157,8 @@ def etat_des_troupes(d: dict) -> list[str]:
             nombre(e["gemmes"]), nombre(e["euros"], 1), pct(e["palier5"])))
     if not lignes:
         return []
-    out = ["## État des troupes", "", "D'ici la fin du set, depuis l'état actuel de chaque compte :", "",
-           "| Compte | État | Gemmes | Euros | Palier 5 |", "| --- | --- | --- | --- | --- |"] + lignes + [""]
+    out = ["## 📈 État des troupes d'ici la fin du set", "",
+           "| Compte | Tableau | 💎 | Euros | Palier 5 |", "| :-- | :-- | --: | --: | --: |"] + lignes + [""]
     total = sum(euros.values())
     if total > 0:
         meilleur = max(euros, key=euros.get)
@@ -168,18 +166,102 @@ def etat_des_troupes(d: dict) -> list[str]:
     return out
 
 
+def bloc_hot_streak(c: dict, d: dict) -> list[str]:
+    palier, libres = c["etat_lu"]["palier"], c["etat_lu"]["vies"]
+    engagees = c["etat_lu"].get("engagees", 0)
+    cible = d["cibles"][str(palier)]
+    e = etat_courant(c)
+    out = ["### 🔥 Hot Streak · palier %d (%d pts)" % (palier, cible), "",
+           "❤️ %d vie%s libre%s%s" % (libres, "s" if libres > 1 else "", "s" if libres > 1 else "",
+                                      " · ⏳ %d équipe%s déjà en jeu" % (engagees, "s" if engagees > 1 else "") if engagees else ""), ""]
+    if libres == 0:
+        return out + ["**⚪ Rien à engager : toutes les vies sont en jeu**", ""]
+
+    out += ["**%s %s**" % (pastille(e), titre_decision(e)), ""]
+    if e["n"]:
+        out += ["**%s** de passer%s · seuil de réserve %s" % (
+            pct(e["passe"]), " (absences comprises)" if e["type"] == "mixte" else "", pct(e["seuil"])), ""]
+
+    if e["type"] == "mixte":
+        lineups = c["mixtes"][str(e["fenetre"])][str(palier)][:1]
+    else:
+        lineups = c["lineups"][str(palier)][:max(e["n"], 1)]
+    for rang, l in enumerate(lineups, 1):
+        if len(lineups) > 1:
+            out += ["Lineup %d · %s" % (rang, pct(l["q"])), ""]
+        elif e["n"] == 0:
+            out += ["Meilleure lineup du soir, non conseillée · %s" % pct(l["q"]), ""]
+        out += tableau_joueurs(l["cartes"], l["total"], l["etoiles"]) + [""]
+    out += ["> %s." % (e["raison"][0].upper() + e["raison"][1:]), ""]
+    if engagees:
+        out += ["> L'outil ne voit pas les joueurs déjà engagés : remplace-les s'ils sont dans la liste.", ""]
+
+    plans = c.get("plans_b", [])
+    if plans:
+        out += ["<details><summary>🔁 Plans B si un douteux est confirmé</summary>", ""]
+        out += ["- **%s** (%s) : remplace %s par %s → **%s** au lieu de %s" % (
+            pl["joueur"], pl["statut"], ", ".join(pl["sortants"]), ", ".join(pl["entrants"]), pct(pl["q"]), pct(pl["q_sans"]))
+            for pl in plans]
+        out += ["", "</details>", ""]
+
+    out += ["<details><summary>❤️ Avec un autre nombre de vies</summary>", "",
+            "| Vies | Conseil | Chance |", "| :-- | :-- | --: |"]
+    for v in range(1, 5):
+        x = c["etats"]["%d-%d" % (palier, v)]
+        out.append("| %d | %s %s | %s |" % (v, pastille(x), titre_decision(x), pct(x["passe"]) if x["n"] else "—"))
+    out += ["", "</details>", ""]
+    return out
+
+
+def bloc_squad(c: dict) -> list[str]:
+    """Mode Squad, indépendant du Hot Streak : la meilleure équipe de la journée, au total attendu."""
+    sq = c.get("squad")
+    if not sq:
+        return []
+    return (["### 👥 Squad · %s · %s pts attendus" % (nom_du_soir(sq["journee"]), nombre(sq["total"])), ""]
+            + tableau_joueurs(sq["cartes"], sq["total"], sq["etoiles"]) + [""])
+
+
+def bloc_defi(c: dict) -> list[str]:
+    """Défi +7 : le joueur le plus susceptible de faire son L10 + 7 points, et au moins 20."""
+    defi = c.get("defi") or []
+    if not defi:
+        return []
+    x = defi[0]
+    out = ["### 🎯 Défi +7 · %s" % x["nom"], "",
+           "**%s** de réussir · objectif **%s pts** (L10 %s) · projeté %s · %s %s" % (
+               pct(x["proba"]), nombre(x["seuil"]), nombre(x["l10"]), nombre(x["projection"], 1), quand(x["date"]),
+               x["adversaire"]), ""]
+    if len(defi) > 1:
+        out += ["<details><summary>Autres candidats</summary>", "",
+                "| Joueur | Objectif | Projeté | Chance |", "| :-- | --: | --: | --: |"]
+        out += ["| %s | %s | %s | %s |" % (y["nom"], nombre(y["seuil"]), nombre(y["projection"], 1), pct(y["proba"]))
+                for y in defi[1:]]
+        out += ["", "</details>", ""]
+    return out
+
+
+def section_compte(c: dict, d: dict) -> list[str]:
+    out = ["---", "", "## 👤 %s" % c["alias"], ""]
+    if not c.get("etat_lu"):
+        out += ["État du tableau non lu dans Sorare.", ""]
+    else:
+        out += bloc_hot_streak(c, d)
+    out += bloc_squad(c) + bloc_defi(c)
+    e = etat_courant(c)
+    if e:
+        out += ["📈 D'ici la fin du set : **%s 💎**, %s essences, **%s €** espérés · palier 5 : %s" % (
+            nombre(e["gemmes"]), nombre(e["essences"]), nombre(e["euros"], 1), pct(e["palier5"])), ""]
+    return out
+
+
 def ecrire(d: dict) -> str:
-    calcul = paris(d["calcule_le"])
-    out = ["# Conseil Set NBA", "",
-           "Calculé le **%s %d %s à %s** (heure de Paris) · %d soirs de match restants" % (
-               JOURS[calcul.weekday()], calcul.day, MOIS[calcul.month - 1], calcul.strftime("%H:%M"), d["soirs_restants"]),
-           "", "> Si cette heure date de plus de 12 heures, le dernier passage a échoué : onglet Actions.", ""]
-    out += etat_des_troupes(d)
+    out = en_tete(d) + coup_d_oeil(d) + etat_des_troupes(d)
     for c in d["comptes"]:
         out += section_compte(c, d)
     out += ["---", "",
-            "L'outil ne voit pas les cartes déjà engagées : vérifie qu'elles sont libres. "
-            "Risque d'absence : %s par jour et par joueur, %s. Gemme comptée %s €." % (
+            "<sub>Cartes engagées invisibles pour l'outil · risque d'absence %s par jour et par joueur (%s) · gemme comptée %s € · "
+            "défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>" % (
                 pct(d["absence_par_jour"]), d["absence_origine"], nombre(d["valeur_gemme"], 2)), ""]
     return "\n".join(out)
 

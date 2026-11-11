@@ -302,6 +302,10 @@ Six étapes, dans cet ordre. Ne pas passer à la suivante tant que le critère d
 
 **Mode Squad (ajouté le 11 novembre 2026) :** chaque jour, de 8 h à 8 h (heure de Paris), chaque compte aligne une équipe de 5 joueurs, 16 étoiles au plus ; la squad de 10 membres garde ses 3 meilleures équipes de la journée pour atteindre un palier. Indépendant du Hot Streak : les mêmes cartes peuvent servir aux deux. Les 3 comptes sont dans la même squad. La fiche donne, pour chaque compte, l'équipe au meilleur total attendu de la prochaine journée (sac à dos exact, projections corrigées de l'écart moyen réel). Non lisible sans connexion : le tableau Squad (cibles, récompenses, scores des autres membres). Raffinement possible : viser la chance d'être dans les 3 meilleures plutôt que le total attendu.
 
+**Défi quotidien « +7 » (ajouté le 11 novembre 2026) :** chaque jour, choisir un joueur qui marque au moins son L10 + 7 points, et au moins 20 points ; récompense 2 000 essences. L10 lu dans l'API (`averageScore(type: LAST_TEN_PLAYED_SO5_AVERAGE_SCORE)`, la moyenne affichée par Sorare). Pour chaque compte, la fiche classe ses joueurs de la journée par chance de réussir : projection Sorare et distribution réelle des écarts (absences comprises), bonus d'édition non compté. Les meilleurs candidats sont en général ceux dont la projection dépasse nettement le L10 (rôle qui vient de changer). Hypothèse : le joueur choisi doit être une carte du compte ; si n'importe quel joueur est permis, le classement peut porter sur toute la NBA.
+
+**Présentation (11 novembre 2026) :** la fiche s'ouvre sur un tableau « ce soir en un coup d'œil » (Hot Streak, Squad, défi +7 par compte, pastilles de couleur), puis l'état des troupes, puis une section par compte ; les détails sont repliés.
+
 **Livraison intermédiaire utile**
 
 Dès l'étape 3, un script en ligne de commande qui affiche les meilleures lineups du soir par palier est déjà utilisable. Le livrer tel quel, sans attendre la page.

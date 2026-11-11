@@ -170,7 +170,17 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
             squad = {"journee": jour, "total": l["total"], "ecart_type": l["ecart_type"], "etoiles": l["etoiles"],
                      "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
 
+    # Défi « +7 » de la journée : le joueur le plus susceptible de faire L10 + 7 et au moins 20 points
+    defi = []
+    if jour:
+        for x in modele.candidats_defi(cands_squad, joueurs, residus)[:4]:
+            m = matchs_par_id[x["match"]]
+            defi.append({"nom": x["nom"], "l10": x["l10"], "seuil": x["seuil"], "projection": round(x["projection"], 1),
+                         "proba": x["proba"], "date": x["date"],
+                         "adversaire": carte_pour_la_page(x, joueurs, matchs_par_id)["adversaire"]})
+
     return {
+        "defi": defi,
         "squad": squad,
         "plans_b": plans,
         "alias": alias,
