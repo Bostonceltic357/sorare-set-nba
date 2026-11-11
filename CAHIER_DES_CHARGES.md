@@ -306,6 +306,8 @@ Six étapes, dans cet ordre. Ne pas passer à la suivante tant que le critère d
 
 **Présentation (11 novembre 2026) :** la fiche s'ouvre sur un tableau « ce soir en un coup d'œil » (Hot Streak, Squad, défi +7 par compte, pastilles de couleur), puis l'état des troupes, puis une section par compte ; les détails sont repliés.
 
+**Équipes en jeu et arbitrage (11 novembre 2026) :** les équipes engagées se saisissent dans la page (« Je l'ai faite », ou composition avec la galerie et le jour d'engagement), gardées par un service Cloudflare protégé par le mot de passe. À chaque passage, le robot les suit (score, reste à faire, chance de passer), retire leurs cartes des conseils, et arbitre : pour chaque combinaison d'équipes en cours gardées ou annulées, il refait au mieux les équipes en attente (ou une nouvelle avec une vie libre) et retient celle qui maximise la chance qu'au moins une équipe passe le palier. Un changement n'est conseillé que s'il rapporte au moins 0,5 point. Règles confirmées par le joueur : modifier une équipe en attente ne coûte pas de vie ; annuler une équipe en cours coûte sa vie et libère ses 5 cartes. Limite : le temps n'est pas compté dans l'arbitrage.
+
 **Livraison intermédiaire utile**
 
 Dès l'étape 3, un script en ligne de commande qui affiche les meilleures lineups du soir par palier est déjà utilisable. Le livrer tel quel, sans attendre la page.

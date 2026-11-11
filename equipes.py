@@ -159,3 +159,71 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+# --------------------------------------------------------------------------
+# Arbitrage : garder, annuler ou refaire les équipes en jeu
+# --------------------------------------------------------------------------
+
+GAIN_MINIMUM = 0.005          # un changement n'est conseillé que s'il relève la chance d'au moins 0,5 point
+FENETRE_MAX = 4
+
+
+def _meilleure(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, cible: float, residus,
+               absence_par_jour: float) -> dict | None:
+    """Meilleure équipe composable maintenant, résolue cette nuit ou sur 2 à 4 soirs."""
+    soirs = sorted({modele.soir_de(m["date"]) for m in matchs if m["date"] > lu_le})[:FENETRE_MAX]
+    meilleure = None
+    for k in range(1, len(soirs) + 1):
+        cands, _ = modele.candidats_fenetre(cartes, joueurs, matchs, soirs[:k], apres=lu_le, par_jour=absence_par_jour)
+        trouvees = modele.meilleures_lineups(cands, cible, residus, nombre=1)
+        if trouvees and (meilleure is None or trouvees[0]["q"] > meilleure["q"]):
+            meilleure = {**trouvees[0], "soirs": k}
+    return meilleure
+
+
+def arbitrer(suivies: list[dict], cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, cible: float,
+             vies_libres: int, residus, absence_par_jour: float) -> dict | None:
+    """Compare toutes les façons de jouer les équipes en jeu et retient celle qui passe le palier le plus souvent.
+
+    - Une équipe en cours peut être gardée ou annulée : annulée, elle perd sa vie et libère ses 5 cartes.
+    - Une équipe en attente se modifie sans coût : elle est refaite avec les meilleures cartes disponibles.
+    - S'il n'y a pas d'équipe en attente mais une vie libre, une équipe nouvelle peut être engagée avec elle.
+    Le critère est la chance qu'au moins une équipe passe le palier (le temps n'est pas compté).
+    """
+    from itertools import combinations
+    en_cours = [e for e in suivies if e["etat"] == "en_cours"]
+    en_attente = [e for e in suivies if e["etat"] == "en_attente"]
+    if not en_cours and not en_attente:
+        return None
+    places = len(en_attente) + (1 if not en_attente and vies_libres > 0 else 0)
+
+    def chance(qs):
+        rate = 1.0
+        for q in qs:
+            rate *= 1 - q
+        return 1 - rate
+
+    actuel = chance([e["q"] for e in en_cours + en_attente])
+    options = []
+    for n in range(len(en_cours) + 1):
+        for annulees in combinations(en_cours, n):
+            gardees = [e for e in en_cours if e not in annulees]
+            reserve = retirer(cartes, [(c["joueur"], c["edition"]) for e in gardees for c in e["cartes"]])
+            nouvelles = []
+            for _ in range(places):
+                l = _meilleure(reserve, joueurs, matchs, lu_le, cible, residus, absence_par_jour)
+                if l is None:
+                    break
+                nouvelles.append(l)
+                reserve = retirer(reserve, [(c["joueur"], c["edition"]) for c in l["cartes"]])
+            options.append({"annuler": [e["id"] for e in annulees], "garder": [e["id"] for e in gardees],
+                            "nouvelles": nouvelles, "chance": chance([e["q"] for e in gardees] + [l["q"] for l in nouvelles])})
+    meilleure = max(options, key=lambda o: o["chance"])
+    sans_annuler = next(o for o in options if not o["annuler"])
+    if meilleure["annuler"] and meilleure["chance"] - sans_annuler["chance"] < GAIN_MINIMUM:
+        meilleure = sans_annuler                       # annuler ne vaut pas le coup pour si peu
+    changer = meilleure["chance"] - actuel >= GAIN_MINIMUM
+    return {"actuel": actuel, "places": places, "en_attente": [e["id"] for e in en_attente],
+            "conseil": meilleure if changer else None, "sans_annuler": sans_annuler["chance"],
+            "options": sorted(({"annuler": o["annuler"], "chance": o["chance"]} for o in options), key=lambda o: -o["chance"])}

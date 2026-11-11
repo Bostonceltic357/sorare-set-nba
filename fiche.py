@@ -179,8 +179,18 @@ def bloc_hot_streak(c: dict, d: dict) -> list[str]:
         out += ["🔒 Écartés car déjà engagés : %s" % ", ".join(eng["reconnus"]), ""]
     if eng.get("inconnus"):
         out += ["> ⚠️ Non reconnus dans engages.yaml : %s. Vérifie l'orthographe." % ", ".join(eng["inconnus"]), ""]
-    if libres == 0:
+    arb0 = c.get("arbitrage")
+    if libres == 0 and not (arb0 and arb0.get("conseil")):
         return out + ["**⚪ Rien à engager : toutes les vies sont en jeu**", ""]
+    if libres == 0:
+        out += ["**⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**", ""]
+        out += ["**⚖️ Arbitrage des équipes en jeu** : %s → **%s** de passer le palier" % (pct(arb0["actuel"]), pct(arb0["conseil"]["chance"])), ""]
+        out += ["- Annuler l'équipe en cours %s" % arb0["noms"].get(i, "") for i in arb0["conseil"]["annuler"]]
+        att = [arb0["noms"].get(i, "") for i in arb0.get("en_attente", [])]
+        for n, l in enumerate(arb0["conseil"]["nouvelles"]):
+            out.append("- %s : %s (%s)" % ("Modifier l'équipe en attente " + att[n] if n < len(att) else "Nouvelle équipe",
+                                          ", ".join(x["nom"] for x in l["cartes"]), pct(l["q"])))
+        return out + [""]
 
     out += ["**%s %s**" % (pastille(e), titre_decision(e)), ""]
     if e["n"]:
@@ -201,6 +211,18 @@ def bloc_hot_streak(c: dict, d: dict) -> list[str]:
     if engagees and not eng.get("reconnus"):
         out += ["> ⚠️ %d équipe%s en jeu, mais aucun joueur signalé dans engages.yaml : remplace ceux qui sont déjà pris." % (
             engagees, "s" if engagees > 1 else ""), ""]
+
+    arb = c.get("arbitrage")
+    if arb and arb.get("conseil"):
+        out += ["**⚖️ Arbitrage des équipes en jeu** : %s → **%s** de passer le palier" % (pct(arb["actuel"]), pct(arb["conseil"]["chance"])), ""]
+        out += ["- Annuler l'équipe en cours %s" % arb["noms"].get(i, "") for i in arb["conseil"]["annuler"]]
+        attente = [arb["noms"].get(i, "") for i in arb.get("en_attente", [])]
+        for n, l in enumerate(arb["conseil"]["nouvelles"]):
+            out.append("- %s : %s (%s)" % ("Modifier l'équipe en attente " + attente[n] if n < len(attente) else "Nouvelle équipe avec la vie libre",
+                                          ", ".join(x["nom"] for x in l["cartes"]), pct(l["q"])))
+        out.append("")
+    elif arb:
+        out += ["⚖️ Équipes en jeu : à garder telles quelles (%s de passer le palier)." % pct(arb["actuel"]), ""]
 
     plans = c.get("plans_b", [])
     if plans:

@@ -78,3 +78,27 @@ def test_suivre_score_et_chance():
                           [], joueurs, "2026-11-12T12:00:00Z", None, 0.03)[0]
     assert fini["etat"] == "terminee" and not fini["reussie"] and equipes.cartes_engagees([fini]) == []
     assert equipes.suivre([e], lignes, [], joueurs, "2026-11-20T12:00:00Z", None, 0.03)[0]["etat"] == "en_cours"
+
+
+def test_arbitrage_annule_une_equipe_sans_espoir():
+    """Une équipe en cours qui ne peut plus passer bloque deux bons joueurs : l'annuler pour refaire l'équipe en attente."""
+    soir = "2026-11-12T01:00:00Z"
+    noms = ["star1", "star2", "a", "b", "c", "d", "e", "f"]
+    proj = {"star1": 55.0, "star2": 55.0, "a": 30.0, "b": 30.0, "c": 30.0, "d": 30.0, "e": 30.0, "f": 30.0}
+    matchs = [{"id": "M", "date": soir, "domicile": "x", "exterieur": "y", "projections": proj}]
+    joueurs = {n: {"nom": n, "etoiles": 3.0, "scores15": [proj[n]] * 10, "blessures": []} for n in noms}
+    cartes = [{"joueur": n, "edition": "standard_base", "bonus": 1.0} for n in noms]
+    def equipe(id_, etat, q, membres):
+        return {"id": id_, "etat": etat, "q": q, "cartes": [{"joueur": m, "edition": "standard_base"} for m in membres]}
+    suivies = [equipe("perdue", "en_cours", 0.0001, ["star1", "star2", "a", "b", "c"]),
+               equipe("attente", "en_attente", 0.01, ["d", "e", "f", "a", "b"])]
+    arb = equipes.arbitrer(suivies, cartes, joueurs, matchs, "2026-11-11T12:00:00Z", 200, 0, None, 0.03)
+    assert arb["places"] == 1
+    assert arb["conseil"] is not None and arb["conseil"]["annuler"] == ["perdue"]
+    nouvelle = {c["joueur"] for c in arb["conseil"]["nouvelles"][0]["cartes"]}
+    assert {"star1", "star2"} <= nouvelle
+    assert arb["conseil"]["chance"] > arb["actuel"]
+    # Rien à gagner : pas de conseil
+    calme = equipes.arbitrer([equipe("bonne", "en_cours", 0.6, ["star1", "star2", "a", "b", "c"])], cartes, joueurs, matchs,
+                             "2026-11-11T12:00:00Z", 200, 0, None, 0.03)
+    assert calme["places"] == 0 and calme["conseil"] is None

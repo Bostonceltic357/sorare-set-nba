@@ -119,6 +119,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     saisies = [{**e, "cartes": [{**c, "photo": photos.get((c["joueur"], c["edition"]))} for c in e["cartes"]]}
                for e in (equipes_saisies or [])]
     suivies = equipes.suivre(saisies, h["lignes"], matchs, joueurs, lu_le, residus, cfg["absence_par_jour"])
+    cartes_libres = [c for c in cartes if c["joueur"] not in exclus]
     cartes = equipes.retirer(cartes, equipes.cartes_engagees(suivies))
     cartes = [c for c in cartes if c["joueur"] not in exclus]          # Hot Streak : sans les joueurs engagés
     d = {"cartes": cartes, "joueurs": joueurs, "matchs": matchs, "lu_le": lu_le, "jours_de_match": jours_de_match}
@@ -205,7 +206,25 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                             "etoiles": j["etoiles"], "photo": c.get("photo"), "l10": j.get("l10"), "nombre": 0}
         if cle in galerie:
             galerie[cle]["nombre"] += 1
+    # Arbitrage des équipes en jeu : garder, annuler ou refaire, pour le palier en cours
+    arbitrage = None
+    if lu and suivies:
+        arb = equipes.arbitrer(suivies, cartes_libres, joueurs, matchs, lu_le, CIBLES[lu[0]], lu[1], residus,
+                               cfg["absence_par_jour"])
+        if arb:
+            noms = {e["id"]: ", ".join(c["nom"].split(" ")[-1] for c in e["cartes"]) for e in suivies}
+            conseil_arb = None
+            if arb["conseil"]:
+                conseil_arb = {"annuler": arb["conseil"]["annuler"], "chance": arb["conseil"]["chance"],
+                               "nouvelles": [{"q": l["q"], "soirs": l["soirs"], "total": l["total"], "etoiles": l["etoiles"],
+                                              "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
+                                             for l in arb["conseil"]["nouvelles"]]}
+            arbitrage = {"actuel": arb["actuel"], "places": arb["places"], "en_attente": arb["en_attente"],
+                         "sans_annuler": arb["sans_annuler"], "conseil": conseil_arb, "noms": noms,
+                         "options": arb["options"][:6]}
+
     return {
+        "arbitrage": arbitrage,
         "galerie": sorted(galerie.values(), key=lambda g: (-g["etoiles"], g["nom"], -g["bonus"])),
         "equipes": suivies,
         "tableau": [{"palier": s["level"] + 1, "cible": s["target"], "etat": s["state"],
