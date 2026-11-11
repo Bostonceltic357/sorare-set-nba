@@ -357,7 +357,7 @@ function vueConseil(c, z) {
   const libres = lu && !etatChoisi[c.alias] ? lu.vies : vies;
   const e = c.etats[palier + "-" + vies], mixte = e.type === "mixte";
   const b = el("div", "conseil " + couleur(e, libres));
-  b.appendChild(el("div", "sur", "Le conseil de ce soir"));
+  b.appendChild(el("div", "sur", etatChoisi[c.alias] ? "Le conseil · état choisi à la main" : "Le conseil · état Sorare de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le))));
   let action, detail;
   if (libres === 0) { action = "Tout est en jeu"; detail = "Aucune vie libre : rien à engager ce soir."; }
   else if (mixte) { action = "Équipe sur " + e.duree + " soirs"; detail = "Résultat " + soirLong(e.fin) + " · " + pct(e.q1) + " en la résolvant cette nuit"; }
@@ -366,7 +366,14 @@ function vueConseil(c, z) {
   b.appendChild(el("div", "action", action)); b.appendChild(el("div", "detail", detail));
   if (libres > 0 && e.n > 0) { const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(e.passe))); ch.appendChild(el("span", "", mixte ? "absences comprises" : "de passer")); b.appendChild(ch); }
   z.appendChild(b);
-  if (libres === 0) return;
+  if (libres === 0) {
+    const p = el("div", "panneau");
+    p.appendChild(el("div", "note", "État lu dans Sorare au dernier passage (" + fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le)) +
+      "). Si tu as annulé une équipe ou perdu une vie depuis, indique tes vies libres ici :"));
+    const d = choixEtat(c, palier, vies); d.open = true; p.appendChild(d);
+    z.appendChild(p);
+    return;
+  }
 
   const lineups = mixte ? (((c.mixtes[e.fenetre] || {})[palier]) || []).slice(0, 1) : (c.lineups[palier] || []).slice(0, Math.max(e.n, 1));
   let dernier = null;
@@ -393,6 +400,9 @@ function vueConseil(c, z) {
     c.plans_b.forEach(x => d.appendChild(el("div", "note", x.joueur + " (" + x.statut + ") : remplace " + x.sortants.join(", ") + " par " + x.entrants.join(", ") + " → " + pct(x.q) + " au lieu de " + pct(x.q_sans))));
     dernier.appendChild(d);
   }
+  dernier.appendChild(choixEtat(c, palier, vies));
+}
+function choixEtat(c, palier, vies) {
   const d = el("details"); d.appendChild(el("summary", "", "🎚️ Changer le palier ou les vies"));
   d.appendChild(el("div", "etiquette", "Palier"));
   const cp = el("div", "choix");
@@ -402,7 +412,7 @@ function vueConseil(c, z) {
   [1, 2, 3, 4].forEach(x => { const bt = el("button", "", String(x)); bt.setAttribute("aria-pressed", x === vies); bt.onclick = () => choisir(c, palier, x); cv.appendChild(bt); });
   d.appendChild(cv);
   if (etatChoisi[c.alias]) { const r = el("button", "lien-texte", "Revenir à l'état lu dans Sorare"); r.onclick = () => { delete etatChoisi[c.alias]; memo("etat:" + c.alias, null); afficher(); }; d.appendChild(r); d.open = true; }
-  dernier.appendChild(d);
+  return d;
 }
 function choisir(c, palier, vies) { etatChoisi[c.alias] = { palier, vies }; memo("etat:" + c.alias, etatChoisi[c.alias]); afficher(); }
 
