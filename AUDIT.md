@@ -1,0 +1,54 @@
+# Audit de l'assistant — 12 novembre 2026
+
+Question posée : l'outil est-il construit pour la rentabilité maximale, avec les meilleures équipes, sans perdre de temps, et en ralentissant à mesure qu'on monte ?
+
+## Où est l'argent
+
+Gain espéré d'ici la fin du set (45 soirs de match), depuis le palier 1 :
+
+| Compte | Espérance | Passages du palier 4 | Passages du palier 5 |
+| :-- | --: | --: | --: |
+| Martin | ~26 € | 1,3 | 0,19 |
+| William | ~3,4 € | 0,6 | 0,03 |
+| Marie | ~2,2 € | 0,6 | 0,02 |
+
+- Presque tout l'argent vient du palier 5 (100 €) et donc de **Martin**, dont la galerie passe le palier 4 deux fois mieux que les autres (10 % par soir contre 4 %).
+- À 0,02 € la gemme, les paliers 1 à 4 ne valent presque rien en soi : ils servent de chemin vers le palier 5. Les gemmes valent plus si elles améliorent la galerie (voir point 7).
+
+## Points traités le 12 novembre
+
+| # | Constat | Gravité | Traitement |
+| :-- | :-- | :-- | :-- |
+| 1 | Aux paliers 1 et 2, le plan ne proposait **aucune équipe** à 90 % : le « ne rien faire » était noté avec la valeur de ce soir, qui comprend déjà le meilleur coup. | Bloquant | Corrigé : ne rien faire = reprendre demain. Paliers 1-2 : 3 à 4 équipes cette nuit (une vie perdue n'y coûte presque rien). |
+| 2 | Les équipes déjà en jeu n'entraient pas dans le plan : il prévoyait trop d'équipes et bloquait leurs cartes pour tout l'horizon. | Fort | Corrigé : comptées avec leur chance actuelle, sans vie, cartes bloquées jusqu'à leur résultat seulement. |
+| 3 | Les équipes du plan ne cherchaient pas à se compléter. | Moyen | Corrigé : 6 équipes essayées par soir de départ et durée, gardée celle qui sert le mieux le plan (+1 à 2 points de chance). |
+| 4 | Les absences de dernière minute étaient comptées deux fois pour les soirs suivants (banque d'écarts + risque par jour). | Moyen | Corrigé : 2,0 % par jour au lieu de 3,1 %. Les équipes sur plusieurs soirs ne sont plus pénalisées à tort. |
+| 5 | Deux cartes d'un même joueur dans deux équipes étaient comptées comme indépendantes. | Moyen | Corrigé : simulation commune. |
+
+Contrôle « de plus en plus lent en montant », plan sur la galerie de Martin, 4 vies :
+
+| Palier | Plan | Chance | Plafond |
+| :-- | :-- | --: | --: |
+| 1 | 4 équipes cette nuit | 98 % | 100 % |
+| 2 | 2 cette nuit + 1 sur 2 soirs | 92 % | 99 % |
+| 3 | 2 équipes sur 2 soirs, 2 vies gardées | 64 % | 87 % |
+| 4 | 1 sur 2 soirs + 1 sur 3 soirs | 28 % | 46 % |
+| 5 | 1 équipe demain, sur 2 soirs | 4 % | 11 % |
+| 6 | 1 équipe sur 3 soirs | 1 % | 3 % |
+
+Le comportement voulu se retrouve sans règle écrite : vite en bas, patient en haut.
+
+## Points ouverts, à trancher
+
+| # | Constat | Enjeu | Proposition |
+| :-- | :-- | :-- | :-- |
+| 6 | **Les chances annoncées sont peut-être trop prudentes.** Sur les 2 soirs résolus du journal : 44 passages réels pour 31 annoncés (173 équipes). Sur les 10 soirs rejoués à l'étape 4 : 36 pour 38. | Si l'outil sous-estime, il attend trop et allonge trop les équipes. | Attendre ~10 soirs de journal (vers le 24 novembre) avant de corriger : 2 soirs, c'est trop peu, et les équipes des 3 comptes partagent des joueurs. Afficher le contrôle sur la page en attendant. |
+| 7 | **La valeur de la gemme (0,02 €) est tirée des packs, pas de leur effet sur le palier 5.** Une carte qui fait passer William ou Marie de 4 % à 8 % au palier 4 vaut bien plus que son prix de pack. | Levier le plus puissant sur l'argent : la galerie, surtout chez Martin. | Construire un « valeur d'une carte » : pour un joueur et une édition, combien elle ajoute aux euros espérés du compte. Ça dirait où dépenser gemmes et essences, et quelles cartes viser. |
+| 8 | La valeur V des états (base de la note des plans) est calculée en supposant qu'une équipe sur plusieurs soirs gèle le compte et que les équipes d'un même soir sont indépendantes. | Faible : décale un peu la balance temps / chance. | Recalculer V avec le planificateur sur les soirs tirés : coûteux en temps de calcul, à faire seulement si le point 6 ne règle pas la question. |
+| 9 | Les cartes bloquées par une équipe longue ne sont pas retirées des soirs suivants dans la note « si tout échoue ». | Faible, un peu optimiste. | Laisser. |
+| 10 | Joueur douteux du jour : 30 % d'absence les soirs suivants, valeur choisie, pas mesurée. | Faible. | Mesurer quand l'historique des statuts sera assez long. |
+
+## Recommandation
+
+1. Attendre ~10 soirs de journal pour le point 6, sans rien changer aux chances d'ici là.
+2. Le prochain vrai chantier de rentabilité est le point 7 (valeur d'une carte) : c'est la galerie, pas le choix des équipes, qui fait l'essentiel de l'écart entre Martin et les deux autres comptes.

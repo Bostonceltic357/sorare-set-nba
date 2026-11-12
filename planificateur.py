@@ -51,6 +51,12 @@ class Simulation:
             self.memo[cle] = (z, present)
         return self.memo[cle]
 
+    def fixe(self, cle, q: float) -> np.ndarray:
+        """Réussite d'une équipe déjà en jeu, tirée une fois avec sa chance actuelle."""
+        if cle not in self.memo:
+            self.memo[cle] = self.rng.random(self.n) < q
+        return self.memo[cle]
+
     def total(self, lineup: dict) -> np.ndarray:
         t = np.zeros(self.n)
         for c in lineup["cartes"]:
@@ -67,6 +73,7 @@ class Equipe:
     q: float
     lineup: dict               # sortie de modele.meilleures_lineups
     indices: list[int] = field(default_factory=list)   # cartes de la galerie utilisées
+    en_jeu: str | None = None  # identifiant d'une équipe déjà engagée (ni vie à payer, ni cartes à choisir)
 
 
 def _soirs(matchs: list[dict], lu_le: str) -> list[str]:
@@ -79,10 +86,10 @@ def _libre(occupations: dict[int, list[tuple[int, int]]], i: int, debut: int, fi
 
 def construire(cartes: list[dict], occupations: dict[int, list[tuple[int, int]]], debut: int, duree: int,
                joueurs: dict, matchs: list[dict], soirs: list[str], lu_le: str, cible: float, residus,
-               absence_par_jour: float) -> Equipe | None:
+               absence_par_jour: float, nombre: int = 1) -> list[Equipe]:
     """Meilleure équipe engagée au soir `debut`, résolue en `duree` soirs au plus, avec les cartes libres sur cette période."""
     if debut + duree > len(soirs):
-        return None
+        return []
     fin_max = debut + duree - 1
     libres = [{**c, "_i": i} for i, c in enumerate(cartes) if _libre(occupations, i, debut, fin_max)]
     apres = lu_le if debut == 0 else soirs[debut] + "T11:00:00Z"
@@ -92,16 +99,14 @@ def construire(cartes: list[dict], occupations: dict[int, list[tuple[int, int]]]
     par_cle: dict[tuple[str, str], list[int]] = {}
     for c in libres:
         par_cle.setdefault((c["joueur"], c["edition"]), []).append(c["_i"])
-    trouvees = modele.meilleures_lineups(cands, cible, residus, nombre=1)
-    if not trouvees or trouvees[0]["q"] < Q_MINIMUM:
-        return None
-    l = trouvees[0]
-    indices = [par_cle[(c["joueur"], c["edition"])][0] for c in l["cartes"]]
-    return Equipe(debut=debut, fin=debut + l["rang_dernier_soir"], q=l["q"], lineup=l, indices=indices)
+    trouvees = modele.meilleures_lineups(cands, cible, residus, nombre=nombre)
+    return [Equipe(debut=debut, fin=debut + l["rang_dernier_soir"], q=l["q"], lineup=l,
+                   indices=[par_cle[(c["joueur"], c["edition"])][0] for c in l["cartes"]])
+            for l in trouvees if l["q"] >= Q_MINIMUM]
 
 
 def _reussites(plan: list[Equipe], sim: Simulation, cible: float) -> list[np.ndarray]:
-    return [sim.total(e.lineup) >= cible for e in plan]
+    return [sim.fixe(("en_jeu", e.en_jeu), e.q) if e.en_jeu else sim.total(e.lineup) >= cible for e in plan]
 
 
 def valeur(plan: list[Equipe], V, r, palier: int, vies: int, sim: Simulation | None = None, cible: float = 0.0) -> float:
@@ -112,11 +117,13 @@ def valeur(plan: list[Equipe], V, r, palier: int, vies: int, sim: Simulation | N
     t_max = len(V) - 1
     k = palier - 1
     suivant = k + 1 if k < 5 else 0
-    reste = vies - len(plan)
+    nouvelles = [e for e in plan if not e.en_jeu]
+    reste = vies - len(nouvelles)
     if reste >= 1:
         # Vies restantes : elles se jouent dès le soir qui suit le dernier départ prévu, en parallèle
         # des équipes encore en cours (les cartes bloquées par ces équipes sont ignorées, petit optimisme).
-        echec = V[min(max([e.debut for e in plan], default=-1) + 1, t_max)][k][reste]
+        # Plan vide : attendre ce soir, la décision reprend demain (V[0] inclut déjà le meilleur coup de ce soir).
+        echec = V[min(max([e.debut for e in nouvelles], default=0) + 1, t_max)][k][reste]
     else:
         # Plus de vie : retour au palier 1 quand la dernière équipe est résolue
         echec = V[min(max([e.fin for e in plan], default=0) + 1, t_max)][0][4]
@@ -153,12 +160,38 @@ def chance(plan: list[Equipe], sim: Simulation | None = None, cible: float = 0.0
     return float(deja.mean())
 
 
+VARIANTES = 6   # équipes essayées par soir de départ et durée : la meilleure seule n'est pas toujours celle qui complète le mieux
+
+
+def _en_jeu(cartes: list[dict], en_jeu: list[dict] | None, soirs: list[str]):
+    """Équipes déjà engagées : objets figés pour la note, et leurs cartes bloquées jusqu'à leur résultat."""
+    figees, occupations = [], {}
+    libres = {}
+    for i, c in enumerate(cartes):
+        libres.setdefault((c["joueur"], c["edition"]), []).append(i)
+    for e in en_jeu or []:
+        soir_fin = modele.soir_de(e["fin"]) if e.get("fin") else soirs[0] if soirs else ""
+        fin = sum(1 for s in soirs if s < soir_fin)
+        fin = min(fin, max(len(soirs) - 1, 0))
+        figees.append(Equipe(debut=0, fin=fin, q=float(e["q"]), lineup={}, en_jeu=str(e["id"])))
+        for c in e["cartes"]:
+            pile = libres.get((c["joueur"], c["edition"]))
+            if pile:
+                occupations.setdefault(pile.pop(0), []).append((0, fin))
+    return figees, occupations
+
+
 def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, palier: int, cible: float,
-              vies: int, V, r, residus, absence_par_jour: float, critere: str = "valeur") -> dict:
-    """Plan glouton : ajoute l'équipe qui améliore le plus le critère (« valeur » ou « chance »), tant qu'il reste des vies."""
+              vies: int, V, r, residus, absence_par_jour: float, critere: str = "valeur",
+              en_jeu: list[dict] | None = None, variantes: int = VARIANTES) -> dict:
+    """Plan glouton : ajoute l'équipe qui améliore le plus le critère (« valeur » ou « chance »), tant qu'il reste des vies.
+
+    `vies` : vies libres. `en_jeu` : équipes déjà engagées (q, fin, cartes), comptées dans la note sans coûter de vie ;
+    leurs cartes restent bloquées jusqu'à leur résultat.
+    """
     soirs = _soirs(matchs, lu_le)
-    plan: list[Equipe] = []
-    occupations: dict[int, list[tuple[int, int]]] = {}
+    figees, occupations = _en_jeu(cartes, en_jeu, soirs)
+    plan: list[Equipe] = list(figees)
 
     sim = Simulation(residus)
 
@@ -174,18 +207,18 @@ def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str,
                 cle = (debut, duree, tuple(sorted((i, tuple(o)) for i, o in occupations.items())))
                 if cle not in cache:
                     cache[cle] = construire(cartes, occupations, debut, duree, joueurs, matchs, soirs, lu_le, cible,
-                                            residus, absence_par_jour)
-                e = cache[cle]
-                if e is None:
-                    continue
-                n = note(plan + [e])
-                if n > meilleure_note + 1e-9:
-                    meilleur, meilleure_note = e, n
+                                            residus, absence_par_jour, nombre=variantes)
+                for e in cache[cle]:
+                    n = note(plan + [e])
+                    if n > meilleure_note + 1e-9:
+                        meilleur, meilleure_note = e, n
         if meilleur is None:
             break
         plan.append(meilleur)
         courant = meilleure_note
         for i in meilleur.indices:
             occupations.setdefault(i, []).append((meilleur.debut, meilleur.fin))
-    return {"soirs": soirs, "equipes": sorted(plan, key=lambda e: (e.debut, e.fin)), "valeur": courant,
-            "chance": chance(plan, sim, cible), "attendre": valeur([], V, r, palier, vies)}
+    nouvelles = sorted((e for e in plan if not e.en_jeu), key=lambda e: (e.debut, e.fin))
+    return {"soirs": soirs, "equipes": nouvelles, "valeur": courant,
+            "chance": chance(plan, sim, cible), "chance_en_jeu": chance(figees, sim, cible),
+            "attendre": valeur(figees, V, r, palier, vies, sim, cible)}

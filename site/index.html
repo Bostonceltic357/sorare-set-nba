@@ -464,6 +464,8 @@ function vuePlan(c, z, palier, vies) {
   if (ceSoir.length) { const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(p.chance))); ch.appendChild(el("span", "", "de passer avec ce plan")); b.appendChild(ch); }
   z.appendChild(b);
   const ref = el("div", "panneau");
+  if (p.nb_en_jeu) ref.appendChild(el("div", "note", "⏳ Tes " + p.nb_en_jeu + " équipe" + (p.nb_en_jeu > 1 ? "s" : "") + " déjà en jeu : " + pct(p.chance_en_jeu) +
+    " à elles seules, comprises dans le plan (leurs cartes restent bloquées jusqu'à leur résultat)."));
   ref.appendChild(el("div", "note", "📏 Plafond : " + pct(p.plafond) + " en jouant toutes les vies sur " + p.soirs.length + " soirs (" + p.plafond_equipes + " équipe" + (p.plafond_equipes > 1 ? "s" : "") +
     "). Le plan vise moins quand le temps et les vies gardées valent plus que les points de chance en plus."));
   z.appendChild(ref);

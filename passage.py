@@ -163,13 +163,16 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     # Le plan des vies libres sur les prochains soirs (état lu dans Sorare), et le plafond de chance pour comparer
     plan = None
     if lu and lu[1] >= 1:
-        args = (cartes, joueurs, matchs, lu_le, lu[0], CIBLES[lu[0]], lu[1], v, r, residus, cfg["absence_par_jour"])
-        meilleur = planificateur.planifier(*args, critere="valeur")
-        plafond = planificateur.planifier(*args, critere="chance")
+        # Cartes des équipes en jeu : bloquées jusqu'à leur résultat seulement ; ces équipes comptent dans la chance
+        en_jeu = [e for e in suivies if e["etat"] != "terminee"]
+        args = (cartes_libres, joueurs, matchs, lu_le, lu[0], CIBLES[lu[0]], lu[1], v, r, residus, cfg["absence_par_jour"])
+        meilleur = planificateur.planifier(*args, critere="valeur", en_jeu=en_jeu)
+        plafond = planificateur.planifier(*args, critere="chance", en_jeu=en_jeu, variantes=1)   # repère : recherche simple
         soirs_plan = meilleur["soirs"]
         plan = {
             "palier": lu[0], "vies": lu[1], "soirs": soirs_plan,
             "chance": meilleur["chance"], "valeur": meilleur["valeur"], "attendre": meilleur["attendre"],
+            "chance_en_jeu": meilleur["chance_en_jeu"], "nb_en_jeu": len(en_jeu),
             "plafond": plafond["chance"], "plafond_equipes": len(plafond["equipes"]),
             "vies_gardees": lu[1] - len(meilleur["equipes"]),
             "equipes": [{**lineup_pour_la_page(e.lineup, joueurs, matchs_par_id), "q": e.q,

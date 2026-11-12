@@ -129,12 +129,17 @@ def mesurer_absence(lignes: list[dict]) -> dict:
                 absents += not b["a_joue"]
                 jours += ecart
     if not cas:
-        return {"par_jour": None, "cas": 0, "absents": 0, "par_match": None, "ecart_moyen": None}
+        return {"par_jour": None, "cas": 0, "absents": 0, "par_match": None, "ecart_moyen": None, "surprise": None}
     par_match = absents / cas
     ecart_moyen = jours / cas
-    # par jour : p tel que (1 - p) ** ecart_moyen = 1 - par_match
-    return {"par_jour": 1 - (1 - par_match) ** (1 / ecart_moyen), "cas": cas, "absents": absents,
-            "par_match": par_match, "ecart_moyen": ecart_moyen}
+    # Absences « surprises » : joueur encore projeté au moment du match, qui ne joue pas. Elles sont déjà dans la
+    # banque d'écarts (score 0) : on ne les compte pas une seconde fois dans le risque par jour.
+    projetes = [l for l in lignes if l["projection"] >= ABSENCE_PROJECTION_MIN]
+    surprise = sum(not l["a_joue"] for l in projetes) / len(projetes) if projetes else 0.0
+    net = max(0.0, 1 - (1 - par_match) / (1 - surprise))
+    # par jour : p tel que (1 - p) ** ecart_moyen = 1 - net
+    return {"par_jour": 1 - (1 - net) ** (1 / ecart_moyen), "cas": cas, "absents": absents,
+            "par_match": par_match, "ecart_moyen": ecart_moyen, "surprise": surprise}
 
 
 def risque_absence(h: dict, valeur_config) -> tuple[float, str]:
@@ -146,7 +151,8 @@ def risque_absence(h: dict, valeur_config) -> tuple[float, str]:
         return float(valeur_config), "imposé dans config.yaml"
     m = mesurer_absence(h["lignes"])
     if m["cas"] >= ABSENCE_MINIMUM_CAS:
-        return m["par_jour"], "mesuré sur %d cas (%d absences au match suivant)" % (m["cas"], m["absents"])
+        return m["par_jour"], "mesuré sur %d cas (%d absences au match suivant, hors %.1f %% d'absences surprises déjà comptées)" % (
+            m["cas"], m["absents"], 100 * m["surprise"])
     return 0.02, "valeur par défaut, mesure trop courte (%d cas)" % m["cas"]
 
 

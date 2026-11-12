@@ -108,6 +108,8 @@ def bloc_plan(p: dict) -> list[str]:
             " · %d vie%s gardée%s" % (gardees, "s" if gardees > 1 else "", "s" if gardees > 1 else "") if gardees else ""), ""]
     out += ["**%s** de passer le palier avec ce plan · plafond %s en jouant tout (%d équipe%s)" % (
         pct(p["chance"]), pct(p["plafond"]), p["plafond_equipes"], "s" if p["plafond_equipes"] > 1 else ""), ""]
+    if p.get("nb_en_jeu"):
+        out += ["⏳ Équipes déjà en jeu comprises dans le plan : %s à elles seules." % pct(p["chance_en_jeu"]), ""]
     for rang, e in enumerate(ce_soir, 1):
         fin = "résultat cette nuit" if e["fin"] == e["debut"] else "résultat %s" % nom_du_soir(e["fin"])
         out += ["Équipe %d · %s · %s" % (rang, pct(e["q"]), fin), ""]

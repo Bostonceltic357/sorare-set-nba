@@ -120,7 +120,10 @@ def test_mesure_absence():
     assert m["cas"] == 19                    # le match qui suit une absence ne compte pas
     assert m["absents"] == 1
     assert m["par_match"] == pytest.approx(1 / 19)
-    assert m["par_jour"] == pytest.approx(1 - (1 - 1 / 19) ** 0.5)
+    # l'absence est aussi une « surprise » (joueur encore projeté) : 1 sur 30 lignes, déjà dans la banque d'écarts
+    assert m["surprise"] == pytest.approx(1 / 30)
+    net = 1 - (1 - 1 / 19) / (1 - 1 / 30)
+    assert m["par_jour"] == pytest.approx(1 - (1 - net) ** 0.5)
 
 
 def test_mesure_absence_ignore_les_remplacants_et_les_pauses():
