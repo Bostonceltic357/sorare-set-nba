@@ -1,14 +1,14 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 12 novembre à 14:57** · 45 soirs de match avant la fin du set
+Mis à jour **jeudi 12 novembre à 19:20** · 45 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 jouer · 36 % | 🟢 jouer · 9,4 % |
-| 👥 Squad | 184 pts | 199 pts | 171 pts |
-| 🎯 Défi +7 | Reed · 66 % | Reed · 66 % | Reed · 66 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 2 équipes · 65 % | 🔵 3 équipes · 52 % |
+| 👥 Squad | 175 pts | 193 pts | 165 pts |
+| 🎯 Défi +7 | Ball · 56 % | Ball · 56 % | Jenkins · 54 % |
 
 🟢 jouer cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · 🔴 brûler les vies · ✨ édition à bonus
 
@@ -16,11 +16,11 @@ Mis à jour **jeudi 12 novembre à 14:57** · 45 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 21 | 0,1 € | 0,1 % |
-| Martin | P3 · 4 libres | 72 | 24,4 € | 17 % |
-| Marie | P3 · 4 libres | 51 | 1,9 € | 1,6 % |
+| William | P4 · 0 libre + 2 en jeu | 21 | 0,2 € | 0,2 % |
+| Martin | P3 · 4 libres | 74 | 27,5 € | 20 % |
+| Marie | P3 · 4 libres | 49 | 2,0 € | 2,0 % |
 
-Martin porte 92 % de l'espérance en euros des comptes.
+Martin porte 93 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,32 +32,32 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · jeudi 12 · 184 pts attendus
+### 👥 Squad · jeudi 12 · 175 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | ven. 02:00 | 3 | 46,3 |
-| Tyrese Maxey | ven. 01:00 | 4 | 39,4 |
-| Paul Reed | ven. 01:00 | 2,5 | 39,4 |
-| Devin Booker | ven. 03:00 | 3,5 | 38,7 |
-| Immanuel Quickley | ven. 01:00 | 3 | 36,2 |
-| | | **16** | **184,1** |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 47,8 |
+| Tyrese Maxey | ven. 01:00 | 4 | 39,5 |
+| Devin Booker | ven. 03:00 | 3,5 | 38,2 |
+| Naz Reid | ven. 03:00 | 3 | 34,0 |
+| Rudy Gobert | ven. 02:00 | 2,5 | 32,5 |
+| | | **16** | **175,1** |
 
-### 🎯 Défi +7 · Paul Reed
+### 🎯 Défi +7 · LaMelo Ball
 
-**66 %** de réussir · objectif **32 pts** (L10 25) · projeté 39,4 · ven. 01:00 @ Washington Wizards
+**56 %** de réussir · objectif **38 pts** (L10 31) · projeté 43,5 · ven. 02:00 vs Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| LaMelo Ball | 38 | 42,1 | 52 % |
-| Ja'Kobe Walter | 33 | 34,5 | 46 % |
-| Grayson Allen | 30 | 30,8 | 43 % |
+| Ryan Dunn | 20 | 22,1 | 50 % |
+| Kevin Huerter | 26 | 28,0 | 46 % |
+| Sion James | 22 | 22,1 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **21 💎**, 31 422 essences, **0,1 €** espérés · palier 5 : 0,1 %
+📈 D'ici la fin du set : **21 💎**, 30 936 essences, **0,2 €** espérés · palier 5 : 0,2 %
 
 ---
 
@@ -67,58 +67,69 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 ❤️ 4 vies libres
 
-**🟢 Jouer cette nuit · 1 lineup**
+**🔵 Le plan : 2 équipes ce soir · 2 vies gardées**
 
-**36 %** de passer · seuil de réserve 7,9 %
+**65 %** de passer le palier avec ce plan · plafond 89 % en jouant tout (4 équipes)
+
+Équipe 1 · 46 % · résultat vendredi 13
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | ven. 02:00 | 3 | 48,4 |
-| Anthony Davis ✨ | ven. 01:00 | 4 | 46,5 |
-| Cade Cunningham | ven. 01:00 | 4 | 46,0 |
-| Paul Reed ✨ | ven. 01:00 | 2,5 | 41,4 |
-| Ausar Thompson ✨ | ven. 01:00 | 2,5 | 32,5 |
-| | | **16** | **214,9** |
+| Shai Gilgeous-Alexander | sam. 04:30 | 4,5 | 54,0 |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 50,0 |
+| Jalen Johnson ✨ | sam. 02:00 | 4 | 49,4 |
+| Darius Garland ✨ | sam. 04:30 | 2,5 | 38,6 |
+| Daniss Jenkins | ven. 01:00 | 2 | 35,1 |
+| | | **16** | **227,1** |
 
-> 36,0 % cette nuit, au-dessus du seuil de 7,9 %.
+Équipe 2 · 37 % · résultat vendredi 13
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Donovan Mitchell ✨ | sam. 02:00 | 4 | 49,8 |
+| Anthony Davis ✨ | ven. 01:00 | 4 | 48,0 |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 45,6 |
+| Onyeka Okongwu ✨ | sam. 02:00 | 3 | 43,1 |
+| Jared McCain ✨ | sam. 04:30 | 2 | 33,3 |
+| | | **16** | **219,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
 | Vies | Conseil | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 Jouer cette nuit · 1 lineup | 36 % |
-| 2 | 🟢 Jouer cette nuit · 1 lineup | 36 % |
-| 3 | 🟢 Jouer cette nuit · 1 lineup | 36 % |
-| 4 | 🟢 Jouer cette nuit · 1 lineup | 36 % |
+| 1 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 46 % |
+| 2 | 🟢 Jouer cette nuit · 1 lineup | 30 % |
+| 3 | 🟢 Jouer cette nuit · 1 lineup | 30 % |
+| 4 | 🟢 Jouer cette nuit · 1 lineup | 30 % |
 
 </details>
 
-### 👥 Squad · jeudi 12 · 199 pts attendus
+### 👥 Squad · jeudi 12 · 193 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | ven. 02:00 | 3 | 48,4 |
-| Anthony Davis ✨ | ven. 01:00 | 4 | 46,5 |
-| Cade Cunningham | ven. 01:00 | 4 | 46,0 |
-| Paul Reed ✨ | ven. 01:00 | 2,5 | 41,4 |
-| Ausar Thompson ✨ | ven. 01:00 | 2,5 | 32,5 |
-| | | **16** | **198,6** |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 50,0 |
+| Anthony Davis ✨ | ven. 01:00 | 4 | 48,0 |
+| Cade Cunningham | ven. 01:00 | 4 | 43,3 |
+| Daniss Jenkins | ven. 01:00 | 2 | 35,1 |
+| Jaden McDaniels ✨ | ven. 02:00 | 3 | 33,4 |
+| | | **16** | **192,6** |
 
-### 🎯 Défi +7 · Paul Reed
+### 🎯 Défi +7 · LaMelo Ball
 
-**66 %** de réussir · objectif **32 pts** (L10 25) · projeté 39,4 · ven. 01:00 @ Washington Wizards
+**56 %** de réussir · objectif **38 pts** (L10 31) · projeté 43,5 · ven. 02:00 vs Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| LaMelo Ball | 38 | 42,1 | 52 % |
-| Jakob Poeltl | 27 | 28,3 | 44 % |
-| Grayson Allen | 30 | 30,8 | 43 % |
+| Daniss Jenkins | 30 | 35,1 | 54 % |
+| Ryan Dunn | 20 | 22,1 | 50 % |
+| Kevin Huerter | 26 | 28,0 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **72 💎**, 22 059 essences, **24,4 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **74 💎**, 21 988 essences, **27,5 €** espérés · palier 5 : 20 %
 
 ---
 
@@ -128,58 +139,80 @@ Martin porte 92 % de l'espérance en euros des comptes.
 
 ❤️ 4 vies libres
 
-**🟢 Jouer cette nuit · 1 lineup**
+**🔵 Le plan : 3 équipes ce soir · 1 vie gardée**
 
-**9,4 %** de passer · seuil de réserve 3,8 %
+**52 %** de passer le palier avec ce plan · plafond 71 % en jouant tout (4 équipes)
+
+Équipe 1 · 33 % · résultat vendredi 13
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Paul Reed | ven. 01:00 | 2,5 | 39,4 |
-| Devin Booker | ven. 03:00 | 3,5 | 38,7 |
-| Jaylen Brown | ven. 01:00 | 3,5 | 37,2 |
-| Trae Young | ven. 01:00 | 3,5 | 36,2 |
-| Naz Reid | ven. 03:00 | 3 | 35,1 |
-| | | **16** | **186,6** |
+| Shai Gilgeous-Alexander | sam. 04:30 | 4,5 | 54,0 |
+| Alperen Şengün | sam. 02:30 | 4 | 47,2 |
+| Damian Lillard ✨ | sam. 04:00 | 3 | 42,2 |
+| Daniss Jenkins ✨ | ven. 01:00 | 2 | 36,9 |
+| Rudy Gobert ✨ | ven. 02:00 | 2,5 | 34,1 |
+| | | **16** | **214,4** |
 
-> 9,4 % cette nuit, au-dessus du seuil de 3,8 %.
+Équipe 2 · 21 % · résultat vendredi 13
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Alperen Şengün | sam. 02:30 | 4 | 47,2 |
+| Franz Wagner | sam. 01:00 | 3,5 | 40,6 |
+| Zion Williamson | sam. 02:00 | 3,5 | 40,6 |
+| Desmond Bane ✨ | sam. 01:00 | 3 | 40,2 |
+| Daniss Jenkins | ven. 01:00 | 2 | 35,1 |
+| | | **16** | **203,7** |
+
+Équipe 3 · 17 % · résultat samedi 14
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Giannis Antetokounmpo | sam. 02:00 | 5 | 48,4 |
+| Julius Randle ✨ | dim. 02:00 | 3 | 40,8 |
+| James Harden ✨ | sam. 02:00 | 3 | 38,9 |
+| Damian Lillard | sam. 04:00 | 3 | 38,4 |
+| Aaron Gordon ✨ | dim. 01:00 | 2 | 36,0 |
+| | | **16** | **202,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
 | Vies | Conseil | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 32 % |
+| 1 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 33 % |
 | 2 | 🟡 Attendre | — |
-| 3 | 🟢 Jouer cette nuit · 1 lineup | 9,4 % |
-| 4 | 🟢 Jouer cette nuit · 1 lineup | 9,4 % |
+| 3 | 🟢 Jouer cette nuit · 1 lineup | 7,7 % |
+| 4 | 🟢 Jouer cette nuit · 1 lineup | 7,7 % |
 
 </details>
 
-### 👥 Squad · jeudi 12 · 171 pts attendus
+### 👥 Squad · jeudi 12 · 165 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Paul Reed | ven. 01:00 | 2,5 | 39,4 |
-| Devin Booker | ven. 03:00 | 3,5 | 38,7 |
-| Jaylen Brown | ven. 01:00 | 3,5 | 37,2 |
-| Trae Young | ven. 01:00 | 3,5 | 36,2 |
-| Naz Reid | ven. 03:00 | 3 | 35,1 |
-| | | **16** | **170,8** |
+| Devin Booker | ven. 03:00 | 3,5 | 38,2 |
+| Daniss Jenkins ✨ | ven. 01:00 | 2 | 36,9 |
+| Jaylen Brown | ven. 01:00 | 3,5 | 36,1 |
+| Trae Young | ven. 01:00 | 3,5 | 35,8 |
+| Jaden McDaniels ✨ | ven. 02:00 | 3 | 33,4 |
+| | | **15,5** | **165,0** |
 
-### 🎯 Défi +7 · Paul Reed
+### 🎯 Défi +7 · Daniss Jenkins
 
-**66 %** de réussir · objectif **32 pts** (L10 25) · projeté 39,4 · ven. 01:00 @ Washington Wizards
+**54 %** de réussir · objectif **30 pts** (L10 23) · projeté 35,1 · ven. 01:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jakob Poeltl | 27 | 28,3 | 44 % |
-| Grayson Allen | 30 | 30,8 | 43 % |
-| Royce O'Neale | 20 | 20,4 | 43 % |
+| Ryan Dunn | 20 | 22,1 | 50 % |
+| Kevin Huerter | 26 | 28,0 | 46 % |
+| Jakob Poeltl | 27 | 28,8 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **51 💎**, 30 979 essences, **1,9 €** espérés · palier 5 : 1,6 %
+📈 D'ici la fin du set : **49 💎**, 28 328 essences, **2,0 €** espérés · palier 5 : 2,0 %
 
 ---
 
