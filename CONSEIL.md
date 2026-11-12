@@ -1,26 +1,28 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 12 novembre à 20:22** · 45 soirs de match avant la fin du set
+Mis à jour **jeudi 12 novembre à 22:54** · 45 soirs de match avant la fin du set
+
+🎯 Fiabilité des chances : 2 soirs résolus, 31 passages annoncés pour 44 réels · correction automatique à partir de 10 soirs
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 3 équipes · 69 % | 🔵 2 équipes · 44 % |
-| 👥 Squad | 177 pts | 193 pts | 166 pts |
-| 🎯 Défi +7 | Ball · 56 % | Ball · 56 % | Jenkins · 53 % |
+| 🔥 Hot Streak | ⏳ garder · 16 % | ⏳ garder · 87 % | 🔵 1 équipe · 77 % |
+| 👥 Squad | 178 pts | 193 pts | 167 pts |
+| 🎯 Défi +7 | Ball · 56 % | Ball · 56 % | Jenkins · 54 % |
 
-🟢 jouer cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · 🔴 brûler les vies · ✨ édition à bonus
+🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
 ## 📈 État des troupes d'ici la fin du set
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 21 | 0,1 € | 0,1 % |
-| Martin | P3 · 4 libres | 75 | 28,5 € | 20 % |
-| Marie | P3 · 4 libres | 49 | 3,1 € | 2,4 % |
+| William | P4 · 0 libre + 2 en jeu | 22 | 0,2 € | 0,2 % |
+| Martin | P3 · 1 libre + 3 en jeu | 44 | 3,3 € | 3,0 % |
+| Marie | P3 · 2 libres + 2 en jeu | 35 | 0,4 € | 0,4 % |
 
-Martin porte 90 % de l'espérance en euros des comptes.
+Martin porte 84 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,9 +32,24 @@ Martin porte 90 % de l'espérance en euros des comptes.
 
 ❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**⏳ Le plan : rien de plus ce soir**
 
-### 👥 Squad · jeudi 12 · 177 pts attendus
+**16 %** de passer le palier avec ce plan · plafond 16 % en jouant tout (2 équipes)
+
+⏳ 2 équipes déjà en jeu gardées : 16 % à elles seules, comprises dans le plan.
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🔵 1 équipe | 1,7 % |
+| 2 | 🔵 1 équipe | 1,7 % |
+| 3 | 🔵 2 équipes | 2,3 % |
+| 4 | 🔵 1 équipe | 1,7 % |
+
+</details>
+
+### 👥 Squad · jeudi 12 · 178 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -41,7 +58,7 @@ Martin porte 90 % de l'espérance en euros des comptes.
 | Devin Booker | ven. 03:00 | 3,5 | 38,2 |
 | Immanuel Quickley | ven. 01:00 | 3 | 33,4 |
 | Ja'Kobe Walter | ven. 01:00 | 2,5 | 33,0 |
-| | | **16** | **177,5** |
+| | | **16** | **177,6** |
 
 ### 🎯 Défi +7 · LaMelo Ball
 
@@ -53,11 +70,11 @@ Martin porte 90 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Ryan Dunn | 20 | 22,1 | 50 % |
 | Jabari Walker | 20 | 22,4 | 50 % |
-| Kevin Huerter | 26 | 28,0 | 46 % |
+| Kevin Huerter | 26 | 28,1 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **21 💎**, 31 033 essences, **0,1 €** espérés · palier 5 : 0,1 %
+📈 D'ici la fin du set : **22 💎**, 30 337 essences, **0,2 €** espérés · palier 5 : 0,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -82,53 +99,24 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🔵 Le plan : 3 équipes ce soir · 1 vie gardée**
+**⏳ Le plan : rien de plus ce soir**
 
-**69 %** de passer le palier avec ce plan · plafond 89 % en jouant tout (4 équipes)
+**87 %** de passer le palier avec ce plan · plafond 87 % en jouant tout (4 équipes)
 
-Équipe 1 · 25 % · résultat cette nuit
+⏳ 3 équipes déjà en jeu gardées : 72 % à elles seules, comprises dans le plan.
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Anthony Davis ✨ | ven. 01:00 | 4 | 48,0 |
-| LaMelo Ball ✨ | ven. 02:00 | 3 | 45,6 |
-| Cade Cunningham | ven. 01:00 | 4 | 43,2 |
-| RJ Barrett | ven. 01:00 | 3,5 | 38,6 |
-| Kevin Huerter ✨ | ven. 01:00 | 1,5 | 29,4 |
-| | | **16** | **204,8** |
+Ensuite, si rien n'est passé : samedi 14 → Gilgeous-Alexander, Ball, Thompson, Durant, Fox (54 %).
 
-Équipe 2 · 48 % · résultat vendredi 13
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | sam. 04:30 | 4,5 | 54,0 |
-| LaMelo Ball ✨ | ven. 02:00 | 3 | 50,0 |
-| Jalen Johnson ✨ | sam. 02:00 | 4 | 49,4 |
-| Darius Garland ✨ | sam. 04:30 | 2,5 | 38,6 |
-| Daniss Jenkins | ven. 01:00 | 2 | 35,1 |
-| | | **16** | **227,1** |
-
-Équipe 3 · 35 % · résultat vendredi 13
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | sam. 02:00 | 4 | 49,8 |
-| LaMelo Ball | ven. 02:00 | 3 | 43,5 |
-| Onyeka Okongwu ✨ | sam. 02:00 | 3 | 43,1 |
-| Donovan Clingan | sam. 04:00 | 3 | 41,7 |
-| Kevin Durant | sam. 02:30 | 3 | 38,3 |
-| | | **16** | **216,3** |
-
-<details><summary>❤️ Avec un autre nombre de vies</summary>
-
-| Vies | Conseil | Chance |
+| Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 Jouer cette nuit · 1 lineup | 31 % |
-| 2 | 🟢 Jouer cette nuit · 1 lineup | 31 % |
-| 3 | 🟢 Jouer cette nuit · 1 lineup | 31 % |
-| 4 | 🟢 Jouer cette nuit · 1 lineup | 31 % |
+| 1 | 🟢 1 équipe | 13 % |
+| 2 | 🔵 1 équipe | 18 % |
+| 3 | 🔵 2 équipes | 38 % |
+| 4 | 🔵 3 équipes | 46 % |
 
 </details>
 
@@ -138,10 +126,10 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | :-- | :-- | --: | --: |
 | LaMelo Ball ✨ | ven. 02:00 | 3 | 50,0 |
 | Anthony Davis ✨ | ven. 01:00 | 4 | 48,0 |
-| Cade Cunningham | ven. 01:00 | 4 | 43,2 |
-| Daniss Jenkins | ven. 01:00 | 2 | 35,1 |
+| Cade Cunningham | ven. 01:00 | 4 | 43,3 |
+| Daniss Jenkins | ven. 01:00 | 2 | 35,2 |
 | VJ Edgecombe ✨ | ven. 01:00 | 3 | 34,9 |
-| | | **16** | **192,6** |
+| | | **16** | **192,9** |
 
 ### 🎯 Défi +7 · LaMelo Ball
 
@@ -151,13 +139,13 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Daniss Jenkins | 30 | 35,1 | 53 % |
+| Daniss Jenkins | 30 | 35,2 | 54 % |
 | Dean Wade | 22 | 24,6 | 51 % |
 | Ryan Dunn | 20 | 22,1 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **75 💎**, 21 966 essences, **28,5 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **44 💎**, 31 715 essences, **3,3 €** espérés · palier 5 : 3,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -182,46 +170,39 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🔵 Le plan : 2 équipes ce soir · 2 vies gardées**
+**🔵 Le plan : 1 équipe ce soir**
 
-**44 %** de passer le palier avec ce plan · plafond 73 % en jouant tout (4 équipes)
+**77 %** de passer le palier avec ce plan · plafond 77 % en jouant tout (4 équipes)
 
-Équipe 1 · 34 % · résultat vendredi 13
+⏳ 2 équipes déjà en jeu gardées : 45 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 26 % · résultat samedi 14
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | sam. 04:30 | 4,5 | 54,0 |
+| Giannis Antetokounmpo | sam. 02:00 | 5 | 49,5 |
 | Alperen Şengün | sam. 02:30 | 4 | 47,2 |
-| Damian Lillard ✨ | sam. 04:00 | 3 | 42,2 |
-| Daniss Jenkins ✨ | ven. 01:00 | 2 | 36,9 |
-| Rudy Gobert ✨ | ven. 02:00 | 2,5 | 34,1 |
-| | | **16** | **214,4** |
+| Julius Randle ✨ | dim. 02:00 | 3 | 40,8 |
+| Aaron Gordon ✨ | dim. 01:00 | 2 | 36,0 |
+| Daniss Jenkins | ven. 01:00 | 2 | 35,2 |
+| | | **16** | **208,7** |
 
-Équipe 2 · 16 % · résultat vendredi 13
+Ensuite, si rien n'est passé : samedi 14 → Gilgeous-Alexander, Şengün, Thompson, Fox, Jenkins (42 %).
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Franz Wagner | sam. 01:00 | 3,5 | 40,6 |
-| Zion Williamson | sam. 02:00 | 3,5 | 40,6 |
-| Desmond Bane ✨ | sam. 01:00 | 3 | 40,2 |
-| James Harden ✨ | sam. 02:00 | 3 | 38,9 |
-| Keyonte George | sam. 02:30 | 3 | 37,3 |
-| | | **16** | **197,5** |
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
-<details><summary>❤️ Avec un autre nombre de vies</summary>
-
-| Vies | Conseil | Chance |
+| Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 34 % |
-| 2 | 🟡 Attendre | — |
-| 3 | 🟢 Jouer cette nuit · 1 lineup | 8,3 % |
-| 4 | 🟢 Jouer cette nuit · 1 lineup | 8,3 % |
+| 1 | 🔵 1 équipe | 19 % |
+| 2 | 🔵 1 équipe | 26 % |
+| 3 | 🔵 1 équipe | 26 % |
+| 4 | 🔵 2 équipes | 34 % |
 
 </details>
 
-### 👥 Squad · jeudi 12 · 166 pts attendus
+### 👥 Squad · jeudi 12 · 167 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -230,11 +211,11 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | Daniss Jenkins ✨ | ven. 01:00 | 2 | 36,9 |
 | Trae Young | ven. 01:00 | 3,5 | 35,9 |
 | Jaden McDaniels ✨ | ven. 02:00 | 3 | 33,4 |
-| | | **15,5** | **166,3** |
+| | | **15,5** | **166,5** |
 
 ### 🎯 Défi +7 · Daniss Jenkins
 
-**53 %** de réussir · objectif **30 pts** (L10 23) · projeté 35,1 · ven. 01:00 @ Washington Wizards
+**54 %** de réussir · objectif **30 pts** (L10 23) · projeté 35,2 · ven. 01:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
@@ -246,7 +227,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 27 693 essences, **3,1 €** espérés · palier 5 : 2,4 %
+📈 D'ici la fin du set : **35 💎**, 33 909 essences, **0,4 €** espérés · palier 5 : 0,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
