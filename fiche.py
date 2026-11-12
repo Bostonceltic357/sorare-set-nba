@@ -87,6 +87,38 @@ def pastille(e: dict | None, libres: int = 1) -> str:
     return PASTILLES["mixte"] if e["type"] == "mixte" else PASTILLES[e["libelle"]]
 
 
+def resume_plan(p: dict) -> str:
+    ce_soir = [e for e in p["equipes"] if e["ce_soir"]]
+    if not ce_soir:
+        return "🟡 attendre"
+    longues = any(e["fin"] != e["debut"] for e in ce_soir)
+    return "%s %d équipe%s · %s" % ("🔵" if longues else "🟢", len(ce_soir), "s" if len(ce_soir) > 1 else "", pct(p["chance"]))
+
+
+def bloc_plan(p: dict) -> list[str]:
+    """Le plan des vies sur les prochains soirs : ce qu'on engage ce soir, ce qui suivra si rien ne passe."""
+    ce_soir = [e for e in p["equipes"] if e["ce_soir"]]
+    plus_tard = [e for e in p["equipes"] if not e["ce_soir"]]
+    gardees = p["vies_gardees"]
+    if not ce_soir:
+        out = ["**🟡 Le plan : rien ce soir**", ""]
+    else:
+        out = ["**%s Le plan : %d équipe%s ce soir%s**" % (
+            "🔵" if any(e["fin"] != e["debut"] for e in ce_soir) else "🟢", len(ce_soir), "s" if len(ce_soir) > 1 else "",
+            " · %d vie%s gardée%s" % (gardees, "s" if gardees > 1 else "", "s" if gardees > 1 else "") if gardees else ""), ""]
+    out += ["**%s** de passer le palier avec ce plan · plafond %s en jouant tout (%d équipe%s)" % (
+        pct(p["chance"]), pct(p["plafond"]), p["plafond_equipes"], "s" if p["plafond_equipes"] > 1 else ""), ""]
+    for rang, e in enumerate(ce_soir, 1):
+        fin = "résultat cette nuit" if e["fin"] == e["debut"] else "résultat %s" % nom_du_soir(e["fin"])
+        out += ["Équipe %d · %s · %s" % (rang, pct(e["q"]), fin), ""]
+        out += tableau_joueurs(e["cartes"], e["total"], e["etoiles"]) + [""]
+    if plus_tard:
+        out += ["Ensuite, si rien n'est passé : " + " ; ".join(
+            "%s → %s (%s)" % (nom_du_soir(e["debut"]), ", ".join(x["nom"].split(" ")[-1] for x in e["cartes"]), pct(e["q"]))
+            for e in plus_tard) + ".", ""]
+    return out
+
+
 def resume_decision(c: dict) -> str:
     """Une cellule du tableau d'en tête : pastille, action, chance."""
     e = etat_courant(c)
@@ -94,6 +126,8 @@ def resume_decision(c: dict) -> str:
         return "état non lu"
     if c["etat_lu"]["vies"] == 0:
         return "⚪ tout est en jeu"
+    if c.get("plan"):
+        return resume_plan(c["plan"])
     if e["type"] == "mixte":
         return "🔵 %d soirs · %s" % (e["duree"], pct(e["passe"]))
     if e["n"] == 0:
@@ -192,22 +226,25 @@ def bloc_hot_streak(c: dict, d: dict) -> list[str]:
                                           ", ".join(x["nom"] for x in l["cartes"]), pct(l["q"])))
         return out + [""]
 
-    out += ["**%s %s**" % (pastille(e), titre_decision(e)), ""]
-    if e["n"]:
-        out += ["**%s** de passer%s · seuil de réserve %s" % (
-            pct(e["passe"]), " (absences comprises)" if e["type"] == "mixte" else "", pct(e["seuil"])), ""]
-
-    if e["type"] == "mixte":
-        lineups = c["mixtes"][str(e["fenetre"])][str(palier)][:1]
+    if c.get("plan"):
+        out += bloc_plan(c["plan"])
     else:
-        lineups = c["lineups"][str(palier)][:max(e["n"], 1)]
-    for rang, l in enumerate(lineups, 1):
-        if len(lineups) > 1:
-            out += ["Lineup %d · %s" % (rang, pct(l["q"])), ""]
-        elif e["n"] == 0:
-            out += ["Meilleure lineup du soir, non conseillée · %s" % pct(l["q"]), ""]
-        out += tableau_joueurs(l["cartes"], l["total"], l["etoiles"]) + [""]
-    out += ["> %s." % (e["raison"][0].upper() + e["raison"][1:]), ""]
+        out += ["**%s %s**" % (pastille(e), titre_decision(e)), ""]
+        if e["n"]:
+            out += ["**%s** de passer%s · seuil de réserve %s" % (
+                pct(e["passe"]), " (absences comprises)" if e["type"] == "mixte" else "", pct(e["seuil"])), ""]
+
+        if e["type"] == "mixte":
+            lineups = c["mixtes"][str(e["fenetre"])][str(palier)][:1]
+        else:
+            lineups = c["lineups"][str(palier)][:max(e["n"], 1)]
+        for rang, l in enumerate(lineups, 1):
+            if len(lineups) > 1:
+                out += ["Lineup %d · %s" % (rang, pct(l["q"])), ""]
+            elif e["n"] == 0:
+                out += ["Meilleure lineup du soir, non conseillée · %s" % pct(l["q"]), ""]
+            out += tableau_joueurs(l["cartes"], l["total"], l["etoiles"]) + [""]
+        out += ["> %s." % (e["raison"][0].upper() + e["raison"][1:]), ""]
     if engagees and not eng.get("reconnus"):
         out += ["> ⚠️ %d équipe%s en jeu, mais aucun joueur signalé dans engages.yaml : remplace ceux qui sont déjà pris." % (
             engagees, "s" if engagees > 1 else ""), ""]

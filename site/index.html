@@ -411,6 +411,7 @@ function vueConseil(c, z) {
   else { action = (e.libelle === "Jouer" ? "Jouer cette nuit" : "Brûler les vies") + (e.n > 1 ? " · " + e.n + " équipes" : ""); detail = "Seuil de réserve " + pct(e.seuil); }
   b.appendChild(el("div", "action", action)); b.appendChild(el("div", "detail", detail));
   if (libres > 0 && e.n > 0) { const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(e.passe))); ch.appendChild(el("span", "", mixte ? "absences comprises" : "de passer")); b.appendChild(ch); }
+  if (libres > 0 && c.plan && !etatChoisi[c.alias]) { vuePlan(c, z, palier, vies); return; }
   z.appendChild(b);
   if (libres === 0) {
     const p = el("div", "panneau");
@@ -446,6 +447,52 @@ function vueConseil(c, z) {
     c.plans_b.forEach(x => d.appendChild(el("div", "note", x.joueur + " (" + x.statut + ") : remplace " + x.sortants.join(", ") + " par " + x.entrants.join(", ") + " → " + pct(x.q) + " au lieu de " + pct(x.q_sans))));
     dernier.appendChild(d);
   }
+  dernier.appendChild(choixEtat(c, palier, vies));
+}
+/* ---------- Le plan des vies sur les prochains soirs ---------- */
+const couleurPlan = p => { const s = p.equipes.filter(e => e.ce_soir); return !s.length ? "jaune" : s.some(e => e.fin !== e.debut) ? "bleu" : "vert"; };
+function vuePlan(c, z, palier, vies) {
+  const p = c.plan, ceSoir = p.equipes.filter(e => e.ce_soir), ensuite = p.equipes.filter(e => !e.ce_soir);
+  const b = el("div", "conseil " + couleurPlan(p));
+  b.appendChild(el("div", "sur", "Le plan · état Sorare de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le))));
+  const g = p.vies_gardees;
+  b.appendChild(el("div", "action", ceSoir.length ? ceSoir.length + " équipe" + (ceSoir.length > 1 ? "s" : "") + " ce soir" : "Attendre"));
+  const derniere = ceSoir.reduce((m, e) => e.fin > m ? e.fin : m, "");
+  b.appendChild(el("div", "detail", ceSoir.length
+    ? (derniere === ceSoir[0].debut && ceSoir.every(e => e.fin === e.debut) ? "Résultat cette nuit" : "Dernier résultat " + soirLong(derniere)) + (g ? " · " + g + " vie" + (g > 1 ? "s" : "") + " gardée" + (g > 1 ? "s" : "") : "")
+    : "Aucune équipe ne vaut sa vie ce soir : mieux vaut garder tes vies pour les prochains soirs."));
+  if (ceSoir.length) { const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(p.chance))); ch.appendChild(el("span", "", "de passer avec ce plan")); b.appendChild(ch); }
+  z.appendChild(b);
+  const ref = el("div", "panneau");
+  ref.appendChild(el("div", "note", "📏 Plafond : " + pct(p.plafond) + " en jouant toutes les vies sur " + p.soirs.length + " soirs (" + p.plafond_equipes + " équipe" + (p.plafond_equipes > 1 ? "s" : "") +
+    "). Le plan vise moins quand le temps et les vies gardées valent plus que les points de chance en plus."));
+  z.appendChild(ref);
+  let dernier = ref;
+  ceSoir.forEach((l, i) => {
+    const q = el("div", "panneau");
+    q.appendChild(el("div", "titre-centre", (ceSoir.length > 1 ? "Équipe " + (i + 1) + " · " : "Équipe · ") + pct(l.q) + " · " + (l.fin === l.debut ? "résultat cette nuit" : "résultat " + soirLong(l.fin))));
+    q.appendChild(rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }));
+    q.appendChild(barreTotal(l.total, D.cibles[palier], nb(l.total, 0) + " pts", etoiles(l.etoiles) + " / 16 · cible " + D.cibles[palier]));
+    if (SERVICE === "ok") {
+      const a = el("div", "actions");
+      const oui = el("button", "bouton plein", "✓ Je l'ai faite");
+      oui.onclick = () => ajouterEquipe(c, l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })));
+      const autre = el("button", "bouton", "J'en ai fait une autre"); autre.onclick = () => ouvrirSelection(c);
+      a.appendChild(oui); a.appendChild(autre); q.appendChild(a);
+    }
+    z.appendChild(q); dernier = q;
+  });
+  if (ensuite.length) {
+    const d = el("details"); d.appendChild(el("summary", "", "🗓️ Ensuite, si rien n'est passé"));
+    ensuite.forEach(l => d.appendChild(el("div", "note", soirLong(l.debut) + (l.fin !== l.debut ? " → " + soirLong(l.fin) : "") + " : " +
+      l.cartes.map(x => x.nom.split(" ").slice(-1)[0]).join(", ") + " · " + pct(l.q))));
+    d.appendChild(el("div", "note", "Recalculé à chaque passage : seules les équipes de ce soir sont à faire maintenant."));
+    dernier.appendChild(d);
+  }
+  dernier.appendChild(el("div", "note", "Une carte reste bloquée jusqu'au résultat de son équipe. Douteux du jour écartés ce soir, comptés les soirs suivants avec 30 % d'absence."));
+  const lien = el("a", "lien-texte", "Comment l'assistant décide"); lien.href = "comment.html"; lien.style.display = "inline-block"; dernier.appendChild(lien);
+  const eng = c.engages || {};
+  if (eng.reconnus && eng.reconnus.length) dernier.appendChild(el("div", "note", "🔒 Écartés (engages.yaml) : " + eng.reconnus.join(", ")));
   dernier.appendChild(choixEtat(c, palier, vies));
 }
 function choixEtat(c, palier, vies) {
@@ -689,8 +736,9 @@ function afficher() {
   D.comptes.forEach((c, i) => {
     const st = etat(c); const e = c.etats[st.palier + "-" + st.vies];
     const libres = c.etat_lu && !etatChoisi[c.alias] ? c.etat_lu.vies : st.vies;
+    const teinte = libres > 0 && c.plan && !etatChoisi[c.alias] ? couleurPlan(c.plan) : couleur(e, libres);
     const b = el("button"); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", i === compte);
-    const pt = el("span", "point"); pt.style.background = "var(--" + { vert: "vert", bleu: "bleu", jaune: "jaune", rouge: "rouge", gris: "pale" }[couleur(e, libres)] + ")"; b.appendChild(pt);
+    const pt = el("span", "point"); pt.style.background = "var(--" + { vert: "vert", bleu: "bleu", jaune: "jaune", rouge: "rouge", gris: "pale" }[teinte] + ")"; b.appendChild(pt);
     b.appendChild(document.createTextNode(c.alias));
     b.onclick = () => { compte = i; memo("onglet", i); afficher(); window.scrollTo({ top: 0 }); };
     ong.appendChild(b);

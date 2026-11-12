@@ -27,6 +27,7 @@ import fiche
 import historique
 import journal
 import modele
+import planificateur
 import strategie
 from faisabilite import CIBLES, Client, iso, lire_etat, lire_galerie, lire_joueurs, lire_matchs
 from lineups import engagees, palier_en_cours
@@ -159,6 +160,23 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
 
     lu = palier_en_cours(tableau)
 
+    # Le plan des vies libres sur les prochains soirs (état lu dans Sorare), et le plafond de chance pour comparer
+    plan = None
+    if lu and lu[1] >= 1:
+        args = (cartes, joueurs, matchs, lu_le, lu[0], CIBLES[lu[0]], lu[1], v, r, residus, cfg["absence_par_jour"])
+        meilleur = planificateur.planifier(*args, critere="valeur")
+        plafond = planificateur.planifier(*args, critere="chance")
+        soirs_plan = meilleur["soirs"]
+        plan = {
+            "palier": lu[0], "vies": lu[1], "soirs": soirs_plan,
+            "chance": meilleur["chance"], "valeur": meilleur["valeur"], "attendre": meilleur["attendre"],
+            "plafond": plafond["chance"], "plafond_equipes": len(plafond["equipes"]),
+            "vies_gardees": lu[1] - len(meilleur["equipes"]),
+            "equipes": [{**lineup_pour_la_page(e.lineup, joueurs, matchs_par_id), "q": e.q,
+                         "debut": soirs_plan[e.debut], "fin": soirs_plan[e.fin], "ce_soir": e.debut == 0}
+                        for e in meilleur["equipes"]],
+        }
+
     # Plans B pour l'état lu : l'équipe si tel douteux est confirmé, quand elle change la donne
     plans = []
     if lu:
@@ -227,6 +245,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
 
     return {
         "arbitrage": arbitrage,
+        "plan": plan,
         "galerie": sorted(galerie.values(), key=lambda g: (-g["etoiles"], g["nom"], -g["bonus"])),
         "equipes": suivies,
         "tableau": [{"palier": s["level"] + 1, "cible": s["target"], "etat": s["state"],

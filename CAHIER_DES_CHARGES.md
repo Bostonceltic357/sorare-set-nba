@@ -162,7 +162,7 @@ Le numérateur est la valeur d'une vie, le dénominateur ce que rapporte un succ
 - **Ce que les soirs offrent :** pour chaque palier, la distribution des probabilités q₁ à q₄ observées soir après soir pour ce compte (journal de l'étape 4 ; au démarrage, les soirs de l'horizon visible). Les 3 à 4 prochains soirs sont connus et entrent dans le calcul avec leurs valeurs propres, réduites parce que les blessures ne sont pas encore connues : chacun des 5 joueurs peut être déclaré absent d'ici là (voir le risque d'absence ci-dessous). Au-delà, on tire dans la distribution, équipes sur plusieurs soirs comprises.
 - **Valeur des récompenses :** tout est converti en euros, dans un fichier de configuration. La valeur de la gemme est le réglage le plus sensible : c'est elle qui arbitre entre tourner sur les paliers 1 à 4 et viser l'argent. Les gemmes achètent des packs qui améliorent la galerie, donc les probabilités futures ; cette valeur se mesure selon la méthode de la section 8. Défauts provisoires : gemme 1 €, essence 0 €.
 - **Lineups qui se partagent un match :** deux lineups du même soir ne sont pas indépendantes si elles ont des joueurs dans le même match. En version 1, on applique la formule ci-dessus telle quelle et on note l'approximation.
-- **Équipes sur plusieurs soirs (décidé par le joueur le 10 novembre 2026) :** une carte engagée compte sur le prochain match de son joueur, donc une équipe peut réunir des joueurs de ce soir et des 1 à 3 soirs suivants. Elle se résout au dernier match de ses 5 joueurs. Chaque soir, pour chaque compte, le modèle compare résoudre cette nuit (probabilité plus faible, vie suivante jouable demain) et engager une équipe sur 2 à 4 soirs (probabilité plus forte, résultat plus tard, risque d'absence). Il retient ce qui rapporte le plus d'ici la fin de l'édition, compte tenu du palier, des vies et de la galerie. Le temps se compte en soirs de match. Simplification de la version 1 : pendant qu'une équipe sur plusieurs soirs court, aucune autre action n'est prévue sur ce compte.
+- **Équipes sur plusieurs soirs (décidé par le joueur le 10 novembre 2026) :** une carte engagée compte sur le prochain match de son joueur, donc une équipe peut réunir des joueurs de ce soir et des 1 à 3 soirs suivants. Elle se résout au dernier match de ses 5 joueurs. Chaque soir, pour chaque compte, le modèle compare résoudre cette nuit (probabilité plus faible, vie suivante jouable demain) et engager une équipe sur 2 à 4 soirs (probabilité plus forte, résultat plus tard, risque d'absence). Il retient ce qui rapporte le plus d'ici la fin de l'édition, compte tenu du palier, des vies et de la galerie. Le temps se compte en soirs de match. Simplification de la version 1 : pendant qu'une équipe sur plusieurs soirs court, aucune autre action n'est prévue sur ce compte. Cette simplification est levée le 12 novembre 2026 par le plan des vies (section 3.5).
 - **Risque d'absence :** un joueur disponible aujourd'hui peut être déclaré absent d'ici son match ; il marque alors 0. Mesuré à chaque passage sur les matchs joués du set (`historique.mesurer_absence`) : parmi les joueurs projetés à 15 points ou plus qui ont joué un match, part de ceux qui manquent le suivant, rapportée à l'écart en jours. Le 10 novembre 2026 : 67 absences sur 1 021 cas, 6,6 % par match à 2 jours d'écart, soit 3,3 % par jour. Cette mesure majore un peu le vrai risque, car certaines absences étaient annoncées à l'avance et l'outil écarte déjà les joueurs douteux. `config.yaml` permet d'imposer une valeur. La probabilité d'une équipe est calculée exactement sur les combinaisons de joueurs présents.
 - **Cartes déjà engagées :** elles ne sont pas lisibles sans connexion (section 4). L'outil suppose que toutes les cartes sont libres au moment de la décision et l'indique à l'écran.
 - **Fin d'édition :** le 6 janvier 2027, dernier match à 03:00 UTC. Un palier qui ne peut plus être franchi avant la fin ne vaut rien ; le calcul le traite sans cas particulier.
@@ -176,6 +176,32 @@ Le numérateur est la valeur d'une vie, le dénominateur ce que rapporte un succ
 - À l'approche de la fin de l'édition, les seuils baissent : une vie non jouée ne vaut plus rien.
 - Sur le premier compte lu (10 novembre 2026), les ordres de grandeur du meilleur soir sont 96 %, 73 %, 34 %, 8 %, 0,8 % et 0,1 % pour les paliers 1 à 6. Une stratégie qui prévoit de franchir souvent le palier 5 sur ce compte est fausse.
 - Si le modèle sort autre chose, c'est un signal d'erreur à examiner avant toute mise en service.
+
+### 3.5 Le plan des vies (décidé par le joueur le 12 novembre 2026)
+
+**Principe.** Pour l'état lu dans Sorare, l'outil ne décide plus « ce soir seulement » : il construit un plan complet des vies libres sur les 4 prochains soirs de match. Un plan est un ensemble d'équipes, chacune avec son soir de départ et son soir de résultat : équipes résolues dans la nuit, équipes sur 2 à 4 soirs, en parallèle ou étalées, et vies gardées. Seules les équipes qui partent ce soir sont à faire ; le reste du plan est recalculé à chaque passage avec les nouvelles projections.
+
+**Règles prises en compte.**
+
+- Une carte compte sur le prochain match de son joueur après l'engagement, et reste bloquée jusqu'au résultat de son équipe, même si son match est joué. Deux équipes qui se chevauchent dans le temps n'ont jamais la même carte. Bloquer une star dans une équipe sur trois soirs lui fait rater ses matchs suivants pour les autres équipes.
+- Deux cartes du même joueur peuvent être dans deux équipes. Leurs résultats sont alors liés : le plan est évalué sur une simulation commune (20 000 tirages) où un même joueur a le même score dans toutes les équipes où il figure.
+- Dès qu'une équipe passe le palier, les autres équipes du plan deviennent sans objet. Une équipe ratée coûte une vie ; sans vie, retour au palier 1.
+
+**Note d'un plan.** Le gain espéré d'ici la fin du set, avec la valeur du jeu V de la section 3.3 : un succès au soir s rapporte r_k + V(s+1, k+1, 4) ; si tout le plan échoue, les vies non utilisées reprennent dès le soir qui suit le dernier départ prévu (une équipe longue ne gèle pas le compte). Cette note équilibre d'elle-même les trois forces en jeu :
+
+- **la vitesse** : V baisse avec le temps, un palier passé cette nuit vaut plus qu'un palier passé dans trois soirs ;
+- **la valeur réelle du palier** : passer le palier 3 vaut peu en soi, l'essentiel est d'avancer vers les paliers 5 et 6 ;
+- **la chance** : plus d'équipes, plus de chance de passer, mais chaque vie engagée manque ensuite.
+
+Si une nuit suffit, le plan la choisit ; une équipe sur plusieurs soirs n'est retenue que si elle rapporte plus qu'elle ne coûte en temps. Une équipe n'est proposée que si elle améliore la note : sinon, la vie est gardée.
+
+**Plafond.** À côté du plan, l'outil calcule la meilleure chance de passer le palier sur les 4 soirs en jouant toutes les vies, sans regarder le temps. L'écart entre le plan et le plafond montre ce qu'on laisse volontairement pour aller plus vite ou garder des vies.
+
+**Blessures.** Le risque d'absence mesuré (section 3.3) s'applique à chaque joueur selon l'écart en jours. Un joueur douteux aujourd'hui est écarté ce soir, mais compté les soirs suivants avec 30 % d'absence : les blessures du jour ne doivent pas figer le plan.
+
+**Recherche.** Gloutonne : on ajoute une à une l'équipe (soir de départ et durée quelconques, cartes libres sur sa période) qui améliore le plus la note, tant qu'il reste des vies et que la note monte. Environ 1 à 2 secondes par compte.
+
+**Cas du 12 novembre 2026, palier 3, 4 vies.** Ancien conseil, Marie : une équipe cette nuit à 7,7 %. Plan : deux équipes sur deux soirs, 42,8 % de passer, deux vies gardées ; plafond 71,5 % avec 4 équipes. Martin : deux équipes sur deux soirs, 63,5 %, deux vies gardées ; plafond 86,1 %.
 
 ## 4. Données
 

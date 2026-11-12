@@ -379,9 +379,13 @@ def ecart_jours(soir_a: str, soir_b: str) -> int:
     return (date.fromisoformat(soir_b) - date.fromisoformat(soir_a)).days
 
 
+ABSENCE_DOUTEUX_PLUS_TARD = 0.30   # un joueur douteux aujourd'hui, pour un match d'un soir suivant : compté, pas écarté
+
+
 def candidats_fenetre(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: Sequence[dict],
                       soirs: Sequence[str], apres: str = "", inclure_douteux: bool = False,
-                      par_jour: float = PROBA_ABSENCE_PAR_JOUR) -> tuple[list[dict], list[dict]]:
+                      par_jour: float = PROBA_ABSENCE_PAR_JOUR, soir_du_jour: str | None = None,
+                      absence_douteux: float = ABSENCE_DOUTEUX_PLUS_TARD) -> tuple[list[dict], list[dict]]:
     """Joueurs jouables pour une équipe engagée le premier des `soirs` et résolue au plus tard le dernier.
 
     Une carte engagée compte sur le prochain match de son joueur : chaque joueur n'apparaît donc qu'une
@@ -395,11 +399,17 @@ def candidats_fenetre(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
                 prochain.setdefault(slug, m["id"])
     retenus, ecartes = [], []
     for rang, soir in enumerate(soirs):
-        r, e = candidats_du_soir(cartes, joueurs, matchs, soir, apres=apres, inclure_douteux=inclure_douteux)
+        # Avec `soir_du_jour` : un joueur douteux aujourd'hui n'est écarté que pour un match de ce soir ;
+        # pour un soir suivant, il est compté avec un fort risque d'absence (sa situation peut évoluer).
+        plus_tard = soir_du_jour is not None and soir > soir_du_jour
+        r, e = candidats_du_soir(cartes, joueurs, matchs, soir, apres=apres, inclure_douteux=inclure_douteux or plus_tard)
         jours = ecart_jours(soirs[0], soir)
         for c in r:
             if prochain.get(c["joueur"]) == c["match"]:
-                retenus.append({**c, "rang_soir": rang, "jours": jours, "absence": proba_absence(jours, par_jour)})
+                absence = proba_absence(jours, par_jour)
+                if plus_tard and c["statut"] and not inclure_douteux:
+                    absence = max(absence, absence_douteux)
+                retenus.append({**c, "rang_soir": rang, "jours": jours, "absence": absence})
         ecartes += [c for c in e if prochain.get(c["joueur"]) == c["match"]]
     return retenus, ecartes
 
