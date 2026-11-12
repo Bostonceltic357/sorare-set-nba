@@ -1,14 +1,14 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 12 novembre à 00:04** · 46 soirs de match avant la fin du set
+Mis à jour **jeudi 12 novembre à 03:18** · 46 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | ⚪ tout est en jeu | ⚪ tout est en jeu | ⚪ tout est en jeu |
-| 👥 Squad | 174 pts | 187 pts | 198 pts |
-| 🎯 Défi +7 | Ware · 52 % | Bane · 45 % | Ware · 52 % |
+| 👥 Squad | 184 pts | 198 pts | 170 pts |
+| 🎯 Défi +7 | Reed · 66 % | Reed · 66 % | Reed · 66 % |
 
 🟢 jouer cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · 🔴 brûler les vies · ✨ édition à bonus
 
@@ -16,11 +16,11 @@ Mis à jour **jeudi 12 novembre à 00:04** · 46 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 20 | 0,2 € | 0,2 % |
-| Martin | P2 · 0 libre + 1 en jeu | 65 | 20,7 € | 17 % |
-| Marie | P2 · 0 libre + 4 en jeu | 21 | 0,1 € | < 0,1 % |
+| William | P4 · 0 libre + 2 en jeu | 20 | 0,5 € | 0,2 % |
+| Martin | P2 · 0 libre + 1 en jeu | 62 | 24,1 € | 18 % |
+| Marie | P2 · 0 libre + 4 en jeu | 21 | 0,0 € | < 0,1 % |
 
-Martin porte 99 % de l'espérance en euros des comptes.
+Martin porte 98 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,32 +32,32 @@ Martin porte 99 % de l'espérance en euros des comptes.
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mercredi 11 · 174 pts attendus
+### 👥 Squad · jeudi 12 · 184 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell | jeu. 01:00 | 4 | 39,2 |
-| Deni Avdija ✨ | jeu. 04:00 | 3,5 | 39,1 |
-| Anthony Black ✨ | jeu. 03:00 | 2,5 | 39,1 |
-| Julius Randle | jeu. 02:00 | 3 | 37,0 |
-| Stephon Castle | jeu. 02:00 | 3 | 34,7 |
-| | | **16** | **174,2** |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 46,3 |
+| Tyrese Maxey | ven. 01:00 | 4 | 39,4 |
+| Paul Reed | ven. 01:00 | 2,5 | 39,4 |
+| Devin Booker | ven. 03:00 | 3,5 | 38,7 |
+| Immanuel Quickley | ven. 01:00 | 3 | 36,2 |
+| | | **16** | **183,6** |
 
-### 🎯 Défi +7 · Kel'el Ware
+### 🎯 Défi +7 · Paul Reed
 
-**52 %** de réussir · objectif **27 pts** (L10 20) · projeté 31,1 · jeu. 02:00 vs Los Angeles Lakers
+**66 %** de réussir · objectif **32 pts** (L10 25) · projeté 39,4 · ven. 01:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baylor Scheierman | 21 | 21,8 | 43 % |
-| Jared McCain | 28 | 28,9 | 42 % |
-| Aday Mara | 27 | 27,7 | 42 % |
+| LaMelo Ball | 38 | 42,1 | 52 % |
+| Ja'Kobe Walter | 33 | 34,5 | 46 % |
+| Grayson Allen | 30 | 30,8 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **20 💎**, 32 492 essences, **0,2 €** espérés · palier 5 : 0,2 %
+📈 D'ici la fin du set : **20 💎**, 30 914 essences, **0,5 €** espérés · palier 5 : 0,2 %
 
 ---
 
@@ -69,36 +69,36 @@ Martin porte 99 % de l'espérance en euros des comptes.
 
 **⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**
 
-**⚖️ Arbitrage des équipes en jeu** : 52 % → **75 %** de passer le palier
+**⚖️ Arbitrage des équipes en jeu** : 56 % → **73 %** de passer le palier
 
-- Modifier l'équipe en attente Jokić, Davis, Sharpe, Bane, Buzelis : Nikola Jokić, LaMelo Ball, Paul Reed, Desmond Bane, Darius Garland (75 %)
+- Modifier l'équipe en attente Jokić, Davis, Sharpe, Bane, Buzelis : Shai Gilgeous-Alexander, Jalen Johnson, LaMelo Ball, Paul Reed, Day'Ron Sharpe (73 %)
 
-### 👥 Squad · mercredi 11 · 187 pts attendus
+### 👥 Squad · jeudi 12 · 198 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | jeu. 02:00 | 5 | 56,4 |
-| Anthony Davis ✨ | jeu. 01:00 | 4 | 48,0 |
-| Desmond Bane ✨ | jeu. 03:00 | 3 | 40,6 |
-| Julius Randle | jeu. 02:00 | 3 | 37,0 |
-| Baylor Scheierman | jeu. 01:00 | 1 | 21,8 |
-| | | **16** | **186,9** |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 48,4 |
+| Anthony Davis ✨ | ven. 01:00 | 4 | 46,5 |
+| Cade Cunningham | ven. 01:00 | 4 | 46,0 |
+| Paul Reed ✨ | ven. 01:00 | 2,5 | 41,4 |
+| Ausar Thompson ✨ | ven. 01:00 | 2,5 | 32,5 |
+| | | **16** | **198,1** |
 
-### 🎯 Défi +7 · Desmond Bane
+### 🎯 Défi +7 · Paul Reed
 
-**45 %** de réussir · objectif **37 pts** (L10 30) · projeté 38,6 · jeu. 03:00 @ Utah Jazz
+**66 %** de réussir · objectif **32 pts** (L10 25) · projeté 39,4 · ven. 01:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baylor Scheierman | 21 | 21,8 | 43 % |
-| Jared McCain | 28 | 28,9 | 42 % |
-| Aday Mara | 27 | 27,7 | 42 % |
+| LaMelo Ball | 38 | 42,1 | 52 % |
+| Jakob Poeltl | 27 | 28,3 | 43 % |
+| Grayson Allen | 30 | 30,8 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **65 💎**, 25 139 essences, **20,7 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **62 💎**, 22 720 essences, **24,1 €** espérés · palier 5 : 18 %
 
 ---
 
@@ -110,39 +110,39 @@ Martin porte 99 % de l'espérance en euros des comptes.
 
 **⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**
 
-**⚖️ Arbitrage des équipes en jeu** : 92 % → **96 %** de passer le palier
+**⚖️ Arbitrage des équipes en jeu** : 83 % → **93 %** de passer le palier
 
-- Modifier l'équipe en attente Gilgeous-Alexander, Wagner, Bane, Randle, Gordon : Shai Gilgeous-Alexander, Franz Wagner, Desmond Bane, Julius Randle, Aaron Gordon (73 %)
-- Modifier l'équipe en attente Şengün, Williamson, Lillard, Harden, Fox : Alperen Şengün, Zion Williamson, Paul Reed, Damian Lillard, Julius Randle (58 %)
-- Modifier l'équipe en attente Brunson, Young, Thompson, Black, Anunoby : Giannis Antetokounmpo, Alperen Şengün, Desmond Bane, De'Aaron Fox, Coby White (47 %)
-- Modifier l'équipe en attente Hartenstein, Şengün, Nembhard, Peterson, Lendeborg : Devin Booker, Jalen Brunson, Julius Randle, James Harden, Anthony Black (35 %)
+- Modifier l'équipe en attente Gilgeous-Alexander, Wagner, Bane, Randle, Gordon : Shai Gilgeous-Alexander, Julius Randle, Desmond Bane, Paul Reed, Damian Lillard (66 %)
+- Modifier l'équipe en attente Şengün, Williamson, Lillard, Harden, Fox : Giannis Antetokounmpo, Alperen Şengün, Julius Randle, Aaron Gordon, Day'Ron Sharpe (48 %)
+- Modifier l'équipe en attente Brunson, Young, Thompson, Black, Anunoby : Alperen Şengün, Julius Randle, James Harden, Damian Lillard, Amen Thompson (42 %)
+- Modifier l'équipe en attente Hartenstein, Şengün, Nembhard, Peterson, Lendeborg : Franz Wagner, Zion Williamson, Devin Booker, James Harden, Rudy Gobert (34 %)
 
-### 👥 Squad · mercredi 11 · 198 pts attendus
+### 👥 Squad · jeudi 12 · 170 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 04:00 | 4,5 | 50,7 |
-| Franz Wagner | jeu. 03:00 | 3,5 | 45,3 |
-| Desmond Bane ✨ | jeu. 03:00 | 3 | 42,5 |
-| Julius Randle ✨ | jeu. 02:00 | 3 | 40,7 |
-| Aaron Gordon ✨ | jeu. 02:00 | 2 | 35,4 |
-| | | **16** | **198,1** |
+| Paul Reed | ven. 01:00 | 2,5 | 39,4 |
+| Devin Booker | ven. 03:00 | 3,5 | 38,7 |
+| Jaylen Brown | ven. 01:00 | 3,5 | 37,2 |
+| Trae Young | ven. 01:00 | 3,5 | 36,2 |
+| Naz Reid | ven. 03:00 | 3 | 35,1 |
+| | | **16** | **170,4** |
 
-### 🎯 Défi +7 · Kel'el Ware
+### 🎯 Défi +7 · Paul Reed
 
-**52 %** de réussir · objectif **27 pts** (L10 20) · projeté 31,1 · jeu. 02:00 vs Los Angeles Lakers
+**66 %** de réussir · objectif **32 pts** (L10 25) · projeté 39,4 · ven. 01:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Desmond Bane | 37 | 38,6 | 45 % |
-| Baylor Scheierman | 21 | 21,8 | 43 % |
-| Egor Dëmin | 25 | 24,8 | 39 % |
+| Jakob Poeltl | 27 | 28,3 | 43 % |
+| Grayson Allen | 30 | 30,8 | 42 % |
+| Royce O'Neale | 20 | 20,4 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **21 💎**, 31 977 essences, **0,1 €** espérés · palier 5 : < 0,1 %
+📈 D'ici la fin du set : **21 💎**, 33 021 essences, **0,0 €** espérés · palier 5 : < 0,1 %
 
 ---
 
