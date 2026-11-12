@@ -357,11 +357,12 @@ function listeSaisie(c) {
     cartes: e.cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }));
 }
 const nouvelId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-async function ajouterEquipe(c, cartes, le) {
+// `fait` : appelé une fois l'équipe enregistrée (la proposition correspondante disparaît alors du conseil)
+async function ajouterEquipe(c, cartes, le, fait) {
   const st = etat(c);
   const liste = listeSaisie(c).concat([{ id: nouvelId(), le: le || new Date().toISOString().replace(/\.\d+Z$/, "Z"), palier: st.palier,
     cible: D.cibles[st.palier], cartes: cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }]);
-  try { await enregistrer(c, liste); flash = "✓ Équipe enregistrée."; }
+  try { await enregistrer(c, liste); flash = "✓ Équipe enregistrée."; if (fait) fait(); }
   catch (e) { flash = "⚠️ Enregistrement impossible (" + e.message + ")."; }
   afficher();
   const m = document.getElementById("mes-equipes"); if (m) m.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -432,20 +433,32 @@ function vueConseil(c, z) {
   const garde = !manuel && aChanger && memo(cleGarde);
   const changer = !manuel && aChanger && !perime && !garde;
   const ceSoir = p.equipes.filter(e => e.ce_soir), ensuite = p.equipes.filter(e => !e.ce_soir);
+  // Propositions déjà traitées depuis ce calcul (« Je l'ai faite », « J'en ai fait une autre ») : elles disparaissent.
+  // Clés « p<i> » pour le plan, « r<i> » pour l'option rapide ; remises à zéro par le calcul suivant.
+  const cleFaites = "faites:" + c.alias + ":" + D.calcule_le;
+  const faites = manuel ? [] : (memo(cleFaites) || []);
+  const marquer = cles => () => memo(cleFaites, Array.from(new Set(faites.concat(cles))));
+  const rapideChoisi = faites.some(k => k[0] === "r"), planEntame = faites.some(k => k[0] === "p");
+  const restantes = rapideChoisi ? [] : ceSoir.map((l, i) => i).filter(i => !faites.includes("p" + i));
+  const nbFaites = faites.length;
   const g = p.vies_gardees;
   let action;
   if (changer) action = "Change tes équipes en jeu";
   else if (garde) action = "Tu gardes tes équipes";
+  else if (nbFaites && !restantes.length) action = "C'est fait pour ce soir";
+  else if (nbFaites) action = restantes.length + " équipe" + (restantes.length > 1 ? "s" : "") + " encore à faire";
   else if (ceSoir.length) action = ceSoir.length + " équipe" + (ceSoir.length > 1 ? "s" : "") + " ce soir";
   else action = p.nb_en_jeu ? "Garde tes équipes" : "Attendre";
   b.appendChild(el("div", "action", action));
   const derniere = ceSoir.reduce((m, e) => e.fin > m ? e.fin : m, "");
   let detail;
   if (garde) detail = pct(p.garder_tel_quel.chance) + " de passer le palier avec tes équipes actuelles.";
+  else if (nbFaites) detail = "✓ " + nbFaites + " équipe" + (nbFaites > 1 ? "s" : "") + " enregistrée" + (nbFaites > 1 ? "s" : "") +
+    " (dans « Mes équipes »)" + (restantes.length ? "" : " · nouveau plan au prochain passage");
   else if (ceSoir.length) detail = (ceSoir.every(e => e.fin === e.debut) ? "Résultat cette nuit" : "Dernier résultat " + soirLong(derniere)) + (g ? " · " + sVies(g) + " gardée" + (g > 1 ? "s" : "") : "");
   else detail = p.nb_en_jeu ? "Rien de plus à engager ce soir." : "Aucune équipe ne vaut sa vie ce soir : mieux vaut garder tes vies pour les prochains soirs.";
   b.appendChild(el("div", "detail", detail));
-  if (!garde && (ceSoir.length || p.nb_en_jeu)) {
+  if (!garde && !nbFaites && (ceSoir.length || p.nb_en_jeu)) {
     const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(p.chance))); ch.appendChild(el("span", "", "de passer avec ce plan")); b.appendChild(ch);
   }
   z.appendChild(b);
@@ -454,7 +467,7 @@ function vueConseil(c, z) {
   if (perime) ref.appendChild(el("div", "note", "🔄 Tes équipes ont changé depuis ce calcul : le plan est refait au prochain passage."));
   if (!manuel && p.nb_en_jeu && !garde) ref.appendChild(el("div", "note", "⏳ " + p.nb_en_jeu + " équipe" + (p.nb_en_jeu > 1 ? "s" : "") + " en jeu gardée" + (p.nb_en_jeu > 1 ? "s" : "") + " : " + pct(p.chance_en_jeu) +
     " à elles seules, comprises dans le plan (leurs cartes restent bloquées jusqu'à leur résultat)."));
-  if (p.plafond !== undefined && !garde) ref.appendChild(el("div", "note", "📏 Plafond : " + pct(p.plafond) + " en jouant toutes les vies sur " + p.soirs.length + " soirs (" + p.plafond_equipes + " équipe" + (p.plafond_equipes > 1 ? "s" : "") +
+  if (p.plafond !== undefined && !garde && !nbFaites) ref.appendChild(el("div", "note", "📏 Plafond : " + pct(p.plafond) + " en jouant toutes les vies sur " + p.soirs.length + " soirs (" + p.plafond_equipes + " équipe" + (p.plafond_equipes > 1 ? "s" : "") +
     "). Le plan vise moins quand le temps et les vies gardées valent plus que les points de chance en plus."));
   if (changer) {
     const k = el("div", "arbitrage");
@@ -471,7 +484,7 @@ function vueConseil(c, z) {
         const gardees = liste.filter(e => !p.annuler.includes(e.id) && !p.refaire.includes(e.id));
         const neuves = ceSoir.map(l => ({ id: nouvelId(), le: maintenant, palier: st.palier, cible: D.cibles[st.palier],
           cartes: l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })) }));
-        try { await enregistrer(c, gardees.concat(neuves)); flash = "✓ Équipes mises à jour."; }
+        try { await enregistrer(c, gardees.concat(neuves)); flash = "✓ Équipes mises à jour."; marquer(ceSoir.map((l, i) => "p" + i))(); }
         catch (e) { flash = "⚠️ Mise à jour impossible (" + e.message + ")."; }
         afficher();
       };
@@ -490,7 +503,7 @@ function vueConseil(c, z) {
   z.appendChild(ref);
   let dernier = ref;
   if (!garde) {
-    ceSoir.forEach((l, i) => { const q = panneauEquipe(c, l, i, ceSoir.length, palier, !manuel && !changer); z.appendChild(q); dernier = q; });
+    restantes.forEach(i => { const q = panneauEquipe(c, ceSoir[i], i, ceSoir.length, palier, !manuel && !changer, marquer(["p" + i])); z.appendChild(q); dernier = q; });
     if (ensuite.length) {
       const d = el("details"); d.appendChild(el("summary", "", "🗓️ Ensuite, si rien n'est passé"));
       ensuite.forEach(l => d.appendChild(el("div", "note", soirLong(l.debut) + (l.fin !== l.debut ? " → " + soirLong(l.fin) : "") + " : " +
@@ -498,9 +511,11 @@ function vueConseil(c, z) {
       d.appendChild(el("div", "note", "Recalculé à chaque passage : seules les équipes de ce soir sont à faire maintenant."));
       dernier.appendChild(d);
     }
-    if (!manuel && p.rapide) {
+    const rapideRestantes = (p.rapide && !manuel && !planEntame) ? p.rapide.equipes.map((l, i) => i).filter(i => !faites.includes("r" + i)) : [];
+    if (rapideRestantes.length) {
       const d = el("details"); d.appendChild(el("summary", "", "⚡ Option rapide : " + pct(p.rapide.chance) + ", tout résolu cette nuit"));
-      p.rapide.equipes.forEach((l, i) => d.appendChild(panneauEquipe(c, l, i, p.rapide.equipes.length, palier, !changer)));
+      if (rapideChoisi) d.open = true;
+      rapideRestantes.forEach(i => d.appendChild(panneauEquipe(c, p.rapide.equipes[i], i, p.rapide.equipes.length, palier, !changer, marquer(["r" + i]))));
       dernier.appendChild(d);
     }
   }
@@ -510,7 +525,7 @@ function vueConseil(c, z) {
   if (eng.reconnus && eng.reconnus.length) dernier.appendChild(el("div", "note", "🔒 Écartés (engages.yaml) : " + eng.reconnus.join(", ")));
   dernier.appendChild(choixEtat(c, palier, Math.max(1, vies)));
 }
-function panneauEquipe(c, l, i, n, palier, boutons) {
+function panneauEquipe(c, l, i, n, palier, boutons, fait) {
   const q = el("div", "panneau");
   q.appendChild(el("div", "titre-centre", (n > 1 ? "Équipe " + (i + 1) + " · " : "Équipe · ") + pct(l.q) + " · " + (l.fin === l.debut ? "résultat cette nuit" : "résultat " + soirLong(l.fin))));
   q.appendChild(rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }));
@@ -518,8 +533,8 @@ function panneauEquipe(c, l, i, n, palier, boutons) {
   if (SERVICE === "ok" && boutons) {
     const a = el("div", "actions");
     const oui = el("button", "bouton plein", "✓ Je l'ai faite");
-    oui.onclick = () => ajouterEquipe(c, l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })));
-    const autre = el("button", "bouton", "J'en ai fait une autre"); autre.onclick = () => ouvrirSelection(c);
+    oui.onclick = () => ajouterEquipe(c, l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })), null, fait);
+    const autre = el("button", "bouton", "J'en ai fait une autre"); autre.onclick = () => ouvrirSelection(c, fait);
     a.appendChild(oui); a.appendChild(autre); q.appendChild(a);
   }
   return q;
@@ -576,7 +591,7 @@ function vueEquipes(c, z) {
     if (SERVICE === "ok") { const rt = el("button", "lien-texte", "Retirer cette équipe"); rt.onclick = () => retirerEquipe(c, s.id); bloc.appendChild(rt); }
     p.appendChild(bloc);
   });
-  if (SERVICE === "ok") { const a = el("button", "bouton", "＋ Ajouter une équipe avec mes cartes"); a.style.width = "100%"; a.style.marginTop = "10px"; a.onclick = () => ouvrirSelection(c); p.appendChild(a); }
+  if (SERVICE === "ok") { const a = el("button", "bouton", "＋ Ajouter une équipe avec mes cartes"); a.style.width = "100%"; a.style.marginTop = "10px"; a.onclick = () => ouvrirSelection(c, null); p.appendChild(a); }
   z.appendChild(p);
 }
 
@@ -591,7 +606,7 @@ async function reporterCarte(c, idEquipe, joueur) {
 }
 
 /* ---------- Composer une équipe avec sa galerie ---------- */
-function ouvrirSelection(c) {
+function ouvrirSelection(c, fait) {
   const galerie = c.galerie || [], prises = [];
   const engagees = {};
   listeSaisie(c).forEach(e => { const s = (c.equipes || []).find(x => x.id === e.id); if (s && s.etat === "terminee") return;
@@ -628,7 +643,7 @@ function ouvrirSelection(c) {
   const bas = el("div", "bas"); const annuler = el("button", "bouton", "Annuler"); const valider = el("button", "bouton plein", "Enregistrer l'équipe");
   bas.appendChild(annuler); bas.appendChild(valider); v.appendChild(bas);
   annuler.onclick = () => { v.remove(); document.body.style.overflow = ""; };
-  valider.onclick = async () => { v.remove(); document.body.style.overflow = ""; await ajouterEquipe(c, prises, dateEngagement()); };
+  valider.onclick = async () => { v.remove(); document.body.style.overflow = ""; await ajouterEquipe(c, prises, dateEngagement(), fait); };
   function dessiner() {
     const somme = prises.reduce((s, x) => s + x.etoiles, 0);
     compteur.textContent = prises.length + " / 5 · " + nb(somme, somme % 1 ? 1 : 0) + " ★ sur 16";
