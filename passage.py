@@ -29,6 +29,7 @@ import historique
 import journal
 import modele
 import planificateur
+import scores_longs
 import strategie
 from faisabilite import CIBLES, Client, iso, lire_etat, lire_galerie, lire_joueurs, lire_matchs
 from lineups import engagees, palier_en_cours
@@ -229,6 +230,10 @@ def main() -> int:
     lu_le = iso(maintenant)
 
     h = historique.mettre_a_jour(c, maintenant=maintenant)
+    # Écart-type des joueurs : 15 derniers scores (sans présaison) mélangés aux 82 derniers matchs officiels
+    longs = scores_longs.charger()
+    scores_longs.appliquer(longs, h)
+    print("Scores longs : %d joueurs (relevé hebdomadaire)." % len(modele.SCORES_LONGS))
     lignes = journal.lire()
     # Calibrage : passages annoncés contre passages réels du journal ; correction de la banque à partir de 10 soirs
     cal = calibrage.regler(lignes, h)
@@ -264,6 +269,7 @@ def main() -> int:
         fin_edition = etat["set"]["endDate"]
         cartes = lire_galerie(c, slug, etat["set"]["slug"])
         joueurs = lire_joueurs(c, sorted({x["joueur"] for x in cartes}))
+        scores_longs.appliquer(longs, joueurs=joueurs)
         changements = journal.noter_etoiles(joueurs, lu_le)
         sortie, p = sortie_compte(alias[rang], etat["compte"]["setBoard"]["steps"],
                                   [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"], "photo": x.get("photo")} for x in cartes],

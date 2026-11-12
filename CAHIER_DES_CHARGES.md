@@ -100,7 +100,9 @@ Le jeu est à seuils : il faut maximiser la probabilité d'atteindre la cible, p
 ### 3.1 Par carte
 
 - **Moyenne :** projection affichée par Sorare (fournie par RotoWire) × (1 + bonus d'édition). Confirmé par le joueur : la projection affichée n'inclut pas le bonus.
-- **Dispersion :** écart-type des 15 derniers scores du joueur × (1 + bonus), avec un plancher de 6 points.
+- **Dispersion :** écart-type du joueur × (1 + bonus), avec un plancher de 6 points.
+  - **Depuis le 12 novembre 2026 :** variance = (n × var(15 derniers scores) + 30 × var(82 derniers matchs officiels)) / (n + 30), n = nombre de scores récents (sans la présaison). Les 82 derniers matchs sont relus chaque lundi (`scores_longs.py`) ; les matchs sans journée Sorare (présaison, All-Star Game) ne comptent pas, et les scores de présaison sont retirés des 15 derniers.
+  - **Pourquoi :** rejeu de 11 347 matchs (janvier à novembre 2026, 295 joueurs projetés à 15 ou plus), chaque écart-type calculé avec les seuls matchs d'avant. Erreur de prévision (log-vraisemblance par match) : 2,931 avec les 15 derniers, 2,904 avec le mélange, 2,903 avec les 82 derniers seuls. Le mélange garde la réaction à la forme récente. Aucune tranche de projection n'est mal décrite, stars comprises (projection 45 et plus) : leur plafond plus haut est déjà dans leur écart-type propre.
 - **Statut incertain :** un joueur douteux a une distribution à deux bosses (0 ou son score normal). En version 1, l'exclure par défaut et l'afficher à part, avec une option pour l'inclure. Ajouté le 11 novembre 2026 : pour l'état lu de chaque compte, la fiche conseil donne un plan B par joueur douteux qui relèverait la probabilité d'au moins 10 % s'il était confirmé (joueurs à remplacer et nouvelle probabilité). Le joueur vérifie l'annonce dans Sorare avant d'engager : l'outil ne soumet rien et un passage GitHub peut partir en retard. Sorare affiche un indicateur de blessure ou d'incertitude sur la carte : retrouver ce champ dans l'API.
 - **Doublons :** si plusieurs cartes du même joueur existent, ne garder que celle au plus fort bonus.
 
@@ -233,6 +235,7 @@ Tout vient de l'API GraphQL de Sorare (`https://api.sorare.com/graphql`), en lec
 | Projection Sorare par match | Moyenne du modèle | Lisible, match par match : `anyGame.playerGameScores.projectedScore` |
 | Date et heure des matchs | Choix du soir | Lisible : `cardSet.currentSet.competitionGames`, fenêtre de 2 jours |
 | 15 derniers scores du joueur | Dispersion | Lisible : `rawPlayerGameScores` (matchs non joués vides) |
+| Tous les matchs passés du joueur | Dispersion (82 derniers matchs officiels) | Lisible : `anyPlayer { allPlayerGameScores }` par pages de 50, un joueur par requête ; `anyGame.so5Fixture` vide = présaison ou All-Star Game |
 | Statut de blessure ou d'incertitude | Exclusion des douteux | Lisible : `activeInjuries.status`, valeurs `OUT`, `GTD` (« DMM » à l'écran), `OFS` |
 | Palier et vies en cours du compte | Présélection de l'état | Lisible : `user.setBoard(mode: CAREER).steps` ; la saisie manuelle reste possible pour corriger |
 | Cartes engagées dans une lineup | Disponibilité | **Non lisible** sans connexion |

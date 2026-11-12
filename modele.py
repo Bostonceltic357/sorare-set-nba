@@ -22,6 +22,9 @@ SIGMA_PAR_DEFAUT = 0.4     # part de la projection, quand il y a trop peu de sco
 PAS = 0.1                  # pas de la grille de points pour la convolution
 PROJECTION_MIN_BANQUE = 15.0
 DECALAGE = 0.0             # correction de calibrage de la banque d'écarts (calibrage.decalage), réglée par le passage
+SCORES_LONGS: dict[str, list[float]] = {}   # 82 derniers matchs officiels par joueur (scores_longs.py), branchés par le passage
+POIDS_LONG = 30            # poids des 82 derniers matchs dans la variance, face aux n derniers scores (rejeu du 12/11/2026)
+LONGS_MINIMUM = 15
 
 
 # --------------------------------------------------------------------------
@@ -33,18 +36,29 @@ def moyenne_carte(projection: float, bonus: float = 1.0) -> float:
     return projection * bonus
 
 
-def dispersion_brute(scores: Sequence[float], projection: float) -> float:
-    """Écart-type du joueur avant bonus : celui de ses derniers scores, avec un plancher."""
-    if len(scores) >= SCORES_MINIMUM:
+def dispersion_brute(scores: Sequence[float], projection: float, joueur: str | None = None) -> float:
+    """Écart-type du joueur avant bonus, avec un plancher.
+
+    Ses derniers scores, mélangés à ses 82 derniers matchs officiels quand on les connaît (SCORES_LONGS) :
+    variance = (n * var(derniers) + POIDS_LONG * var(82 derniers)) / (n + POIDS_LONG).
+    """
+    longs = SCORES_LONGS.get(joueur, ()) if joueur else ()
+    n = len(scores)
+    if len(longs) >= LONGS_MINIMUM:
+        var_long = float(np.var(np.asarray(longs, dtype=float)))
+        var_court = float(np.var(np.asarray(scores, dtype=float))) if n >= SCORES_MINIMUM else 0.0
+        n = n if n >= SCORES_MINIMUM else 0
+        ecart = math.sqrt((n * var_court + POIDS_LONG * var_long) / (n + POIDS_LONG))
+    elif n >= SCORES_MINIMUM:
         ecart = float(np.std(np.asarray(scores, dtype=float)))
     else:
         ecart = SIGMA_PAR_DEFAUT * projection
     return max(PLANCHER_SIGMA, ecart)
 
 
-def dispersion_carte(scores: Sequence[float], projection: float, bonus: float = 1.0) -> float:
+def dispersion_carte(scores: Sequence[float], projection: float, bonus: float = 1.0, joueur: str | None = None) -> float:
     """Écart-type du score de la carte, bonus inclus."""
-    return dispersion_brute(scores, projection) * bonus
+    return dispersion_brute(scores, projection, joueur) * bonus
 
 
 # --------------------------------------------------------------------------
@@ -92,7 +106,7 @@ def banque_residus(lignes: Iterable[dict], scores15: dict[str, Sequence[float]],
         scores = scores15.get(l["joueur"], ())
         if l["projection"] < projection_min or len(scores) < SCORES_MINIMUM:
             continue
-        z.append((l["score"] - l["projection"]) / dispersion_brute(scores, l["projection"]))
+        z.append((l["score"] - l["projection"]) / dispersion_brute(scores, l["projection"], l["joueur"]))
     return np.sort(np.asarray(z, dtype=float)) + DECALAGE
 
 
@@ -139,7 +153,7 @@ def parametres(cartes: Iterable[dict]) -> tuple[list[float], list[float]]:
     for c in cartes:
         bonus = c.get("bonus", 1.0)
         mus.append(moyenne_carte(c["projection"], bonus))
-        sigmas.append(dispersion_carte(c.get("scores15", ()), c["projection"], bonus))
+        sigmas.append(dispersion_carte(c.get("scores15", ()), c["projection"], bonus, c.get("joueur")))
     return mus, sigmas
 
 
@@ -354,7 +368,7 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
                 "match": m["id"], "date": m["date"],
                 "affiche": "%s @ %s" % (m["exterieur"], m["domicile"]),
                 "mu": moyenne_carte(projection, bonus),
-                "sigma": dispersion_carte(j.get("scores15", ()), projection, bonus),
+                "sigma": dispersion_carte(j.get("scores15", ()), projection, bonus, slug),
             }
             if not projection or statut == "OUT" or (statut and not inclure_douteux):
                 ecartes.append(ligne)
@@ -518,7 +532,7 @@ def candidats_defi(candidats: Iterable[dict], joueurs: dict[str, dict], residus:
         l10 = (joueurs.get(c["joueur"]) or {}).get("l10")
         if l10 is None or not c["projection"]:
             continue
-        sigma = dispersion_brute((joueurs[c["joueur"]] or {}).get("scores15", ()), c["projection"])
+        sigma = dispersion_brute((joueurs[c["joueur"]] or {}).get("scores15", ()), c["projection"], c["joueur"])
         seuil = seuil_defi(l10)
         liste.append({**c, "l10": l10, "seuil": seuil, "proba": proba_seuil(c["projection"], sigma, seuil, residus)})
     return sorted(liste, key=lambda x: -x["proba"])

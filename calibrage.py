@@ -64,7 +64,7 @@ def decalage(lignes: list[dict], historique_lignes: list[dict], scores15: dict, 
         if not all(k in proj for k in cles):
             continue
         mus = [proj[k] * b for k, b in zip(cles, bonus)]
-        sigmas = [modele.dispersion_brute(scores15.get(k[1], ()), proj[k]) * b for k, b in zip(cles, bonus)]
+        sigmas = [modele.dispersion_brute(scores15.get(k[1], ()), proj[k], k[1]) * b for k, b in zip(cles, bonus)]
         cas.append((mus, sigmas, float(l["cible"]), l["atteint"] == "1"))
     if not cas:
         return None

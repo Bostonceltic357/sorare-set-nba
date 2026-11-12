@@ -14,7 +14,7 @@ concurrency:
 jobs:
   valeur:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     permissions:
       contents: write
     steps:
@@ -37,6 +37,9 @@ jobs:
             [ -n "$s" ] && echo "::add-mask::$s"
           done
 
+      - name: Scores longs (82 derniers matchs officiels par joueur)
+        run: python scores_longs.py
+
       - name: Valeur des cartes
         env:
           SORARE_SLUGS: ${{ secrets.SORARE_SLUGS }}
@@ -46,7 +49,7 @@ jobs:
         run: |
           git config user.name "passage-automatique"
           git config user.email "actions@users.noreply.github.com"
-          git add donnees/valeur_cartes.json donnees/joueurs_set.json donnees/historique.json
+          git add donnees/scores_longs.json donnees/valeur_cartes.json donnees/joueurs_set.json donnees/historique.json
           git diff --cached --quiet && exit 0
           git commit -m "Valeur des cartes du $(date -u +'%Y-%m-%d') UTC"
           for essai in 1 2 3; do
