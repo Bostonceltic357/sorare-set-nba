@@ -123,7 +123,9 @@ def gemme_point_fixe(valeur_avec, prix: float, depart: float = 0.2, iterations: 
 _CONTEXTE: dict = {}
 
 
-def _initialiser(d: dict, h: dict, par_jour: float) -> None:
+def _initialiser(d: dict, h: dict, par_jour: float, decalage: float = 0.0) -> None:
+    import modele
+    modele.DECALAGE = decalage            # même calibrage que le passage, dans chaque processus
     _CONTEXTE.update(d=d, h=h, par_jour=par_jour)
 
 
@@ -140,7 +142,8 @@ def evaluer_compte(d: dict, h: dict, tous: dict, par_jour: float, valeur_essence
     proj = projections_recentes(h["lignes"])
     candidats = non_domines(d["cartes"], tous, proj)[:max_candidats]
     d = {**d, "joueurs": {**tous, **d["joueurs"]}}
-    with ProcessPoolExecutor(max_workers=processus, initializer=_initialiser, initargs=(d, h, par_jour)) as ex:
+    with ProcessPoolExecutor(max_workers=processus, initializer=_initialiser,
+                             initargs=(d, h, par_jour, __import__("modele").DECALAGE)) as ex:
         resultats = dict(ex.map(_offres_avec, [None] + candidats))
     base = resultats.pop(None)
     niveaux = par_niveau(tous)
@@ -208,6 +211,9 @@ def main() -> int:
     maintenant = datetime.now(timezone.utc)
     lu_le = iso(maintenant)
     h = historique.mettre_a_jour(c, maintenant=maintenant)
+    import calibrage
+    import journal
+    calibrage.regler(journal.lire(), h)
     par_jour, _ = historique.risque_absence(h, cfg["absence_par_jour"])
     matchs = lire_matchs(c, passage.debut_du_soir(maintenant))
     jours = [j["date"] for j in c.appel(passage.Q_JOURS)["cardSet"]["currentSet"]["gameDays"]]

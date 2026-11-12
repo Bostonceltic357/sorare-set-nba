@@ -205,6 +205,12 @@ Si une nuit suffit, le plan la choisit ; une équipe sur plusieurs soirs n'est r
 
 **Cas du 12 novembre 2026, palier 3, 4 vies.** Ancien conseil, Marie : une équipe cette nuit à 7,7 %. Plan : deux équipes sur deux soirs, 42,8 % de passer, deux vies gardées ; plafond 71,5 % avec 4 équipes. Martin : deux équipes sur deux soirs, 63,5 %, deux vies gardées ; plafond 86,1 %.
 
+**Un seul moteur (12 novembre 2026).** Le plan est la seule source de décision : conseil de l'état lu, équipes en jeu, état choisi à la main, tableau « avec un autre nombre de vies ». Pour les équipes en jeu, toutes les combinaisons sont notées : garder ou annuler chaque équipe en cours (annulée, sa vie reste perdue, ses cartes se libèrent), garder ou refaire les équipes en attente (sans coût). Un changement n'est conseillé que s'il relève la note d'au moins 0,2 %. Une option rapide (tout résolu cette nuit) est montrée quand le plan prévoit des équipes sur plusieurs soirs. Les plans B des joueurs douteux sont retirés : le plan compte déjà les douteux avec leur risque. Pour les 24 états, la recherche est simple (la meilleure équipe par départ et durée), environ 10 secondes par compte.
+
+**Valeur des états.** La valeur V de la section 3.3, qui note les plans, connaît désormais une action parallèle : la meilleure lineup de la nuit et, avec d'autres joueurs, une équipe sur plusieurs soirs. Si la nuit passe, palier suivant le lendemain ; sinon on attend l'équipe longue, avec deux vies de moins. Pendant qu'une équipe longue court, V ne prévoit toujours rien d'autre : c'est une valeur prudente, le plan décide des vraies équipes.
+
+**Calibrage.** À chaque passage, le journal compare les passages annoncés aux passages réels (3 comptes ensemble). À partir de 10 soirs résolus, la banque d'écarts est décalée de d écarts-types (au plus ±0,3) pour que les lineups du journal, recalculées avec leurs projections d'avant-match, annoncent autant de passages qu'il y en a eu. Avant, le calibrage est seulement affiché. Le 12 novembre : 2 soirs, 31 passages annoncés pour 44 réels ; même décalé de +0,3, le modèle n'expliquerait pas cet écart, signe de deux bons soirs plus que d'un défaut.
+
 ### 3.6 Valeur des cartes, des packs et de la gemme (ajouté le 12 novembre 2026)
 
 Les cartes du set sont des communes : elles ne s'achètent pas sur le marché, elles viennent des packs. Chaque lundi, `valeur_cartes.py` mesure pour chaque compte ce qu'ajouterait au gain espéré d'ici la fin du set, depuis l'état lu :

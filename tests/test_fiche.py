@@ -28,7 +28,7 @@ def test_en_tete_coup_d_oeil_puis_comptes():
     assert texte.index("## Ce soir en un coup d'œil") < texte.index("## 📈 État des troupes") < texte.index("## 👤 %s" % d["comptes"][0]["alias"])
     for c in d["comptes"]:
         assert "## 👤 %s" % c["alias"] in texte
-        assert fiche.titre_decision(fiche.etat_courant(c)) in texte
+        assert fiche.resume_decision(c) in texte
     ligne = [l for l in texte.split("\n") if l.startswith("| 🔥 Hot Streak")][0]
     assert ligne.count("|") == len(d["comptes"]) + 2
 
@@ -75,48 +75,13 @@ def test_vies_libres_et_equipes_en_jeu():
     assert fiche.resume_decision(c) == "⚪ tout est en jeu"
 
 
-# --- plans B ---
-
-def joueur(nom, mu, demi, statut=None):
-    return {"joueur": nom, "nom": nom, "mu": mu, "sigma": 8.0, "demi": demi, "statut": statut,
-            "match": "Game:1", "date": "2026-11-11T01:00:00Z", "bonus": 1.0}
-
-
-def test_plan_b_quand_le_douteux_change_la_donne():
-    base = [joueur("j%d" % i, 30.0, 6) for i in range(8)]          # 3 étoiles, 30 points chacun
-    reference = modele.meilleures_lineups(base, 170, None, nombre=1)[0]
-    star = joueur("star", 70.0, 6, "GTD")                          # même prix, bien plus de points
-    plans = passage.plans_b(base, [star], reference, 170, None)
-    assert len(plans) == 1
-    assert plans[0]["entrants"] == ["star"] and len(plans[0]["sortants"]) == 1
-    assert plans[0]["q"] > plans[0]["q_sans"]
-
-
-def test_pas_de_plan_b_quand_le_douteux_ne_sert_a_rien():
-    base = [joueur("j%d" % i, 30.0, 6) for i in range(8)]
-    reference = modele.meilleures_lineups(base, 170, None, nombre=1)[0]
-    cher = joueur("cher", 40.0, 10, "GTD")                         # 5 étoiles pour 10 points de plus : hors budget utile
-    assert passage.plans_b(base, [cher], reference, 170, None) == []
-    assert passage.plans_b(base, [cher], None, 170, None) == []
-
-
-def test_fiche_affiche_les_plans_b():
-    d = donnees()
-    c = d["comptes"][0]
-    c["etat_lu"]["vies"] = max(1, c["etat_lu"]["vies"])
-    c["plans_b"] = [{"joueur": "Giannis Antetokounmpo", "statut": "GTD", "q": 0.15, "q_sans": 0.12,
-                     "sortants": ["Desmond Bane"], "entrants": ["Giannis Antetokounmpo"], "lineup": {}}]
-    texte = fiche.ecrire(d)
-    assert "**Giannis Antetokounmpo** (GTD) : remplace Desmond Bane par Giannis Antetokounmpo → **15 %** au lieu de 12 %" in texte
-
-
 # --- Squad et défi +7 ---
 
 def test_squad_affichee_meme_sans_vie_libre():
     d = donnees()
     c = d["comptes"][0]
     c["squad"] = {"journee": "2026-11-11", "total": 195.2, "ecart_type": 30.0, "etoiles": 16.0,
-                  "cartes": c["lineups"]["4"][0]["cartes"]}
+                  "cartes": d["comptes"][1]["plan"]["equipes"][0]["cartes"]}
     assert "### 👥 Squad · mercredi 11 · 195 pts attendus" in fiche.ecrire(d)
     c["etat_lu"]["vies"] = 0
     assert "### 👥 Squad" in "\n".join(fiche.section_compte(c, d))
@@ -155,7 +120,7 @@ def test_candidats_defi_classes_par_chance():
 
 def test_fiche_joueurs_engages():
     d = donnees()
-    c = d["comptes"][0]
+    c = next(x for x in d["comptes"] if x.get("plan"))
     c["etat_lu"]["vies"] = max(1, c["etat_lu"]["vies"])
     c["etat_lu"]["engagees"] = 2
     c["engages"] = {"reconnus": ["Karl-Anthony Towns", "LaMelo Ball"], "inconnus": ["Wembanyama"]}
@@ -163,4 +128,4 @@ def test_fiche_joueurs_engages():
     assert "🔒 Écartés car déjà engagés : Karl-Anthony Towns, LaMelo Ball" in texte
     assert "Non reconnus dans engages.yaml : Wembanyama" in texte
     c["engages"] = {"reconnus": [], "inconnus": []}
-    assert "aucun joueur signalé dans engages.yaml" in fiche.ecrire(d)
+    assert "non saisies dans la page : leurs cartes ne sont pas écartées" in fiche.ecrire(d)

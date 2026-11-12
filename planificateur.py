@@ -183,28 +183,30 @@ def _en_jeu(cartes: list[dict], en_jeu: list[dict] | None, soirs: list[str]):
 
 def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, palier: int, cible: float,
               vies: int, V, r, residus, absence_par_jour: float, critere: str = "valeur",
-              en_jeu: list[dict] | None = None, variantes: int = VARIANTES) -> dict:
+              en_jeu: list[dict] | None = None, variantes: int = VARIANTES, duree_max: int | None = None,
+              cache: dict | None = None, sim: "Simulation | None" = None) -> dict:
     """Plan glouton : ajoute l'équipe qui améliore le plus le critère (« valeur » ou « chance »), tant qu'il reste des vies.
 
     `vies` : vies libres. `en_jeu` : équipes déjà engagées (q, fin, cartes), comptées dans la note sans coûter de vie ;
-    leurs cartes restent bloquées jusqu'à leur résultat.
+    leurs cartes restent bloquées jusqu'à leur résultat. `duree_max` : soirs au plus par équipe (1 : résultat cette nuit).
+    `cache` et `sim` peuvent être partagés entre plusieurs plans du même compte (mêmes cartes, mêmes matchs).
     """
     soirs = _soirs(matchs, lu_le)
     figees, occupations = _en_jeu(cartes, en_jeu, soirs)
     plan: list[Equipe] = list(figees)
 
-    sim = Simulation(residus)
+    sim = sim or Simulation(residus)
+    cache = {} if cache is None else cache
 
     def note(p):
         return valeur(p, V, r, palier, vies, sim, cible) if critere == "valeur" else chance(p, sim, cible)
 
     courant = note(plan)
-    cache: dict = {}
     for _ in range(vies):
         meilleur, meilleure_note = None, courant
         for debut in range(len(soirs)):
-            for duree in range(1, len(soirs) - debut + 1):
-                cle = (debut, duree, tuple(sorted((i, tuple(o)) for i, o in occupations.items())))
+            for duree in range(1, min(len(soirs) - debut, duree_max or HORIZON) + 1):
+                cle = (cible, variantes, debut, duree, tuple(sorted((i, tuple(o)) for i, o in occupations.items())))
                 if cle not in cache:
                     cache[cle] = construire(cartes, occupations, debut, duree, joueurs, matchs, soirs, lu_le, cible,
                                             residus, absence_par_jour, nombre=variantes)
@@ -222,3 +224,54 @@ def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str,
     return {"soirs": soirs, "equipes": nouvelles, "valeur": courant,
             "chance": chance(plan, sim, cible), "chance_en_jeu": chance(figees, sim, cible),
             "attendre": valeur(figees, V, r, palier, vies, sim, cible)}
+
+
+# --------------------------------------------------------------------------
+# Équipes en jeu : garder, annuler ou refaire (un seul moteur, celui du plan)
+# --------------------------------------------------------------------------
+
+GAIN_RELATIF_MINIMUM = 0.002    # changer des équipes en jeu doit rapporter au moins 0,2 % de la note
+
+
+def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, palier: int,
+                           cible: float, vies_libres: int, suivies: list[dict], V, r, residus,
+                           absence_par_jour: float, cache: dict | None = None, sim: Simulation | None = None) -> dict:
+    """Meilleur plan en comptant ce qu'on peut faire des équipes déjà engagées.
+
+    - Une équipe en cours (un match joué) se garde ou s'annule : annulée, sa vie reste perdue, ses cartes se libèrent.
+    - Les équipes en attente (aucun match joué) se modifient sans coût : leurs vies redeviennent libres.
+    Toutes les combinaisons sont notées par le plan (recherche simple), la meilleure est refaite en recherche fine.
+    """
+    from itertools import combinations
+    cache = {} if cache is None else cache
+    sim = sim or Simulation(residus)
+    en_cours = [e for e in suivies if e["etat"] == "en_cours"]
+    en_attente = [e for e in suivies if e["etat"] == "en_attente"]
+
+    def plan(annulees, refaire, variantes, duree_max=None):
+        gardees = [e for e in en_cours if e not in annulees] + ([] if refaire else en_attente)
+        vies = vies_libres + (len(en_attente) if refaire else 0)
+        return planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, V, r, residus, absence_par_jour,
+                         en_jeu=gardees, variantes=variantes, duree_max=duree_max, cache=cache, sim=sim)
+
+    options = []
+    for n in range(len(en_cours) + 1):
+        for annulees in combinations(en_cours, n):
+            for refaire in ([False, True] if en_attente else [False]):
+                p = plan(list(annulees), refaire, 1)
+                options.append({"annulees": list(annulees), "refaire": refaire, "valeur": p["valeur"], "chance": p["chance"]})
+    garder = options[0]                                   # rien annulé, attentes gardées
+    meilleure = max(options, key=lambda o: o["valeur"])
+    if meilleure is not garder and meilleure["valeur"] - garder["valeur"] < GAIN_RELATIF_MINIMUM * abs(garder["valeur"]):
+        meilleure = garder
+    final = plan(meilleure["annulees"], meilleure["refaire"], VARIANTES)
+    sortie = {**final, "annuler": [e["id"] for e in meilleure["annulees"]],
+              "refaire": [e["id"] for e in en_attente] if meilleure["refaire"] else [],
+              "garder_tel_quel": {"chance": garder["chance"], "valeur": garder["valeur"]},
+              "change": meilleure is not garder}
+    # Variante rapide : même choix, mais seulement des équipes résolues cette nuit
+    if any(e.debut == 0 and e.fin > 0 for e in final["equipes"]):
+        rapide = plan(meilleure["annulees"], meilleure["refaire"], 1, duree_max=1)
+        if any(e.debut == 0 for e in rapide["equipes"]):
+            sortie["rapide"] = rapide
+    return sortie

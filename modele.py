@@ -21,6 +21,7 @@ SCORES_MINIMUM = 5         # en dessous, l'écart-type des scores passés n'est 
 SIGMA_PAR_DEFAUT = 0.4     # part de la projection, quand il y a trop peu de scores
 PAS = 0.1                  # pas de la grille de points pour la convolution
 PROJECTION_MIN_BANQUE = 15.0
+DECALAGE = 0.0             # correction de calibrage de la banque d'écarts (calibrage.decalage), réglée par le passage
 
 
 # --------------------------------------------------------------------------
@@ -92,7 +93,7 @@ def banque_residus(lignes: Iterable[dict], scores15: dict[str, Sequence[float]],
         if l["projection"] < projection_min or len(scores) < SCORES_MINIMUM:
             continue
         z.append((l["score"] - l["projection"]) / dispersion_brute(scores, l["projection"]))
-    return np.sort(np.asarray(z, dtype=float))
+    return np.sort(np.asarray(z, dtype=float)) + DECALAGE
 
 
 def _loi_carte(mu: float, sigma: float, residus: np.ndarray) -> np.ndarray:

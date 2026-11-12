@@ -199,3 +199,22 @@ def test_simulation_conforme_au_calcul(compte, gemme, etat):
     calcule = v[0, etat[0] - 1, etat[1]]
     # tolérance : 5 %, ou 3 erreurs-types quand le gain dépend surtout d'un événement rare (100 € au palier 5)
     assert abs(sim["gain"] - calcule) <= max(0.05 * calcule, 3 * sim["erreur_type"])
+
+
+def test_parallele_nuit_et_plusieurs_soirs():
+    """Une lineup de la nuit et une équipe longue faite d'autres joueurs, en même temps : jamais moins bien que l'une seule."""
+    q = np.zeros((4, 6, 4))
+    q[:, 2, 0] = 0.3
+    o = Offres(q.copy(), np.zeros((4, strategie.K, 6)), np.ones((4, strategie.K, 6), int))
+    o.mixte1[0, 0, 2] = 0.4
+    o.duree1[0, 0, 2] = 2
+    r = strategie.recompenses(0.02)
+    sans = strategie.calculer(Offres(q.copy(), o.mixte, o.duree), sans_mixte(q), 4, r)
+    avec = strategie.calculer(o, sans_mixte(q), 4, r)
+    assert avec[0, 2, 4] >= sans[0, 2, 4] - 1e-12
+    d = strategie.decision(o, avec, r, 3, 4)
+    assert d["type"] in ("parallele", "nuit", "mixte")
+    if d["type"] == "parallele":
+        assert abs(d["passe"] - (1 - 0.7 * 0.6)) < 1e-9
+    s = strategie.simuler(o, sans_mixte(q), 4, r, avec, 3, 4, 2000)
+    assert s["gain"] >= 0

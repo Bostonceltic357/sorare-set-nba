@@ -28,6 +28,76 @@ TRANCHES = [(0.0, 0.01), (0.01, 0.05), (0.05, 0.15), (0.15, 0.30), (0.30, 0.60),
 LIGNES_MINIMUM = 30
 
 
+SOIRS_POUR_CORRIGER = 10     # en dessous, le calibrage est seulement affiché
+DECALAGE_MAX = 0.3           # correction plafonnée, en écarts-types de la banque
+
+
+def bilan(lignes: list[dict]) -> dict:
+    """Résumé du journal pour la page : soirs résolus, passages annoncés et réels, par tranche."""
+    resolues = [l for l in lignes if l["score_reel"] != ""]
+    q = np.array([float(l["q"]) for l in resolues])
+    a = np.array([l["atteint"] == "1" for l in resolues])
+    tranches = []
+    for bas, haut in TRANCHES:
+        m = (q >= bas) & (q < haut) if len(q) else np.zeros(0, bool)
+        if m.any():
+            tranches.append({"de": bas, "a": min(haut, 1.0), "lineups": int(m.sum()), "annonce": float(q[m].sum()), "reel": int(a[m].sum())})
+    return {"soirs": len({l["soir"] for l in resolues}), "lignes": len(resolues),
+            "annonce": float(q.sum()), "reel": int(a.sum()), "tranches": tranches}
+
+
+def decalage(lignes: list[dict], historique_lignes: list[dict], scores15: dict, residus: np.ndarray,
+             pas: int = 25) -> float | None:
+    """Décalage d des écarts de la banque (en écarts-types) pour que le journal annonce autant de passages qu'il y en a eu.
+
+    Chaque lineup résolue est recalculée avec les projections d'avant-match du relevé et la banque décalée de d.
+    Renvoie None si une lineup ne peut pas être recalculée (joueur ou match absent du relevé).
+    """
+    resolues = [l for l in lignes if l["score_reel"] != ""]
+    if not resolues:
+        return None
+    proj = {(h["match"], h["joueur"]): h["projection"] for h in historique_lignes}
+    cas = []
+    for l in resolues:
+        cles = list(zip(l["matchs"].split("|"), l["joueurs"].split("|")))
+        bonus = [float(b) for b in l["bonus"].split("|")]
+        if not all(k in proj for k in cles):
+            continue
+        mus = [proj[k] * b for k, b in zip(cles, bonus)]
+        sigmas = [modele.dispersion_brute(scores15.get(k[1], ()), proj[k]) * b for k, b in zip(cles, bonus)]
+        cas.append((mus, sigmas, float(l["cible"]), l["atteint"] == "1"))
+    if not cas:
+        return None
+    reel = sum(x[3] for x in cas)
+
+    def annonce(d):
+        return sum(modele.proba_empirique(m, s, c, residus + d) for m, s, c, _ in cas)
+
+    bas, haut = -DECALAGE_MAX, DECALAGE_MAX
+    if annonce(haut) <= reel:
+        return haut
+    if annonce(bas) >= reel:
+        return bas
+    for _ in range(pas):
+        milieu = (bas + haut) / 2
+        if annonce(milieu) < reel:
+            bas = milieu
+        else:
+            haut = milieu
+    return (bas + haut) / 2
+
+
+def regler(lignes: list[dict], h: dict) -> dict:
+    """Mesure le calibrage et, à partir de SOIRS_POUR_CORRIGER soirs résolus, décale la banque d'écarts (modele.DECALAGE)."""
+    modele.DECALAGE = 0.0
+    b = bilan(lignes)
+    d = decalage(lignes, h["lignes"], h["scores15"], modele.banque_residus(h["lignes"], h["scores15"])) if b["lignes"] else None
+    applique = d is not None and b["soirs"] >= SOIRS_POUR_CORRIGER
+    if applique:
+        modele.DECALAGE = d
+    return {**b, "decalage": d, "applique": applique, "soirs_pour_corriger": SOIRS_POUR_CORRIGER}
+
+
 def table(titre: str, annonces: list[float], atteints: list[bool]) -> None:
     """Par tranche de probabilité annoncée : combien de lineups, combien attendues, combien passées."""
     print("   %s" % titre)

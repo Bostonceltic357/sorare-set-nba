@@ -75,3 +75,46 @@ def test_cartes_en_jeu_bloquees_jusqu_au_resultat():
                                       "cartes": [{"joueur": "a", "edition": "x"}]}], soirs)
     assert figees[0].fin == 1 and figees[0].en_jeu == "e1"
     assert occ == {0: [(0, 1)]}          # une seule des deux cartes « a » est prise
+
+
+# --- Équipes en jeu : garder, annuler, refaire ---
+
+def _monde():
+    soir = "2026-11-12T01:00:00Z"
+    noms = ["star1", "star2", "a", "b", "c", "d", "e", "f"]
+    proj = {"star1": 60.0, "star2": 60.0, "a": 30.0, "b": 30.0, "c": 30.0, "d": 30.0, "e": 30.0, "f": 30.0}
+    matchs = [{"id": "M", "date": soir, "domicile": "x", "exterieur": "y", "projections": proj}]
+    joueurs = {n: {"nom": n, "etoiles": 3.0, "scores15": [proj[n]] * 10, "blessures": []} for n in noms}
+    cartes = [{"joueur": n, "edition": "standard_base", "bonus": 1.0} for n in noms]
+    return matchs, joueurs, cartes
+
+
+def _suivie(id_, etat, q, membres):
+    return {"id": id_, "etat": etat, "q": q, "fin": "2026-11-12T01:00:00Z",
+            "cartes": [{"joueur": m, "edition": "standard_base"} for m in membres]}
+
+
+def test_annuler_une_equipe_sans_espoir_qui_bloque_les_stars():
+    matchs, joueurs, cartes = _monde()
+    V, r = V_jouet(), [0, 0, 0.2, 0.6, 100, 1000]
+    perdue = _suivie("perdue", "en_cours", 0.0001, ["star1", "star2", "a", "b", "c"])
+    plan = P.planifier_avec_options(cartes, joueurs, matchs, "2026-11-11T12:00:00Z", 3, 200.0, 1, [perdue], V, r, None, 0.02)
+    assert plan["annuler"] == ["perdue"] and plan["change"]
+    assert {"star1", "star2"} <= {c["joueur"] for e in plan["equipes"] for c in e.lineup["cartes"]}
+    assert plan["chance"] > plan["garder_tel_quel"]["chance"]
+
+
+def test_sans_vie_libre_annuler_ne_sert_a_rien():
+    matchs, joueurs, cartes = _monde()
+    V, r = V_jouet(), [0, 0, 0.2, 0.6, 100, 1000]
+    perdue = _suivie("perdue", "en_cours", 0.0001, ["star1", "star2", "a", "b", "c"])
+    plan = P.planifier_avec_options(cartes, joueurs, matchs, "2026-11-11T12:00:00Z", 3, 200.0, 0, [perdue], V, r, None, 0.02)
+    assert plan["annuler"] == [] and not plan["change"] and plan["equipes"] == []
+
+
+def test_equipe_en_attente_refaite_sans_cout():
+    matchs, joueurs, cartes = _monde()
+    V, r = V_jouet(), [0, 0, 0.2, 0.6, 100, 1000]
+    faible = _suivie("faible", "en_attente", 0.0001, ["a", "b", "c", "d", "e"])
+    plan = P.planifier_avec_options(cartes, joueurs, matchs, "2026-11-11T12:00:00Z", 3, 200.0, 0, [faible], V, r, None, 0.02)
+    assert plan["refaire"] == ["faible"] and len(plan["equipes"]) == 1

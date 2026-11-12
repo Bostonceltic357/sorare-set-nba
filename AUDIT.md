@@ -34,7 +34,7 @@ Contrôle « de plus en plus lent en montant », plan sur la galerie de Martin, 
 | 3 | 2 équipes sur 2 soirs, 2 vies gardées | 64 % | 87 % |
 | 4 | 1 sur 2 soirs + 1 sur 3 soirs | 28 % | 46 % |
 | 5 | 1 équipe demain, sur 2 soirs | 4 % | 11 % |
-| 6 | 1 équipe sur 3 soirs | 1 % | 3 % |
+| 6 | **Les chances annoncées sont peut-être trop prudentes** (44 passages réels pour 31 annoncés sur 2 soirs). | Si l'outil sous-estime, il attend trop. | **Traité le 12 novembre** : calibrage mesuré à chaque passage et affiché ; correction automatique de la banque d'écarts à partir de 10 soirs, plafonnée à ±0,3 écart-type. |
 
 Le comportement voulu se retrouve sans règle écrite : vite en bas, patient en haut.
 
@@ -44,7 +44,7 @@ Le comportement voulu se retrouve sans règle écrite : vite en bas, patient en 
 | :-- | :-- | :-- | :-- |
 | 6 | **Les chances annoncées sont peut-être trop prudentes.** Sur les 2 soirs résolus du journal : 44 passages réels pour 31 annoncés (173 équipes). Sur les 10 soirs rejoués à l'étape 4 : 36 pour 38. | Si l'outil sous-estime, il attend trop et allonge trop les équipes. | Attendre ~10 soirs de journal (vers le 24 novembre) avant de corriger : 2 soirs, c'est trop peu, et les équipes des 3 comptes partagent des joueurs. Afficher le contrôle sur la page en attendant. |
 | 7 | ~~La valeur de la gemme serait sous-estimée pour Martin.~~ **Vérifié le 12 novembre, hypothèse fausse** : `valeur_cartes.py` mesure la valeur des cartes, packs et gemmes pour chaque compte. Gemme : 0,024 € (William, Marie), 0,015 € (Martin, dont la galerie est déjà la plus forte). Les cartes qui changent la donne existent (Wembanyama : +8 à +12 € d'espérance selon le compte, Jokić +5 € pour William et Marie), mais elles sont trop rares dans les packs pour peser. | Le réglage 0,02 € est confirmé. | Recalcul chaque lundi, affiché sur la page (🃏). |
-| 8 | La valeur V des états (base de la note des plans) est calculée en supposant qu'une équipe sur plusieurs soirs gèle le compte et que les équipes d'un même soir sont indépendantes. | Faible : décale un peu la balance temps / chance. | Recalculer V avec le planificateur sur les soirs tirés : coûteux en temps de calcul, à faire seulement si le point 6 ne règle pas la question. |
+| 8 | La valeur V des états ignorait le jeu en parallèle, et trois moteurs décidaient chacun de leur côté (stratégie du soir, planificateur, arbitrage). | Conseils contradictoires (Marie : « 1 équipe à 7,7 % » dans le tableau des vies, « 3 équipes » dans le plan). | **Traité le 12 novembre** : le planificateur est le seul moteur (équipes en jeu, états choisis à la main, tableau des vies) ; V connaît l'action « nuit + plusieurs soirs en parallèle ». |
 | 9 | Les cartes bloquées par une équipe longue ne sont pas retirées des soirs suivants dans la note « si tout échoue ». | Faible, un peu optimiste. | Laisser. |
 | 10 | Joueur douteux du jour : 30 % d'absence les soirs suivants, valeur choisie, pas mesurée. | Faible. | Mesurer quand l'historique des statuts sera assez long. |
 

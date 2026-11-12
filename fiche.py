@@ -18,7 +18,6 @@ RACINE = os.path.dirname(os.path.abspath(__file__))
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
         "novembre", "décembre"]
-PASTILLES = {"mixte": "🔵", "Jouer": "🟢", "Attendre": "🟡", "Brûler les vies": "🔴", "rien": "⚪"}
 
 try:
     from zoneinfo import ZoneInfo
@@ -72,44 +71,45 @@ def etat_courant(c: dict) -> dict | None:
     return c["etats"]["%d-%d" % (c["etat_lu"]["palier"], max(1, c["etat_lu"]["vies"]))]
 
 
-def titre_decision(e: dict) -> str:
-    if e["type"] == "mixte":
-        return "Équipe sur %d soirs · résultat %s" % (e["duree"], nom_du_soir(e["fin"]))
-    if e["n"] == 0:
-        return "Attendre"
-    libelle = {"Jouer": "Jouer cette nuit", "Brûler les vies": "Brûler les vies"}[e["libelle"]]
-    return "%s · %d lineup%s" % (libelle, e["n"], "s" if e["n"] > 1 else "")
-
-
-def pastille(e: dict | None, libres: int = 1) -> str:
-    if e is None or libres == 0:
-        return PASTILLES["rien"]
-    return PASTILLES["mixte"] if e["type"] == "mixte" else PASTILLES[e["libelle"]]
-
-
 def resume_plan(p: dict) -> str:
     ce_soir = [e for e in p["equipes"] if e["ce_soir"]]
+    if p.get("annuler") or p.get("refaire"):
+        return "🟠 changer les équipes en jeu · %s" % pct(p["chance"])
     if not ce_soir:
-        return "🟡 attendre"
+        return ("⏳ garder · %s" % pct(p["chance"])) if p.get("nb_en_jeu") else "🟡 attendre"
     longues = any(e["fin"] != e["debut"] for e in ce_soir)
     return "%s %d équipe%s · %s" % ("🔵" if longues else "🟢", len(ce_soir), "s" if len(ce_soir) > 1 else "", pct(p["chance"]))
 
 
+def _vies(n: int) -> str:
+    return "%d vie%s" % (n, "s" if n > 1 else "")
+
+
 def bloc_plan(p: dict) -> list[str]:
-    """Le plan des vies sur les prochains soirs : ce qu'on engage ce soir, ce qui suivra si rien ne passe."""
+    """Le plan des vies sur les prochains soirs : équipes en jeu à changer, ce qu'on engage ce soir, la suite."""
     ce_soir = [e for e in p["equipes"] if e["ce_soir"]]
     plus_tard = [e for e in p["equipes"] if not e["ce_soir"]]
     gardees = p["vies_gardees"]
+    noms = p.get("noms", {})
+    out = []
+    if p.get("annuler") or p.get("refaire"):
+        out += ["**🟠 Change tes équipes en jeu** : %s → **%s** de passer le palier" % (
+            pct(p["garder_tel_quel"]["chance"]), pct(p["chance"])), ""]
+        out += ["- Annule l'équipe en cours %s (sa vie reste perdue, ses cartes se libèrent)." % noms.get(i, "") for i in p["annuler"]]
+        out += ["- Refais l'équipe en attente %s (sans coût) avec les équipes ci-dessous." % noms.get(i, "") for i in p["refaire"]]
+        out += [""]
     if not ce_soir:
-        out = ["**🟡 Le plan : rien ce soir**", ""]
+        out += ["**%s Le plan : rien de plus ce soir**%s" % ("⏳" if p.get("nb_en_jeu") else "🟡",
+                                                       " · %s gardée%s" % (_vies(gardees), "s" if gardees > 1 else "") if gardees else ""), ""]
     else:
-        out = ["**%s Le plan : %d équipe%s ce soir%s**" % (
+        out += ["**%s Le plan : %d équipe%s ce soir%s**" % (
             "🔵" if any(e["fin"] != e["debut"] for e in ce_soir) else "🟢", len(ce_soir), "s" if len(ce_soir) > 1 else "",
-            " · %d vie%s gardée%s" % (gardees, "s" if gardees > 1 else "", "s" if gardees > 1 else "") if gardees else ""), ""]
+            " · %s gardée%s" % (_vies(gardees), "s" if gardees > 1 else "") if gardees else ""), ""]
     out += ["**%s** de passer le palier avec ce plan · plafond %s en jouant tout (%d équipe%s)" % (
         pct(p["chance"]), pct(p["plafond"]), p["plafond_equipes"], "s" if p["plafond_equipes"] > 1 else ""), ""]
     if p.get("nb_en_jeu"):
-        out += ["⏳ Équipes déjà en jeu comprises dans le plan : %s à elles seules." % pct(p["chance_en_jeu"]), ""]
+        out += ["⏳ %d équipe%s déjà en jeu gardée%s : %s à elles seules, comprises dans le plan." % (
+            p["nb_en_jeu"], "s" if p["nb_en_jeu"] > 1 else "", "s" if p["nb_en_jeu"] > 1 else "", pct(p["chance_en_jeu"])), ""]
     for rang, e in enumerate(ce_soir, 1):
         fin = "résultat cette nuit" if e["fin"] == e["debut"] else "résultat %s" % nom_du_soir(e["fin"])
         out += ["Équipe %d · %s · %s" % (rang, pct(e["q"]), fin), ""]
@@ -118,24 +118,20 @@ def bloc_plan(p: dict) -> list[str]:
         out += ["Ensuite, si rien n'est passé : " + " ; ".join(
             "%s → %s (%s)" % (nom_du_soir(e["debut"]), ", ".join(x["nom"].split(" ")[-1] for x in e["cartes"]), pct(e["q"]))
             for e in plus_tard) + ".", ""]
+    rapide = p.get("rapide")
+    if rapide:
+        out += ["⚡ Option rapide, tout résolu cette nuit : %s avec %d équipe%s." % (
+            pct(rapide["chance"]), len(rapide["equipes"]), "s" if len(rapide["equipes"]) > 1 else ""), ""]
     return out
 
 
 def resume_decision(c: dict) -> str:
-    """Une cellule du tableau d'en tête : pastille, action, chance."""
-    e = etat_courant(c)
-    if e is None:
+    """Une cellule du tableau d'en tête : action et chance, d'après le plan."""
+    if not c.get("etat_lu"):
         return "état non lu"
-    if c["etat_lu"]["vies"] == 0:
-        return "⚪ tout est en jeu"
     if c.get("plan"):
         return resume_plan(c["plan"])
-    if e["type"] == "mixte":
-        return "🔵 %d soirs · %s" % (e["duree"], pct(e["passe"]))
-    if e["n"] == 0:
-        return "🟡 attendre"
-    mot = "brûler" if e["libelle"] == "Brûler les vies" else "jouer"
-    return "%s %s%s · %s" % (pastille(e), mot, " ×%d" % e["n"] if e["n"] > 1 else "", pct(e["passe"]))
+    return "⚪ tout est en jeu"
 
 
 def tableau_joueurs(cartes: list[dict], total: float | None = None, nb_etoiles: float | None = None) -> list[str]:
@@ -158,6 +154,12 @@ def en_tete(d: dict) -> list[str]:
     out = ["# 🏀 Sorare Set NBA", "",
            "Mis à jour **%s %d %s à %s** · %d soirs de match avant la fin du set" % (
                JOURS[calcul.weekday()], calcul.day, MOIS[calcul.month - 1], calcul.strftime("%H:%M"), d["soirs_restants"]), ""]
+    k = d.get("calibrage")
+    if k and k["lignes"]:
+        out += ["🎯 Fiabilité des chances : %d soirs résolus, %s passages annoncés pour %d réels · %s" % (
+            k["soirs"], nombre(k["annonce"]), k["reel"],
+            "correction appliquée (%+.2f écart-type)" % k["decalage"] if k["applique"]
+            else "correction automatique à partir de %d soirs" % k["soirs_pour_corriger"]), ""]
     if age > 12:
         out += ["> ⚠️ **Calcul vieux de plus de 12 heures** : un passage a raté. Onglet Actions → Passage → Run workflow.", ""]
     return out
@@ -174,7 +176,7 @@ def coup_d_oeil(d: dict) -> list[str]:
     out.append("| 🎯 Défi +7 | " + " | ".join(
         "%s · %s" % (c["defi"][0]["nom"].split(" ")[-1], pct(c["defi"][0]["proba"])) if c.get("defi") else "—"
         for c in comptes) + " |")
-    out += ["", "🟢 jouer cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · 🔴 brûler les vies · ✨ édition à bonus", ""]
+    out += ["", "🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus", ""]
     return out
 
 
@@ -206,7 +208,6 @@ def bloc_hot_streak(c: dict, d: dict) -> list[str]:
     palier, libres = c["etat_lu"]["palier"], c["etat_lu"]["vies"]
     engagees = c["etat_lu"].get("engagees", 0)
     cible = d["cibles"][str(palier)]
-    e = etat_courant(c)
     out = ["### 🔥 Hot Streak · palier %d (%d pts)" % (palier, cible), "",
            "❤️ %d vie%s libre%s%s" % (libres, "s" if libres > 1 else "", "s" if libres > 1 else "",
                                       " · ⏳ %d équipe%s déjà en jeu" % (engagees, "s" if engagees > 1 else "") if engagees else ""), ""]
@@ -215,68 +216,22 @@ def bloc_hot_streak(c: dict, d: dict) -> list[str]:
         out += ["🔒 Écartés car déjà engagés : %s" % ", ".join(eng["reconnus"]), ""]
     if eng.get("inconnus"):
         out += ["> ⚠️ Non reconnus dans engages.yaml : %s. Vérifie l'orthographe." % ", ".join(eng["inconnus"]), ""]
-    arb0 = c.get("arbitrage")
-    if libres == 0 and not (arb0 and arb0.get("conseil")):
+    p = c.get("plan")
+    if not p:
         return out + ["**⚪ Rien à engager : toutes les vies sont en jeu**", ""]
-    if libres == 0:
-        out += ["**⚪ Aucune vie libre, mais tes équipes en jeu peuvent être améliorées :**", ""]
-        out += ["**⚖️ Arbitrage des équipes en jeu** : %s → **%s** de passer le palier" % (pct(arb0["actuel"]), pct(arb0["conseil"]["chance"])), ""]
-        out += ["- Annuler l'équipe en cours %s" % arb0["noms"].get(i, "") for i in arb0["conseil"]["annuler"]]
-        att = [arb0["noms"].get(i, "") for i in arb0.get("en_attente", [])]
-        for n, l in enumerate(arb0["conseil"]["nouvelles"]):
-            out.append("- %s : %s (%s)" % ("Modifier l'équipe en attente " + att[n] if n < len(att) else "Nouvelle équipe",
-                                          ", ".join(x["nom"] for x in l["cartes"]), pct(l["q"])))
-        return out + [""]
-
-    if c.get("plan"):
-        out += bloc_plan(c["plan"])
-    else:
-        out += ["**%s %s**" % (pastille(e), titre_decision(e)), ""]
-        if e["n"]:
-            out += ["**%s** de passer%s · seuil de réserve %s" % (
-                pct(e["passe"]), " (absences comprises)" if e["type"] == "mixte" else "", pct(e["seuil"])), ""]
-
-        if e["type"] == "mixte":
-            lineups = c["mixtes"][str(e["fenetre"])][str(palier)][:1]
-        else:
-            lineups = c["lineups"][str(palier)][:max(e["n"], 1)]
-        for rang, l in enumerate(lineups, 1):
-            if len(lineups) > 1:
-                out += ["Lineup %d · %s" % (rang, pct(l["q"])), ""]
-            elif e["n"] == 0:
-                out += ["Meilleure lineup du soir, non conseillée · %s" % pct(l["q"]), ""]
-            out += tableau_joueurs(l["cartes"], l["total"], l["etoiles"]) + [""]
-        out += ["> %s." % (e["raison"][0].upper() + e["raison"][1:]), ""]
-    if engagees and not eng.get("reconnus"):
-        out += ["> ⚠️ %d équipe%s en jeu, mais aucun joueur signalé dans engages.yaml : remplace ceux qui sont déjà pris." % (
-            engagees, "s" if engagees > 1 else ""), ""]
-
-    arb = c.get("arbitrage")
-    if arb and arb.get("conseil"):
-        out += ["**⚖️ Arbitrage des équipes en jeu** : %s → **%s** de passer le palier" % (pct(arb["actuel"]), pct(arb["conseil"]["chance"])), ""]
-        out += ["- Annuler l'équipe en cours %s" % arb["noms"].get(i, "") for i in arb["conseil"]["annuler"]]
-        attente = [arb["noms"].get(i, "") for i in arb.get("en_attente", [])]
-        for n, l in enumerate(arb["conseil"]["nouvelles"]):
-            out.append("- %s : %s (%s)" % ("Modifier l'équipe en attente " + attente[n] if n < len(attente) else "Nouvelle équipe avec la vie libre",
-                                          ", ".join(x["nom"] for x in l["cartes"]), pct(l["q"])))
-        out.append("")
-    elif arb:
-        out += ["⚖️ Équipes en jeu : à garder telles quelles (%s de passer le palier)." % pct(arb["actuel"]), ""]
-
-    plans = c.get("plans_b", [])
+    out += bloc_plan(p)
+    if engagees and not p.get("nb_en_jeu") and not p.get("annuler") and not eng.get("reconnus"):
+        out += ["> ⚠️ %d équipe%s en jeu dans Sorare, mais non saisie%s dans la page : leurs cartes ne sont pas écartées." % (
+            engagees, "s" if engagees > 1 else "", "s" if engagees > 1 else ""), ""]
+    plans = c.get("plans") or {}
     if plans:
-        out += ["<details><summary>🔁 Plans B si un douteux est confirmé</summary>", ""]
-        out += ["- **%s** (%s) : remplace %s par %s → **%s** au lieu de %s" % (
-            pl["joueur"], pl["statut"], ", ".join(pl["sortants"]), ", ".join(pl["entrants"]), pct(pl["q"]), pct(pl["q_sans"]))
-            for pl in plans]
+        out += ["<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>", "",
+                "| Vies | Plan | Chance |", "| :-- | :-- | --: |"]
+        for v in range(1, 5):
+            x = plans.get("%d-%d" % (palier, v))
+            if x:
+                out.append("| %d | %s | %s |" % (v, resume_plan(x).split(" · ")[0], pct(x["chance"]) if x["equipes"] else "—"))
         out += ["", "</details>", ""]
-
-    out += ["<details><summary>❤️ Avec un autre nombre de vies</summary>", "",
-            "| Vies | Conseil | Chance |", "| :-- | :-- | --: |"]
-    for v in range(1, 5):
-        x = c["etats"]["%d-%d" % (palier, v)]
-        out.append("| %d | %s %s | %s |" % (v, pastille(x), titre_decision(x), pct(x["passe"]) if x["n"] else "—"))
-    out += ["", "</details>", ""]
     return out
 
 

@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 import numpy as np
 import yaml
 
+import calibrage
 import conseil
 import engages
 import equipes
@@ -72,39 +73,6 @@ def lineup_pour_la_page(l: dict, joueurs: dict, matchs_par_id: dict) -> dict:
             "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
 
 
-PLAN_B_GAIN_RELATIF = 1.10    # un plan B n'est montré que s'il relève q d'au moins 10 %…
-PLAN_B_GAIN_ABSOLU = 0.003    # … et d'au moins 0,3 point
-PLAN_B_DOUTEUX_MAX = 6
-
-
-def plans_b(base: list[dict], douteux: list[dict], reference: dict | None, cible: float, residus) -> list[dict]:
-    """Pour chaque joueur douteux, la meilleure équipe s'il est confirmé, quand elle change vraiment la donne.
-
-    `base` : candidats sans les douteux ; `douteux` : joueurs au statut incertain (pas OUT), jouables ;
-    `reference` : l'équipe conseillée sans eux. Le joueur confirmé est supposé jouer à coup sûr.
-    """
-    if reference is None:
-        return []
-    actuels = {c["joueur"] for c in reference["cartes"]}
-    plans = []
-    for x in sorted(douteux, key=lambda c: -c["mu"])[:PLAN_B_DOUTEUX_MAX]:
-        confirme = {**x, "absence": 0.0}
-        meilleures = modele.meilleures_lineups(base + [confirme], cible, residus, nombre=1)
-        if not meilleures:
-            continue
-        l = meilleures[0]
-        nouveaux = {c["joueur"] for c in l["cartes"]}
-        if (x["joueur"] in nouveaux and l["q"] >= PLAN_B_GAIN_RELATIF * reference["q"]
-                and l["q"] - reference["q"] >= PLAN_B_GAIN_ABSOLU):
-            plans.append({
-                "joueur": x["nom"], "statut": x["statut"], "q": l["q"], "q_sans": reference["q"],
-                "sortants": [c["nom"] for c in reference["cartes"] if c["joueur"] not in nouveaux],
-                "entrants": [c["nom"] for c in l["cartes"] if c["joueur"] not in actuels],
-                "lineup": l,
-            })
-    return plans
-
-
 def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: dict, matchs: list[dict],
                   jours_de_match: list[str], lu_le: str, h: dict, cfg: dict, entrees_engages: dict | None = None,
                   equipes_saisies: list[dict] | None = None) -> dict:
@@ -130,74 +98,67 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     matchs_par_id = {m["id"]: m for m in matchs}
     ce_soir = p["soirs"][0]
 
+    # Ce que chaque état (palier, vies) peut espérer d'ici la fin du set : valeur V et simulation de la stratégie.
+    # Les décisions, elles, viennent toutes du planificateur (plus bas).
     etats = {}
     for palier in CIBLES:
         for vies in range(1, 5):
-            dec = strategie.decision(p["connues"], v, r, palier, vies)
             sim = strategie.simuler(p["connues"], p["tirage"], p["nb_soirs"], r, v, palier, vies,
                                     EDITIONS_PAR_ETAT, graine=palier * 10 + vies)
             etats["%d-%d" % (palier, vies)] = {
-                "type": dec["type"], "fenetre": dec.get("fenetre"), "duree": dec.get("duree"),
-                "fin": p["soirs"][dec["duree"] - 1] if dec["type"] == "mixte" else ce_soir,
-                "n": dec["n"], "libelle": dec["libelle"], "seuil": dec["seuil"], "passe": dec["passe"],
-                "q1": dec["q1"],
-                "raison": conseil.raison(dec, p, palier),
                 "gain": float(v[0, palier - 1, vies]),
                 "euros": sim["euros"], "gemmes": sim["gemmes"], "essences": sim["essences"],
                 "tours": sim["tours"], "palier5": sim["palier5"], "palier6": sim["palier6"],
             }
 
-    # Joueurs douteux de ce soir, et ce que deviendrait la meilleure lineup s'ils jouaient
-    residus = modele.banque_residus(h["lignes"], h["scores15"])
-    cands, ecartes = modele.candidats_du_soir(cartes, joueurs, matchs, ce_soir, apres=lu_le)
-    avec, _ = modele.candidats_du_soir(cartes, joueurs, matchs, ce_soir, apres=lu_le, inclure_douteux=True)
-    douteux = sorted((c for c in ecartes if c["statut"] and c["statut"] != "OUT" and c["projection"]), key=lambda c: -c["mu"])
-    q_avec = {}
-    if douteux:
-        for palier, cible in CIBLES.items():
-            meilleures = modele.meilleures_lineups(avec, cible, residus, nombre=1)
-            q_avec[str(palier)] = meilleures[0]["q"] if meilleures else 0.0
-
+    cands, _ = modele.candidats_du_soir(cartes, joueurs, matchs, ce_soir, apres=lu_le)
     lu = palier_en_cours(tableau)
 
-    # Le plan des vies libres sur les prochains soirs (état lu dans Sorare), et le plafond de chance pour comparer
+    # Un seul moteur de décision : le plan des vies sur les prochains soirs (planificateur.py).
+    # - pour l'état lu dans Sorare : avec les équipes en jeu (garder, annuler, refaire) et le plafond de chance ;
+    # - pour chacun des 24 états (palier, vies) : le plan sans équipe en jeu, pour un état choisi à la main.
+    sim_plan, cache_plan = planificateur.Simulation(residus), {}
+    soirs_plan = planificateur._soirs(matchs, lu_le)
+
+    def equipes_page(liste):
+        return [{**lineup_pour_la_page(e.lineup, joueurs, matchs_par_id), "q": e.q,
+                 "debut": soirs_plan[e.debut], "fin": soirs_plan[e.fin], "ce_soir": e.debut == 0} for e in liste]
+
+    plans = {}
+    for palier in CIBLES:
+        for vies in range(4, 0, -1):
+            pl = planificateur.planifier(cartes, joueurs, matchs, lu_le, palier, CIBLES[palier], vies, v, r, residus,
+                                         cfg["absence_par_jour"], variantes=1, cache=cache_plan, sim=sim_plan)
+            plans["%d-%d" % (palier, vies)] = {"chance": pl["chance"], "vies_gardees": vies - len(pl["equipes"]),
+                                               "equipes": equipes_page(pl["equipes"])}
+
     plan = None
-    if lu and lu[1] >= 1:
-        # Cartes des équipes en jeu : bloquées jusqu'à leur résultat seulement ; ces équipes comptent dans la chance
-        en_jeu = [e for e in suivies if e["etat"] != "terminee"]
-        args = (cartes_libres, joueurs, matchs, lu_le, lu[0], CIBLES[lu[0]], lu[1], v, r, residus, cfg["absence_par_jour"])
-        meilleur = planificateur.planifier(*args, critere="valeur", en_jeu=en_jeu)
-        plafond = planificateur.planifier(*args, critere="chance", en_jeu=en_jeu, variantes=1)   # repère : recherche simple
-        soirs_plan = meilleur["soirs"]
+    en_jeu = [e for e in suivies if e["etat"] != "terminee"]
+    if lu and (lu[1] >= 1 or en_jeu):
+        cible = CIBLES[lu[0]]
+        meilleur = planificateur.planifier_avec_options(cartes_libres, joueurs, matchs, lu_le, lu[0], cible, lu[1], suivies,
+                                                        v, r, residus, cfg["absence_par_jour"], cache=cache_plan, sim=sim_plan)
+        gardees = [e for e in en_jeu if e["id"] not in meilleur["annuler"] + meilleur["refaire"]]
+        vies_plan = lu[1] + len(meilleur["refaire"])
+        plafond = planificateur.planifier(cartes_libres, joueurs, matchs, lu_le, lu[0], cible, vies_plan, v, r, residus,
+                                          cfg["absence_par_jour"], critere="chance", en_jeu=gardees, variantes=1,
+                                          cache=cache_plan, sim=sim_plan)
         plan = {
-            "palier": lu[0], "vies": lu[1], "soirs": soirs_plan,
+            "palier": lu[0], "vies": vies_plan, "soirs": soirs_plan,
             "chance": meilleur["chance"], "valeur": meilleur["valeur"], "attendre": meilleur["attendre"],
-            "chance_en_jeu": meilleur["chance_en_jeu"], "nb_en_jeu": len(en_jeu),
-            "plafond": plafond["chance"], "plafond_equipes": len(plafond["equipes"]),
-            "vies_gardees": lu[1] - len(meilleur["equipes"]),
-            "equipes": [{**lineup_pour_la_page(e.lineup, joueurs, matchs_par_id), "q": e.q,
-                         "debut": soirs_plan[e.debut], "fin": soirs_plan[e.fin], "ce_soir": e.debut == 0}
-                        for e in meilleur["equipes"]],
+            "chance_en_jeu": meilleur["chance_en_jeu"], "nb_en_jeu": len(gardees),
+            "plafond": plafond["chance"], "plafond_equipes": len(plafond["equipes"]) + len(gardees),
+            "vies_gardees": vies_plan - len(meilleur["equipes"]),
+            "equipes": equipes_page(meilleur["equipes"]),
+            # équipes en jeu : ce qu'il faut en faire
+            "annuler": meilleur["annuler"], "refaire": meilleur["refaire"], "change": meilleur["change"],
+            "garder_tel_quel": meilleur["garder_tel_quel"],
+            "en_jeu": [e["id"] for e in en_jeu],
+            "noms": {e["id"]: ", ".join(c["nom"].split(" ")[-1] for c in e["cartes"]) for e in en_jeu},
+            "rapide": {"chance": meilleur["rapide"]["chance"], "equipes": equipes_page(meilleur["rapide"]["equipes"]),
+                       "vies_gardees": vies_plan - len(meilleur["rapide"]["equipes"])} if meilleur.get("rapide") else None,
         }
 
-    # Plans B pour l'état lu : l'équipe si tel douteux est confirmé, quand elle change la donne
-    plans = []
-    if lu:
-        palier = lu[0]
-        e = etats["%d-%d" % (palier, max(1, lu[1]))]
-        cible = CIBLES[palier]
-        if e["type"] == "mixte":
-            fen = p["soirs"][:e["fenetre"]]
-            base, _ = modele.candidats_fenetre(cartes, joueurs, matchs, fen, apres=lu_le, par_jour=cfg["absence_par_jour"])
-            tous, _ = modele.candidats_fenetre(cartes, joueurs, matchs, fen, apres=lu_le, inclure_douteux=True,
-                                               par_jour=cfg["absence_par_jour"])
-            ref = (p["mixtes"][ce_soir].get(e["fenetre"], {}).get(palier) or [None])[0]
-        else:
-            base, tous = cands, avec
-            ref = (p["lineups"][ce_soir][palier] or [None])[0]
-        douteux_ici = [x for x in tous if x["statut"] and x["statut"] != "OUT"]
-        plans = [{**pl, "lineup": lineup_pour_la_page(pl["lineup"], joueurs, matchs_par_id)}
-                 for pl in plans_b(base, douteux_ici, ref, cible, residus)]
 
     # Mode Squad : indépendant du Hot Streak, mêmes cartes possibles, meilleur total attendu de la journée
     squad = None
@@ -227,28 +188,9 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                             "etoiles": j["etoiles"], "photo": c.get("photo"), "l10": j.get("l10"), "nombre": 0}
         if cle in galerie:
             galerie[cle]["nombre"] += 1
-    # Arbitrage des équipes en jeu : garder, annuler ou refaire, pour le palier en cours
-    arbitrage = None
-    if lu and suivies:
-        arb = equipes.arbitrer(suivies, cartes_libres, joueurs, matchs, lu_le, CIBLES[lu[0]], lu[1], residus,
-                               cfg["absence_par_jour"])
-        if arb:
-            noms = {e["id"]: ", ".join(c["nom"].split(" ")[-1] for c in e["cartes"]) for e in suivies}
-            def pour_la_page(o):
-                return None if not o else {
-                    "annuler": o["annuler"], "chance": o["chance"],
-                    "nouvelles": [{"q": l["q"], "soirs": l["soirs"], "total": l["total"], "etoiles": l["etoiles"],
-                                   "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
-                                  for l in o["nouvelles"]]}
-            conseil_arb = pour_la_page(arb["conseil"])
-            arbitrage = {"actuel": arb["actuel"], "places": arb["places"], "en_attente": arb["en_attente"],
-                         "sans_annuler": arb["sans_annuler"], "conseil": conseil_arb, "rapide": pour_la_page(arb["rapide"]),
-                         "noms": noms,
-                         "options": arb["options"][:6]}
-
     return {
-        "arbitrage": arbitrage,
         "plan": plan,
+        "plans": plans,
         "galerie": sorted(galerie.values(), key=lambda g: (-g["etoiles"], g["nom"], -g["bonus"])),
         "equipes": suivies,
         "tableau": [{"palier": s["level"] + 1, "cible": s["target"], "etat": s["state"],
@@ -257,23 +199,14 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
         "engages": {"reconnus": engages_reconnus, "inconnus": engages_inconnus},
         "defi": defi,
         "squad": squad,
-        "plans_b": plans,
         "alias": alias,
         "etat_lu": {"palier": lu[0], "vies": lu[1], "engagees": engagees(tableau)} if lu else None,
         "nb_cartes": len(cartes),
         "ce_soir": ce_soir,
         "nb_matchs": len({c["match"] for c in cands}), "nb_jouables": len(cands),
-        "lineups": {str(palier): [lineup_pour_la_page(l, joueurs, matchs_par_id) for l in p["lineups"][ce_soir][palier]]
-                    for palier in CIBLES},
-        "mixtes": {str(f): {str(palier): [lineup_pour_la_page(l, joueurs, matchs_par_id) for l in par_palier[palier]]
-                            for palier in CIBLES}
-                   for f, par_palier in p["mixtes"][ce_soir].items()},
         "etats": etats,
         "soirs": [{"soir": s, "nb_matchs": len({m["id"] for m in matchs if modele.soir_de(m["date"]) == s and m["date"] > lu_le}),
                    "q": [float(x) for x in p["connues"].nuit[i, :, 0]]} for i, s in enumerate(p["soirs"])],
-        "douteux": [{"nom": c["nom"], "etoiles": c["etoiles"], "points": round(c["mu"], 1), "statut": c["statut"]}
-                    for c in douteux[:12]],
-        "q_avec_douteux": q_avec,
         "nb_soirs_observes": p["nb_soirs_observes"],
         "absence_par_jour": cfg["absence_par_jour"],
     }, p
@@ -296,6 +229,12 @@ def main() -> int:
     lu_le = iso(maintenant)
 
     h = historique.mettre_a_jour(c, maintenant=maintenant)
+    lignes = journal.lire()
+    # Calibrage : passages annoncés contre passages réels du journal ; correction de la banque à partir de 10 soirs
+    cal = calibrage.regler(lignes, h)
+    print("Calibrage : %d soirs résolus, %.1f passages annoncés pour %d réels, décalage %s%s." % (
+        cal["soirs"], cal["annonce"], cal["reel"], "—" if cal["decalage"] is None else "%+.3f" % cal["decalage"],
+        " appliqué" if cal["applique"] else " (affiché seulement, %d soirs requis)" % cal["soirs_pour_corriger"]))
     residus = modele.banque_residus(h["lignes"], h["scores15"])
     print("Relevé historique : %d nouveaux matchs, %d écarts réels en banque." % (h["nouveaux_matchs"], len(residus)))
     cfg["absence_par_jour"], origine = historique.risque_absence(h, cfg["absence_par_jour"])
@@ -307,7 +246,6 @@ def main() -> int:
 
     tous_engages = engages.lire()
     toutes_saisies = equipes.charger()
-    lignes = journal.lire()
     comptes, fin_edition = [], None
     # Recalcul d'un seul compte (déclenché par la page après un enregistrement) : les autres sont repris tels quels
     seul = os.environ.get("COMPTE_SEUL", "").strip()
@@ -366,6 +304,7 @@ def main() -> int:
             "soirs_restants": sum(1 for j in jours_de_match if j >= modele.soir_de(lu_le)),
             "valeur_gemme": cfg["valeur_gemme"], "cibles": CIBLES,
             "absence_par_jour": cfg["absence_par_jour"], "absence_origine": origine,
+            "calibrage": cal,
             "recompenses": {str(p): {"euros": e, "gemmes": g, "essences": s} for p, (e, g, s) in strategie.RECOMPENSES.items()},
             "comptes": comptes,
         }, f, ensure_ascii=False)

@@ -4,15 +4,20 @@ Le calcul remonte le temps depuis la fin de l'édition. Pour chaque soir de matc
 état (palier, vies), il retient l'action qui maximise le gain espéré d'ici la fin :
   - engager de 0 à 4 lineups résolues cette nuit ;
   - ou engager une équipe sur plusieurs soirs, plus forte mais résolue plus tard, avec un risque
-    d'absence des joueurs dont le match est loin. Pendant qu'elle court, aucune autre action sur ce compte
-    (simplification de la version 1).
+    d'absence des joueurs dont le match est loin ;
+  - ou les deux en parallèle (depuis le 12 novembre 2026) : la meilleure lineup de la nuit et, avec d'autres
+    joueurs, une équipe sur plusieurs soirs. Si la nuit passe, le palier est passé demain ; sinon on attend
+    l'équipe longue. Pendant qu'une équipe longue court, aucune autre action n'est prévue ici : c'est une valeur
+    prudente des états, le planificateur (planificateur.py) décide des vraies équipes.
 
 Fonctions pures, sans réseau. Les soirs sont comptés en soirs de match, pas en jours de calendrier.
 
 Une offre décrit ce qu'un soir propose à un compte, en tableaux numpy :
   - nuit[palier - 1][rang - 1]   : q des 4 lineups résolues cette nuit, forme (6, 4) ;
   - mixte[k][palier - 1]         : q de la meilleure équipe sur FENETRES[k] soirs, forme (K, 6) ;
-  - duree[k][palier - 1]         : soirs de match avant la décision suivante (1 = cette nuit), forme (K, 6).
+  - duree[k][palier - 1]         : soirs de match avant la décision suivante (1 = cette nuit), forme (K, 6) ;
+  - mixte1, duree1               : même chose pour l'équipe sur plusieurs soirs faite sans les joueurs de la
+                                   meilleure lineup de la nuit (pour jouer les deux en parallèle).
 Une valeur V est indexée [soir][palier - 1][vies], la colonne vies = 0 n'est pas utilisée.
 """
 
@@ -44,14 +49,21 @@ class Offres:
     nuit: np.ndarray     # (n, 6, 4)
     mixte: np.ndarray    # (n, K, 6)
     duree: np.ndarray    # (n, K, 6), entiers
+    mixte1: np.ndarray | None = None   # (n, K, 6) : équipe longue sans les joueurs de la lineup 1 de la nuit
+    duree1: np.ndarray | None = None
+
+    def __post_init__(self):
+        if self.mixte1 is None:
+            self.mixte1 = np.zeros_like(self.mixte)
+        if self.duree1 is None:
+            self.duree1 = np.ones_like(self.duree)
 
     def __len__(self) -> int:
         return len(self.nuit)
 
     @staticmethod
     def empiler(liste: list["Offres"]) -> "Offres":
-        return Offres(np.concatenate([o.nuit for o in liste]), np.concatenate([o.mixte for o in liste]),
-                      np.concatenate([o.duree for o in liste]))
+        return Offres(*(np.concatenate([getattr(o, a) for o in liste]) for a in ("nuit", "mixte", "duree", "mixte1", "duree1")))
 
 
 def recompenses(valeur_gemme: float, valeur_essence: float = 0.0) -> np.ndarray:
@@ -59,10 +71,12 @@ def recompenses(valeur_gemme: float, valeur_essence: float = 0.0) -> np.ndarray:
     return np.array([e + g * valeur_gemme + s * valeur_essence for e, g, s in RECOMPENSES.values()], float)
 
 
-def offre(par_palier: dict[int, list[dict]], mixtes: dict[int, dict[int, list[dict]]] | None = None) -> Offres:
+def offre(par_palier: dict[int, list[dict]], mixtes: dict[int, dict[int, list[dict]]] | None = None,
+          mixtes1: dict[int, dict[int, list[dict]]] | None = None) -> Offres:
     """Offre d'un soir à partir des lineups de modele.meilleures_lineups.
 
-    `par_palier` : palier -> lineups résolues cette nuit ; `mixtes` : fenêtre -> palier -> lineups.
+    `par_palier` : palier -> lineups résolues cette nuit ; `mixtes` : fenêtre -> palier -> lineups ;
+    `mixtes1` : idem, sans les joueurs de la meilleure lineup de la nuit.
     """
     nuit = np.zeros((1, PALIERS, VIES))
     for palier, lineups in par_palier.items():
@@ -75,7 +89,14 @@ def offre(par_palier: dict[int, list[dict]], mixtes: dict[int, dict[int, list[di
             if lineups:
                 mixte[0, k, palier - 1] = lineups[0]["q"]
                 duree[0, k, palier - 1] = lineups[0]["rang_dernier_soir"] + 1
-    return Offres(nuit, mixte, duree)
+    mixte1 = np.zeros((1, K, PALIERS))
+    duree1 = np.ones((1, K, PALIERS), int)
+    for k, fenetre in enumerate(FENETRES):
+        for palier, lineups in (mixtes1 or {}).get(fenetre, {}).items():
+            if lineups:
+                mixte1[0, k, palier - 1] = lineups[0]["q"]
+                duree1[0, k, palier - 1] = lineups[0]["rang_dernier_soir"] + 1
+    return Offres(nuit, mixte, duree, mixte1, duree1)
 
 
 def sans_mixte(nuit: np.ndarray) -> Offres:
@@ -87,7 +108,8 @@ def sans_mixte(nuit: np.ndarray) -> Offres:
 def decoter(offres: Offres, par_jour: float = modele.PROBA_ABSENCE_PAR_JOUR) -> Offres:
     """Les soirs à venir sont moins sûrs que ce soir : chacun des 5 joueurs peut être déclaré absent d'ici là."""
     facteurs = (1.0 - par_jour) ** (5 * np.arange(len(offres)))
-    return Offres(offres.nuit * facteurs[:, None, None], offres.mixte * facteurs[:, None, None], offres.duree)
+    return Offres(offres.nuit * facteurs[:, None, None], offres.mixte * facteurs[:, None, None], offres.duree,
+                  offres.mixte1 * facteurs[:, None, None], offres.duree1)
 
 
 # --------------------------------------------------------------------------
@@ -139,6 +161,33 @@ def valeurs_mixtes(mixte: np.ndarray, duree: np.ndarray, v: np.ndarray, t: int, 
     return sortie
 
 
+def valeurs_paralleles(nuit: np.ndarray, mixte1: np.ndarray, duree1: np.ndarray, v: np.ndarray, t: int,
+                       r: np.ndarray) -> np.ndarray:
+    """Valeur de « lineup 1 cette nuit + équipe longue sans ses joueurs » engagées au soir t : [..., palier, vies, k].
+
+    Il faut 2 vies. La nuit passe : palier suivant demain (l'équipe longue s'annule sans coût). Sinon on attend
+    le résultat de l'équipe longue, avec 2 vies de moins.
+    """
+    nb_soirs = len(v) - 1
+    sortie = np.full(mixte1.shape[:-2] + (PALIERS, VIES + 1, K), -np.inf)
+    q1 = nuit[..., :, 0]                                                            # (..., 6)
+    succes_demain = _succes(v[t + 1], r)                                            # (6,)
+    for k in range(K):
+        qm, d = mixte1[..., k, :], duree1[..., k, :]
+        for dd in np.unique(d):
+            if dd < 2 or t + dd > nb_soirs:
+                continue
+            v_t = v[t + dd]
+            succes = _succes(v_t, r)
+            for vies in range(2, VIES + 1):
+                echec = v_t[:, vies - 2] if vies - 2 >= 1 else np.full(PALIERS, v_t[0, VIES])
+                apres_nuit = qm * succes + (1 - qm) * echec                         # (..., 6)
+                valeur = q1 * succes_demain + (1 - q1) * apres_nuit
+                garde = (d == dd) & (qm > 0) & (q1 > 0)
+                sortie[..., :, vies, k] = np.where(garde, valeur, sortie[..., :, vies, k])
+    return sortie
+
+
 def calculer(connues: Offres, tirage: Offres, nb_soirs: int, r: np.ndarray) -> np.ndarray:
     """Valeur V[t][palier - 1][vies] au début du soir t (t = 0 : ce soir ; t = nb_soirs : édition finie, 0).
 
@@ -149,11 +198,13 @@ def calculer(connues: Offres, tirage: Offres, nb_soirs: int, r: np.ndarray) -> n
         if t < len(connues):
             nuit = valeurs_des_actions(connues.nuit[t], v[t + 1], r).max(axis=-1)
             mixte = valeurs_mixtes(connues.mixte[t], connues.duree[t], v, t, r).max(axis=-1)
-            v[t] = np.maximum(nuit, mixte)
+            par = valeurs_paralleles(connues.nuit[t], connues.mixte1[t], connues.duree1[t], v, t, r).max(axis=-1)
+            v[t] = np.maximum(np.maximum(nuit, mixte), par)
         else:
             nuit = valeurs_des_actions(tirage.nuit, v[t + 1], r).max(axis=-1)
             mixte = valeurs_mixtes(tirage.mixte, tirage.duree, v, t, r).max(axis=-1)
-            v[t] = np.maximum(nuit, mixte).mean(axis=0)
+            par = valeurs_paralleles(tirage.nuit, tirage.mixte1, tirage.duree1, v, t, r).max(axis=-1)
+            v[t] = np.maximum(np.maximum(nuit, mixte), par).mean(axis=0)
         v[t][:, 0] = 0.0
     return v
 
@@ -177,6 +228,14 @@ def decision(connues: Offres, v: np.ndarray, r: np.ndarray, palier: int, vies: i
     commun = {"seuil": seuil, "q1": float(q[palier - 1, 0]), "valeur_vie": float(valeur_vie),
               "valeur_nuit": float(valeurs.max()), "valeur_mixte": float(mixtes[k]) if np.isfinite(mixtes[k]) else None}
 
+    par = valeurs_paralleles(connues.nuit[0], connues.mixte1[0], connues.duree1[0], v, 0, r)[palier - 1, vies]
+    kp = int(np.argmax(par))
+    if np.isfinite(par[kp]) and par[kp] > max(valeurs.max(), mixtes[k] if np.isfinite(mixtes[k]) else -np.inf) + 1e-9:
+        q1 = float(q[palier - 1, 0])
+        qm = float(connues.mixte1[0, kp, palier - 1])
+        return {**commun, "type": "parallele", "n": 2, "libelle": "Nuit et plusieurs soirs en parallèle",
+                "fenetre": FENETRES[kp], "duree": int(connues.duree1[0, kp, palier - 1]),
+                "passe": 1 - (1 - q1) * (1 - qm), "valeur": float(par[kp])}
     if np.isfinite(mixtes[k]) and mixtes[k] > valeurs.max() + 1e-9:
         return {**commun, "type": "mixte", "n": 1, "libelle": "Équipe sur plusieurs soirs",
                 "fenetre": FENETRES[k], "duree": int(connues.duree[0, k, palier - 1]),
@@ -212,27 +271,41 @@ def simuler(connues: Offres, tirage: Offres, nb_soirs: int, r: np.ndarray, v: np
             nuit = np.broadcast_to(connues.nuit[t], (m, PALIERS, VIES))
             mq = np.broadcast_to(connues.mixte[t], (m, K, PALIERS))
             md = np.broadcast_to(connues.duree[t], (m, K, PALIERS))
+            mq1 = np.broadcast_to(connues.mixte1[t], (m, K, PALIERS))
+            md1 = np.broadcast_to(connues.duree1[t], (m, K, PALIERS))
         else:
             i = rng.integers(0, len(tirage), m)
             nuit, mq, md = tirage.nuit[i], tirage.mixte[i], tirage.duree[i]
+            mq1, md1 = tirage.mixte1[i], tirage.duree1[i]
         ka, wa, lignes = k[actifs], w[actifs], np.arange(m)
         vn = valeurs_des_actions(nuit, v[t + 1], r)[lignes, ka, wa]          # (m, 5)
         vm = valeurs_mixtes(mq, md, v, t, r)[lignes, ka, wa]                 # (m, K)
+        vp = valeurs_paralleles(nuit, mq1, md1, v, t, r)[lignes, ka, wa]     # (m, K)
         n = np.argmax(vn >= vn.max(axis=1, keepdims=True) - 1e-9, axis=1)
         km = np.argmax(vm, axis=1)
+        kp = np.argmax(vp, axis=1)
         mixte = vm[lignes, km] > vn.max(axis=1) + 1e-9
-        mixtes_jouees += int(mixte.sum())
+        parallele = vp[lignes, kp] > np.maximum(vn.max(axis=1), vm[lignes, km]) + 1e-9
+        mixte &= ~parallele
+        mixtes_jouees += int(mixte.sum() + parallele.sum())
 
         rate_nuit = np.concatenate([np.ones((m, 1)), np.cumprod(1.0 - nuit[lignes, ka], axis=1)], axis=1)[lignes, n]
         q_mixte = mq[lignes, km, ka]
-        rate = np.where(mixte, 1.0 - q_mixte, rate_nuit)
-        perdues = np.where(mixte, 1, n)
-        gagne = rng.random(m) >= rate
+        # Parallèle : la nuit d'abord (palier passé demain), sinon l'équipe longue à son terme
+        q1 = nuit[lignes, ka, 0]
+        q_par = mq1[lignes, kp, ka]
+        nuit_passe = rng.random(m) < q1
+        long_passe = rng.random(m) < q_par
+        tirage_simple = rng.random(m)
+        gagne = np.where(parallele, nuit_passe | long_passe,
+                         tirage_simple >= np.where(mixte, 1.0 - q_mixte, rate_nuit))
+        perdues = np.where(parallele, 2, np.where(mixte, 1, n))
         franchis[actifs[gagne], ka[gagne]] += 1
         perdu = ~gagne & (wa - perdues < 1)
         w[actifs] = np.where(gagne | perdu, VIES, wa - perdues)
         k[actifs] = np.where(gagne, (ka + 1) % PALIERS, np.where(perdu, 0, ka))
-        libre[actifs] = t + np.where(mixte, md[lignes, km, ka], 1)
+        duree_par = np.where(nuit_passe, 1, md1[lignes, kp, ka])
+        libre[actifs] = t + np.where(parallele, duree_par, np.where(mixte, md[lignes, km, ka], 1))
     euros = sum(franchis[:, p - 1] * RECOMPENSES[p][0] for p in RECOMPENSES)
     gemmes = sum(franchis[:, p - 1] * RECOMPENSES[p][1] for p in RECOMPENSES)
     essences = sum(franchis[:, p - 1] * RECOMPENSES[p][2] for p in RECOMPENSES)
@@ -258,13 +331,17 @@ def offres_du_soir(cartes: list[dict], joueurs: dict, matchs: list[dict], soirs:
     from faisabilite import CIBLES
     cands, _ = modele.candidats_du_soir(cartes, joueurs, matchs, soirs[i], apres=apres)
     nuit = {p: modele.meilleures_lineups(cands, cible, residus) for p, cible in CIBLES.items()}
-    mixtes = {}
+    mixtes, mixtes1 = {}, {}
     for fenetre in FENETRES:
         if i + fenetre > len(soirs):
             break
         fen, _ = modele.candidats_fenetre(cartes, joueurs, matchs, soirs[i:i + fenetre], apres=apres, par_jour=par_jour)
         mixtes[fenetre] = {p: modele.meilleures_lineups(fen, cible, residus, nombre=1) for p, cible in CIBLES.items()}
-    o = offre(nuit, mixtes)
+        mixtes1[fenetre] = {}
+        for p, cible in CIBLES.items():
+            pris = {c["joueur"] for c in nuit[p][0]["cartes"]} if nuit[p] else set()
+            mixtes1[fenetre][p] = modele.meilleures_lineups([c for c in fen if c["joueur"] not in pris], cible, residus, nombre=1)
+    o = offre(nuit, mixtes, mixtes1)
     return (o, nuit, mixtes, cands) if avec_lineups else o
 
 
