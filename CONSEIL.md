@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 12 novembre à 22:54** · 45 soirs de match avant la fin du set
+Mis à jour **jeudi 12 novembre à 23:27** · 45 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 2 soirs résolus, 31 passages annoncés pour 44 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **jeudi 12 novembre à 22:54** · 45 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 16 % | ⏳ garder · 87 % | 🔵 1 équipe · 77 % |
+| 🔥 Hot Streak | ⏳ garder · 16 % | ⏳ garder · 86 % | 🔵 1 équipe · 73 % |
 | 👥 Squad | 178 pts | 193 pts | 167 pts |
 | 🎯 Défi +7 | Ball · 56 % | Ball · 56 % | Jenkins · 54 % |
 
@@ -18,11 +18,11 @@ Mis à jour **jeudi 12 novembre à 22:54** · 45 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 22 | 0,2 € | 0,2 % |
-| Martin | P3 · 1 libre + 3 en jeu | 44 | 3,3 € | 3,0 % |
+| William | P4 · 0 libre + 2 en jeu | 22 | 0,3 € | 0,3 % |
+| Martin | P3 · 1 libre + 3 en jeu | 43 | 3,5 € | 2,8 % |
 | Marie | P3 · 2 libres + 2 en jeu | 35 | 0,4 € | 0,4 % |
 
-Martin porte 84 % de l'espérance en euros des comptes.
+Martin porte 83 % de l'espérance en euros des comptes.
 
 ---
 
@@ -42,10 +42,10 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 1,7 % |
-| 2 | 🔵 1 équipe | 1,7 % |
-| 3 | 🔵 2 équipes | 2,3 % |
-| 4 | 🔵 1 équipe | 1,7 % |
+| 1 | 🔵 1 équipe | 1,6 % |
+| 2 | 🔵 1 équipe | 1,6 % |
+| 3 | 🔵 1 équipe | 1,6 % |
+| 4 | 🔵 1 équipe | 1,6 % |
 
 </details>
 
@@ -54,7 +54,7 @@ Martin porte 84 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | LaMelo Ball ✨ | ven. 02:00 | 3 | 47,8 |
-| Tyrese Maxey | ven. 01:00 | 4 | 40,9 |
+| Tyrese Maxey | ven. 01:00 | 4 | 41,0 |
 | Devin Booker | ven. 03:00 | 3,5 | 38,2 |
 | Immanuel Quickley | ven. 01:00 | 3 | 33,4 |
 | Ja'Kobe Walter | ven. 01:00 | 2,5 | 33,0 |
@@ -74,7 +74,7 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **22 💎**, 30 337 essences, **0,2 €** espérés · palier 5 : 0,2 %
+📈 D'ici la fin du set : **22 💎**, 30 193 essences, **0,3 €** espérés · palier 5 : 0,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -103,9 +103,9 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**87 %** de passer le palier avec ce plan · plafond 87 % en jouant tout (4 équipes)
+**86 %** de passer le palier avec ce plan · plafond 86 % en jouant tout (4 équipes)
 
-⏳ 3 équipes déjà en jeu gardées : 72 % à elles seules, comprises dans le plan.
+⏳ 3 équipes déjà en jeu gardées : 69 % à elles seules, comprises dans le plan.
 
 Ensuite, si rien n'est passé : samedi 14 → Gilgeous-Alexander, Ball, Thompson, Durant, Fox (54 %).
 
@@ -114,9 +114,9 @@ Ensuite, si rien n'est passé : samedi 14 → Gilgeous-Alexander, Ball, Thompson
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 13 % |
-| 2 | 🔵 1 équipe | 18 % |
-| 3 | 🔵 2 équipes | 38 % |
-| 4 | 🔵 3 équipes | 46 % |
+| 2 | 🔵 1 équipe | 24 % |
+| 3 | 🔵 2 équipes | 34 % |
+| 4 | 🔵 3 équipes | 41 % |
 
 </details>
 
@@ -145,7 +145,7 @@ Ensuite, si rien n'est passé : samedi 14 → Gilgeous-Alexander, Ball, Thompson
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 31 715 essences, **3,3 €** espérés · palier 5 : 3,0 %
+📈 D'ici la fin du set : **43 💎**, 31 038 essences, **3,5 €** espérés · palier 5 : 2,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -174,20 +174,20 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **🔵 Le plan : 1 équipe ce soir**
 
-**77 %** de passer le palier avec ce plan · plafond 77 % en jouant tout (4 équipes)
+**73 %** de passer le palier avec ce plan · plafond 75 % en jouant tout (4 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 45 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 42 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 26 % · résultat samedi 14
+Équipe 1 · 17 % · résultat vendredi 13
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | sam. 02:00 | 5 | 49,5 |
 | Alperen Şengün | sam. 02:30 | 4 | 47,2 |
-| Julius Randle ✨ | dim. 02:00 | 3 | 40,8 |
-| Aaron Gordon ✨ | dim. 01:00 | 2 | 36,0 |
+| Yaxel Lendeborg | sam. 03:30 | 3,5 | 39,8 |
+| Devin Booker | ven. 03:00 | 3,5 | 38,2 |
+| Desmond Bane | sam. 01:00 | 3 | 37,3 |
 | Daniss Jenkins | ven. 01:00 | 2 | 35,2 |
-| | | **16** | **208,7** |
+| | | **16** | **197,7** |
 
 Ensuite, si rien n'est passé : samedi 14 → Gilgeous-Alexander, Şengün, Thompson, Fox, Jenkins (42 %).
 
@@ -195,10 +195,10 @@ Ensuite, si rien n'est passé : samedi 14 → Gilgeous-Alexander, Şengün, Thom
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 19 % |
-| 2 | 🔵 1 équipe | 26 % |
-| 3 | 🔵 1 équipe | 26 % |
-| 4 | 🔵 2 équipes | 34 % |
+| 1 | 🔵 1 équipe | 18 % |
+| 2 | 🔵 1 équipe | 20 % |
+| 3 | 🔵 2 équipes | 32 % |
+| 4 | 🔵 2 équipes | 51 % |
 
 </details>
 
@@ -227,7 +227,7 @@ Ensuite, si rien n'est passé : samedi 14 → Gilgeous-Alexander, Şengün, Thom
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 33 909 essences, **0,4 €** espérés · palier 5 : 0,4 %
+📈 D'ici la fin du set : **35 💎**, 34 522 essences, **0,4 €** espérés · palier 5 : 0,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
