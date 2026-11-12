@@ -1,0 +1,57 @@
+name: Valeur des cartes
+
+# Une fois par semaine : ce que chaque joueur manquant, chaque pack et chaque gemme rapporteraient à chaque compte.
+# Calcul long (~8 min) : séparé des passages. Le passage suivant joint le résultat à la page.
+on:
+  schedule:
+    - cron: "23 8 * * 1"        # lundi 09:23 Paris
+  workflow_dispatch:
+
+concurrency:
+  group: passage               # jamais en même temps qu'un passage (mêmes fichiers dans le dépôt)
+  cancel-in-progress: false
+
+jobs:
+  valeur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Masquer les identifiants dans les journaux
+        env:
+          SORARE_SLUGS: ${{ secrets.SORARE_SLUGS }}
+        run: |
+          IFS=',' read -ra LISTE <<< "$SORARE_SLUGS"
+          for s in "${LISTE[@]}"; do
+            s="$(echo "$s" | xargs)"
+            [ -n "$s" ] && echo "::add-mask::$s"
+          done
+
+      - name: Valeur des cartes
+        env:
+          SORARE_SLUGS: ${{ secrets.SORARE_SLUGS }}
+        run: python valeur_cartes.py
+
+      - name: Enregistrer
+        run: |
+          git config user.name "passage-automatique"
+          git config user.email "actions@users.noreply.github.com"
+          git add donnees/valeur_cartes.json donnees/joueurs_set.json donnees/historique.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Valeur des cartes du $(date -u +'%Y-%m-%d') UTC"
+          for essai in 1 2 3; do
+            if git pull --rebase -X theirs && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((essai * 10))
+          done
+          exit 1

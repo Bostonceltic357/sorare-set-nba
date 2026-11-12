@@ -139,6 +139,8 @@ details[open] summary::after { transform: rotate(90deg); }
 @keyframes tourne { to { transform: rotate(360deg); } }
 
 /* Arbitrage */
+.ligne-valeur { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-top: 1px solid var(--bord); font-size: 14px; }
+.ligne-valeur b { color: var(--vert); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .arbitrage { border-radius: 14px; padding: 12px; margin-top: 4px; margin-bottom: 4px; background: linear-gradient(135deg, rgba(255, 159, 67, .22), rgba(255, 93, 143, .14)); border: 1px solid rgba(255, 159, 67, .45); }
 .arbitrage.calme { background: rgba(255,255,255,.05); border-color: var(--bord); }
 .arbitrage .titre { font-weight: 900; font-size: 15px; }
@@ -732,6 +734,24 @@ function vueBilan(c, z) {
   p.appendChild(t); z.appendChild(p);
 }
 
+/* ---------- Valeur des cartes manquantes et des packs ---------- */
+function vueValeurCartes(c, z) {
+  const v = c.valeur_cartes; if (!v || !v.cartes) return;
+  const p = el("div", "panneau");
+  const h = el("div", "entete"); h.appendChild(el("h2", "", "🃏 Cartes qui changeraient la donne"));
+  h.appendChild(el("span", "info", "calcul du " + fmt({ day: "numeric", month: "short" }).format(new Date(v.calcule_le)))); p.appendChild(h);
+  p.appendChild(el("div", "note", "Gain espéré d'ici la fin du set si ce joueur rejoignait la galerie (carte standard)."));
+  v.cartes.slice(0, 6).forEach(k => {
+    const l = el("div", "ligne-valeur");
+    l.appendChild(el("span", "", k.nom + " · " + etoiles(k.etoiles) + " · " + nb(k.projection, 0) + " pts"));
+    l.appendChild(el("b", "", "+" + nb(k.valeur, 2) + " €")); p.appendChild(l);
+  });
+  const a = v.achats || {};
+  p.appendChild(el("div", "note", "Packs pour ce compte : " + Object.keys(a).map(n => n + " ≈ " + nb(a[n].valeur, 2) + " €").join(" · ") +
+    ". Une gemme vaut ici ≈ " + nb(v.valeur_gemme, 3) + " € : les grosses cartes sont trop rares dans les packs pour peser."));
+  z.appendChild(p);
+}
+
 /* ---------- Page ---------- */
 function afficher() {
   const ong = document.getElementById("onglets"); ong.replaceChildren();
@@ -746,7 +766,7 @@ function afficher() {
     ong.appendChild(b);
   });
   const c = D.comptes[compte], z = document.getElementById("vue"); z.replaceChildren();
-  vueScene(c, z); vueConseil(c, z); vueEquipes(c, z); vueSquad(c, z); vueDefi(c, z); vueBilan(c, z);
+  vueScene(c, z); vueConseil(c, z); vueEquipes(c, z); vueSquad(c, z); vueDefi(c, z); vueBilan(c, z); vueValeurCartes(c, z);
   const a = el("a", "lien", "Ouvrir Sorare"); a.href = "https://sorare.com/fr/nba"; a.rel = "noopener"; z.appendChild(a);
 }
 

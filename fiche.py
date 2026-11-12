@@ -308,6 +308,20 @@ def bloc_defi(c: dict) -> list[str]:
     return out
 
 
+def bloc_valeur_cartes(c: dict) -> list[str]:
+    """Cartes manquantes qui rapporteraient le plus, et ce que vaut un pack pour ce compte."""
+    v = c.get("valeur_cartes")
+    if not v:
+        return []
+    out = ["<details><summary>🃏 Cartes qui changeraient la donne · gemme à %s €</summary>" % nombre(v["valeur_gemme"], 3), "",
+           "| Joueur | ★ | Proj. | Gain espéré |", "| :-- | --: | --: | --: |"]
+    out += ["| %s | %s | %s | +%s € |" % (k["nom"], etoiles(k["etoiles"]), nombre(k["projection"], 1), nombre(k["valeur"], 2))
+            for k in v["cartes"][:8]]
+    out += ["", "Packs : " + " · ".join("%s ≈ %s € (%s %s)" % (nom, nombre(a["valeur"], 2), nombre(a["prix"]), a["monnaie"])
+                                     for nom, a in v["achats"].items()) + ".", "", "</details>", ""]
+    return out
+
+
 def section_compte(c: dict, d: dict) -> list[str]:
     out = ["---", "", "## 👤 %s" % c["alias"], ""]
     if not c.get("etat_lu"):
@@ -319,6 +333,7 @@ def section_compte(c: dict, d: dict) -> list[str]:
     if e:
         out += ["📈 D'ici la fin du set : **%s 💎**, %s essences, **%s €** espérés · palier 5 : %s" % (
             nombre(e["gemmes"]), nombre(e["essences"]), nombre(e["euros"], 1), pct(e["palier5"])), ""]
+    out += bloc_valeur_cartes(c)
     return out
 
 

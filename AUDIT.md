@@ -43,7 +43,7 @@ Le comportement voulu se retrouve sans règle écrite : vite en bas, patient en 
 | # | Constat | Enjeu | Proposition |
 | :-- | :-- | :-- | :-- |
 | 6 | **Les chances annoncées sont peut-être trop prudentes.** Sur les 2 soirs résolus du journal : 44 passages réels pour 31 annoncés (173 équipes). Sur les 10 soirs rejoués à l'étape 4 : 36 pour 38. | Si l'outil sous-estime, il attend trop et allonge trop les équipes. | Attendre ~10 soirs de journal (vers le 24 novembre) avant de corriger : 2 soirs, c'est trop peu, et les équipes des 3 comptes partagent des joueurs. Afficher le contrôle sur la page en attendant. |
-| 7 | **La valeur de la gemme (0,02 €) est tirée des packs, pas de leur effet sur le palier 5.** Une carte qui fait passer William ou Marie de 4 % à 8 % au palier 4 vaut bien plus que son prix de pack. | Levier le plus puissant sur l'argent : la galerie, surtout chez Martin. | Construire un « valeur d'une carte » : pour un joueur et une édition, combien elle ajoute aux euros espérés du compte. Ça dirait où dépenser gemmes et essences, et quelles cartes viser. |
+| 7 | ~~La valeur de la gemme serait sous-estimée pour Martin.~~ **Vérifié le 12 novembre, hypothèse fausse** : `valeur_cartes.py` mesure la valeur des cartes, packs et gemmes pour chaque compte. Gemme : 0,024 € (William, Marie), 0,015 € (Martin, dont la galerie est déjà la plus forte). Les cartes qui changent la donne existent (Wembanyama : +8 à +12 € d'espérance selon le compte, Jokić +5 € pour William et Marie), mais elles sont trop rares dans les packs pour peser. | Le réglage 0,02 € est confirmé. | Recalcul chaque lundi, affiché sur la page (🃏). |
 | 8 | La valeur V des états (base de la note des plans) est calculée en supposant qu'une équipe sur plusieurs soirs gèle le compte et que les équipes d'un même soir sont indépendantes. | Faible : décale un peu la balance temps / chance. | Recalculer V avec le planificateur sur les soirs tirés : coûteux en temps de calcul, à faire seulement si le point 6 ne règle pas la question. |
 | 9 | Les cartes bloquées par une équipe longue ne sont pas retirées des soirs suivants dans la note « si tout échoue ». | Faible, un peu optimiste. | Laisser. |
 | 10 | Joueur douteux du jour : 30 % d'absence les soirs suivants, valeur choisie, pas mesurée. | Faible. | Mesurer quand l'historique des statuts sera assez long. |
@@ -51,4 +51,4 @@ Le comportement voulu se retrouve sans règle écrite : vite en bas, patient en 
 ## Recommandation
 
 1. Attendre ~10 soirs de journal pour le point 6, sans rien changer aux chances d'ici là.
-2. Le prochain vrai chantier de rentabilité est le point 7 (valeur d'une carte) : c'est la galerie, pas le choix des équipes, qui fait l'essentiel de l'écart entre Martin et les deux autres comptes.
+2. Valeur des cartes faite (point 7) : la gemme reste à ~0,02 €. Le gain se joue sur le choix des équipes et sur les quelques cartes rares qui changent la donne, si un pack les donne.

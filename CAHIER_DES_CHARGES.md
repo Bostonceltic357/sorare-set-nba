@@ -205,6 +205,16 @@ Si une nuit suffit, le plan la choisit ; une équipe sur plusieurs soirs n'est r
 
 **Cas du 12 novembre 2026, palier 3, 4 vies.** Ancien conseil, Marie : une équipe cette nuit à 7,7 %. Plan : deux équipes sur deux soirs, 42,8 % de passer, deux vies gardées ; plafond 71,5 % avec 4 équipes. Martin : deux équipes sur deux soirs, 63,5 %, deux vies gardées ; plafond 86,1 %.
 
+### 3.6 Valeur des cartes, des packs et de la gemme (ajouté le 12 novembre 2026)
+
+Les cartes du set sont des communes : elles ne s'achètent pas sur le marché, elles viennent des packs. Chaque lundi, `valeur_cartes.py` mesure pour chaque compte ce qu'ajouterait au gain espéré d'ici la fin du set, depuis l'état lu :
+
+- **chaque joueur manquant utile** : on l'ajoute à la galerie (carte standard), on rejoue les offres des soirs passés et à venir, on recalcule la stratégie. Un joueur pour qui le compte possède déjà 4 cartes aussi peu chères en étoiles et mieux projetées est compté à 0 (environ 25 joueurs recalculés par compte) ;
+- **chaque achat de packs** : emplacement par emplacement, valeur moyenne d'une carte du niveau tiré (tirage uniforme parmi les joueurs du niveau) ;
+- **la gemme** : point fixe sur le meilleur achat en gemmes, car un pack rapporte aussi des gemmes.
+
+Premier relevé, le 12 novembre 2026 : gemme à 0,024 € (William, Marie) et 0,015 € (Martin) ; un pack or vaut 0,75 à 1,2 €. Wembanyama ajouterait 8 à 12 € d'espérance selon le compte, mais il y a 4 joueurs à 5 étoiles sur 542 et 1,5 % de 5 étoiles par emplacement d'un pack or. La valeur de 0,02 € de `config.yaml` est confirmée.
+
 ## 4. Données
 
 Tout vient de l'API GraphQL de Sorare (`https://api.sorare.com/graphql`), en lecture seule et sans connexion. L'étape 1 l'a vérifié le 10 novembre 2026 sur un compte de 344 cartes, avec le script `faisabilite.py`.

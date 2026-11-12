@@ -347,6 +347,18 @@ def main() -> int:
     print("Journal : %d lignes, dont %d résolues à ce passage et %d en attente de résultat." % (
         len(lignes), resolues, sum(1 for l in lignes if l["score_reel"] == "")))
 
+    # Valeur des cartes manquantes et des packs (valeur_cartes.py, une fois par semaine) : jointe telle quelle,
+    # sans les joueurs obtenus depuis
+    chemin_valeurs = os.path.join(RACINE, "donnees", "valeur_cartes.json")
+    if os.path.exists(chemin_valeurs):
+        with open(chemin_valeurs, encoding="utf-8") as f:
+            valeurs = json.load(f).get("comptes", {})
+        for x in comptes:
+            val = valeurs.get(x["alias"])
+            if val:
+                possedes = {g["joueur"] for g in x.get("galerie", [])}
+                x["valeur_cartes"] = {**val, "cartes": [k for k in val["cartes"] if k["joueur"] not in possedes]}
+
     os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
     with open(SORTIE, "w", encoding="utf-8") as f:
         json.dump({
