@@ -1,12 +1,12 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 12 novembre à 19:20** · 45 soirs de match avant la fin du set
+Mis à jour **jeudi 12 novembre à 19:58** · 45 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 2 équipes · 65 % | 🔵 3 équipes · 52 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 2 équipes · 65 % | 🔵 3 équipes · 54 % |
 | 👥 Squad | 175 pts | 193 pts | 165 pts |
 | 🎯 Défi +7 | Ball · 56 % | Ball · 56 % | Jenkins · 54 % |
 
@@ -16,11 +16,11 @@ Mis à jour **jeudi 12 novembre à 19:20** · 45 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 21 | 0,2 € | 0,2 % |
-| Martin | P3 · 4 libres | 74 | 27,5 € | 20 % |
-| Marie | P3 · 4 libres | 49 | 2,0 € | 2,0 % |
+| William | P4 · 0 libre + 2 en jeu | 21 | 0,3 € | 0,3 % |
+| Martin | P3 · 4 libres | 75 | 28,0 € | 19 % |
+| Marie | P3 · 4 libres | 49 | 2,2 € | 1,9 % |
 
-Martin porte 93 % de l'espérance en euros des comptes.
+Martin porte 92 % de l'espérance en euros des comptes.
 
 ---
 
@@ -57,7 +57,7 @@ Martin porte 93 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **21 💎**, 30 936 essences, **0,2 €** espérés · palier 5 : 0,2 %
+📈 D'ici la fin du set : **21 💎**, 30 926 essences, **0,3 €** espérés · palier 5 : 0,3 %
 
 ---
 
@@ -71,7 +71,7 @@ Martin porte 93 % de l'espérance en euros des comptes.
 
 **65 %** de passer le palier avec ce plan · plafond 89 % en jouant tout (4 équipes)
 
-Équipe 1 · 46 % · résultat vendredi 13
+Équipe 1 · 48 % · résultat vendredi 13
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -82,7 +82,7 @@ Martin porte 93 % de l'espérance en euros des comptes.
 | Daniss Jenkins | ven. 01:00 | 2 | 35,1 |
 | | | **16** | **227,1** |
 
-Équipe 2 · 37 % · résultat vendredi 13
+Équipe 2 · 38 % · résultat vendredi 13
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -97,7 +97,7 @@ Martin porte 93 % de l'espérance en euros des comptes.
 
 | Vies | Conseil | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 46 % |
+| 1 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 48 % |
 | 2 | 🟢 Jouer cette nuit · 1 lineup | 30 % |
 | 3 | 🟢 Jouer cette nuit · 1 lineup | 30 % |
 | 4 | 🟢 Jouer cette nuit · 1 lineup | 30 % |
@@ -129,7 +129,7 @@ Martin porte 93 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **74 💎**, 21 988 essences, **27,5 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **75 💎**, 22 054 essences, **28,0 €** espérés · palier 5 : 19 %
 
 ---
 
@@ -141,9 +141,9 @@ Martin porte 93 % de l'espérance en euros des comptes.
 
 **🔵 Le plan : 3 équipes ce soir · 1 vie gardée**
 
-**52 %** de passer le palier avec ce plan · plafond 71 % en jouant tout (4 équipes)
+**54 %** de passer le palier avec ce plan · plafond 72 % en jouant tout (4 équipes)
 
-Équipe 1 · 33 % · résultat vendredi 13
+Équipe 1 · 34 % · résultat vendredi 13
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -154,33 +154,33 @@ Martin porte 93 % de l'espérance en euros des comptes.
 | Rudy Gobert ✨ | ven. 02:00 | 2,5 | 34,1 |
 | | | **16** | **214,4** |
 
-Équipe 2 · 21 % · résultat vendredi 13
+Équipe 2 · 16 % · résultat vendredi 13
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Alperen Şengün | sam. 02:30 | 4 | 47,2 |
 | Franz Wagner | sam. 01:00 | 3,5 | 40,6 |
 | Zion Williamson | sam. 02:00 | 3,5 | 40,6 |
 | Desmond Bane ✨ | sam. 01:00 | 3 | 40,2 |
-| Daniss Jenkins | ven. 01:00 | 2 | 35,1 |
-| | | **16** | **203,7** |
+| James Harden ✨ | sam. 02:00 | 3 | 38,9 |
+| Keyonte George | sam. 02:30 | 3 | 37,3 |
+| | | **16** | **197,5** |
 
-Équipe 3 · 17 % · résultat samedi 14
+Équipe 3 · 24 % · résultat samedi 14
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | sam. 02:00 | 5 | 48,4 |
+| Alperen Şengün | sam. 02:30 | 4 | 47,2 |
 | Julius Randle ✨ | dim. 02:00 | 3 | 40,8 |
-| James Harden ✨ | sam. 02:00 | 3 | 38,9 |
-| Damian Lillard | sam. 04:00 | 3 | 38,4 |
 | Aaron Gordon ✨ | dim. 01:00 | 2 | 36,0 |
-| | | **16** | **202,4** |
+| Daniss Jenkins | ven. 01:00 | 2 | 35,1 |
+| | | **16** | **207,5** |
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
 | Vies | Conseil | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 33 % |
+| 1 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 34 % |
 | 2 | 🟡 Attendre | — |
 | 3 | 🟢 Jouer cette nuit · 1 lineup | 7,7 % |
 | 4 | 🟢 Jouer cette nuit · 1 lineup | 7,7 % |
@@ -212,8 +212,8 @@ Martin porte 93 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 28 328 essences, **2,0 €** espérés · palier 5 : 2,0 %
+📈 D'ici la fin du set : **49 💎**, 27 868 essences, **2,2 €** espérés · palier 5 : 1,9 %
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 3,1 % par jour et par joueur (mesuré sur 1249 cas (77 absences au match suivant)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,0 % par jour et par joueur (mesuré sur 1249 cas (77 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
