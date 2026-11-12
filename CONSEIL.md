@@ -1,12 +1,12 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 12 novembre à 08:53** · 46 soirs de match avant la fin du set
+Mis à jour **jeudi 12 novembre à 14:57** · 45 soirs de match avant la fin du set
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 jouer · 36 % | 🔵 2 soirs · 32 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 jouer · 36 % | 🟢 jouer · 9,4 % |
 | 👥 Squad | 184 pts | 199 pts | 171 pts |
 | 🎯 Défi +7 | Reed · 66 % | Reed · 66 % | Reed · 66 % |
 
@@ -16,11 +16,11 @@ Mis à jour **jeudi 12 novembre à 08:53** · 46 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 22 | 0,2 € | 0,2 % |
-| Martin | P3 · 4 libres | 67 | 53,0 € | 29 % |
-| Marie | P3 · 4 libres | 49 | 1,8 € | 1,8 % |
+| William | P4 · 0 libre + 2 en jeu | 21 | 0,1 € | 0,1 % |
+| Martin | P3 · 4 libres | 72 | 24,4 € | 17 % |
+| Marie | P3 · 4 libres | 51 | 1,9 € | 1,6 % |
 
-Martin porte 96 % de l'espérance en euros des comptes.
+Martin porte 92 % de l'espérance en euros des comptes.
 
 ---
 
@@ -57,7 +57,7 @@ Martin porte 96 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **22 💎**, 32 067 essences, **0,2 €** espérés · palier 5 : 0,2 %
+📈 D'ici la fin du set : **21 💎**, 31 422 essences, **0,1 €** espérés · palier 5 : 0,1 %
 
 ---
 
@@ -69,7 +69,7 @@ Martin porte 96 % de l'espérance en euros des comptes.
 
 **🟢 Jouer cette nuit · 1 lineup**
 
-**36 %** de passer · seuil de réserve 9,9 %
+**36 %** de passer · seuil de réserve 7,9 %
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -80,7 +80,7 @@ Martin porte 96 % de l'espérance en euros des comptes.
 | Ausar Thompson ✨ | ven. 01:00 | 2,5 | 32,5 |
 | | | **16** | **214,9** |
 
-> 36,0 % cette nuit, au-dessus du seuil de 9,9 %.
+> 36,0 % cette nuit, au-dessus du seuil de 7,9 %.
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
@@ -118,7 +118,7 @@ Martin porte 96 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **67 💎**, 16 422 essences, **53,0 €** espérés · palier 5 : 29 %
+📈 D'ici la fin du set : **72 💎**, 22 059 essences, **24,4 €** espérés · palier 5 : 17 %
 
 ---
 
@@ -128,29 +128,29 @@ Martin porte 96 % de l'espérance en euros des comptes.
 
 ❤️ 4 vies libres
 
-**🔵 Équipe sur 2 soirs · résultat vendredi 13**
+**🟢 Jouer cette nuit · 1 lineup**
 
-**32 %** de passer (absences comprises) · seuil de réserve 6,9 %
+**9,4 %** de passer · seuil de réserve 3,8 %
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | sam. 04:30 | 4,5 | 54,0 |
-| Damian Lillard ✨ | sam. 04:00 | 3 | 42,2 |
-| Desmond Bane ✨ | sam. 01:00 | 3 | 40,2 |
 | Paul Reed | ven. 01:00 | 2,5 | 39,4 |
-| James Harden ✨ | sam. 02:00 | 3 | 38,9 |
-| | | **16** | **214,7** |
+| Devin Booker | ven. 03:00 | 3,5 | 38,7 |
+| Jaylen Brown | ven. 01:00 | 3,5 | 37,2 |
+| Trae Young | ven. 01:00 | 3,5 | 36,2 |
+| Naz Reid | ven. 03:00 | 3 | 35,1 |
+| | | **16** | **186,6** |
 
-> Équipe résolue vendredi 13 soir : 32,1 %, risque d'absence compris, contre 9,4 % en la résolvant cette nuit.
+> 9,4 % cette nuit, au-dessus du seuil de 3,8 %.
 
 <details><summary>❤️ Avec un autre nombre de vies</summary>
 
 | Vies | Conseil | Chance |
 | :-- | :-- | --: |
 | 1 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 32 % |
-| 2 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 32 % |
+| 2 | 🟡 Attendre | — |
 | 3 | 🟢 Jouer cette nuit · 1 lineup | 9,4 % |
-| 4 | 🔵 Équipe sur 2 soirs · résultat vendredi 13 | 32 % |
+| 4 | 🟢 Jouer cette nuit · 1 lineup | 9,4 % |
 
 </details>
 
@@ -179,7 +179,7 @@ Martin porte 96 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 28 241 essences, **1,8 €** espérés · palier 5 : 1,8 %
+📈 D'ici la fin du set : **51 💎**, 30 979 essences, **1,9 €** espérés · palier 5 : 1,6 %
 
 ---
 
