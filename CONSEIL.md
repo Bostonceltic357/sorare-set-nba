@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 13 novembre à 14:24** · 44 soirs de match avant la fin du set
+Mis à jour **vendredi 13 novembre à 14:47** · 44 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 3 soirs résolus, 49 passages annoncés pour 67 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 13 novembre à 14:24** · 44 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 5,7 % | 🔵 1 équipe · 64 % | 🟢 2 équipes · 57 % |
+| 🔥 Hot Streak | ⏳ garder · 5,8 % | 🔵 1 équipe · 69 % | 🟢 2 équipes · 58 % |
 | 👥 Squad | 194 pts | 208 pts | 199 pts |
 | 🎯 Défi +7 | Tyson · 61 % | Stewart · 64 % | Stewart · 64 % |
 
@@ -34,17 +34,17 @@ Martin porte 94 % de l'espérance en euros des comptes.
 
 **⏳ Le plan : rien de plus ce soir**
 
-**5,7 %** de passer le palier avec ce plan · plafond 5,7 % en jouant tout (1 équipe)
+**5,8 %** de passer le palier avec ce plan · plafond 5,8 % en jouant tout (1 équipe)
 
-⏳ 1 équipe déjà en jeu gardée : 5,7 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 5,8 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 12 % |
+| 1 | 🟡 attendre | 11 % |
 | 2 | 🔵 1 équipe | 17 % |
-| 3 | 🔵 1 équipe | 26 % |
+| 3 | 🔵 1 équipe | 25 % |
 | 4 | 🔵 1 équipe | 33 % |
 
 </details>
@@ -103,7 +103,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **🔵 Le plan : 1 équipe ce soir**
 
-**64 %** de passer le palier avec ce plan · plafond 75 % en jouant tout (4 équipes)
+**69 %** de passer le palier avec ce plan · plafond 74 % en jouant tout (4 équipes)
 
 Équipe 1 · 26 % · résultat samedi 14
 
@@ -116,7 +116,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Daniss Jenkins | dim. 02:00 | 2 | 35,1 |
 | | | **16** | **231,7** |
 
-Ensuite, si rien n'est passé : samedi 14 → Jokić, Davis, Ball, Jenkins, Sharpe (18 %) ; dimanche 15 → Gilgeous-Alexander, Johnson, Okongwu, George, White (11 %) ; lundi 16 → Mitchell, Davis, Ball, Garland, Allen (38 %).
+Ensuite, si rien n'est passé : lundi 16 → Mitchell, Davis, Ball, Harden, Buzelis (31 %) ; mardi 17 → Mitchell, Gilgeous-Alexander, Ball, Garland, Rollins (30 %) ; mercredi 18 → Cunningham, Davis, Thompson, Reed, Allen (16 %).
 
 ⚡ Option rapide, tout résolu cette nuit : 19 % avec 4 équipes.
 
@@ -124,10 +124,10 @@ Ensuite, si rien n'est passé : samedi 14 → Jokić, Davis, Ball, Jenkins, Shar
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 27 % |
-| 2 | 🔵 1 équipe | 54 % |
-| 3 | 🔵 1 équipe | 60 % |
-| 4 | 🔵 1 équipe | 75 % |
+| 1 | 🔵 1 équipe | 26 % |
+| 2 | 🔵 1 équipe | 53 % |
+| 3 | 🔵 1 équipe | 59 % |
+| 4 | 🔵 1 équipe | 74 % |
 
 </details>
 
@@ -185,7 +185,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **🟢 Le plan : 2 équipes ce soir**
 
-**57 %** de passer le palier avec ce plan · plafond 81 % en jouant tout (4 équipes)
+**58 %** de passer le palier avec ce plan · plafond 82 % en jouant tout (4 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 43 % à elles seules, comprises dans le plan.
 
@@ -216,9 +216,9 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 20 % |
-| 2 | 🔵 2 équipes | 37 % |
-| 3 | 🔵 1 équipe | 63 % |
-| 4 | 🔵 1 équipe | 70 % |
+| 2 | 🔵 1 équipe | 52 % |
+| 3 | 🔵 1 équipe | 64 % |
+| 4 | 🔵 1 équipe | 71 % |
 
 </details>
 
