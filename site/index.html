@@ -341,7 +341,8 @@ async function surveiller() {
   bandeauRecalcul();
   try {
     const nouveau = await lireDonnees();
-    if (nouveau && nouveau.calcule_le !== r.avant) {
+    // Un calcul commencé après l'enregistrement, et non un passage publié entre-temps (qui n'a pas vu l'équipe)
+    if (nouveau && Date.parse(nouveau.calcule_le) > r.depuis) {
       memo("recalcul", null); flash = "✓ Recalcul terminé : conseils et équipes à jour."; SAISIES = null;
       await demarrer(nouveau); return;
     }
