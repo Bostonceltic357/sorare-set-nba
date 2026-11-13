@@ -29,11 +29,12 @@ LONGS_MINIMUM = 15
 # comprise), relevés chaque lundi par scores_longs.py et branchés par le passage. ~1 500 écarts du set seuls ne
 # suffisent pas à décrire le haut de la distribution, qui fait les chances des paliers 5 et 6.
 ECARTS_LONGS: list[tuple[str, float, float]] = []
-# Haut de la banque comprimé : au-delà de QUEUE_SEUIL écarts-types, z -> seuil + QUEUE_COMPRESSION × (z - seuil).
-# Rejeu du 13/11/2026 (4 080 équipes de 5 joueurs, saison 2025-26) : sans compression, la chance d'atteindre
-# « moyenne + 60 points » est annoncée à 0,98 % et 0,75 % pour 0,69 % et 0,50 % réels ; avec, 0,63 % et 0,46 %.
+# Haut de la banque : la compression (z -> seuil + QUEUE_COMPRESSION × (z - seuil) au-delà de QUEUE_SEUIL), essayée
+# le 13/11/2026 sur 4 080 équipes, est retirée le même jour : sur 5 790 équipes de toutes forces (193 soirs de la
+# saison 2025-26, intervalles par rééchantillonnage des soirs), réel / annoncé = 1,02 / 1,07 / 0,98 à moyenne + 20 /
+# + 40 / + 60 sans compression, contre 1,08 / 1,27 / 1,48 avec : elle rendait les beaux soirs trop rares.
 QUEUE_SEUIL = 1.5
-QUEUE_COMPRESSION = 0.7
+QUEUE_COMPRESSION = 1.0   # 1,0 : pas de compression
 # Deuxième soir d'un back-to-back : absences surprises en plus (saison 2025-26, 11 000 matchs) :
 # projection < 35 : 4,3 % contre 2,1 % ; 35 et plus : 2,7 % contre 2,1 %.
 EQUIPES_PAR_SOIR: dict[str, set] = {}      # soir -> équipes qui jouent ce soir-là (relevé + calendrier), branché par le passage
