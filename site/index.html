@@ -769,15 +769,7 @@ function vueBilan(c, z) {
   [[nb(e.gemmes), "gemmes 💎"], [nb(e.euros, 1) + " €", "euros espérés"], [pct(e.palier5), "palier 5 au moins une fois"], [nb(e.essences), "essences"]]
     .forEach(([v, l]) => { const d = el("div", "tuile"); d.appendChild(el("b", "", v)); d.appendChild(el("span", "", l)); t.appendChild(d); });
   p.appendChild(t);
-  const k = D.calibrage;
-  if (k && k.lignes) p.appendChild(el("div", "note", "🎯 Fiabilité des chances (3 comptes) : " + k.soirs + " soir" + (k.soirs > 1 ? "s" : "") + " résolu" + (k.soirs > 1 ? "s" : "") + ", " +
-    nb(k.annonce, 0) + " passages annoncés pour " + k.reel + " réels. " +
-    (k.applique ? "Correction appliquée : " + (k.decalage > 0 ? "+" : "") + nb(k.decalage, 2) + " écart-type sur les scores."
-                : "Correction automatique à partir de " + k.soirs_pour_corriger + " soirs.")));
-  const av = D.avance || {}, ja = Object.keys(av);
-  p.appendChild(el("div", "note", "🔭 Projections lues à l'avance (équipes sur plusieurs soirs) : " + (ja.length
-    ? ja.map(j => j + " j : " + av[j].paires + " mesures, écart " + nb(av[j].ecart, 1) + " pts" + (av[j].applique ? " (pris en compte)" : "")).join(" · ")
-    : "mesure en cours") + ". Prises en compte à partir de 300 mesures par jour d'avance."));
+  // Fiabilité des chances et projections à l'avance : mécanique interne, non affichée.
   z.appendChild(p);
 }
 
@@ -811,7 +803,7 @@ function afficher() {
     ong.appendChild(b);
   });
   const c = D.comptes[compte], z = document.getElementById("vue"); z.replaceChildren();
-  vueScene(c, z); vueConseil(c, z, () => vueEquipes(c, z)); vueSquad(c, z); vueDefi(c, z); vueBilan(c, z); vueValeurCartes(c, z);
+  vueScene(c, z); vueConseil(c, z, () => vueEquipes(c, z)); vueSquad(c, z); vueDefi(c, z); vueBilan(c, z);
   const a = el("a", "lien", "Ouvrir Sorare"); a.href = "https://sorare.com/fr/nba"; a.rel = "noopener"; z.appendChild(a);
 }
 
