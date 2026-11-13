@@ -1,0 +1,58 @@
+"""Budget de soirs par palier : programmation dynamique du set et notation d'un budget."""
+
+import numpy as np
+import pytest
+
+import budgets
+import planificateur
+
+
+def courbes_simples(p_par_palier, soirs=1):
+    """Même chance quel que soit le budget, résolue en `soirs` soirs."""
+    return {"%d-%d" % (k, T): {"p": p_par_palier[k - 1], "d_ok": soirs, "d_ko": soirs, "n": 1}
+            for k in range(1, 7) for T in range(1, 9)}
+
+
+def test_valeur_suite_interpolee_et_bornee():
+    W = np.array([[0.0, 10.0, 20.0]] * 6)
+    assert planificateur.valeur_suite(W, 0, 1.5) == pytest.approx(15.0)
+    assert planificateur.valeur_suite(W, 0, -3) == 0.0
+    assert planificateur.valeur_suite(W, 0, 9) == 20.0
+
+
+def test_resoudre_un_palier_certain():
+    # palier 1 toujours passé en un soir, récompense 1, les autres jamais : 1 € par cycle de 2 soirs (P1 puis P2 raté)
+    r = [1.0, 0, 0, 0, 0, 0]
+    W, choix = budgets.resoudre(courbes_simples([1.0, 0, 0, 0, 0, 0]), r, 10)
+    assert W[0][10] == pytest.approx(5.0)
+    assert choix[0][10] >= 1
+
+
+def test_vite_en_bas_patient_en_haut():
+    # palier 1 : 60 % en 1 soir, 90 % en 4 soirs ; échouer ne coûte presque rien -> budget court
+    # palier 2 : 10 % en 1 soir, 60 % en 6 soirs, grosse récompense -> budget long
+    c = {}
+    for T in range(1, 9):
+        c["1-%d" % T] = {"p": 0.6 if T < 4 else 0.9, "d_ok": 1 if T < 4 else 4, "d_ko": 1 if T < 4 else 4, "n": 4}
+        c["2-%d" % T] = {"p": 0.1 if T < 6 else 0.6, "d_ok": 1 if T < 6 else 6, "d_ko": 1 if T < 6 else 6, "n": 4}
+        for k in range(3, 7):
+            c["%d-%d" % (k, T)] = {"p": 0.0, "d_ok": 1, "d_ko": 1, "n": 1}
+    W, choix = budgets.resoudre(c, [0.0, 100.0, 0, 0, 0, 0], 40)
+    assert choix[0][40] < 4 and choix[1][40] >= 6
+
+
+def test_note_budget():
+    W = np.zeros((6, 11))
+    W[0, :] = np.arange(11)            # palier 1 : 1 € par soir restant
+    W[1, :] = 2 * np.arange(11)        # palier 2 : 2 € par soir restant
+    n = planificateur.note_budget(0.5, 2.0, 3.0, 0, W, [10.0] * 6, 1, 10)
+    assert n == pytest.approx(0.5 * (10.0 + 16.0) + 0.5 * 7.0)
+
+
+def test_issue_d_un_plan():
+    sim = planificateur.Simulation(np.zeros(100), tirages=1000)
+    e1 = planificateur.Equipe(debut=0, fin=0, q=1.0, lineup={}, en_jeu="a")
+    e2 = planificateur.Equipe(debut=0, fin=2, q=0.0, lineup={}, en_jeu="b")
+    p, d_ok, d_ko = planificateur.issue([e1, e2], sim, 0.0)
+    assert p == 1.0 and d_ok == 1.0 and d_ko == 3.0
+    assert planificateur.issue([], sim, 0.0) == (0.0, 0.0, 0.0)

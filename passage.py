@@ -20,6 +20,7 @@ import numpy as np
 import yaml
 
 import avance
+import budgets
 import veille
 import calibrage
 import conseil
@@ -140,8 +141,13 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     en_jeu = [e for e in suivies if e["etat"] != "terminee"]
     if lu and (lu[1] >= 1 or en_jeu):
         cible = CIBLES[lu[0]]
+        # Budget de soirs du palier (budgets.py, calcul du lundi) : courbe du palier en cours et budget le plus rentable.
+        # Sans ce calcul (première semaine, fichier absent) : ancienne notation par la valeur du jeu V.
+        W = budgets.W_du_compte(budgets.charger(), alias)
+        soirs_restants = sum(1 for j in jours_de_match if j >= modele.soir_de(lu_le))
         meilleur = planificateur.planifier_avec_options(cartes_libres, joueurs, matchs, lu_le, lu[0], cible, lu[1], suivies,
-                                                        v, r, residus, cfg["absence_par_jour"], cache=cache_plan, sim=sim_plan)
+                                                        v, r, residus, cfg["absence_par_jour"], cache=cache_plan, sim=sim_plan,
+                                                        W=W, soirs_restants=soirs_restants)
         gardees = [e for e in en_jeu if e["id"] not in meilleur["annuler"] + meilleur["refaire"]]
         vies_plan = lu[1] + len(meilleur["refaire"])
         plafond = planificateur.planifier(cartes_libres, joueurs, matchs, lu_le, lu[0], cible, vies_plan, v, r, residus,
@@ -152,6 +158,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
             "chance": meilleur["chance"], "valeur": meilleur["valeur"], "attendre": meilleur["attendre"],
             "chance_en_jeu": meilleur["chance_en_jeu"], "nb_en_jeu": len(gardees),
             "plafond": plafond["chance"], "plafond_equipes": len(plafond["equipes"]) + len(gardees),
+            "budget": meilleur.get("budget"), "courbe": meilleur.get("courbe"),
             "vies_gardees": vies_plan - len(meilleur["equipes"]),
             "equipes": equipes_page(meilleur["equipes"]),
             # équipes en jeu : ce qu'il faut en faire

@@ -481,7 +481,18 @@ function vueConseil(c, z, mesEquipes) {
 
   const ref = el("div", "panneau");
   if (perime) ref.appendChild(el("div", "note", "🔄 Tes équipes ont changé depuis ce calcul : le plan est refait au prochain passage."));
-  if (p.plafond !== undefined && !garde && !nbFaites && !changer && p.plafond - p.chance >= 0.02 && g)
+  // Budget de soirs du palier : la courbe « chance de passer selon le temps qu'on se donne » et le choix retenu
+  if (p.budget && (p.courbe || []).length && !garde) {
+    const fin = p.soirs && p.soirs[p.budget - 1];
+    ref.appendChild(el("div", "note", "🎯 Budget pour ce palier : " + p.budget + " soir" + (p.budget > 1 ? "s" : "") +
+      (fin ? " (jusqu'à " + soirLong(fin) + ")" : "") + ", " + pct(p.chance) + " de le passer avec ce plan."));
+    const d = el("details"); d.appendChild(el("summary", "", "📈 Chance de passer selon le temps qu'on se donne"));
+    const t = el("div", "note");
+    t.textContent = p.courbe.map(x => (x.soirs === p.budget ? "▶ " : "") + x.soirs + " soir" + (x.soirs > 1 ? "s" : "") + " : " + pct(x.chance)).join(" · ");
+    d.appendChild(t);
+    d.appendChild(el("div", "note", "Le budget retenu est le plus rentable sur tout le set : plus long n'ajoute pas assez de chance pour le temps qu'il coûte, plus court en perd trop."));
+    ref.appendChild(d);
+  } else if (p.plafond !== undefined && !garde && !nbFaites && !changer && p.plafond - p.chance >= 0.02 && g)
     ref.appendChild(el("div", "note", "En jouant toutes tes vies, tu monterais à " + pct(p.plafond) + " : le plan préfère garder " + sVies(g) + " pour les prochains soirs."));
   if (changer) {
     const k = el("div", "arbitrage");

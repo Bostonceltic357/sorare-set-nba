@@ -78,8 +78,8 @@ class Equipe:
     en_jeu: str | None = None  # identifiant d'une équipe déjà engagée (ni vie à payer, ni cartes à choisir)
 
 
-def _soirs(matchs: list[dict], lu_le: str) -> list[str]:
-    return sorted({modele.soir_de(m["date"]) for m in matchs if m["date"] > lu_le})[:HORIZON]
+def _soirs(matchs: list[dict], lu_le: str, horizon: int | None = None) -> list[str]:
+    return sorted({modele.soir_de(m["date"]) for m in matchs if m["date"] > lu_le})[:horizon or HORIZON]
 
 
 def _libre(occupations: dict[int, list[tuple[int, int]]], i: int, debut: int, fin: int) -> bool:
@@ -196,14 +196,15 @@ def _en_jeu(cartes: list[dict], en_jeu: list[dict] | None, soirs: list[str]):
 def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, palier: int, cible: float,
               vies: int, V, r, residus, absence_par_jour: float, critere: str = "valeur",
               en_jeu: list[dict] | None = None, variantes: int = VARIANTES, duree_max: int | None = None,
-              cache: dict | None = None, sim: "Simulation | None" = None, largeur: int = LARGEUR) -> dict:
+              cache: dict | None = None, sim: "Simulation | None" = None, largeur: int = LARGEUR,
+              horizon: int | None = None) -> dict:
     """Meilleur plan (« valeur » ou « chance ») par recherche en faisceau sur les équipes possibles, tant qu'il reste des vies.
 
     `vies` : vies libres. `en_jeu` : équipes déjà engagées (q, fin, cartes), comptées dans la note sans coûter de vie ;
     leurs cartes restent bloquées jusqu'à leur résultat. `duree_max` : soirs au plus par équipe (1 : résultat cette nuit).
     `cache` et `sim` peuvent être partagés entre plusieurs plans du même compte (mêmes cartes, mêmes matchs).
     """
-    soirs = _soirs(matchs, lu_le)
+    soirs = _soirs(matchs, lu_le, horizon)
     figees, occupations = _en_jeu(cartes, en_jeu, soirs)
     plan: list[Equipe] = list(figees)
 
@@ -258,7 +259,7 @@ def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str,
             meilleur_plan, meilleure_note = etats[0][0], etats[0][2]
     plan, courant = meilleur_plan, meilleure_note
     nouvelles = sorted((e for e in plan if not e.en_jeu), key=lambda e: (e.debut, e.fin))
-    return {"soirs": soirs, "equipes": nouvelles, "valeur": courant,
+    return {"soirs": soirs, "equipes": nouvelles, "valeur": courant, "_plan": plan,
             "chance": chance(plan, sim, cible), "chance_en_jeu": chance(figees, sim, cible),
             "attendre": valeur(figees, V, r, palier, vies, sim, cible, horizon=len(soirs))}
 
@@ -272,12 +273,14 @@ GAIN_RELATIF_MINIMUM = 0.002    # changer des équipes en jeu doit rapporter au 
 
 def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, palier: int,
                            cible: float, vies_libres: int, suivies: list[dict], V, r, residus,
-                           absence_par_jour: float, cache: dict | None = None, sim: Simulation | None = None) -> dict:
+                           absence_par_jour: float, cache: dict | None = None, sim: Simulation | None = None,
+                           W=None, soirs_restants: int | None = None) -> dict:
     """Meilleur plan en comptant ce qu'on peut faire des équipes déjà engagées.
 
     - Une équipe en cours (un match joué) se garde ou s'annule : annulée, sa vie reste perdue, ses cartes se libèrent.
     - Les équipes en attente (aucun match joué) se modifient sans coût : leurs vies redeviennent libres.
     Toutes les combinaisons sont notées par le plan (recherche simple), la meilleure est refaite en recherche fine.
+    Avec `W` (valeur de la suite du set, budgets.py) : chaque combinaison est notée par son budget le plus rentable.
     """
     from itertools import combinations
     cache = {} if cache is None else cache
@@ -288,6 +291,15 @@ def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict]
     def plan(annulees, refaire, variantes, duree_max=None):
         gardees = [e for e in en_cours if e not in annulees] + ([] if refaire else en_attente)
         vies = vies_libres + (len(en_attente) if refaire else 0)
+        if W is not None:
+            if duree_max == 1:              # option rapide : tout résolu cette nuit, le plus de chance possible
+                return planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, V, r, residus, absence_par_jour,
+                                 critere="chance", en_jeu=gardees, variantes=variantes, duree_max=1, cache=cache,
+                                 sim=sim, largeur=1, horizon=1)
+            return planifier_budget(cartes, joueurs, matchs, lu_le, palier, cible, vies, W, r, residus,
+                                    absence_par_jour, soirs_restants, en_jeu=gardees,
+                                    variantes=3 if variantes > 1 else 1, largeur=2 if variantes > 1 else 1,
+                                    cache=cache, sim=sim, V=V)
         return planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, V, r, residus, absence_par_jour,
                          en_jeu=gardees, variantes=variantes, duree_max=duree_max, cache=cache, sim=sim,
                          largeur=LARGEUR if variantes > 1 else 1)
@@ -313,3 +325,77 @@ def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict]
         if any(e.debut == 0 for e in rapide["equipes"]):
             sortie["rapide"] = rapide
     return sortie
+
+
+# --------------------------------------------------------------------------
+# Budget de soirs par palier : chaque palier est un jeu dans le jeu (décidé par le joueur le 13 novembre 2026)
+# --------------------------------------------------------------------------
+#
+# Pour l'état du compte, on trace la courbe du palier en cours : meilleure chance de le passer en T soirs
+# (T = 1 à 8), toutes combinaisons d'équipes et de vies, équipes en jeu comprises. Chaque point est noté avec la
+# valeur de la suite du set W (budgets.py, calculée chaque lundi sur les courbes de tous les paliers) :
+#   note(T) = p(T) × (récompense + W[palier suivant][soirs restants après le passage])
+#           + (1 - p(T)) × W[palier 1][soirs restants après l'échec]
+# Le budget retenu est celui de la meilleure note ; le plan est le plan de chance maximale de ce budget.
+
+BUDGET_MAX = HORIZON
+
+
+def issue(plan: list[Equipe], sim: Simulation, cible: float) -> tuple[float, float, float]:
+    """(chance de passer, soirs consommés en moyenne si le palier passe, soirs consommés si tout échoue)."""
+    if not plan:
+        return 0.0, 0.0, 0.0
+    ordre = sorted(plan, key=lambda e: (e.fin, e.debut))
+    deja = np.zeros(sim.n, bool)
+    quand = np.zeros(sim.n)
+    for e, ok in zip(ordre, _reussites(ordre, sim, cible)):
+        nouv = ok & ~deja
+        quand[nouv] = e.fin + 1
+        deja |= ok
+    p = float(deja.mean())
+    return p, float(quand[deja].mean()) if p > 0 else 0.0, float(max(e.fin for e in plan) + 1)
+
+
+def valeur_suite(W: np.ndarray, palier_indice: int, soirs_restants: float) -> float:
+    """W[palier][soirs restants], interpolé (soirs fractionnaires), nul une fois le set fini."""
+    x = max(0.0, min(float(soirs_restants), W.shape[1] - 1))
+    bas = int(np.floor(x))
+    haut = min(bas + 1, W.shape[1] - 1)
+    f = x - bas
+    return float((1 - f) * W[palier_indice][bas] + f * W[palier_indice][haut])
+
+
+def note_budget(p: float, d_ok: float, d_ko: float, vies_restantes: int, W, r, palier: int, soirs_restants: int) -> float:
+    k = palier - 1
+    suivant = k + 1 if k < 5 else 0
+    succes = r[k] + valeur_suite(W, suivant, soirs_restants - max(1.0, d_ok))
+    if vies_restantes <= 0:
+        echec = valeur_suite(W, 0, soirs_restants - d_ko)
+    else:                     # vies que le plan n'a pas pu placer : à mi-chemin entre ce palier et le palier 1
+        bas = valeur_suite(W, 0, soirs_restants - d_ko)
+        echec = bas + (valeur_suite(W, k, soirs_restants - d_ko) - bas) * vies_restantes / 4
+    return p * succes + (1 - p) * echec
+
+
+def planifier_budget(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, palier: int, cible: float,
+                     vies: int, W, r, residus, absence_par_jour: float, soirs_restants: int,
+                     en_jeu: list[dict] | None = None, variantes: int = 3, largeur: int = 2,
+                     cache: dict | None = None, sim: Simulation | None = None, V=None) -> dict:
+    """Courbe du palier en cours (T = 1 à 8 soirs) et plan du budget le plus rentable."""
+    sim = sim or Simulation(residus)
+    cache = {} if cache is None else cache
+    Vn = V if V is not None else np.zeros((2, 6, 5))
+    courbe, meilleur = [], None
+    for T in range(1, BUDGET_MAX + 1):
+        pl = planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, Vn, r, residus, absence_par_jour,
+                       critere="chance", en_jeu=en_jeu, variantes=variantes, cache=cache, sim=sim, largeur=largeur,
+                       horizon=T)
+        if len(pl["soirs"]) < T:                  # plus de soirs connus : la courbe s'arrête là
+            break
+        p, d_ok, d_ko = issue(pl["_plan"], sim, cible)
+        n = note_budget(p, d_ok, d_ko, vies - len(pl["equipes"]), W, r, palier, soirs_restants)
+        courbe.append({"soirs": T, "chance": p, "equipes": len(pl["equipes"]), "note": n})
+        if meilleur is None or n > meilleur[0] + 1e-9:
+            meilleur = (n, T, pl)
+    n, T, pl = meilleur
+    return {**pl, "valeur": n, "budget": T, "courbe": courbe}
