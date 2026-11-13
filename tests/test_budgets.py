@@ -65,3 +65,29 @@ def test_vies_gardees_valeur_croissante_et_concave():
     assert vals[0] == 0.0 and vals[4] == pytest.approx(10.0)
     gains = np.diff(vals)
     assert all(g > 0 for g in gains) and all(gains[i] >= gains[i + 1] for i in range(3))   # rendement décroissant
+
+
+def test_equipe_faible_pas_ajoutee_quand_garder_la_vie_vaut_plus():
+    """Cas réel du 13/11/2026 (Marie) : une 2e équipe à quelques % ne doit pas griller une vie qui vaut plus."""
+    joueurs, cartes, proj = {}, [], {}
+    for i in range(5):                                   # 5 joueurs forts, 3 étoiles
+        joueurs["f%d" % i] = {"nom": "F%d" % i, "etoiles": 3.0, "scores15": [40.0, 50.0] * 5}
+        proj["f%d" % i] = 46.0
+    for i in range(5):                                   # 5 joueurs faibles, 3 étoiles
+        joueurs["w%d" % i] = {"nom": "W%d" % i, "etoiles": 3.0, "scores15": [22.0, 46.0] * 5}
+        proj["w%d" % i] = 34.0
+    cartes = [{"joueur": s, "edition": "s", "bonus": 1.0} for s in joueurs]
+    matchs = [{"id": "M", "date": "2026-11-14T01:00:00Z", "statut": "scheduled", "domicile": "a", "exterieur": "b",
+               "projections": proj}]
+    residus = np.random.default_rng(0).standard_normal(4000) * 0.9
+    W = np.zeros((6, 41))
+    W[0, :] = np.linspace(0, 10, 41)                     # palier 1
+    W[2, :] = np.linspace(0, 30, 41)                     # palier 3 : rester au palier vaut bien plus que retomber
+    W[3, :] = np.linspace(0, 40, 41)
+    r = [0.0, 0.0, 1.0, 0, 0, 0]
+    pl = planificateur.planifier_budget(cartes, joueurs, matchs, "2026-11-13T12:00:00Z", 3, 210.0, 2, W, r, residus,
+                                        0.02, soirs_restants=40, variantes=2, largeur=2)
+    faible = planificateur.planifier(cartes, joueurs, matchs, "2026-11-13T12:00:00Z", 3, 210.0, 2, np.zeros((2, 6, 5)), r,
+                                     residus, 0.02, critere="chance", variantes=2, largeur=2, horizon=1)
+    assert len(faible["equipes"]) == 2 and 0.02 < min(e.q for e in faible["equipes"]) < 0.15   # le cas existe bien
+    assert len(pl["equipes"]) == 1 and pl["equipes"][0].q > 0.3          # la forte seule, une vie gardée
