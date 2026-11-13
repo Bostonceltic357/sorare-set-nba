@@ -5,6 +5,26 @@
 set -euo pipefail
 WR="npx --yes wrangler@4"
 
+# Cloudflare répond parfois 503 quelques instants (13 novembre 2026) : chaque appel est retenté jusqu'à 3 fois.
+essayer() {
+  local i
+  for i in 1 2 3; do
+    "$@" && return 0
+    echo "Cloudflare indisponible, nouvel essai dans $((i * 20)) s…"
+    sleep $((i * 20))
+  done
+  return 1
+}
+# Secret de la page : retenté, et non bloquant (un secret déjà posé reste en place d'une publication à l'autre)
+secret_page() {
+  local i
+  for i in 1 2 3; do
+    printf '%s' "$2" | $WR pages secret put "$1" --project-name "$PROJET" >/dev/null && return 0
+    sleep $((i * 20))
+  done
+  echo "::warning::Secret $1 non mis à jour (Cloudflare indisponible) : l'ancien reste en place."
+}
+
 python chiffrer.py site publie
 test ! -e publie/donnees.json
 
@@ -20,7 +40,12 @@ except ValueError:
     l = []
 print(next((n['id'] for n in l if n.get('title') == 'set-nba-equipes'), ''))" || true
 }
-ID=$(trouver_id)
+ID=""
+for essai in 1 2 3; do
+  ID=$(trouver_id)
+  [ -n "$ID" ] && break
+  sleep $((essai * 20))
+done
 if [ -z "$ID" ]; then
   $WR kv namespace create set-nba-equipes >/dev/null 2>&1 || true
   ID=$(trouver_id)
@@ -39,17 +64,17 @@ fi
 
 if [ -n "$ID" ]; then
   # Le service ne connaît que l'empreinte du jeton tiré du mot de passe
-  python equipes.py --empreinte | $WR pages secret put ECRITURE_EMPREINTE --project-name "$PROJET" >/dev/null
+  secret_page ECRITURE_EMPREINTE "$(python equipes.py --empreinte)"
   echo "Service des équipes : stockage $ID, prêt."
   if [ -n "${GITHUB_JETON_PAGE:-}" ]; then
-    printf '%s' "$GITHUB_JETON_PAGE" | $WR pages secret put GITHUB_JETON --project-name "$PROJET" >/dev/null
+    secret_page GITHUB_JETON "$GITHUB_JETON_PAGE"
     echo "Recalcul après enregistrement : activé."
   fi
 else
   echo "::warning::Stockage KV indisponible (droit « Workers KV Storage : Edit » manquant sur le jeton ?) : page publiée sans la saisie des équipes."
 fi
 
-$WR pages deploy --branch main --commit-dirty=true
+essayer $WR pages deploy --branch main --commit-dirty=true
 
 # Robot de veille (worker/veille.js) : relance le calcul d'un compte 30 min avant le premier match de chaque équipe.
 # Il lit les heures de veille du passage dans le même stockage KV. Sans le droit « Workers Scripts : Edit » sur le
