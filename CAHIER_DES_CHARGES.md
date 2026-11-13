@@ -281,6 +281,13 @@ Un script Python tourne trois fois par jour sur GitHub Actions et publie une pag
 | 22:30 | Soirs de lundi, mardi et mercredi | Dernier passage, à l'heure du coucher en semaine |
 | 00:30 | Soirs de jeudi, vendredi, samedi et dimanche (donc dans la nuit qui suit) | Dernier passage, plus proche des premiers matchs |
 
+**Veille de dernière minute (ajoutée le 13 novembre 2026)**
+
+- Une équipe se fige au premier match de ses joueurs, et les absences définitives tombent souvent 30 à 60 min avant le match. Chaque passage note (`veille.py`) l'heure de veille de chaque équipe qui peut encore changer : 30 min avant son premier match, pour les équipes saisies en attente et les équipes proposées pour la nuit.
+- Un robot Cloudflare (`worker/veille.js`, toutes les 5 min, gratuit) lit ces heures dans le stockage des équipes et relance le calcul du compte ~6 min avant, pour que la page soit à jour à l'heure de veille. Plusieurs comptes au même moment : un seul calcul de tous les comptes.
+- La page signale sur l'équipe concernée le joueur forfait, incertain ou projeté à 0, et dit s'il est encore temps de la modifier. Pas de notification : alerte sur la page seulement (choix du 13 novembre).
+- Les passages fixes de fin de soirée sont réduits à un par nuit (22:47 en semaine, 00:13 du jeudi au dimanche) : la veille les complète.
+
 - La planification de GitHub est en UTC et peut partir avec retard : prévoir aussi un déclenchement manuel, et afficher l'heure du dernier calcul sur la page.
 - Les week-ends, certains matchs débutent en soirée, heure de Paris : le passage de 18:00 doit le signaler.
 

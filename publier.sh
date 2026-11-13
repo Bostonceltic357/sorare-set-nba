@@ -50,3 +50,29 @@ else
 fi
 
 $WR pages deploy --branch main --commit-dirty=true
+
+# Robot de veille (worker/veille.js) : relance le calcul d'un compte 30 min avant le premier match de chaque équipe.
+# Il lit les heures de veille du passage dans le même stockage KV. Sans le droit « Workers Scripts : Edit » sur le
+# jeton, il n'est pas installé : la page reste publiée, seules les veilles manquent.
+if [ -n "$ID" ] && [ -f donnees/veilles.json ]; then
+  $WR kv key put veilles --namespace-id "$ID" --path donnees/veilles.json --remote >/dev/null \
+    || echo "::warning::Heures de veille non publiées."
+  if [ -n "${GITHUB_JETON_PAGE:-}" ]; then
+    {
+      echo 'name = "set-nba-veille"'
+      echo 'main = "veille.js"'
+      echo 'compatibility_date = "2026-11-01"'
+      echo '[[kv_namespaces]]'
+      echo 'binding = "EQUIPES"'
+      echo "id = \"$ID\""
+      echo '[triggers]'
+      echo 'crons = ["*/5 * * * *"]'
+    } > worker/wrangler.toml
+    if $WR deploy --config worker/wrangler.toml >/dev/null 2>&1; then
+      printf '%s' "$GITHUB_JETON_PAGE" | $WR secret put GITHUB_JETON --config worker/wrangler.toml >/dev/null 2>&1 \
+        && echo "Robot de veille : actif." || echo "::warning::Robot de veille installé sans son jeton GitHub."
+    else
+      echo "::warning::Robot de veille non installé (droit « Workers Scripts : Edit » manquant sur le jeton Cloudflare ?)."
+    fi
+  fi
+fi

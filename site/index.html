@@ -470,6 +470,8 @@ function vueConseil(c, z, mesEquipes) {
   else if (ceSoir.length) detail = (ceSoir.every(e => e.fin === e.debut) ? "Résultat cette nuit" : "Dernier résultat " + soirLong(derniere)) + (g ? " · " + sVies(g) + " gardée" + (g > 1 ? "s" : "") : "");
   else detail = p.nb_en_jeu ? "Rien de plus à engager ce soir." : "Aucune équipe ne vaut sa vie ce soir : mieux vaut garder tes vies pour les prochains soirs.";
   b.appendChild(el("div", "detail", detail));
+  const hv = !manuel && restantes.length && heureVeille([].concat(...restantes.map(i => ceSoir[i].cartes)));
+  if (hv) b.appendChild(el("div", "detail", "🔎 Absences revérifiées vers " + hv + ", 30 min avant le premier match."));
   if (!garde && !nbFaites && (ceSoir.length || p.nb_en_jeu)) {
     const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(p.chance))); ch.appendChild(el("span", "", "de passer avec ce plan")); b.appendChild(ch);
   }
@@ -571,6 +573,13 @@ function choisir(c, palier, vies) { etatChoisi[c.alias] = { palier, vies }; memo
 /* ---------- Mes équipes, comme dans le jeu ---------- */
 // Seulement le palier en cours (les équipes d'un palier passé n'existent plus dans Sorare), et pas les vieilles
 // équipes terminées que le calcul a déjà oubliées.
+// Heure de la veille de dernière minute d'une équipe : 30 min avant son premier match (veille.py), si elle est à venir
+function heureVeille(cartes) {
+  const d = cartes.map(x => x.date).filter(Boolean).sort()[0];
+  if (!d) return null;
+  const t = new Date(Date.parse(d) - 30 * 60000);
+  return t > new Date() ? fmt({ hour: "2-digit", minute: "2-digit" }).format(t) : null;
+}
 function equipesVisibles(c) {
   const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
   const palierCourant = etat(c).palier;
@@ -610,6 +619,20 @@ function vueEquipes(c, z) {
       sl.appendChild(el("span", "", "palier " + (s.palier || "?") + " · engagée " + quand(s.le)));
       bloc.appendChild(sl);
     } else bloc.appendChild(el("div", "note", "Suivie dès le prochain passage : scores, chance de passer, joueurs écartés des conseils."));
+    // Blessure ou absence annoncée d'un joueur pas encore joué : à voir avant que l'équipe ne se fige
+    const touches = e && et !== "terminee" ? e.cartes.filter(x => !x.joue && x.statut) : [];
+    if (touches.length) {
+      const motif = x => x.statut === "OUT" ? "forfait" : x.statut === "ZERO" ? "projeté à 0, sans doute absent" : "incertain (" + x.statut.toLowerCase() + ")";
+      const debut = e.cartes.filter(x => x.date).map(x => x.date).sort()[0];
+      const a = el("div", "verdict annuler", "⚠️ " + touches.map(x => x.nom + " : " + motif(x)).join(" · "));
+      a.appendChild(el("div", "", et === "en_attente"
+        ? "Tu peux encore la modifier dans Sorare jusqu'au premier match de l'équipe" + (debut ? " (" + jourHeure(debut).jour.toLowerCase() + " " + jourHeure(debut).heure + ")" : "") + "."
+        : "L'équipe est figée depuis son premier match : rien à faire."));
+      a.lastChild.style.fontWeight = "600"; a.lastChild.style.marginTop = "4px";
+      bloc.appendChild(a);
+    }
+    const hv = et === "en_attente" && e && heureVeille(e.cartes);
+    if (hv) bloc.appendChild(el("div", "note", "🔎 Absences revérifiées vers " + hv + ", 30 min avant qu'elle se fige."));
     const v = et !== "terminee" && verdict(s.id);
     if (v) bloc.appendChild(el("div", "verdict " + v[0], v[1]));
     if (SERVICE === "ok" && e && e.cartes.some(x => x.joue)) {

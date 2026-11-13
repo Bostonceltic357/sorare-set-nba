@@ -87,7 +87,8 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
         for c in e["cartes"]:
             joue, prevu = match_compte(c["joueur"], max(e["le"], c.get("apres") or ""), joues, a_venir)
             j = joueurs.get(c["joueur"], {})
-            ligne = {**c, "nom": j.get("nom", c.get("nom", c["joueur"])), "etoiles": j.get("etoiles"), "photo": c.get("photo")}
+            ligne = {**c, "nom": j.get("nom", c.get("nom", c["joueur"])), "etoiles": j.get("etoiles"), "photo": c.get("photo"),
+                     "statut": None}
             if joue:
                 points = joue["score"] * c["bonus"]
                 total += points
@@ -99,7 +100,10 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
                 sigmas.append(modele.dispersion_carte(j.get("scores15", ()), projection, c["bonus"], c["joueur"]) if projection else 0.0)
                 absences.append(modele.proba_absence(modele.ecart_jours(soir, modele.soir_de(prevu["date"])), absence_par_jour))
                 dernier = max(dernier, prevu["date"])
-                ligne.update({"joue": False, "points": round(projection * c["bonus"], 1), "date": prevu["date"]})
+                # blessure ou absence annoncée : à voir avant que l'équipe ne se fige (premier match de l'équipe)
+                statut = (j.get("blessures") or [{}])[0].get("status")
+                ligne.update({"joue": False, "points": round(projection * c["bonus"], 1), "date": prevu["date"],
+                              "statut": statut or ("ZERO" if not projection else None)})
             else:
                 ligne.update({"joue": False, "points": None, "date": None})
             cartes.append(ligne)

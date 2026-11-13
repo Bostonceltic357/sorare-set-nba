@@ -20,6 +20,7 @@ import numpy as np
 import yaml
 
 import avance
+import veille
 import calibrage
 import conseil
 import engages
@@ -340,6 +341,12 @@ def main() -> int:
             if val:
                 possedes = {g["joueur"] for g in x.get("galerie", [])}
                 x["valeur_cartes"] = {**val, "cartes": [k for k in val["cartes"] if k["joueur"] not in possedes]}
+
+    # Veille de dernière minute : 30 min avant le premier match de chaque équipe qui peut encore changer
+    for x in comptes:
+        x["veilles"] = veille.heures(x, lu_le)
+    veille.ecrire(comptes, lu_le)
+    print("Veilles : " + "; ".join("%s %s" % (x["alias"], ", ".join(v["a"][11:16] for v in x["veilles"]) or "aucune") for x in comptes) + " (UTC).")
 
     os.makedirs(os.path.dirname(SORTIE), exist_ok=True)
     with open(SORTIE, "w", encoding="utf-8") as f:

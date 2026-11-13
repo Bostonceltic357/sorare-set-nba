@@ -8,8 +8,10 @@ on:
     # si un passage est retardé ou sauté, l'autre prend le relais.
     - cron: "37 5,6 * * *"      # 06:37 et 07:37 Paris, tous les jours : galerie du jour, résultats de la nuit
     - cron: "43 16,17 * * *"    # 17:43 et 18:43 Paris, tous les jours : projections et statuts mis à jour
-    - cron: "17,47 21 * * 1-3"  # 22:17 et 22:47 Paris, soirs de lundi, mardi et mercredi
-    - cron: "13,43 23 * * 4-6,0" # 00:13 et 00:43 Paris, nuits qui suivent jeudi, vendredi, samedi et dimanche
+    - cron: "47 21 * * 1-3"     # 22:47 Paris, soirs de lundi, mardi et mercredi
+    - cron: "13 23 * * 4-6,0"   # 00:13 Paris, nuits qui suivent jeudi, vendredi, samedi et dimanche
+    # Ensuite, la veille de dernière minute : le robot Cloudflare (worker/veille.js) relance le calcul d'un compte
+    # 30 min avant le premier match de chaque équipe qui peut encore changer (heures écrites par veille.py).
   workflow_dispatch:           # déclenchement manuel depuis l'onglet Actions, ou par la page après un enregistrement
     inputs:
       compte:
