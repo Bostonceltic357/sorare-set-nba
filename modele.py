@@ -43,6 +43,23 @@ B2B_PROJECTION_STAR = 35.0
 # Projections lues 1 à 3 jours avant le match (avance.py) : écart moyen et dispersion jusqu'à la projection finale,
 # appliqués aux équipes sur plusieurs soirs une fois mesurés. jours d'avance -> (biais en points, écart-type en points).
 DERIVE_AVANCE: dict[int, tuple[float, float]] = {}
+# En attendant la mesure (avance.py, 300 paires par jour d'avance) : pas de biais, écart de 3 points × racine des jours.
+# Prudent : une projection lue une semaine avant le match est comptée ~8 points plus incertaine.
+DERIVE_PAR_DEFAUT = 3.0
+
+
+def derive_avance(jours: int) -> tuple[float, float] | None:
+    """(biais, écart-type) en points de la projection lue `jours` avant le match : mesurés, sinon valeur par défaut."""
+    if jours < 1:
+        return None
+    if jours in DERIVE_AVANCE:
+        return DERIVE_AVANCE[jours]
+    mesures = [j for j in DERIVE_AVANCE if j <= jours]
+    defaut = (0.0, DERIVE_PAR_DEFAUT * math.sqrt(jours))
+    if mesures:                      # au-delà du dernier jour mesuré : au moins la mesure la plus proche
+        b, e = DERIVE_AVANCE[max(mesures)]
+        return (b, max(e, defaut[1]))
+    return defaut
 REGLAGES = ("DECALAGE", "SCORES_LONGS", "ECARTS_LONGS", "EQUIPES_PAR_SOIR", "DERIVE_AVANCE")
 
 
@@ -483,7 +500,7 @@ def candidats_fenetre(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
         jours = ecart_jours(soirs[0], soir)
         # projection lue `avance` jours avant le match : elle bougera encore (DERIVE_AVANCE, une fois mesurée)
         avance = ecart_jours(soir_du_jour or soirs[0], soir)
-        derive = DERIVE_AVANCE.get(min(avance, max(DERIVE_AVANCE))) if avance >= 1 and DERIVE_AVANCE else None
+        derive = derive_avance(avance)
         for c in r:
             if prochain.get(c["joueur"]) == c["match"]:
                 absence = 1.0 - (1.0 - proba_absence(jours, par_jour)) * (1.0 - c.get("absence", 0.0))

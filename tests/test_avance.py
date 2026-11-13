@@ -44,7 +44,12 @@ def test_derive_appliquee_aux_soirs_suivants_seulement():
     cartes = [{"joueur": "x", "edition": "s", "bonus": 1.0}]
     matchs = [match("M", "2026-11-14T01:00:00Z", {"x": 30.0})]
     soirs = ["2026-11-12", "2026-11-13"]
-    sans, _ = modele.candidats_fenetre(cartes, joueurs, matchs, soirs, soir_du_jour="2026-11-12")
+    defaut = modele.DERIVE_PAR_DEFAUT
+    modele.DERIVE_PAR_DEFAUT = 0.0
+    try:
+        sans, _ = modele.candidats_fenetre(cartes, joueurs, matchs, soirs, soir_du_jour="2026-11-12")
+    finally:
+        modele.DERIVE_PAR_DEFAUT = defaut
     modele.DERIVE_AVANCE = {1: (-2.0, 8.0)}
     avec, _ = modele.candidats_fenetre(cartes, joueurs, matchs, soirs, soir_du_jour="2026-11-12")
     assert avec[0]["mu"] == pytest.approx(sans[0]["mu"] - 2.0)
@@ -65,3 +70,17 @@ def test_back_to_back():
     r, _ = modele.candidats_du_soir(cartes, joueurs, m, "2026-11-13")
     a = {c["joueur"]: c["absence"] for c in r}
     assert a == {"x": modele.B2B_SUPPLEMENT, "s": modele.B2B_SUPPLEMENT_STAR, "y": 0.0}
+
+
+def test_derive_par_defaut_puis_mesuree():
+    avant = modele.DERIVE_AVANCE
+    try:
+        modele.DERIVE_AVANCE = {}
+        assert modele.derive_avance(0) is None
+        assert modele.derive_avance(4) == pytest.approx((0.0, modele.DERIVE_PAR_DEFAUT * 2.0))
+        modele.DERIVE_AVANCE = {1: (-1.0, 4.0), 2: (-1.5, 9.0)}
+        assert modele.derive_avance(1) == (-1.0, 4.0)
+        b, e = modele.derive_avance(5)                       # au-delà du dernier jour mesuré
+        assert b == -1.5 and e == pytest.approx(max(9.0, modele.DERIVE_PAR_DEFAUT * 5 ** 0.5))
+    finally:
+        modele.DERIVE_AVANCE = avant

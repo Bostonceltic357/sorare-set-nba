@@ -28,7 +28,9 @@ import numpy as np
 
 import modele
 
-HORIZON = 4
+HORIZON = 8            # soirs du calendrier vus par le plan (Sorare projette chaque match jusqu'à 8 jours à l'avance)
+DUREE_MAX = 4          # soirs couverts au plus par une équipe
+LARGEUR = 4            # plans complets gardés à chaque étape de la recherche (recherche en faisceau)
 Q_MINIMUM = 0.002      # une équipe sous 0,2 % n'est jamais proposée
 TIRAGES = 20_000       # simulation commune : un même joueur a le même score dans toutes les équipes où il figure
 
@@ -184,8 +186,8 @@ def _en_jeu(cartes: list[dict], en_jeu: list[dict] | None, soirs: list[str]):
 def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, palier: int, cible: float,
               vies: int, V, r, residus, absence_par_jour: float, critere: str = "valeur",
               en_jeu: list[dict] | None = None, variantes: int = VARIANTES, duree_max: int | None = None,
-              cache: dict | None = None, sim: "Simulation | None" = None) -> dict:
-    """Plan glouton : ajoute l'équipe qui améliore le plus le critère (« valeur » ou « chance »), tant qu'il reste des vies.
+              cache: dict | None = None, sim: "Simulation | None" = None, largeur: int = LARGEUR) -> dict:
+    """Meilleur plan (« valeur » ou « chance ») par recherche en faisceau sur les équipes possibles, tant qu'il reste des vies.
 
     `vies` : vies libres. `en_jeu` : équipes déjà engagées (q, fin, cartes), comptées dans la note sans coûter de vie ;
     leurs cartes restent bloquées jusqu'à leur résultat. `duree_max` : soirs au plus par équipe (1 : résultat cette nuit).
@@ -201,25 +203,50 @@ def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str,
     def note(p):
         return valeur(p, V, r, palier, vies, sim, cible) if critere == "valeur" else chance(p, sim, cible)
 
-    courant = note(plan)
-    for _ in range(vies):
-        meilleur, meilleure_note = None, courant
+    # Recherche en faisceau : à chaque étape, chacun des `largeur` meilleurs plans partiels reçoit chaque équipe possible
+    # (n'importe quel soir de départ, n'importe quelle durée, cartes libres à ce moment-là) ; on garde les `largeur`
+    # meilleurs plans obtenus. Le meilleur plan vu, à n'importe quelle étape, est retenu : garder des vies en fait partie.
+    def candidates(occupations):
         for debut in range(len(soirs)):
-            for duree in range(1, min(len(soirs) - debut, duree_max or HORIZON) + 1):
+            for duree in range(1, min(len(soirs) - debut, duree_max or DUREE_MAX) + 1):
                 cle = (cible, variantes, debut, duree, tuple(sorted((i, tuple(o)) for i, o in occupations.items())))
                 if cle not in cache:
                     cache[cle] = construire(cartes, occupations, debut, duree, joueurs, matchs, soirs, lu_le, cible,
                                             residus, absence_par_jour, nombre=variantes)
-                for e in cache[cle]:
-                    n = note(plan + [e])
-                    if n > meilleure_note + 1e-9:
-                        meilleur, meilleure_note = e, n
-        if meilleur is None:
+                yield from cache[cle]
+
+    def signature(p):
+        return frozenset((e.debut, e.fin, tuple(sorted(e.indices))) for e in p if not e.en_jeu)
+
+    courant = note(plan)
+    etats = [(plan, occupations, courant)]
+    meilleur_plan, meilleure_note = plan, courant
+    for _ in range(vies):
+        enfants, vus = [], set()
+        for p, occ, n0 in etats:
+            for e in candidates(occ):
+                n = note(p + [e])
+                if n > n0 + 1e-9:
+                    enfants.append((n, p, occ, e))
+        if not enfants:
             break
-        plan.append(meilleur)
-        courant = meilleure_note
-        for i in meilleur.indices:
-            occupations.setdefault(i, []).append((meilleur.debut, meilleur.fin))
+        enfants.sort(key=lambda x: -x[0])
+        etats = []
+        for n, p, occ, e in enfants:
+            fils = p + [e]
+            sig = signature(fils)
+            if sig in vus:
+                continue
+            vus.add(sig)
+            occ2 = {i: list(o) for i, o in occ.items()}
+            for i in e.indices:
+                occ2.setdefault(i, []).append((e.debut, e.fin))
+            etats.append((fils, occ2, n))
+            if len(etats) >= largeur:
+                break
+        if etats[0][2] > meilleure_note + 1e-9:
+            meilleur_plan, meilleure_note = etats[0][0], etats[0][2]
+    plan, courant = meilleur_plan, meilleure_note
     nouvelles = sorted((e for e in plan if not e.en_jeu), key=lambda e: (e.debut, e.fin))
     return {"soirs": soirs, "equipes": nouvelles, "valeur": courant,
             "chance": chance(plan, sim, cible), "chance_en_jeu": chance(figees, sim, cible),
@@ -252,7 +279,8 @@ def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict]
         gardees = [e for e in en_cours if e not in annulees] + ([] if refaire else en_attente)
         vies = vies_libres + (len(en_attente) if refaire else 0)
         return planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, V, r, residus, absence_par_jour,
-                         en_jeu=gardees, variantes=variantes, duree_max=duree_max, cache=cache, sim=sim)
+                         en_jeu=gardees, variantes=variantes, duree_max=duree_max, cache=cache, sim=sim,
+                         largeur=LARGEUR if variantes > 1 else 1)
 
     options = []
     for n in range(len(en_cours) + 1):

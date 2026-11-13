@@ -24,7 +24,9 @@ import yaml
 import historique
 import modele
 import strategie
-from faisabilite import CIBLES, HORIZON_JOURS, heure_paris
+from faisabilite import CIBLES, heure_paris
+
+SOIRS_CONNUS = 4   # soirs détaillés pour la valeur du jeu et le journal ; le plan des vies, lui, voit 8 soirs
 from lineups import collecter, palier_en_cours, pct
 
 RACINE = os.path.dirname(os.path.abspath(__file__))
@@ -45,7 +47,7 @@ def nom_du_soir(soir: str) -> str:
 def preparer(d: dict, h: dict, par_jour: float = modele.PROBA_ABSENCE_PAR_JOUR) -> dict:
     """Offres des soirs à venir et des soirs passés pour ce compte, et nombre de soirs restants."""
     residus = modele.banque_residus(h["lignes"], h["scores15"])
-    soirs = sorted({modele.soir_de(m["date"]) for m in d["matchs"] if m["date"] > d["lu_le"]})[:HORIZON_JOURS]
+    soirs = sorted({modele.soir_de(m["date"]) for m in d["matchs"] if m["date"] > d["lu_le"]})[:SOIRS_CONNUS]
     liste, lineups, mixtes = [], {}, {}
     for i, soir in enumerate(soirs):
         apres = d["lu_le"] if i == 0 else soir + "T11:00:00Z"

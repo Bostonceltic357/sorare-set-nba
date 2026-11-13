@@ -17,5 +17,5 @@ valeur_essence: 0.0
 # Un nombre (par exemple 0.02) l'impose à la place.
 absence_par_jour: mesure
 
-# Nombre de soirs calculés à l'avance.
-horizon_jours: 4
+# Jours de matchs lus à l'avance (Sorare projette chaque match jusqu'à 8 jours) : le plan des vies les voit tous.
+horizon_jours: 8

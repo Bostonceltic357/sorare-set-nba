@@ -132,7 +132,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     for palier in CIBLES:
         for vies in range(4, 0, -1):
             pl = planificateur.planifier(cartes, joueurs, matchs, lu_le, palier, CIBLES[palier], vies, v, r, residus,
-                                         cfg["absence_par_jour"], variantes=1, cache=cache_plan, sim=sim_plan)
+                                         cfg["absence_par_jour"], variantes=1, cache=cache_plan, sim=sim_plan, largeur=1)
             plans["%d-%d" % (palier, vies)] = {"chance": pl["chance"], "vies_gardees": vies - len(pl["equipes"]),
                                                "equipes": equipes_page(pl["equipes"])}
 
@@ -146,7 +146,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
         vies_plan = lu[1] + len(meilleur["refaire"])
         plafond = planificateur.planifier(cartes_libres, joueurs, matchs, lu_le, lu[0], cible, vies_plan, v, r, residus,
                                           cfg["absence_par_jour"], critere="chance", en_jeu=gardees, variantes=1,
-                                          cache=cache_plan, sim=sim_plan)
+                                          cache=cache_plan, sim=sim_plan, largeur=1)
         plan = {
             "palier": lu[0], "vies": vies_plan, "soirs": soirs_plan,
             "chance": meilleur["chance"], "valeur": meilleur["valeur"], "attendre": meilleur["attendre"],

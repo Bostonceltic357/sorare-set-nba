@@ -27,6 +27,7 @@ RACINE = os.path.dirname(os.path.abspath(__file__))
 CHEMIN = os.path.join(RACINE, "donnees", "projections_avance.json")
 PROJECTION_MIN = 10.0
 PAIRES_MINIMUM = 300
+JOURS_MAX = 7                 # mesure jour par jour, de 1 à 7 jours d'avance (le plan voit 8 soirs)
 OUBLI_JOURS = 7               # une lecture dont le match n'est jamais apparu dans le relevé est oubliée
 
 
@@ -83,10 +84,10 @@ def resoudre(a: dict, lignes: list[dict], lu_le: str) -> int:
 
 
 def mesure(a: dict) -> dict:
-    """Par jour d'avance (1, 2, 3 et plus) : nombre de paires, biais et écart-type de (finale - lue), en points."""
+    """Par jour d'avance (1 à 7) : nombre de paires, biais et écart-type de (finale - lue), en points."""
     par_jour: dict[int, list[float]] = {}
     for jours, lue, finale in a["paires"]:
-        par_jour.setdefault(min(int(jours), 3), []).append(finale - lue)
+        par_jour.setdefault(min(int(jours), JOURS_MAX), []).append(finale - lue)
     sortie = {}
     for jours, d in sorted(par_jour.items()):
         d = np.asarray(d, dtype=float)
