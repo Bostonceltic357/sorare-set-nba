@@ -345,8 +345,11 @@ def offres_du_soir(cartes: list[dict], joueurs: dict, matchs: list[dict], soirs:
     return (o, nuit, mixtes, cands) if avec_lineups else o
 
 
+SOIRS_PASSES_MAX = 12   # soirs déjà joués rejoués : les plus récents seulement (coût qui grandirait chaque jour, galerie et formes changent)
+
+
 def offres_passees(cartes: list[dict], joueurs: dict, historique_lignes: list[dict], scores15: dict,
-                   par_jour: float = modele.PROBA_ABSENCE_PAR_JOUR) -> Offres:
+                   par_jour: float = modele.PROBA_ABSENCE_PAR_JOUR, soirs_max: int = SOIRS_PASSES_MAX) -> Offres:
     """Ce que chaque soir déjà joué aurait offert à cette galerie, équipes sur plusieurs soirs comprises.
 
     La banque d'écarts exclut les soirs rejoués. Les blessures de l'époque sont inconnues et ignorées :
@@ -363,6 +366,8 @@ def offres_passees(cartes: list[dict], joueurs: dict, historique_lignes: list[di
     soirs = sorted({modele.soir_de(d) for d in dates.values()})
     liste = []
     for i, soir in enumerate(soirs):
+        if i < len(soirs) - soirs_max:
+            continue
         vus = set(soirs[i:i + max(FENETRES)])
         residus = modele.banque_residus([l for l in historique_lignes if modele.soir_de(l["date"]) not in vus], scores15)
         liste.append(offres_du_soir(cartes, sans_blessure, matchs, soirs, i, soir + "T11:00:00Z", residus, par_jour))

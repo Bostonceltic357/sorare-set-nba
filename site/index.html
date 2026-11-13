@@ -720,6 +720,10 @@ function vueBilan(c, z) {
     nb(k.annonce, 0) + " passages annoncés pour " + k.reel + " réels. " +
     (k.applique ? "Correction appliquée : " + (k.decalage > 0 ? "+" : "") + nb(k.decalage, 2) + " écart-type sur les scores."
                 : "Correction automatique à partir de " + k.soirs_pour_corriger + " soirs.")));
+  const av = D.avance || {}, ja = Object.keys(av);
+  p.appendChild(el("div", "note", "🔭 Projections lues à l'avance (équipes sur plusieurs soirs) : " + (ja.length
+    ? ja.map(j => j + " j : " + av[j].paires + " mesures, écart " + nb(av[j].ecart, 1) + " pts" + (av[j].applique ? " (pris en compte)" : "")).join(" · ")
+    : "mesure en cours") + ". Prises en compte à partir de 300 mesures par jour d'avance."));
   z.appendChild(p);
 }
 

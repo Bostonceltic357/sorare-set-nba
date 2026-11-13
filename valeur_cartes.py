@@ -123,10 +123,9 @@ def gemme_point_fixe(valeur_avec, prix: float, depart: float = 0.2, iterations: 
 _CONTEXTE: dict = {}
 
 
-def _initialiser(d: dict, h: dict, par_jour: float, decalage: float = 0.0, longs: dict | None = None) -> None:
+def _initialiser(d: dict, h: dict, par_jour: float, reglages: dict | None = None) -> None:
     import modele
-    modele.DECALAGE = decalage            # même calibrage que le passage, dans chaque processus
-    modele.SCORES_LONGS = longs or {}     # même écart-type des joueurs que le passage
+    modele.poser_reglages(reglages or {})          # mêmes réglages du modèle que le passage, dans chaque processus
     _CONTEXTE.update(d=d, h=h, par_jour=par_jour)
 
 
@@ -144,7 +143,7 @@ def evaluer_compte(d: dict, h: dict, tous: dict, par_jour: float, valeur_essence
     candidats = non_domines(d["cartes"], tous, proj)[:max_candidats]
     d = {**d, "joueurs": {**tous, **d["joueurs"]}}
     with ProcessPoolExecutor(max_workers=processus, initializer=_initialiser,
-                             initargs=(d, h, par_jour, __import__("modele").DECALAGE, __import__("modele").SCORES_LONGS)) as ex:
+                             initargs=(d, h, par_jour, __import__("modele").reglages())) as ex:
         resultats = dict(ex.map(_offres_avec, [None] + candidats))
     base = resultats.pop(None)
     niveaux = par_niveau(tous)
@@ -222,6 +221,10 @@ def main() -> int:
     matchs = lire_matchs(c, passage.debut_du_soir(maintenant))
     jours = [j["date"] for j in c.appel(passage.Q_JOURS)["cardSet"]["currentSet"]["gameDays"]]
     tous = joueurs_du_set(c, h, matchs)
+    import avance
+    import modele
+    modele.EQUIPES_PAR_SOIR = modele.equipes_par_soir(h["lignes"], matchs)
+    avance.appliquer(avance.mesure(avance.charger()))
     scores_longs.appliquer(longs, joueurs=tous)
     print("Joueurs du set relus : %d." % len(tous))
 

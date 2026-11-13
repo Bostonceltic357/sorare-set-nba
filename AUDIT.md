@@ -52,3 +52,17 @@ Le comportement voulu se retrouve sans règle écrite : vite en bas, patient en 
 
 1. Attendre ~10 soirs de journal pour le point 6, sans rien changer aux chances d'ici là.
 2. Valeur des cartes faite (point 7) : la gemme reste à ~0,02 €. Le gain se joue sur le choix des équipes et sur les quelques cartes rares qui changent la donne, si un pack les donne.
+
+## Deuxième audit — 13 novembre 2026
+
+Mesuré sur la saison 2025-26 (11 000 à 14 000 matchs) plutôt que supposé.
+
+**Ce qui tient :** indépendance des joueurs d'un même match et des matchs d'une même nuit ; dispersion propre à chaque joueur, stars comprises ; chances des équipes choisies justes jusqu'à 240 points ; projection Sorare comme moyenne.
+
+| # | Constat | Traitement |
+| :-- | :-- | :-- |
+| 11 | Chances à 270 et 290 instables (banque de ~1 500 écarts, ±30 %) et trop optimistes en extrême queue (~+40 % à « moyenne + 60 »). Les espérances en euros étaient surévaluées. | **Traité le 13 novembre** : banque élargie aux matchs d'avant le set (~30 000 écarts) et haut de la banque comprimé. |
+| 12 | Les équipes sur plusieurs soirs supposent qu'une projection lue 1 à 3 jours avant vaut la projection finale. Jamais mesuré. | **Traité le 13 novembre** : relevé à chaque passage (`avance.py`), correction automatique à partir de 300 mesures par jour d'avance. |
+| 13 | Risque d'absence uniforme ; au deuxième soir d'un back-to-back, les joueurs de rotation sont absents deux fois plus souvent. | **Traité le 13 novembre** : supplément d'absence par niveau. |
+| 14 | Jours à deux vagues (matchs en fin d'après-midi le dimanche, le 25 décembre) : passer un palier avec les matchs précoces puis tenter le suivant la nuit même. Non modélisé. | Ouvert : règles à confirmer (le palier passe-t-il dès la cible atteinte ? peut-on engager le suivant aussitôt ?). |
+| 15 | Valeur des cartes : un doublon d'un joueur possédé vaut 0, alors qu'il permet de l'aligner dans deux équipes. | Laissé : effet sur la gemme trop faible pour changer une décision. |

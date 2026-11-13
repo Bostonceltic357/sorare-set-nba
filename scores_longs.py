@@ -27,28 +27,37 @@ CHEMIN = os.path.join(RACINE, "donnees", "scores_longs.json")
 LONGUEUR = 82                 # une saison régulière
 PROJECTION_MIN = 10.0         # joueurs relus : projetés au moins une fois à ce niveau dans le relevé du set
 PAGE = 50                     # limite de complexité de l'API anonyme
+DEBUT_ECARTS = "2025-10-15"   # écarts projection -> score gardés depuis le début de la saison passée
+PROJECTION_ECARTS = 15.0
 
 Q = """query($s: String!, $a: String) { anyPlayer(slug: $s) { ... on NBAPlayer {
   allPlayerGameScores(first: %d, after: $a) { pageInfo { hasNextPage endCursor }
-    nodes { score anyGame { date so5Fixture { slug } } anyPlayerGameStats { playedInGame } } } } } }""" % PAGE
+    nodes { score projectedScore anyGame { date so5Fixture { slug } } anyPlayerGameStats { playedInGame } } } } } }""" % PAGE
 
 
 def relire_joueur(c, slug: str, debut_saison: str) -> dict:
-    """82 derniers scores officiels joués (du plus récent au plus ancien) et scores hors journée depuis `debut_saison`."""
-    officiels, hors, apres = [], [], None
+    """82 derniers scores officiels joués (du plus récent au plus ancien), scores hors journée depuis `debut_saison`,
+    et écarts [date, projection, score] des matchs officiels projetés à 15 ou plus depuis DEBUT_ECARTS
+    (absent : score 0, comme dans la banque d'écarts)."""
+    officiels, hors, ecarts, apres = [], [], [], None
     while True:
         page = c.appel(Q, {"s": slug, "a": apres})["anyPlayer"]["allPlayerGameScores"]
         for n in page["nodes"]:
-            if n["score"] is None or not (n.get("anyPlayerGameStats") or {}).get("playedInGame"):
+            joue = (n.get("anyPlayerGameStats") or {}).get("playedInGame")
+            date, p = n["anyGame"]["date"], n.get("projectedScore") or 0.0
+            if n["anyGame"].get("so5Fixture") is not None and date >= DEBUT_ECARTS and p >= PROJECTION_ECARTS:
+                ecarts.append([date, round(p, 2), (n["score"] or 0.0) if joue else 0.0])
+            if n["score"] is None or not joue:
                 continue
             if n["anyGame"].get("so5Fixture") is None:
                 if n["anyGame"]["date"] >= debut_saison:
                     hors.append(n["score"])
             elif len(officiels) < LONGUEUR:
                 officiels.append(n["score"])
-        # 82 matchs officiels remontent toujours avant le début de la saison en cours : la présaison est alors relevée
-        if len(officiels) >= LONGUEUR or not page["pageInfo"]["hasNextPage"]:
-            return {"scores": officiels, "hors_journee": hors}
+        # 82 matchs officiels remontent avant le début de la saison en cours : la présaison est alors relevée
+        dernier = page["nodes"][-1]["anyGame"]["date"] if page["nodes"] else ""
+        if (len(officiels) >= LONGUEUR and dernier < DEBUT_ECARTS) or not page["pageInfo"]["hasNextPage"]:
+            return {"scores": officiels, "hors_journee": hors, "ecarts": ecarts}
         apres = page["pageInfo"]["endCursor"]
 
 
@@ -77,8 +86,15 @@ def sans_hors_journee(scores15: list[float], hors: list[float]) -> list[float]:
 
 
 def appliquer(longs: dict, h: dict | None = None, joueurs: dict | None = None) -> None:
-    """Branche les scores longs dans le modèle et nettoie les 15 derniers scores du relevé et des joueurs lus."""
+    """Branche les scores longs dans le modèle et nettoie les 15 derniers scores du relevé et des joueurs lus.
+
+    Avec le relevé `h` : les écarts projection -> score d'avant le set rejoignent la banque d'écarts (modele.ECARTS_LONGS) ;
+    ceux du set y sont déjà, par le relevé.
+    """
     modele.SCORES_LONGS = {s: v["scores"] for s, v in longs.items() if v.get("scores")}
+    if h is not None:
+        debut_set = h.get("depuis", "")
+        modele.ECARTS_LONGS = [(s, p, sc) for s, v in longs.items() for d, p, sc in v.get("ecarts", ()) if d < debut_set]
     for slug, v in longs.items():
         if not v.get("hors_journee"):
             continue

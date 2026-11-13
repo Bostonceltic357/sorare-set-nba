@@ -62,4 +62,23 @@ def test_banque_utilise_l_ecart_type_melange():
     z_avant = modele.banque_residus(lignes, scores15)[0]
     modele.SCORES_LONGS = {"a": [10, 50] * 20}   # écart-type 20
     z_apres = modele.banque_residus(lignes, scores15)[0]
-    assert z_avant == pytest.approx(20 / 6) and z_apres < z_avant
+    assert z_avant == pytest.approx(modele.QUEUE_SEUIL + modele.QUEUE_COMPRESSION * (20 / 6 - modele.QUEUE_SEUIL))
+    assert z_apres < z_avant
+
+
+def test_ecarts_d_avant_le_set_dans_la_banque():
+    avant = modele.ECARTS_LONGS
+    try:
+        longs = {"a": {"scores": [20, 40] * 10, "hors_journee": [],
+                       "ecarts": [["2026-03-01T00:00:00Z", 30.0, 40.0], ["2026-11-01T00:00:00Z", 30.0, 50.0]]}}
+        scores_longs.appliquer(longs, {"depuis": "2026-10-30T10:00:00Z", "scores15": {}})
+        assert modele.ECARTS_LONGS == [("a", 30.0, 40.0)]           # seul l'écart d'avant le set
+        z = modele.banque_residus([], {})
+        assert len(z) == 1 and z[0] == pytest.approx(10.0 / 10.0)  # écart-type des scores longs : 10
+    finally:
+        modele.ECARTS_LONGS = avant
+
+
+def test_compression_de_la_queue():
+    z = modele.comprimer_queue(np.array([-2.0, 0.0, 1.5, 3.5]))
+    assert list(z) == pytest.approx([-2.0, 0.0, 1.5, 1.5 + modele.QUEUE_COMPRESSION * 2.0])

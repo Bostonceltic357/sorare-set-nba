@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 import numpy as np
 import yaml
 
+import avance
 import calibrage
 import conseil
 import engages
@@ -213,6 +214,16 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     }, p
 
 
+def _calculer_compte(args: tuple) -> tuple[dict, dict]:
+    """Un compte, dans son propre processus : réglages du modèle recopiés, puis sortie_compte.
+
+    Ne renvoie de `p` que ce qu'écrit le journal (soirs, lineups, mixtes)."""
+    reglages, *reste = args
+    modele.poser_reglages(reglages)
+    sortie, p = sortie_compte(*reste)
+    return sortie, {"soirs": p["soirs"], "lineups": p["lineups"], "mixtes": p["mixtes"]}
+
+
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -248,6 +259,18 @@ def main() -> int:
     # Communs à tous les comptes : matchs depuis le début du soir en cours, et calendrier du set
     matchs = lire_matchs(c, debut_du_soir(maintenant))
     jours_de_match = [j["date"] for j in c.appel(Q_JOURS)["cardSet"]["currentSet"]["gameDays"]]
+    # Deuxième soir d'un back-to-back : absences surprises en plus
+    modele.EQUIPES_PAR_SOIR = modele.equipes_par_soir(h["lignes"], matchs)
+    # Projections lues à l'avance : relevé, résolution, et correction des équipes sur plusieurs soirs une fois mesurée
+    av = avance.charger()
+    resolues_av = avance.resoudre(av, h["lignes"], lu_le)
+    notees_av = avance.noter(av, matchs, lu_le)
+    avance.ecrire(av)
+    derive = avance.mesure(av)
+    avance.appliquer(derive)
+    print("Projections à l'avance : %d lectures notées, %d paires résolues ; %s." % (notees_av, resolues_av, ", ".join(
+        "%d j : %d paires, biais %+.1f, écart %.1f%s" % (j, v["paires"], v["biais"], v["ecart"], " (appliqué)" if v["applique"] else "")
+        for j, v in derive.items()) or "rien de mesuré encore"))
 
     tous_engages = engages.lire()
     toutes_saisies = equipes.charger()
@@ -261,20 +284,34 @@ def main() -> int:
         print("Recalcul du seul compte %s ; les autres sont repris du dernier passage." % seul)
     else:
         seul = ""
+    # 1. Lecture des comptes (réseau, l'un après l'autre) ; 2. calcul en parallèle, un processus par compte
+    # (la machine des passages a plusieurs cœurs) ; 3. journal, dans l'ordre des comptes.
+    a_calculer, infos = [], {}
     for rang, slug in enumerate(slugs):
         if seul and alias[rang] != seul and alias[rang] in precedent:
-            comptes.append(precedent[alias[rang]])
             continue
         etat = lire_etat(c, slug)
         fin_edition = etat["set"]["endDate"]
         cartes = lire_galerie(c, slug, etat["set"]["slug"])
         joueurs = lire_joueurs(c, sorted({x["joueur"] for x in cartes}))
         scores_longs.appliquer(longs, joueurs=joueurs)
-        changements = journal.noter_etoiles(joueurs, lu_le)
-        sortie, p = sortie_compte(alias[rang], etat["compte"]["setBoard"]["steps"],
+        infos[rang] = (len(cartes), journal.noter_etoiles(joueurs, lu_le))
+        a_calculer.append((rang, (modele.reglages(), alias[rang], etat["compte"]["setBoard"]["steps"],
                                   [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"], "photo": x.get("photo")} for x in cartes],
                                   joueurs, matchs, jours_de_match, lu_le, h, cfg, tous_engages.get(alias[rang]),
-                                  toutes_saisies.get(alias[rang]))
+                                  toutes_saisies.get(alias[rang]))))
+    if len(a_calculer) > 1:
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor(max_workers=len(a_calculer)) as ex:
+            resultats = dict(zip([r for r, _ in a_calculer], ex.map(_calculer_compte, [a for _, a in a_calculer])))
+    else:
+        resultats = {r: _calculer_compte(a) for r, a in a_calculer}
+    for rang, slug in enumerate(slugs):
+        if rang not in resultats:
+            comptes.append(precedent[alias[rang]])
+            continue
+        sortie, p = resultats[rang]
+        nb_cartes, changements = infos[rang]
         comptes.append(sortie)
         ecrites = 0
         for i, soir in enumerate(p["soirs"]):
@@ -284,7 +321,7 @@ def main() -> int:
             ecrites += journal.inscrire_soir(lignes, alias[rang], soir, lu_le, min(m["date"] for m in du_soir), par_palier,
                                              len({m["id"] for m in du_soir}), 0, mixtes)
         print("%s : %d cartes, %d lignes de journal écrites, %d changements d'étoiles." % (
-            alias[rang], len(cartes), ecrites, changements))
+            alias[rang], nb_cartes, ecrites, changements))
 
     resolues = journal.resoudre(lignes, h["lignes"], lu_le)
     journal.ecrire(lignes)
@@ -311,6 +348,7 @@ def main() -> int:
             "valeur_gemme": cfg["valeur_gemme"], "cibles": CIBLES,
             "absence_par_jour": cfg["absence_par_jour"], "absence_origine": origine,
             "calibrage": cal,
+            "avance": {str(j): v for j, v in derive.items()},
             "recompenses": {str(p): {"euros": e, "gemmes": g, "essences": s} for p, (e, g, s) in strategie.RECOMPENSES.items()},
             "comptes": comptes,
         }, f, ensure_ascii=False)

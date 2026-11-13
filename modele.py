@@ -25,6 +25,34 @@ DECALAGE = 0.0             # correction de calibrage de la banque d'écarts (cal
 SCORES_LONGS: dict[str, list[float]] = {}   # 82 derniers matchs officiels par joueur (scores_longs.py), branchés par le passage
 POIDS_LONG = 30            # poids des 82 derniers matchs dans la variance, face aux n derniers scores (rejeu du 12/11/2026)
 LONGS_MINIMUM = 15
+# Banque d'écarts élargie : écarts (joueur, projection, score) des matchs officiels d'avant le set (saison passée
+# comprise), relevés chaque lundi par scores_longs.py et branchés par le passage. ~1 500 écarts du set seuls ne
+# suffisent pas à décrire le haut de la distribution, qui fait les chances des paliers 5 et 6.
+ECARTS_LONGS: list[tuple[str, float, float]] = []
+# Haut de la banque comprimé : au-delà de QUEUE_SEUIL écarts-types, z -> seuil + QUEUE_COMPRESSION × (z - seuil).
+# Rejeu du 13/11/2026 (4 080 équipes de 5 joueurs, saison 2025-26) : sans compression, la chance d'atteindre
+# « moyenne + 60 points » est annoncée à 0,98 % et 0,75 % pour 0,69 % et 0,50 % réels ; avec, 0,63 % et 0,46 %.
+QUEUE_SEUIL = 1.5
+QUEUE_COMPRESSION = 0.7
+# Deuxième soir d'un back-to-back : absences surprises en plus (saison 2025-26, 11 000 matchs) :
+# projection < 35 : 4,3 % contre 2,1 % ; 35 et plus : 2,7 % contre 2,1 %.
+EQUIPES_PAR_SOIR: dict[str, set] = {}      # soir -> équipes qui jouent ce soir-là (relevé + calendrier), branché par le passage
+B2B_SUPPLEMENT = 0.021
+B2B_SUPPLEMENT_STAR = 0.006
+B2B_PROJECTION_STAR = 35.0
+# Projections lues 1 à 3 jours avant le match (avance.py) : écart moyen et dispersion jusqu'à la projection finale,
+# appliqués aux équipes sur plusieurs soirs une fois mesurés. jours d'avance -> (biais en points, écart-type en points).
+DERIVE_AVANCE: dict[int, tuple[float, float]] = {}
+REGLAGES = ("DECALAGE", "SCORES_LONGS", "ECARTS_LONGS", "EQUIPES_PAR_SOIR", "DERIVE_AVANCE")
+
+
+def reglages() -> dict:
+    """Réglages posés par le passage, à recopier dans les processus de calcul parallèles."""
+    return {n: globals()[n] for n in REGLAGES}
+
+
+def poser_reglages(r: dict) -> None:
+    globals().update({n: v for n, v in r.items() if n in REGLAGES})
 
 
 # --------------------------------------------------------------------------
@@ -107,7 +135,23 @@ def banque_residus(lignes: Iterable[dict], scores15: dict[str, Sequence[float]],
         if l["projection"] < projection_min or len(scores) < SCORES_MINIMUM:
             continue
         z.append((l["score"] - l["projection"]) / dispersion_brute(scores, l["projection"], l["joueur"]))
-    return np.sort(np.asarray(z, dtype=float)) + DECALAGE
+    # Écarts d'avant le set (ECARTS_LONGS), réduits par l'écart-type actuel du joueur, comme ceux du set
+    ecarts: dict[str, float] = {}
+    for joueur, projection, score in ECARTS_LONGS:
+        if projection < projection_min:
+            continue
+        if joueur not in ecarts:
+            scores = scores15.get(joueur, ())
+            ecarts[joueur] = (dispersion_brute(scores, projection, joueur)
+                              if len(scores) >= SCORES_MINIMUM or len(SCORES_LONGS.get(joueur, ())) >= LONGS_MINIMUM else 0.0)
+        if ecarts[joueur]:
+            z.append((score - projection) / ecarts[joueur])
+    return comprimer_queue(np.sort(np.asarray(z, dtype=float))) + DECALAGE
+
+
+def comprimer_queue(z: np.ndarray) -> np.ndarray:
+    """Haut de la banque comprimé (voir QUEUE_SEUIL) : l'ordre est conservé."""
+    return np.where(z > QUEUE_SEUIL, QUEUE_SEUIL + QUEUE_COMPRESSION * (z - QUEUE_SEUIL), z)
 
 
 def _loi_carte(mu: float, sigma: float, residus: np.ndarray) -> np.ndarray:
@@ -352,6 +396,8 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
         if c["joueur"] not in meilleure or c["bonus"] > meilleure[c["joueur"]]["bonus"]:
             meilleure[c["joueur"]] = c
     retenus, ecartes = [], []
+    from datetime import date, timedelta
+    veille = EQUIPES_PAR_SOIR.get((date.fromisoformat(soir) - timedelta(days=1)).isoformat(), set())
     for m in matchs:
         if soir_de(m["date"]) != soir or m["date"] <= apres:
             continue
@@ -369,6 +415,9 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
                 "affiche": "%s @ %s" % (m["exterieur"], m["domicile"]),
                 "mu": moyenne_carte(projection, bonus),
                 "sigma": dispersion_carte(j.get("scores15", ()), projection, bonus, slug),
+                # absence surprise en plus de la moyenne déjà dans la banque : deuxième soir d'un back-to-back
+                "absence": (B2B_SUPPLEMENT_STAR if (projection or 0) >= B2B_PROJECTION_STAR else B2B_SUPPLEMENT)
+                           if j.get("equipe") and j["equipe"] in veille else 0.0,
             }
             if not projection or statut == "OUT" or (statut and not inclure_douteux):
                 ecartes.append(ligne)
@@ -382,6 +431,19 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
 # --------------------------------------------------------------------------
 
 PROBA_ABSENCE_PAR_JOUR = 0.02   # hypothèse : chance qu'un joueur soit déclaré absent, par jour d'écart avant son match
+
+
+def equipes_par_soir(lignes: Iterable[dict], matchs: Iterable[dict]) -> dict[str, set]:
+    """Soir -> équipes qui jouent ce soir-là : matchs déjà joués (relevé) et à venir (calendrier)."""
+    sortie: dict[str, set] = {}
+    for l in lignes:
+        if l.get("equipe"):
+            sortie.setdefault(soir_de(l["date"]), set()).add(l["equipe"])
+    for m in matchs:
+        for e in (m.get("domicile"), m.get("exterieur")):
+            if e:
+                sortie.setdefault(soir_de(m["date"]), set()).add(e)
+    return sortie
 
 
 def proba_absence(jours: int, par_jour: float = PROBA_ABSENCE_PAR_JOUR) -> float:
@@ -419,12 +481,19 @@ def candidats_fenetre(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
         plus_tard = soir_du_jour is not None and soir > soir_du_jour
         r, e = candidats_du_soir(cartes, joueurs, matchs, soir, apres=apres, inclure_douteux=inclure_douteux or plus_tard)
         jours = ecart_jours(soirs[0], soir)
+        # projection lue `avance` jours avant le match : elle bougera encore (DERIVE_AVANCE, une fois mesurée)
+        avance = ecart_jours(soir_du_jour or soirs[0], soir)
+        derive = DERIVE_AVANCE.get(min(avance, max(DERIVE_AVANCE))) if avance >= 1 and DERIVE_AVANCE else None
         for c in r:
             if prochain.get(c["joueur"]) == c["match"]:
-                absence = proba_absence(jours, par_jour)
+                absence = 1.0 - (1.0 - proba_absence(jours, par_jour)) * (1.0 - c.get("absence", 0.0))
                 if plus_tard and c["statut"] and not inclure_douteux:
                     absence = max(absence, absence_douteux)
-                retenus.append({**c, "rang_soir": rang, "jours": jours, "absence": absence})
+                ligne = {**c, "rang_soir": rang, "jours": jours, "absence": absence}
+                if derive:
+                    ligne["mu"] = c["mu"] + derive[0] * c["bonus"]
+                    ligne["sigma"] = math.sqrt(c["sigma"] ** 2 + (derive[1] * c["bonus"]) ** 2)
+                retenus.append(ligne)
         ecartes += [c for c in e if prochain.get(c["joueur"]) == c["match"]]
     return retenus, ecartes
 
