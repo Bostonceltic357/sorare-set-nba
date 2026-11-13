@@ -121,6 +121,13 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
     return resultat
 
 
+def du_palier_en_cours(saisies: list[dict], palier: int | None) -> list[dict]:
+    """Sans les équipes d'un palier déjà passé : elles n'existent plus dans Sorare une fois le palier franchi."""
+    if palier is None:
+        return saisies
+    return [e for e in saisies if not e.get("palier") or int(e["palier"]) >= palier]
+
+
 def cartes_engagees(suivies: list[dict]) -> list[tuple[str, str]]:
     """(joueur, édition) de chaque carte d'une équipe pas encore terminée : à retirer du conseil Hot Streak."""
     return [(c["joueur"], c["edition"]) for e in suivies if e["etat"] != "terminee" for c in e["cartes"]]

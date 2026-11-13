@@ -89,6 +89,8 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     photos = {(c["joueur"], c["edition"]): c.get("photo") for c in toutes_cartes}
     saisies = [{**e, "cartes": [{**c, "photo": photos.get((c["joueur"], c["edition"]))} for c in e["cartes"]]}
                for e in (equipes_saisies or [])]
+    lu = palier_en_cours(tableau)
+    saisies = equipes.du_palier_en_cours(saisies, lu[0] if lu else None)
     suivies = equipes.suivre(saisies, h["lignes"], matchs, joueurs, lu_le, residus, cfg["absence_par_jour"])
     cartes_libres = [c for c in cartes if c["joueur"] not in exclus]
     cartes = equipes.retirer(cartes, equipes.cartes_engagees(suivies))
@@ -114,7 +116,6 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
             }
 
     cands, _ = modele.candidats_du_soir(cartes, joueurs, matchs, ce_soir, apres=lu_le)
-    lu = palier_en_cours(tableau)
 
     # Un seul moteur de décision : le plan des vies sur les prochains soirs (planificateur.py).
     # - pour l'état lu dans Sorare : avec les équipes en jeu (garder, annuler, refaire) et le plafond de chance ;

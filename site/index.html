@@ -125,6 +125,11 @@ button { font: inherit; color: inherit; }
 .etiquette-etat.en_cours { background: rgba(47, 211, 111, .18); color: var(--vert); }
 .etiquette-etat.en_attente { background: rgba(255, 255, 255, .1); color: var(--doux); }
 .etiquette-etat.terminee { background: rgba(255, 207, 90, .18); color: var(--or); }
+.etiquette-etat.echouee { background: rgba(255, 93, 108, .18); color: var(--rouge); }
+.verdict { margin-top: 8px; padding: 8px 10px; border-radius: 10px; font-weight: 800; font-size: 13.5px; }
+.verdict.garder { background: rgba(47, 211, 111, .12); color: var(--vert); }
+.verdict.annuler { background: rgba(255, 93, 108, .14); color: var(--rouge); }
+.verdict.modifier { background: rgba(255, 197, 66, .14); color: var(--jaune); }
 .etiquette-etat.nouvelle { background: rgba(89, 167, 255, .18); color: var(--bleu); }
 details { margin-top: 10px; }
 summary { min-height: 44px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; font-weight: 750; list-style: none; font-size: 14px; }
@@ -409,10 +414,16 @@ function planAffiche(c) {
   const ch = etatChoisi[c.alias];
   if (ch) return { p: (c.plans || {})[ch.palier + "-" + ch.vies], manuel: true, palier: ch.palier, vies: ch.vies };
   const lu = c.etat_lu;
+  // Plan calculé avec des équipes d'un palier déjà passé (calcul d'avant le correctif) : plan sans équipe en jeu.
+  const anciennes = new Set((c.equipes || []).filter(e => lu && e.palier && e.palier < lu.palier).map(e => e.id));
+  if (lu && c.plan && (c.plan.en_jeu || []).some(id => anciennes.has(id)) && lu.vies >= 1)
+    return { p: (c.plans || {})[lu.palier + "-" + lu.vies], manuel: false, palier: lu.palier, vies: lu.vies };
   return { p: c.plan, manuel: false, palier: lu ? lu.palier : 1, vies: lu ? lu.vies : 4 };
 }
 const sVies = n => n + " vie" + (n > 1 ? "s" : "");
-function vueConseil(c, z) {
+// `mesEquipes` : dessine « Mes équipes », juste sous le message quand des équipes sont suivies, sinon après les propositions.
+function vueConseil(c, z, mesEquipes) {
+  const enHaut = equipesVisibles(c).length > 0;
   const { p, manuel, palier, vies } = planAffiche(c);
   const b = el("div", "conseil " + couleurPlan(p));
   b.appendChild(el("div", "sur", manuel ? "Le plan · état choisi à la main" : "Le plan · état Sorare de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le))));
@@ -424,6 +435,7 @@ function vueConseil(c, z) {
     q.appendChild(el("div", "note", "État lu dans Sorare au dernier passage (" + fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le)) +
       "). Si tu as annulé une équipe ou perdu une vie depuis, indique tes vies libres ici :"));
     const d = choixEtat(c, palier, Math.max(1, vies)); d.open = true; q.appendChild(d); z.appendChild(q);
+    mesEquipes();
     return;
   }
   const liste = listeSaisie(c), ids = new Set(liste.map(e => e.id));
@@ -462,16 +474,19 @@ function vueConseil(c, z) {
     const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(p.chance))); ch.appendChild(el("span", "", "de passer avec ce plan")); b.appendChild(ch);
   }
   z.appendChild(b);
+  if (enHaut) mesEquipes();
 
   const ref = el("div", "panneau");
   if (perime) ref.appendChild(el("div", "note", "🔄 Tes équipes ont changé depuis ce calcul : le plan est refait au prochain passage."));
-  if (!manuel && p.nb_en_jeu && !garde) ref.appendChild(el("div", "note", "⏳ " + p.nb_en_jeu + " équipe" + (p.nb_en_jeu > 1 ? "s" : "") + " en jeu gardée" + (p.nb_en_jeu > 1 ? "s" : "") + " : " + pct(p.chance_en_jeu) +
-    " à elles seules, comprises dans le plan (leurs cartes restent bloquées jusqu'à leur résultat)."));
-  if (p.plafond !== undefined && !garde && !nbFaites) ref.appendChild(el("div", "note", "📏 Plafond : " + pct(p.plafond) + " en jouant toutes les vies sur " + p.soirs.length + " soirs (" + p.plafond_equipes + " équipe" + (p.plafond_equipes > 1 ? "s" : "") +
-    "). Le plan vise moins quand le temps et les vies gardées valent plus que les points de chance en plus."));
+  if (p.plafond !== undefined && !garde && !nbFaites && !changer && p.plafond - p.chance >= 0.02 && g)
+    ref.appendChild(el("div", "note", "En jouant toutes tes vies, tu monterais à " + pct(p.plafond) + " : le plan préfère garder " + sVies(g) + " pour les prochains soirs."));
   if (changer) {
     const k = el("div", "arbitrage");
-    k.appendChild(el("div", "titre", "⚖️ Tes équipes en jeu : " + pct(p.garder_tel_quel.chance) + " → " + pct(p.chance)));
+    k.appendChild(el("div", "titre", "⚖️ Change tes équipes en jeu (voir « Mes équipes »)"));
+    k.appendChild(el("div", "note", p.chance >= p.garder_tel_quel.chance
+      ? "Ta chance de passer le palier monte de " + pct(p.garder_tel_quel.chance) + " à " + pct(p.chance) + "."
+      : "Ta chance de passer le palier ce cycle-ci baisse un peu (" + pct(p.garder_tel_quel.chance) + " → " + pct(p.chance) + "), mais tu gardes " +
+        (g ? sVies(g) + " pour les prochains soirs" : "de meilleures cartes pour la suite") + " : ça rapporte plus sur le set."));
     const ol = el("ol");
     p.annuler.forEach(id => ol.appendChild(el("li", "", "Annule l'équipe en cours " + (p.noms[id] || "") + " : sa vie reste perdue, ses cartes se libèrent.")));
     p.refaire.forEach(id => ol.appendChild(el("li", "", "Modifie l'équipe en attente " + (p.noms[id] || "") + " (sans coût) pour en faire une des équipes ci-dessous.")));
@@ -519,11 +534,11 @@ function vueConseil(c, z) {
       dernier.appendChild(d);
     }
   }
-  dernier.appendChild(el("div", "note", "Une carte reste bloquée jusqu'au résultat de son équipe. Douteux du jour écartés ce soir, comptés les soirs suivants avec 30 % d'absence."));
   const lien = el("a", "lien-texte", "Comment l'assistant décide"); lien.href = "comment.html"; lien.style.display = "inline-block"; dernier.appendChild(lien);
   const eng = c.engages || {};
   if (eng.reconnus && eng.reconnus.length) dernier.appendChild(el("div", "note", "🔒 Écartés (engages.yaml) : " + eng.reconnus.join(", ")));
   dernier.appendChild(choixEtat(c, palier, Math.max(1, vies)));
+  if (!enHaut) mesEquipes();
 }
 function panneauEquipe(c, l, i, n, palier, boutons, fait) {
   const q = el("div", "panneau");
@@ -554,9 +569,23 @@ function choixEtat(c, palier, vies) {
 function choisir(c, palier, vies) { etatChoisi[c.alias] = { palier, vies }; memo("etat:" + c.alias, etatChoisi[c.alias]); afficher(); }
 
 /* ---------- Mes équipes, comme dans le jeu ---------- */
+// Seulement le palier en cours (les équipes d'un palier passé n'existent plus dans Sorare), et pas les vieilles
+// équipes terminées que le calcul a déjà oubliées.
+function equipesVisibles(c) {
+  const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
+  const palierCourant = etat(c).palier;
+  return listeSaisie(c).filter(s => (!s.palier || s.palier >= palierCourant) && (suivies[s.id] || s.le > D.calcule_le));
+}
 function vueEquipes(c, z) {
   const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
-  const liste = listeSaisie(c);
+  const liste = equipesVisibles(c);
+  const { p: plan, manuel } = planAffiche(c);
+  const verdict = id => {
+    if (manuel || !plan || !(plan.en_jeu || []).includes(id) || memo("arb-garde:" + c.alias + ":" + D.calcule_le)) return null;
+    if ((plan.annuler || []).includes(id)) return ["annuler", "✖ À annuler : ses cartes servent mieux dans une nouvelle équipe (la vie reste perdue)"];
+    if ((plan.refaire || []).includes(id)) return ["modifier", "✏️ À modifier (gratuit, elle n'a pas commencé) : remplace-la par l'équipe proposée ci-dessous"];
+    return ["garder", "✓ À garder telle quelle"];
+  };
   const galerie = {}; (c.galerie || []).forEach(g => galerie[g.joueur + "|" + g.edition] = g);
   const p = el("div", "panneau"); p.id = "mes-equipes";
   const h = el("div", "entete"); h.appendChild(el("h2", "", "Mes équipes"));
@@ -569,8 +598,8 @@ function vueEquipes(c, z) {
   liste.slice().sort((a, b) => ordre[(suivies[a.id] || { etat: "nouvelle" }).etat] - ordre[(suivies[b.id] || { etat: "nouvelle" }).etat]).forEach(s => {
     const e = suivies[s.id], et = e ? e.etat : "nouvelle";
     const bloc = el("div", "panneau"); bloc.style.background = "var(--panneau-2)"; bloc.style.marginTop = "10px";
-    const lib = { en_cours: "En cours", en_attente: "En attente", terminee: e && e.reussie ? "Réussie 🎉" : "Terminée", nouvelle: "Enregistrée" }[et];
-    bloc.appendChild(el("div", "titre-centre", "")).appendChild(el("span", "etiquette-etat " + et, lib));
+    const lib = { en_cours: "En cours", en_attente: "En attente", terminee: e && e.reussie ? "Réussie 🎉" : "Échouée", nouvelle: "Enregistrée" }[et];
+    bloc.appendChild(el("div", "titre-centre", "")).appendChild(el("span", "etiquette-etat " + (et === "terminee" && !(e && e.reussie) ? "echouee" : et), lib));
     const cartes = e ? e.cartes : s.cartes.map(x => ({ ...(galerie[x.joueur + "|" + x.edition] || {}), ...x, joue: false, date: null }));
     bloc.appendChild(rangeeCartes(cartes, {}));
     if (e) {
@@ -581,6 +610,8 @@ function vueEquipes(c, z) {
       sl.appendChild(el("span", "", "palier " + (s.palier || "?") + " · engagée " + quand(s.le)));
       bloc.appendChild(sl);
     } else bloc.appendChild(el("div", "note", "Suivie dès le prochain passage : scores, chance de passer, joueurs écartés des conseils."));
+    const v = et !== "terminee" && verdict(s.id);
+    if (v) bloc.appendChild(el("div", "verdict " + v[0], v[1]));
     if (SERVICE === "ok" && e && e.cartes.some(x => x.joue)) {
       const d = el("details"); d.appendChild(el("summary", "", "Un score ne correspond pas à Sorare ?"));
       d.appendChild(el("div", "note", "Si Sorare compte le prochain match d'un joueur et pas celui affiché ici, touche son nom :"));
@@ -757,7 +788,7 @@ function afficher() {
     ong.appendChild(b);
   });
   const c = D.comptes[compte], z = document.getElementById("vue"); z.replaceChildren();
-  vueScene(c, z); vueConseil(c, z); vueEquipes(c, z); vueSquad(c, z); vueDefi(c, z); vueBilan(c, z); vueValeurCartes(c, z);
+  vueScene(c, z); vueConseil(c, z, () => vueEquipes(c, z)); vueSquad(c, z); vueDefi(c, z); vueBilan(c, z); vueValeurCartes(c, z);
   const a = el("a", "lien", "Ouvrir Sorare"); a.href = "https://sorare.com/fr/nba"; a.rel = "noopener"; z.appendChild(a);
 }
 
