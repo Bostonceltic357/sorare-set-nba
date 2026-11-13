@@ -130,7 +130,9 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                  "debut": soirs_plan[e.debut], "fin": soirs_plan[e.fin], "ce_soir": e.debut == 0} for e in liste]
 
     plans = {}
-    for palier in CIBLES:
+    # États réglables à la main : seulement les vies du palier lu dans Sorare (les autres paliers ne se corrigent pas
+    # à la main en pratique ; ~1 min par passage économisée, audit du 13/11/2026)
+    for palier in ([lu[0]] if lu else list(CIBLES)):
         for vies in range(4, 0, -1):
             pl = planificateur.planifier(cartes, joueurs, matchs, lu_le, palier, CIBLES[palier], vies, v, r, residus,
                                          cfg["absence_par_jour"], variantes=1, cache=cache_plan, sim=sim_plan, largeur=1)
@@ -212,6 +214,8 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
         "squad": squad,
         "alias": alias,
         "etat_lu": {"palier": lu[0], "vies": lu[1], "engagees": engagees(tableau)} if lu else None,
+        # Conseil d'achat d'un pack or (budgets.py, calcul du lundi) : seulement le oui / non
+        "pack_or": {"conseil": bool(((budgets.charger().get("comptes") or {}).get(alias) or {}).get("pack_or", {}).get("conseil"))},
         "nb_cartes": len(cartes),
         "ce_soir": ce_soir,
         "nb_matchs": len({c["match"] for c in cands}), "nb_jouables": len(cands),

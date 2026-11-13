@@ -299,7 +299,7 @@ def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict]
             return planifier_budget(cartes, joueurs, matchs, lu_le, palier, cible, vies, W, r, residus,
                                     absence_par_jour, soirs_restants, en_jeu=gardees,
                                     variantes=3 if variantes > 1 else 1, largeur=2 if variantes > 1 else 1,
-                                    cache=cache, sim=sim, V=V)
+                                    cache=cache, sim=sim, V=V, affiner=variantes > 1)
         return planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, V, r, residus, absence_par_jour,
                          en_jeu=gardees, variantes=variantes, duree_max=duree_max, cache=cache, sim=sim,
                          largeur=LARGEUR if variantes > 1 else 1)
@@ -339,6 +339,7 @@ def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict]
 # Le budget retenu est celui de la meilleure note ; le plan est le plan de chance maximale de ce budget.
 
 BUDGET_MAX = HORIZON
+AFFINAGE = (6, 4)          # variantes et largeur de la recherche affinée sur le budget retenu
 
 
 def issue(plan: list[Equipe], sim: Simulation, cible: float) -> tuple[float, float, float]:
@@ -380,7 +381,7 @@ def note_budget(p: float, d_ok: float, d_ko: float, vies_restantes: int, W, r, p
 def planifier_budget(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str, palier: int, cible: float,
                      vies: int, W, r, residus, absence_par_jour: float, soirs_restants: int,
                      en_jeu: list[dict] | None = None, variantes: int = 3, largeur: int = 2,
-                     cache: dict | None = None, sim: Simulation | None = None, V=None) -> dict:
+                     cache: dict | None = None, sim: Simulation | None = None, V=None, affiner: bool = False) -> dict:
     """Courbe du palier en cours (T = 1 à 8 soirs) et plan du budget le plus rentable."""
     sim = sim or Simulation(residus)
     cache = {} if cache is None else cache
@@ -397,5 +398,21 @@ def planifier_budget(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_l
         courbe.append({"soirs": T, "chance": p, "equipes": len(pl["equipes"]), "note": n})
         if meilleur is None or n > meilleur[0] + 1e-9:
             meilleur = (n, T, pl)
+    # Recherche plus large sur le budget retenu (audit du 13/11/2026 : Martin, palier 4, 6 soirs,
+    # 66,6 % -> 68,1 % ; deux fois plus large encore n'apporte plus que 0,2 point)
+    if affiner:
+        for T in (meilleur[1],):
+            if not any(x["soirs"] == T for x in courbe):
+                continue
+            pl = planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, Vn, r, residus, absence_par_jour,
+                           critere="chance", en_jeu=en_jeu, variantes=AFFINAGE[0], cache=cache, sim=sim,
+                           largeur=AFFINAGE[1], horizon=T)
+            p, d_ok, d_ko = issue(pl["_plan"], sim, cible)
+            n = note_budget(p, d_ok, d_ko, vies - len(pl["equipes"]), W, r, palier, soirs_restants)
+            for x in courbe:
+                if x["soirs"] == T and p > x["chance"]:
+                    x.update({"chance": p, "equipes": len(pl["equipes"]), "note": n})
+            if n > meilleur[0] + 1e-9:
+                meilleur = (n, T, pl)
     n, T, pl = meilleur
     return {**pl, "valeur": n, "budget": T, "courbe": courbe}

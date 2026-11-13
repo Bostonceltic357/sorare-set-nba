@@ -78,12 +78,69 @@ def resoudre(courbes: dict, r, N: int, politique: list[int] | None = None) -> tu
     return W, choix
 
 
+# Pack or (50 gemmes) : nombre moyen de cartes par niveau (cahier des charges, relevé du 10 novembre 2026).
+# Les niveaux sous 4 étoiles ne changent presque rien aux paliers 4 à 6 : comptés nuls.
+PACK_OR = {5.0: 0.23, 4.5: 0.14, 4.0: 0.83}
+PACK_PRIX_GEMMES = 50
+PACK_PALIERS = (4, 5, 6)          # paliers refaits avec la carte en plus
+PACK_SOIRS = (4, 6, 8)        # budgets des paliers 4 à 6 : 6 à 8 soirs ; 2 soirs inutile
+PACK_RECHERCHE = (2, 1)           # variantes, largeur : recherche légère, la même pour la galerie avec et sans la carte
+
+
+def _courbes_hautes(cartes, joueurs, matchs, lu_le, residus, absence, cibles) -> dict:
+    sim, cache = planificateur.Simulation(residus), {}
+    V = np.zeros((2, 6, 5))
+    sortie = {}
+    for k in PACK_PALIERS:
+        for T in PACK_SOIRS:
+            pl = planificateur.planifier(cartes, joueurs, matchs, lu_le, k, cibles[k], 4, V, [0.0] * 6, residus, absence,
+                                         critere="chance", variantes=PACK_RECHERCHE[0], cache=cache, sim=sim,
+                                         largeur=PACK_RECHERCHE[1], horizon=T)
+            if len(pl["soirs"]) < T:
+                break
+            p, d_ok, d_ko = planificateur.issue(pl["_plan"], sim, cibles[k])
+            sortie["%d-%d" % (k, T)] = {"p": p, "d_ok": d_ok, "d_ko": d_ko, "n": len(pl["equipes"])}
+    return sortie
+
+
+def valeur_pack_or(c_complet, cartes, joueurs, candidats, matchs, lu_le, residus, absence, cibles, r, N, palier) -> dict:
+    """Gain espéré d'un pack or pour ce compte, depuis son palier actuel, et détail par joueur.
+
+    Courbes des paliers 1 à 3 : celles du compte ; paliers 4 à 6 : recherche légère, avec et sans la carte.
+    Une carte d'un joueur déjà possédé compte zéro (petite sous-estimation).
+    """
+    def W_de(hautes):
+        c = {k: v for k, v in c_complet.items() if int(k.split("-")[0]) not in PACK_PALIERS}
+        c.update(hautes)
+        return resoudre(c, r, N)[0]
+    base = W_de(_courbes_hautes(cartes, joueurs, matchs, lu_le, residus, absence, cibles))
+    possedes = {x["joueur"] for x in cartes}
+    par_joueur = {}
+    for slug, j in candidats.items():
+        if slug in possedes:
+            continue
+        avec = cartes + [{"joueur": slug, "edition": "pack", "bonus": 1.0}]
+        W = W_de(_courbes_hautes(avec, {**joueurs, slug: j}, matchs, lu_le, residus, absence, cibles))
+        par_joueur[slug] = {"nom": j["nom"], "etoiles": j["etoiles"],
+                            "gain": round(float(planificateur.valeur_suite(W, palier - 1, N) - planificateur.valeur_suite(base, palier - 1, N)), 3)}
+    gain = 0.0
+    for etoiles, nombre in PACK_OR.items():
+        # tirage uniforme parmi les joueurs du niveau (déjà possédés compris, qui valent zéro)
+        niveau = [s for s, j in candidats.items() if j["etoiles"] == etoiles]
+        if niveau:
+            gain += nombre * sum(par_joueur.get(s, {}).get("gain", 0.0) for s in niveau) / len(niveau)
+    return {"gain": round(gain, 3), "joueurs": par_joueur}
+
+
 def _compte(args):
-    reglages, alias, cartes, joueurs, matchs, lu_le, residus, absence, cibles, r, N = args
+    reglages, alias, cartes, joueurs, matchs, lu_le, residus, absence, cibles, r, N, candidats, palier, valeur_gemme = args
     modele.poser_reglages(reglages)
     debut = time.time()
     c = courbes_compte(cartes, joueurs, matchs, lu_le, residus, absence, cibles)
     W, choix = resoudre(c, r, N)
+    pack = valeur_pack_or(c, cartes, joueurs, candidats, matchs, lu_le, residus, absence, cibles, r, N, palier)
+    pack["prix"] = round(PACK_PRIX_GEMMES * valeur_gemme, 3)
+    pack["conseil"] = pack["gain"] > pack["prix"] + 0.5      # au moins 0,50 € de mieux que garder les gemmes
     # passages espérés des paliers 5 et 6 avec ces budgets (depuis le palier 1)
     politique = [int(choix[k][N]) or 1 for k in range(6)]
     passages = {}
@@ -94,7 +151,7 @@ def _compte(args):
         passages[str(p)] = round(float(Wp[0][N]), 3)
     return alias, {"courbes": c, "budgets": {str(k + 1): int(choix[k][N]) for k in range(6)},
                    "W": [[round(float(x), 4) for x in ligne] for ligne in W], "N": N,
-                   "gain_palier1": round(float(W[0][N]), 3), "passages": passages,
+                   "gain_palier1": round(float(W[0][N]), 3), "passages": passages, "pack_or": pack, "palier": palier,
                    "duree_s": round(time.time() - debut)}
 
 
@@ -145,20 +202,32 @@ def main() -> int:
     modele.EQUIPES_PAR_SOIR = modele.equipes_par_soir(h["lignes"], matchs)
     avance.appliquer(avance.mesure(avance.charger()))
     r = [float(x) for x in strategie.recompenses(cfg["valeur_gemme"], cfg["valeur_essence"])]
+    from lineups import palier_en_cours
+    with open(os.path.join(RACINE, "donnees", "joueurs_set.json"), encoding="utf-8") as f:
+        du_set = json.load(f)
+    hauts = sorted(s for s, j in du_set.items() if (j.get("etoiles") or 0) >= 4.0)
+    candidats = lire_joueurs(c, hauts)
+    scores_longs.appliquer(longs, joueurs=candidats)
     taches = []
     for rang, slug in enumerate(slugs):
         etat = lire_etat(c, slug)
+        palier = (palier_en_cours(etat["compte"]["setBoard"]["steps"]) or (1, 4))[0]
         cartes = lire_galerie(c, slug, etat["set"]["slug"])
         joueurs = lire_joueurs(c, sorted({x["joueur"] for x in cartes}))
         scores_longs.appliquer(longs, joueurs=joueurs)
         cartes = [{"joueur": x["joueur"], "edition": x["edition"], "bonus": x["bonus"]} for x in cartes]
-        taches.append((modele.reglages(), alias[rang], cartes, joueurs, matchs, lu_le, residus, absence, CIBLES, r, N))
+        taches.append((modele.reglages(), alias[rang], cartes, joueurs, matchs, lu_le, residus, absence, CIBLES, r, N,
+                       candidats, palier, float(cfg["valeur_gemme"])))
     from concurrent.futures import ProcessPoolExecutor
     with ProcessPoolExecutor(max_workers=len(taches)) as ex:
         comptes = dict(ex.map(_compte, taches))
     for a, v in comptes.items():
         print("%s : budgets %s, gain espéré depuis le palier 1 : %.2f €, passages espérés P5 %.2f / P6 %.3f (%d s)" % (
             a, v["budgets"], v["gain_palier1"], v["passages"]["5"], v["passages"]["6"], v["duree_s"]))
+        meilleurs = sorted(v["pack_or"]["joueurs"].values(), key=lambda x: -x["gain"])[:5]
+        print("   pack or : %+.2f € espérés pour %.2f € de gemmes -> %s ; meilleurs : %s" % (
+            v["pack_or"]["gain"], v["pack_or"]["prix"], "acheter" if v["pack_or"]["conseil"] else "garder les gemmes",
+            ", ".join("%s %+.2f" % (x["nom"], x["gain"]) for x in meilleurs)))
     os.makedirs(os.path.dirname(CHEMIN), exist_ok=True)
     with open(CHEMIN, "w", encoding="utf-8") as f:
         json.dump({"calcule_le": lu_le, "soirs_restants": N, "comptes": comptes}, f, ensure_ascii=False)

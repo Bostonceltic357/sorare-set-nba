@@ -428,6 +428,14 @@ function vueConseil(c, z, mesEquipes) {
   const { p, manuel, palier, vies } = planAffiche(c);
   const b = el("div", "conseil " + couleurPlan(p));
   b.appendChild(el("div", "sur", manuel ? "Le plan · état choisi à la main" : "Le plan · état Sorare de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le))));
+  if (!p && manuel) {
+    b.appendChild(el("div", "action", "Palier non calculé"));
+    b.appendChild(el("div", "detail", "Seul le palier lu dans Sorare est calculé. Reviens à l'état lu, ou attends le prochain passage."));
+    z.appendChild(b);
+    const q = el("div", "panneau"); const d = choixEtat(c, palier, Math.max(1, vies)); d.open = true; q.appendChild(d); z.appendChild(q);
+    mesEquipes();
+    return;
+  }
   if (!p) {
     b.appendChild(el("div", "action", "Tout est en jeu"));
     b.appendChild(el("div", "detail", "Aucune vie libre et aucune équipe saisie à changer : rien à faire ce soir."));
@@ -732,6 +740,14 @@ function ouvrirSelection(c, fait) {
 }
 
 /* ---------- Squad, joueur du jour, bilan ---------- */
+// Conseil d'achat d'un pack or (calcul du lundi) : affiché seulement quand il vaut la peine
+function vuePack(c, z) {
+  if (!c.pack_or || !c.pack_or.conseil) return;
+  const p = el("div", "panneau");
+  p.appendChild(el("div", "titre-centre", "🎁 Achète un pack or"));
+  p.appendChild(el("div", "note", "Dès que tu as 50 gemmes : les grosses cartes qu'il peut donner valent plus pour ce compte que les gemmes gardées."));
+  z.appendChild(p);
+}
 function vueSquad(c, z) {
   const s = c.squad; if (!s) return;
   const p = el("div", "panneau");
@@ -803,7 +819,7 @@ function afficher() {
     ong.appendChild(b);
   });
   const c = D.comptes[compte], z = document.getElementById("vue"); z.replaceChildren();
-  vueScene(c, z); vueConseil(c, z, () => vueEquipes(c, z)); vueSquad(c, z); vueDefi(c, z);
+  vueScene(c, z); vueConseil(c, z, () => vueEquipes(c, z)); vuePack(c, z); vueSquad(c, z); vueDefi(c, z);
   const a = el("a", "lien", "Ouvrir Sorare"); a.href = "https://sorare.com/fr/nba"; a.rel = "noopener"; z.appendChild(a);
 }
 

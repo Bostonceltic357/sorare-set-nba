@@ -67,3 +67,15 @@ Mesuré sur la saison 2025-26 (11 000 à 14 000 matchs) plutôt que supposé.
 | 14 | Jours à deux vagues (matchs en fin d'après-midi le dimanche, le 25 décembre) : passer un palier avec les matchs précoces puis tenter le suivant la nuit même. Non modélisé. | **Fermé le 13 novembre** : règle confirmée (résolution ~5 min après le dernier match, palier suivant engageable aussitôt), mais d'ici le 6 janvier seuls 10 jours ont une vague précoce, de 1 à 4 matchs (dont 19 h le 15 novembre, 18 h et 20 h 30 le 25 décembre, 4 matchs le 31 décembre). Une équipe de 5 joueurs pris dans 1 à 2 matchs ne passe au mieux que le palier 1 ; le gain espéré est de l'ordre de 1 € sur le set. Pas intégré au moteur. |
 | 16 | Queue haute des scores d'équipe : comprimée le 13 novembre sur 4 080 équipes, elle rendait les beaux soirs trop rares (réel / annoncé 1,27 à moyenne + 40, 1,48 à + 60, sur 5 790 équipes et 193 soirs, intervalles par rééchantillonnage des soirs). | **Corrigé le 13 novembre** : compression retirée (1,02 / 1,07 / 0,98). Budgets recalculés : Martin 0,57 passage du palier 5 espéré, 116 € depuis le palier 1. |
 | 15 | Valeur des cartes : un doublon d'un joueur possédé vaut 0, alors qu'il permet de l'aligner dans deux équipes. | Laissé : effet sur la gemme trop faible pour changer une décision. |
+
+## Troisième audit — 13 novembre 2026 (sur données)
+
+| # | Question | Mesure | Décision |
+| :-- | :-- | :-- | :-- |
+| 17 | Joueurs d'un même match corrélés (méthode des « stacks » des tournois de fantasy) ? | 103 matchs du set, 15 000 paires : coéquipiers −0,02 [−0,04 ; −0,00], adversaires −0,00 [−0,02 ; 0,01], matchs différents −0,01 | Écarté : joueurs indépendants, rien à empiler. |
+| 18 | Malédiction du gagnant sur les équipes choisies ? | 1 008 équipes choisies par le moteur (galeries fictives, 2025-26) : réel / annoncé 0,99 à 210, 0,95 à 240, 0,90 à 270 | Écarté : léger, non significatif ; le calibrage du journal s'en chargera. |
+| 19 | Combinaisons ratées par la recherche ? | Martin, palier 4, 6 soirs : 66,6 % (recherche courante), 68,1 % (×2), 68,3 % (×4) | Recherche affinée sur le budget retenu (+1,5 point). |
+| 20 | Prudence sur les projections lointaines (3 × √jours, non mesurée) ? | 0 / 3 / 6 points : 66,0 / 66,6 / 70,6 %, même équipe ce soir | Gardée ; mesure réelle à partir du 14 novembre (`avance.py`). |
+| 21 | Recalculs d'étoiles (lundi et vendredi selon des sources tierces) ? | Aucun changement relevé depuis le 10 novembre | À exploiter après le premier recalcul observé (équipe engagée avant une hausse). |
+| 22 | Quota GitHub (2 000 min/mois) ? | Estimé ~1 900-2 000 min/mois | Passages doublés de 07:37 et 18:43 retirés ; états réglables à la main limités au palier lu (−1 min par passage). |
+| 23 | Faut-il acheter des packs ? | Chaque lundi (`budgets.py`) : gain espéré d'un pack or par compte (joueurs 4 étoiles et plus refaits aux paliers 4 à 6). 13 novembre : William +1,68 € pour 1 € de gemmes (acheter), Martin −0,44 € (il a déjà les cartes qui comptent), Marie +0,92 € | Conseil affiché sur la page quand le pack rapporte au moins 0,50 € de plus que les gemmes. |

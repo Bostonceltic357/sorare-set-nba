@@ -4,10 +4,10 @@ name: Passage
 # GitHub peut lancer un passage planifié avec retard : la page affiche l'heure du dernier calcul.
 on:
   schedule:
-    # Horaires décalés de l'heure pile (moins encombrée chez GitHub) et doublés :
-    # si un passage est retardé ou sauté, l'autre prend le relais.
-    - cron: "37 5,6 * * *"      # 06:37 et 07:37 Paris, tous les jours : galerie du jour, résultats de la nuit
-    - cron: "43 16,17 * * *"    # 17:43 et 18:43 Paris, tous les jours : projections et statuts mis à jour
+    # Horaires décalés de l'heure pile (moins encombrée chez GitHub). Plus doublés depuis le 13 novembre 2026
+    # (quota de 2 000 minutes par mois) : la veille de dernière minute et le passage de fin de soirée prennent le relais.
+    - cron: "37 5 * * *"        # 06:37 Paris, tous les jours : galerie du jour, résultats de la nuit
+    - cron: "43 16 * * *"       # 17:43 Paris, tous les jours : projections et statuts mis à jour
     - cron: "47 21 * * 1-3"     # 22:47 Paris, soirs de lundi, mardi et mercredi
     - cron: "13 23 * * 4-6,0"   # 00:13 Paris, nuits qui suivent jeudi, vendredi, samedi et dimanche
     # Ensuite, la veille de dernière minute : le robot Cloudflare (worker/veille.js) relance le calcul d'un compte
