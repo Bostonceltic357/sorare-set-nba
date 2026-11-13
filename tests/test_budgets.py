@@ -56,3 +56,12 @@ def test_issue_d_un_plan():
     p, d_ok, d_ko = planificateur.issue([e1, e2], sim, 0.0)
     assert p == 1.0 and d_ok == 1.0 and d_ko == 3.0
     assert planificateur.issue([], sim, 0.0) == (0.0, 0.0, 0.0)
+
+
+def test_vies_gardees_valeur_croissante_et_concave():
+    W = np.zeros((6, 11))
+    W[2, :] = 10.0                     # palier 3, 4 vies neuves
+    vals = [planificateur.note_budget(0.0, 0.0, 1.0, v, W, [0.0] * 6, 3, 10) for v in range(5)]
+    assert vals[0] == 0.0 and vals[4] == pytest.approx(10.0)
+    gains = np.diff(vals)
+    assert all(g > 0 for g in gains) and all(gains[i] >= gains[i + 1] for i in range(3))   # rendement décroissant

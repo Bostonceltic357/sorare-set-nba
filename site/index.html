@@ -528,6 +528,15 @@ function vueConseil(c, z, mesEquipes) {
   z.appendChild(ref);
   let dernier = ref;
   if (!garde) {
+    if (restantes.length) {
+      const t = el("div", "panneau"); const h = el("div", "entete");
+      h.appendChild(el("h2", "", "➕ À créer ce soir dans Sorare"));
+      h.appendChild(el("span", "info", restantes.length + " nouvelle" + (restantes.length > 1 ? "s" : "") + " équipe" + (restantes.length > 1 ? "s" : "")));
+      t.appendChild(h);
+      t.appendChild(el("div", "note", (equipesVisibles(c).length ? "En plus de tes équipes en jeu ci-dessus. " : "") +
+        "Une fois faite dans Sorare, touche « Je l'ai faite »."));
+      z.appendChild(t); dernier = t;
+    }
     restantes.forEach(i => { const q = panneauEquipe(c, ceSoir[i], i, ceSoir.length, palier, !manuel && !changer, marquer(["p" + i])); z.appendChild(q); dernier = q; });
     if (ensuite.length) {
       const d = el("details"); d.appendChild(el("summary", "", "🗓️ Ensuite, si rien n'est passé"));
@@ -555,6 +564,10 @@ function panneauEquipe(c, l, i, n, palier, boutons, fait) {
   q.appendChild(el("div", "titre-centre", (n > 1 ? "Équipe " + (i + 1) + " · " : "Équipe · ") + pct(l.q) + " · " + (l.fin === l.debut ? "résultat cette nuit" : "résultat " + soirLong(l.fin))));
   q.appendChild(rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }));
   q.appendChild(barreTotal(l.total, D.cibles[palier], nb(l.total, 0) + " pts", etoiles(l.etoiles) + " / 16 · cible " + D.cibles[palier]));
+  // Joueur déjà dans une équipe en jeu : c'est une autre carte de lui (le compte en a plusieurs)
+  const enJeu = new Set((c.equipes || []).filter(e => e.etat !== "terminee").flatMap(e => e.cartes.map(x => x.joueur)));
+  const doubles = l.cartes.filter(x => enJeu.has(x.joueur)).map(x => x.nom.split(" ").slice(-1)[0]);
+  if (doubles.length) q.appendChild(el("div", "note", "🃏 " + doubles.join(", ") + " : ta 2e carte" + (doubles.length > 1 ? "s" : "") + " (l'autre est déjà en jeu)."));
   if (SERVICE === "ok" && boutons) {
     const a = el("div", "actions");
     const oui = el("button", "bouton plein", "✓ Je l'ai faite");

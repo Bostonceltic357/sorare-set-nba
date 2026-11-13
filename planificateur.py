@@ -232,6 +232,7 @@ def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str,
     courant = note(plan)
     etats = [(plan, occupations, courant)]
     meilleur_plan, meilleure_note = plan, courant
+    par_vies = [plan]          # meilleur plan trouvé avec 0, 1, 2… équipes nouvelles (vies utilisées)
     for _ in range(vies):
         enfants, vus = [], set()
         for p, occ, n0 in etats:
@@ -255,11 +256,12 @@ def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str,
             etats.append((fils, occ2, n))
             if len(etats) >= largeur:
                 break
+        par_vies.append(etats[0][0])
         if etats[0][2] > meilleure_note + 1e-9:
             meilleur_plan, meilleure_note = etats[0][0], etats[0][2]
     plan, courant = meilleur_plan, meilleure_note
     nouvelles = sorted((e for e in plan if not e.en_jeu), key=lambda e: (e.debut, e.fin))
-    return {"soirs": soirs, "equipes": nouvelles, "valeur": courant, "_plan": plan,
+    return {"soirs": soirs, "equipes": nouvelles, "valeur": courant, "_plan": plan, "_par_vies": par_vies,
             "chance": chance(plan, sim, cible), "chance_en_jeu": chance(figees, sim, cible),
             "attendre": valeur(figees, V, r, palier, vies, sim, cible, horizon=len(soirs))}
 
@@ -339,6 +341,7 @@ def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict]
 # Le budget retenu est celui de la meilleure note ; le plan est le plan de chance maximale de ce budget.
 
 BUDGET_MAX = HORIZON
+CHANCE_PAR_VIE = 0.25
 AFFINAGE = (6, 4)          # variantes et largeur de la recherche affinée sur le budget retenu
 
 
@@ -372,9 +375,14 @@ def note_budget(p: float, d_ok: float, d_ko: float, vies_restantes: int, W, r, p
     succes = r[k] + valeur_suite(W, suivant, soirs_restants - max(1.0, d_ok))
     if vies_restantes <= 0:
         echec = valeur_suite(W, 0, soirs_restants - d_ko)
-    else:                     # vies que le plan n'a pas pu placer : à mi-chemin entre ce palier et le palier 1
+    else:
+        # Vies gardées : on reste au palier avec moins de vies. Valeur entre le palier 1 (aucune vie) et le palier
+        # avec 4 vies neuves, au prorata de la chance que donnent ces vies (rendement décroissant : chaque vie
+        # comptée ~25 %, ordre de grandeur d'une bonne équipe aux paliers 3 et 4).
         bas = valeur_suite(W, 0, soirs_restants - d_ko)
-        echec = bas + (valeur_suite(W, k, soirs_restants - d_ko) - bas) * vies_restantes / 4
+        haut = valeur_suite(W, k, soirs_restants - d_ko)
+        part = (1 - (1 - CHANCE_PAR_VIE) ** vies_restantes) / (1 - (1 - CHANCE_PAR_VIE) ** 4)
+        echec = bas + (haut - bas) * min(1.0, part)
     return p * succes + (1 - p) * echec
 
 
@@ -387,32 +395,38 @@ def planifier_budget(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_l
     cache = {} if cache is None else cache
     Vn = V if V is not None else np.zeros((2, 6, 5))
     courbe, meilleur = [], None
+
+    def evaluer(T, pl):
+        """Meilleure note de ce budget, en utilisant 1, 2… ou toutes les vies (les autres sont gardées)."""
+        best = None
+        for u, plan_u in enumerate(pl["_par_vies"]):
+            p, d_ok, d_ko = issue(plan_u, sim, cible)
+            n = note_budget(p, d_ok, max(1.0, d_ko), vies - u, W, r, palier, soirs_restants)
+            if best is None or n > best[0] + 1e-9:
+                best = (n, T, pl, plan_u, p)
+        return best
+
     for T in range(1, BUDGET_MAX + 1):
         pl = planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, Vn, r, residus, absence_par_jour,
                        critere="chance", en_jeu=en_jeu, variantes=variantes, cache=cache, sim=sim, largeur=largeur,
                        horizon=T)
         if len(pl["soirs"]) < T:                  # plus de soirs connus : la courbe s'arrête là
             break
-        p, d_ok, d_ko = issue(pl["_plan"], sim, cible)
-        n = note_budget(p, d_ok, d_ko, vies - len(pl["equipes"]), W, r, palier, soirs_restants)
-        courbe.append({"soirs": T, "chance": p, "equipes": len(pl["equipes"]), "note": n})
-        if meilleur is None or n > meilleur[0] + 1e-9:
-            meilleur = (n, T, pl)
+        b = evaluer(T, pl)
+        courbe.append({"soirs": T, "chance": issue(pl["_plan"], sim, cible)[0], "equipes": len(pl["equipes"]), "note": b[0]})
+        if meilleur is None or b[0] > meilleur[0] + 1e-9:
+            meilleur = b
     # Recherche plus large sur le budget retenu (audit du 13/11/2026 : Martin, palier 4, 6 soirs,
     # 66,6 % -> 68,1 % ; deux fois plus large encore n'apporte plus que 0,2 point)
     if affiner:
-        for T in (meilleur[1],):
-            if not any(x["soirs"] == T for x in courbe):
-                continue
-            pl = planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, Vn, r, residus, absence_par_jour,
-                           critere="chance", en_jeu=en_jeu, variantes=AFFINAGE[0], cache=cache, sim=sim,
-                           largeur=AFFINAGE[1], horizon=T)
-            p, d_ok, d_ko = issue(pl["_plan"], sim, cible)
-            n = note_budget(p, d_ok, d_ko, vies - len(pl["equipes"]), W, r, palier, soirs_restants)
-            for x in courbe:
-                if x["soirs"] == T and p > x["chance"]:
-                    x.update({"chance": p, "equipes": len(pl["equipes"]), "note": n})
-            if n > meilleur[0] + 1e-9:
-                meilleur = (n, T, pl)
-    n, T, pl = meilleur
+        T = meilleur[1]
+        pl = planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, Vn, r, residus, absence_par_jour,
+                       critere="chance", en_jeu=en_jeu, variantes=AFFINAGE[0], cache=cache, sim=sim,
+                       largeur=AFFINAGE[1], horizon=T)
+        b = evaluer(T, pl)
+        if b[0] > meilleur[0] + 1e-9:
+            meilleur = b
+    n, T, pl, plan_u, p = meilleur
+    nouvelles = sorted((e for e in plan_u if not e.en_jeu), key=lambda e: (e.debut, e.fin))
+    pl = {**pl, "equipes": nouvelles, "_plan": plan_u, "chance": p}
     return {**pl, "valeur": n, "budget": T, "courbe": courbe}
