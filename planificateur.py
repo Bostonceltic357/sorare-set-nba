@@ -102,6 +102,10 @@ def construire(cartes: list[dict], occupations: dict[int, list[tuple[int, int]]]
     for c in libres:
         par_cle.setdefault((c["joueur"], c["edition"]), []).append(c["_i"])
     trouvees = modele.meilleures_lineups(cands, cible, residus, nombre=nombre)
+    # Une équipe dont aucun joueur ne joue le soir de départ s'engage le soir de son premier match : même équipe,
+    # projections et blessures plus fraîches, et la veille de dernière minute à la bonne heure. On la laisse
+    # au soir de départ suivant, où elle se retrouve.
+    trouvees = [l for l in trouvees if min(c.get("rang_soir", 0) for c in l["cartes"]) == 0]
     return [Equipe(debut=debut, fin=debut + l["rang_dernier_soir"], q=l["q"], lineup=l,
                    indices=[par_cle[(c["joueur"], c["edition"])][0] for c in l["cartes"]])
             for l in trouvees if l["q"] >= Q_MINIMUM]
@@ -111,10 +115,13 @@ def _reussites(plan: list[Equipe], sim: Simulation, cible: float) -> list[np.nda
     return [sim.fixe(("en_jeu", e.en_jeu), e.q) if e.en_jeu else sim.total(e.lineup) >= cible for e in plan]
 
 
-def valeur(plan: list[Equipe], V, r, palier: int, vies: int, sim: Simulation | None = None, cible: float = 0.0) -> float:
+def valeur(plan: list[Equipe], V, r, palier: int, vies: int, sim: Simulation | None = None, cible: float = 0.0,
+           horizon: int | None = None) -> float:
     """Gain espéré du plan d'ici la fin du set, selon la valeur du jeu V[soir][palier - 1][vies].
 
     Avec `sim`, les équipes qui partagent des joueurs sont simulées ensemble ; sinon elles sont supposées indépendantes.
+    `horizon` : nombre de soirs dont le plan a essayé toutes les équipes. Une vie gardée ne sert alors qu'après eux :
+    les équipes possibles avant ont déjà été comparées une à une, avec les cartes vraiment libres.
     """
     t_max = len(V) - 1
     k = palier - 1
@@ -125,7 +132,10 @@ def valeur(plan: list[Equipe], V, r, palier: int, vies: int, sim: Simulation | N
         # Vies restantes : elles se jouent dès le soir qui suit le dernier départ prévu, en parallèle
         # des équipes encore en cours (les cartes bloquées par ces équipes sont ignorées, petit optimisme).
         # Plan vide : attendre ce soir, la décision reprend demain (V[0] inclut déjà le meilleur coup de ce soir).
-        echec = V[min(max([e.debut for e in nouvelles], default=0) + 1, t_max)][k][reste]
+        if horizon is not None:
+            echec = V[min(max([horizon] + [e.fin + 1 for e in plan]), t_max)][k][reste]
+        else:
+            echec = V[min(max([e.debut for e in nouvelles], default=0) + 1, t_max)][k][reste]
     else:
         # Plus de vie : retour au palier 1 quand la dernière équipe est résolue
         echec = V[min(max([e.fin for e in plan], default=0) + 1, t_max)][0][4]
@@ -201,7 +211,7 @@ def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str,
     cache = {} if cache is None else cache
 
     def note(p):
-        return valeur(p, V, r, palier, vies, sim, cible) if critere == "valeur" else chance(p, sim, cible)
+        return valeur(p, V, r, palier, vies, sim, cible, horizon=len(soirs)) if critere == "valeur" else chance(p, sim, cible)
 
     # Recherche en faisceau : à chaque étape, chacun des `largeur` meilleurs plans partiels reçoit chaque équipe possible
     # (n'importe quel soir de départ, n'importe quelle durée, cartes libres à ce moment-là) ; on garde les `largeur`
@@ -250,7 +260,7 @@ def planifier(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_le: str,
     nouvelles = sorted((e for e in plan if not e.en_jeu), key=lambda e: (e.debut, e.fin))
     return {"soirs": soirs, "equipes": nouvelles, "valeur": courant,
             "chance": chance(plan, sim, cible), "chance_en_jeu": chance(figees, sim, cible),
-            "attendre": valeur(figees, V, r, palier, vies, sim, cible)}
+            "attendre": valeur(figees, V, r, palier, vies, sim, cible, horizon=len(soirs))}
 
 
 # --------------------------------------------------------------------------
