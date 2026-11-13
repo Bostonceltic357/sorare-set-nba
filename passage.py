@@ -23,6 +23,7 @@ import avance
 import budgets
 import veille
 import calibrage
+import controles
 import conseil
 import engages
 import equipes
@@ -201,7 +202,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                             "etoiles": j["etoiles"], "photo": c.get("photo"), "l10": j.get("l10"), "nombre": 0}
         if cle in galerie:
             galerie[cle]["nombre"] += 1
-    return {
+    sortie = {
         "plan": plan,
         "plans": plans,
         "galerie": sorted(galerie.values(), key=lambda g: (-g["etoiles"], g["nom"], -g["bonus"])),
@@ -224,7 +225,10 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                    "q": [float(x) for x in p["connues"].nuit[i, :, 0]]} for i, s in enumerate(p["soirs"])],
         "nb_soirs_observes": p["nb_soirs_observes"],
         "absence_par_jour": cfg["absence_par_jour"],
-    }, p
+    }
+    # Garde-fous : le plan est vérifié avant publication ; une anomalie s'affiche « Plan à vérifier » sur la page
+    sortie["controles"] = controles.verifier(sortie)
+    return sortie, p
 
 
 def _calculer_compte(args: tuple) -> tuple[dict, dict]:
@@ -326,6 +330,8 @@ def main() -> int:
         sortie, p = resultats[rang]
         nb_cartes, changements = infos[rang]
         comptes.append(sortie)
+        for a in sortie.get("controles") or []:
+            print("::warning::%s : plan à vérifier : %s" % (alias[rang], a))
         ecrites = 0
         for i, soir in enumerate(p["soirs"]):
             du_soir = [m for m in matchs if modele.soir_de(m["date"]) == soir]

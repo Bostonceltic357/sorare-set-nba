@@ -425,6 +425,13 @@ const sVies = n => n + " vie" + (n > 1 ? "s" : "");
 // `mesEquipes` : dessine « Mes équipes », juste sous le message quand des équipes sont suivies, sinon après les propositions.
 function vueConseil(c, z, mesEquipes) {
   const enHaut = equipesVisibles(c).length > 0;
+  // Garde-fous du passage (controles.py) : un plan anormal est signalé au lieu d'être présenté comme sûr
+  if ((c.controles || []).length && !etatChoisi[c.alias]) {
+    const a = el("div", "alerte"); a.appendChild(el("b", "", "⚠️ Plan à vérifier"));
+    const ul = el("ul"); c.controles.forEach(x => ul.appendChild(el("li", "", x))); a.appendChild(ul);
+    a.appendChild(el("div", "", "Ne suis pas ce plan les yeux fermés : préviens Claude avec une capture."));
+    z.appendChild(a);
+  }
   const { p, manuel, palier, vies } = planAffiche(c);
   const b = el("div", "conseil " + couleurPlan(p));
   b.appendChild(el("div", "sur", manuel ? "Le plan · état choisi à la main" : "Le plan · état Sorare de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le))));
@@ -538,13 +545,7 @@ function vueConseil(c, z, mesEquipes) {
       z.appendChild(t); dernier = t;
     }
     restantes.forEach(i => { const q = panneauEquipe(c, ceSoir[i], i, ceSoir.length, palier, !manuel && !changer, marquer(["p" + i])); z.appendChild(q); dernier = q; });
-    if (ensuite.length) {
-      const d = el("details"); d.appendChild(el("summary", "", "🗓️ Ensuite, si rien n'est passé"));
-      ensuite.forEach(l => d.appendChild(el("div", "note", soirLong(l.debut) + (l.fin !== l.debut ? " → " + soirLong(l.fin) : "") + " : " +
-        l.cartes.map(x => x.nom.split(" ").slice(-1)[0]).join(", ") + " · " + pct(l.q))));
-      d.appendChild(el("div", "note", "Recalculé à chaque passage : seules les équipes de ce soir sont à faire maintenant."));
-      dernier.appendChild(d);
-    }
+    // Équipes des soirs suivants : intentions recalculées à chaque passage, non affichées (elles apparaîtront le soir venu).
     const rapideRestantes = (p.rapide && !manuel && !planEntame) ? p.rapide.equipes.map((l, i) => i).filter(i => !faites.includes("r" + i)) : [];
     if (rapideRestantes.length) {
       const d = el("details"); d.appendChild(el("summary", "", "⚡ Option rapide : " + pct(p.rapide.chance) + ", tout résolu cette nuit"));

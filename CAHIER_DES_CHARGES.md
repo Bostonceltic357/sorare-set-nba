@@ -232,6 +232,10 @@ Si une nuit suffit, le plan la choisit ; une équipe sur plusieurs soirs n'est r
 - 13 novembre (après le retrait de la compression de la queue) : budgets de Martin 2 · 1 · 2 · 6 · 8 · 8 soirs (paliers 1 à 6), 116 € espérés depuis le palier 1, 0,57 passage du palier 5 (contre ~0,24 avec V). « 8 soirs partout » : 61 € ; « 3 soirs partout » : 26 €. William et Marie : ~7 €, 0,05 passage du palier 5. Hypothèse : la semaine qui vient est représentative des suivantes.
 - Coût : ~350 s par passage des 3 comptes ; ~8 min le lundi.
 
+**Garde-fous (13 novembre 2026).** Avant publication, le passage vérifie le plan de chaque compte (`controles.py`) : équipe faible (sous 10 % et sous 40 % de la meilleure du plan) ; équipe proposée un soir où aucun de ses joueurs ne joue ; plus de 16 étoiles ; joueur forfait ; 5 joueurs différents ; carte dans deux équipes en même temps sans doublon dans la galerie (équipes en jeu comprises) ; équipe d'un palier franchi encore suivie. Une anomalie s'affiche « ⚠️ Plan à vérifier » sur la page et dans le journal du passage. Chaque contrôle a son test (mauvais cas détecté, bon cas accepté).
+
+**Page (13 novembre 2026, décidé par le joueur).** La stratégie interne reste dans la boîte noire : la page montre le conseil du soir, les équipes en jeu avec leur verdict, les équipes à créer ce soir, la squad et le joueur du jour. Plus de budget, de courbe, de plafond, d'équipes des soirs suivants, de valeur des cartes ni de bilan.
+
 **Calibrage.** À chaque passage, le journal compare les passages annoncés aux passages réels (3 comptes ensemble). À partir de 10 soirs résolus, la banque d'écarts est décalée de d écarts-types (au plus ±0,3) pour que les lineups du journal, recalculées avec leurs projections d'avant-match, annoncent autant de passages qu'il y en a eu. Avant, le calibrage est seulement affiché. Le 12 novembre : 2 soirs, 31 passages annoncés pour 44 réels ; même décalé de +0,3, le modèle n'expliquerait pas cet écart, signe de deux bons soirs plus que d'un défaut.
 
 ### 3.6 Valeur des cartes, des packs et de la gemme (ajouté le 12 novembre 2026)
