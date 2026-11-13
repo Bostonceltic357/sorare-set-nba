@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 13 novembre à 16:54** · 44 soirs de match avant la fin du set
+Mis à jour **vendredi 13 novembre à 17:15** · 44 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 3 soirs résolus, 49 passages annoncés pour 67 réels · correction automatique à partir de 10 soirs
 
@@ -8,8 +8,8 @@ Mis à jour **vendredi 13 novembre à 16:54** · 44 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 5,8 % | 🔵 1 équipe · 69 % | 🟢 1 équipe · 53 % |
-| 👥 Squad | 194 pts | 208 pts | 197 pts |
+| 🔥 Hot Streak | ⏳ garder · 6,0 % | 🔵 1 équipe · 69 % | 🟢 1 équipe · 52 % |
+| 👥 Squad | 194 pts | 208 pts | 195 pts |
 | 🎯 Défi +7 | Tyson · 61 % | Stewart · 64 % | Stewart · 64 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **vendredi 13 novembre à 16:54** · 44 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 1 en jeu | 41 | 2,5 € | 2,2 % |
-| Martin | P4 · 4 libres | 82 | 59,6 € | 34 % |
-| Marie | P3 · 2 libres + 2 en jeu | 38 | 0,6 € | 0,6 % |
+| William | P4 · 0 libre + 1 en jeu | 41 | 1,9 € | 1,6 % |
+| Martin | P4 · 4 libres | 82 | 58,2 € | 34 % |
+| Marie | P3 · 2 libres + 2 en jeu | 39 | 0,8 € | 0,8 % |
 
-Martin porte 95 % de l'espérance en euros des comptes.
+Martin porte 96 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,15 +34,15 @@ Martin porte 95 % de l'espérance en euros des comptes.
 
 **⏳ Le plan : rien de plus ce soir**
 
-**5,8 %** de passer le palier avec ce plan · plafond 5,8 % en jouant tout (1 équipe)
+**6,0 %** de passer le palier avec ce plan · plafond 6,0 % en jouant tout (1 équipe)
 
-⏳ 1 équipe déjà en jeu gardée : 5,8 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 6,0 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 11 % |
+| 1 | 🔵 1 équipe | 6,6 % |
 | 2 | 🔵 1 équipe | 17 % |
 | 3 | 🔵 1 équipe | 25 % |
 | 4 | 🔵 1 équipe | 33 % |
@@ -55,7 +55,7 @@ Martin porte 95 % de l'espérance en euros des comptes.
 | :-- | :-- | --: | --: |
 | Jalen Johnson | sam. 02:00 | 4 | 49,0 |
 | Bam Adebayo ✨ | sam. 02:00 | 3,5 | 43,6 |
-| Karl-Anthony Towns | sam. 01:00 | 3,5 | 43,5 |
+| Karl-Anthony Towns | sam. 01:00 | 3,5 | 43,6 |
 | Deni Avdija ✨ | sam. 04:00 | 3,5 | 40,8 |
 | De'Andre Hunter | sam. 04:00 | 1,5 | 27,3 |
 | | | **16** | **194,4** |
@@ -69,12 +69,12 @@ Martin porte 95 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Jalen Smith | 33 | 34,8 | 49 % |
+| Miles McBride | 20 | 21,5 | 48 % |
 | De'Andre Hunter | 26 | 27,3 | 48 % |
-| Miles McBride | 20 | 21,4 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 26 992 essences, **2,5 €** espérés · palier 5 : 2,2 %
+📈 D'ici la fin du set : **41 💎**, 27 068 essences, **1,9 €** espérés · palier 5 : 1,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -152,11 +152,11 @@ Ensuite, si rien n'est passé : lundi 16 → Mitchell, Davis, Ball, Harden, Buze
 | :-- | --: | --: | --: |
 | Jaylon Tyson | 20 | 25,4 | 61 % |
 | Jalen Smith | 33 | 34,8 | 49 % |
-| Miles McBride | 20 | 21,4 | 48 % |
+| Miles McBride | 20 | 21,5 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **82 💎**, 21 192 essences, **59,6 €** espérés · palier 5 : 34 %
+📈 D'ici la fin du set : **82 💎**, 21 208 essences, **58,2 €** espérés · palier 5 : 34 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -185,42 +185,42 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**53 %** de passer le palier avec ce plan · plafond 82 % en jouant tout (4 équipes)
+**52 %** de passer le palier avec ce plan · plafond 81 % en jouant tout (4 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 42 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 40 % à elles seules, comprises dans le plan.
 
 Équipe 1 · 20 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Alperen Şengün | sam. 02:30 | 4 | 45,5 |
+| Alperen Şengün | sam. 02:30 | 4 | 45,6 |
 | Damian Lillard | sam. 04:00 | 3 | 38,8 |
 | Yaxel Lendeborg | sam. 03:30 | 3,5 | 38,3 |
 | James Harden | sam. 02:00 | 3 | 37,6 |
 | Jalen Smith | sam. 02:00 | 2,5 | 34,8 |
-| | | **16** | **195,0** |
+| | | **16** | **195,1** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 20 % |
-| 2 | 🔵 1 équipe | 51 % |
+| 2 | 🔵 1 équipe | 52 % |
 | 3 | 🔵 1 équipe | 64 % |
 | 4 | 🔵 1 équipe | 71 % |
 
 </details>
 
-### 👥 Squad · vendredi 13 · 197 pts attendus
+### 👥 Squad · vendredi 13 · 195 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | sam. 04:30 | 4,5 | 48,7 |
-| Alperen Şengün | sam. 02:30 | 4 | 45,5 |
-| Franz Wagner | sam. 01:00 | 3,5 | 44,2 |
+| Alperen Şengün | sam. 02:30 | 4 | 45,6 |
 | Damian Lillard ✨ | sam. 04:00 | 3 | 42,7 |
-| Jaylon Tyson ✨ | sam. 02:00 | 1 | 26,7 |
-| | | **16** | **197,3** |
+| James Harden ✨ | sam. 02:00 | 3 | 39,5 |
+| Isaiah Stewart | sam. 02:00 | 1,5 | 29,1 |
+| | | **16** | **195,0** |
 
 ### 🎯 Défi +7 · Isaiah Stewart
 
@@ -232,11 +232,11 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | :-- | --: | --: | --: |
 | Jaylon Tyson | 20 | 25,4 | 61 % |
 | Jalen Smith | 33 | 34,8 | 49 % |
-| De'Andre Hunter | 26 | 27,3 | 48 % |
+| Miles McBride | 20 | 21,5 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 34 943 essences, **0,6 €** espérés · palier 5 : 0,6 %
+📈 D'ici la fin du set : **39 💎**, 34 509 essences, **0,8 €** espérés · palier 5 : 0,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
