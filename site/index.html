@@ -426,6 +426,15 @@ const sVies = n => n + " vie" + (n > 1 ? "s" : "");
 // `mesEquipes` : dessine « Mes équipes », juste sous le message quand des équipes sont suivies, sinon après les propositions.
 function vueConseil(c, z, mesEquipes) {
   const enHaut = equipesVisibles(c).length > 0;
+  // Équipes engagées dans Sorare mais pas enregistrées ici : le plan ne connaît pas leurs cartes
+  const lu = c.etat_lu || {}, suiviesEnJeu = (c.equipes || []).filter(e => e.etat !== "terminee" && (!e.palier || e.palier === lu.palier)).length;
+  if (!etatChoisi[c.alias] && (lu.engagees || 0) > suiviesEnJeu) {
+    const n = lu.engagees - suiviesEnJeu;
+    const a = el("div", "alerte");
+    a.appendChild(el("b", "", "⚠️ " + n + " équipe" + (n > 1 ? "s" : "") + " engagée" + (n > 1 ? "s" : "") + " dans Sorare, pas enregistrée" + (n > 1 ? "s" : "") + " ici"));
+    a.appendChild(el("div", "", "Ajoute-" + (n > 1 ? "les" : "la") + " avec « ＋ Ajouter une équipe avec mes cartes » : sinon le plan peut réutiliser leurs cartes et ne les surveille pas."));
+    z.appendChild(a);
+  }
   // Garde-fous du passage (controles.py) : un plan anormal est signalé au lieu d'être présenté comme sûr
   if ((c.controles || []).length && !etatChoisi[c.alias]) {
     const a = el("div", "alerte"); a.appendChild(el("b", "", "⚠️ Plan à vérifier"));

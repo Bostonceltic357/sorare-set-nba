@@ -342,6 +342,7 @@ def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict]
 
 BUDGET_MAX = HORIZON
 CHANCE_PAR_VIE = 0.25
+GAIN_PAR_EQUIPE = 0.25     # euros espérés au moins pour proposer une équipe de plus (choix du joueur, 14/11/2026)
 AFFINAGE = (6, 4)          # variantes et largeur de la recherche affinée sur le budget retenu
 
 
@@ -397,14 +398,19 @@ def planifier_budget(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_l
     courbe, meilleur = [], None
 
     def evaluer(T, pl):
-        """Meilleure note de ce budget, en utilisant 1, 2… ou toutes les vies (les autres sont gardées)."""
-        best = None
+        """Meilleure note de ce budget, en utilisant 1, 2… ou toutes les vies (les autres sont gardées).
+
+        Une équipe de plus n'est gardée que si elle rapporte au moins GAIN_PAR_EQUIPE en espérance : sinon, c'est
+        une équipe de plus à composer pour presque rien (palier 1 : 4 équipes pour passer de 96 à 99,5 %).
+        """
+        notes = []
         for u, plan_u in enumerate(pl["_par_vies"]):
             p, d_ok, d_ko = issue(plan_u, sim, cible)
-            n = note_budget(p, d_ok, max(1.0, d_ko), vies - u, W, r, palier, soirs_restants)
-            if best is None or n > best[0] + 1e-9:
-                best = (n, T, pl, plan_u, p)
-        return best
+            notes.append((note_budget(p, d_ok, max(1.0, d_ko), vies - u, W, r, palier, soirs_restants), T, pl, plan_u, p))
+        u = max(range(len(notes)), key=lambda i: notes[i][0])
+        while u > 1 and notes[u][0] - notes[u - 1][0] < GAIN_PAR_EQUIPE:
+            u -= 1
+        return notes[u]
 
     for T in range(1, BUDGET_MAX + 1):
         pl = planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, Vn, r, residus, absence_par_jour,

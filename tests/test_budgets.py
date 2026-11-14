@@ -91,3 +91,20 @@ def test_equipe_faible_pas_ajoutee_quand_garder_la_vie_vaut_plus():
                                      residus, 0.02, critere="chance", variantes=2, largeur=2, horizon=1)
     assert len(faible["equipes"]) == 2 and 0.02 < min(e.q for e in faible["equipes"]) < 0.15   # le cas existe bien
     assert len(pl["equipes"]) == 1 and pl["equipes"][0].q > 0.3          # la forte seule, une vie gardée
+
+
+def test_pas_d_equipe_en_plus_pour_presque_rien():
+    """Palier 1 (14/11/2026, William) : une 2e équipe n'est proposée que si elle rapporte au moins 0,25 €."""
+    joueurs, proj = {}, {}
+    for i in range(10):
+        joueurs["j%d" % i] = {"nom": "J%d" % i, "etoiles": 3.0, "scores15": [30.0, 50.0] * 5}
+        proj["j%d" % i] = 40.0
+    cartes = [{"joueur": s, "edition": "s", "bonus": 1.0} for s in joueurs]
+    matchs = [{"id": "M", "date": "2026-11-14T01:00:00Z", "domicile": "a", "exterieur": "b", "projections": proj}]
+    residus = np.random.default_rng(0).standard_normal(4000) * 0.9
+    W = np.zeros((6, 41))
+    W[0, :] = np.linspace(0, 1.0, 41)                    # palier 1
+    W[1, :] = np.linspace(0, 1.5, 41)                    # palier 2 : un peu mieux, mais presque rien en euros
+    pl = planificateur.planifier_budget(cartes, joueurs, matchs, "2026-11-13T12:00:00Z", 1, 150.0, 4, W, [0.0] * 6,
+                                        residus, 0.02, soirs_restants=40, variantes=2, largeur=2)
+    assert len(pl["equipes"]) == 1                        # 200 projetés pour 150 : une seule suffit
