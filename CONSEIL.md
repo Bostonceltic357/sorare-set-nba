@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 14 novembre à 17:54** · 43 soirs de match avant la fin du set
+Mis à jour **samedi 14 novembre à 23:05** · 43 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 4 soirs résolus, 80 passages annoncés pour 114 réels · correction automatique à partir de 10 soirs
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 14 novembre à 17:54** · 43 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 100 % | ⏳ garder · 36 % | ⏳ garder · 8,8 % |
-| 👥 Squad | 201 pts | 213 pts | 191 pts |
-| 🎯 Défi +7 | Ball · 61 % | Ball · 61 % | Dëmin · 47 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 100 % | ⏳ garder · 36 % | ⏳ garder · 9,0 % |
+| 👥 Squad | 197 pts | 204 pts | 178 pts |
+| 🎯 Défi +7 | Tyson · 68 % | Tyson · 68 % | Tyson · 68 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 14 novembre à 17:54** · 43 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 31 | 1,0 € | 1,0 % |
-| Martin | P4 · 2 libres + 2 en jeu | 59 | 5,4 € | 4,7 % |
-| Marie | P4 · 3 libres + 1 en jeu | 39 | 1,1 € | 1,1 % |
+| William | P1 · 1 libre + 3 en jeu | 32 | 0,7 € | 0,7 % |
+| Martin | P4 · 2 libres + 2 en jeu | 58 | 4,8 € | 4,5 % |
+| Marie | P4 · 3 libres + 1 en jeu | 38 | 0,9 € | 0,9 % |
 
-Martin porte 72 % de l'espérance en euros des comptes.
+Martin porte 75 % de l'espérance en euros des comptes.
 
 ---
 
@@ -45,9 +45,9 @@ Martin porte 72 % de l'espérance en euros des comptes.
 | Jonathan Kuminga | dim. 02:00 | 2,5 | 33,0 |
 | Ayo Dosunmu | dim. 02:00 | 3 | 31,7 |
 | Ausar Thompson | dim. 02:00 | 3 | 30,2 |
-| Aaron Gordon | dim. 01:00 | 2 | 30,0 |
-| Derik Queen | dim. 01:00 | 2 | 29,9 |
-| | | **12,5** | **154,8** |
+| Aaron Gordon | dim. 01:00 | 2 | 30,1 |
+| Paul Reed | dim. 02:00 | 2,5 | 29,2 |
+| | | **13** | **154,2** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -60,32 +60,32 @@ Martin porte 72 % de l'espérance en euros des comptes.
 
 </details>
 
-### 👥 Squad · samedi 14 · 201 pts attendus
+### 👥 Squad · samedi 14 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | LaMelo Ball ✨ | dim. 02:00 | 3 | 49,7 |
-| Kyrie Irving ✨ | dim. 01:30 | 3,5 | 42,5 |
-| Bam Adebayo ✨ | dim. 02:00 | 3,5 | 42,1 |
-| Donovan Mitchell | dim. 01:30 | 3,5 | 41,4 |
+| Kyrie Irving ✨ | dim. 01:30 | 3,5 | 42,2 |
+| Bam Adebayo ✨ | dim. 02:00 | 3,5 | 41,7 |
+| Julius Randle | dim. 02:00 | 3 | 36,9 |
 | Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,6 |
-| | | **16** | **201,4** |
+| | | **15,5** | **196,5** |
 
-### 🎯 Défi +7 · LaMelo Ball
+### 🎯 Défi +7 · Jaylon Tyson
 
-**61 %** de réussir · objectif **40 pts** (L10 33) · projeté 45,2 · dim. 02:00 vs Chicago Bulls
+**68 %** de réussir · objectif **20 pts** (L10 12) · projeté 27,7 · dim. 01:30 vs Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Egor Dëmin | 26 | 27,4 | 48 % |
-| Day'Ron Sharpe | 32 | 33,3 | 48 % |
-| Keon Ellis | 24 | 25,0 | 47 % |
+| LaMelo Ball | 40 | 45,2 | 61 % |
+| Ryan Conwell | 20 | 22,4 | 53 % |
+| Egor Dëmin | 26 | 27,4 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 32 330 essences, **1,0 €** espérés · palier 5 : 1,0 %
+📈 D'ici la fin du set : **32 💎**, 32 127 essences, **0,7 €** espérés · palier 5 : 0,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -114,7 +114,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 2 vies gardées
 
-**36 %** de passer le palier avec ce plan · plafond 74 % en jouant tout (4 équipes)
+**36 %** de passer le palier avec ce plan · plafond 69 % en jouant tout (4 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 36 % à elles seules, comprises dans le plan.
 
@@ -123,38 +123,38 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🔵 1 équipe | 11 % |
-| 2 | 🟡 attendre | 35 % |
-| 3 | 🔵 1 équipe | 42 % |
-| 4 | 🔵 1 équipe | 47 % |
+| 2 | 🟡 attendre | 34 % |
+| 3 | 🟡 attendre | 40 % |
+| 4 | 🔵 1 équipe | 45 % |
 
 </details>
 
-### 👥 Squad · samedi 14 · 213 pts attendus
+### 👥 Squad · samedi 14 · 204 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | dim. 01:00 | 5 | 57,3 |
+| Nikola Jokić | dim. 01:00 | 5 | 57,5 |
 | LaMelo Ball ✨ | dim. 02:00 | 3 | 52,0 |
-| Donovan Mitchell ✨ | dim. 01:30 | 3,5 | 49,8 |
+| Julius Randle | dim. 02:00 | 3 | 36,9 |
 | Daniss Jenkins | dim. 02:00 | 2,5 | 34,8 |
-| Matas Buzelis ✨ | dim. 02:00 | 2 | 30,1 |
-| | | **16** | **212,9** |
+| Day'Ron Sharpe | dim. 02:00 | 2,5 | 33,2 |
+| | | **16** | **204,1** |
 
-### 🎯 Défi +7 · LaMelo Ball
+### 🎯 Défi +7 · Jaylon Tyson
 
-**61 %** de réussir · objectif **40 pts** (L10 33) · projeté 45,2 · dim. 02:00 vs Chicago Bulls
+**68 %** de réussir · objectif **20 pts** (L10 12) · projeté 27,7 · dim. 01:30 vs Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
+| LaMelo Ball | 40 | 45,2 | 61 % |
 | Day'Ron Sharpe | 32 | 33,2 | 47 % |
-| Josh Giddey | 32 | 33,6 | 47 % |
-| Keon Ellis | 24 | 24,9 | 46 % |
+| Josh Giddey | 32 | 33,5 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 32 297 essences, **5,4 €** espérés · palier 5 : 4,7 %
+📈 D'ici la fin du set : **58 💎**, 31 876 essences, **4,8 €** espérés · palier 5 : 4,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -183,47 +183,47 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 3 vies gardées
 
-**8,8 %** de passer le palier avec ce plan · plafond 41 % en jouant tout (4 équipes)
+**9,0 %** de passer le palier avec ce plan · plafond 40 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 8,8 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 9,0 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 9,6 % |
+| 1 | 🟡 attendre | 9,9 % |
 | 2 | 🟡 attendre | 21 % |
-| 3 | 🟡 attendre | 26 % |
-| 4 | 🟡 attendre | 30 % |
+| 3 | 🟡 attendre | 25 % |
+| 4 | 🟡 attendre | 28 % |
 
 </details>
 
-### 👥 Squad · samedi 14 · 191 pts attendus
+### 👥 Squad · samedi 14 · 178 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | dim. 02:00 | 5 | 48,0 |
-| Julius Randle ✨ | dim. 02:00 | 3 | 40,5 |
-| Zion Williamson | dim. 01:00 | 3,5 | 40,3 |
+| Julius Randle ✨ | dim. 02:00 | 3 | 40,6 |
+| Zion Williamson | dim. 01:00 | 3,5 | 40,0 |
 | Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,6 |
 | Aaron Gordon ✨ | dim. 01:00 | 2 | 36,1 |
-| | | **16** | **191,0** |
+| Rudy Gobert ✨ | dim. 02:00 | 2,5 | 34,7 |
+| | | **13,5** | **177,9** |
 
-### 🎯 Défi +7 · Egor Dëmin
+### 🎯 Défi +7 · Jaylon Tyson
 
-**47 %** de réussir · objectif **26 pts** (L10 19) · projeté 27,3 · dim. 02:00 @ Memphis Grizzlies
+**68 %** de réussir · objectif **20 pts** (L10 12) · projeté 27,7 · dim. 01:30 vs Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
+| Ryan Conwell | 20 | 22,4 | 53 % |
+| Egor Dëmin | 26 | 27,4 | 47 % |
 | Day'Ron Sharpe | 32 | 33,2 | 47 % |
-| Josh Giddey | 32 | 33,6 | 47 % |
-| Matas Buzelis | 28 | 28,7 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 34 917 essences, **1,1 €** espérés · palier 5 : 1,1 %
+📈 D'ici la fin du set : **38 💎**, 34 716 essences, **0,9 €** espérés · palier 5 : 0,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
