@@ -101,11 +101,12 @@ if [ -n "$ID" ] && [ -f donnees/veilles.json ]; then
       echo '[triggers]'
       echo 'crons = ["*/5 * * * *"]'
     } > worker/wrangler.toml
-    if $WR deploy --config worker/wrangler.toml >/dev/null 2>&1; then
+    if sortie_worker=$($WR deploy --config worker/wrangler.toml 2>&1); then
       printf '%s' "$JETON_RELANCE" | $WR secret put GITHUB_JETON --config worker/wrangler.toml >/dev/null 2>&1 \
         && echo "Robot de veille : actif." || echo "::warning::Robot de veille installé sans son jeton GitHub."
     else
-      echo "::warning::Robot de veille non installé (droit « Workers Scripts : Edit » manquant sur le jeton Cloudflare ?)."
+      echo "::warning::Robot de veille non installé. Réponse de Cloudflare : $(echo "$sortie_worker" | grep -iE "error|erreur|authentication|permission|code" | head -3 | tr '
+' ' ')"
     fi
   fi
 fi
