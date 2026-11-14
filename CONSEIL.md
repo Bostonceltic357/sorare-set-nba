@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 13 novembre à 23:12** · 44 soirs de match avant la fin du set
+Mis à jour **samedi 14 novembre à 04:12** · 44 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 3 soirs résolus, 49 passages annoncés pour 67 réels · correction automatique à partir de 10 soirs
 
@@ -8,9 +8,9 @@ Mis à jour **vendredi 13 novembre à 23:12** · 44 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 5,8 % | ⏳ garder · 27 % | 🟠 changer les équipes en jeu · 57 % |
-| 👥 Squad | 196 pts | 211 pts | 198 pts |
-| 🎯 Défi +7 | Smith · 58 % | Smith · 58 % | Smith · 58 % |
+| 🔥 Hot Streak | ⏳ garder · 3,9 % | ⏳ garder · 74 % | ⏳ garder · 79 % |
+| 👥 Squad | 198 pts | 213 pts | 192 pts |
+| 🎯 Défi +7 | Ball · 59 % | Ball · 59 % | Sharpe · 48 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 13 novembre à 23:12** · 44 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 1 en jeu | 42 | 2,8 € | 2,4 % |
-| Martin | P4 · 3 libres + 1 en jeu | 64 | 19,5 € | 14 % |
-| Marie | P3 · 1 libre + 3 en jeu | 32 | 1,0 € | 0,7 % |
+| William | P4 · 0 libre + 1 en jeu | 34 | 1,8 € | 1,8 % |
+| Martin | P4 · 3 libres + 1 en jeu | 59 | 19,2 € | 15 % |
+| Marie | P3 · 1 libre + 3 en jeu | 31 | 0,7 € | 0,7 % |
 
-Martin porte 84 % de l'espérance en euros des comptes.
+Martin porte 88 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,47 +34,47 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 **⏳ Le plan : rien de plus ce soir**
 
-**5,8 %** de passer le palier avec ce plan · plafond 5,8 % en jouant tout (1 équipe)
+**3,9 %** de passer le palier avec ce plan · plafond 3,9 % en jouant tout (1 équipe)
 
-⏳ 1 équipe déjà en jeu gardée : 5,8 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 3,9 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 7,5 % |
-| 2 | 🔵 1 équipe | 17 % |
-| 3 | 🔵 1 équipe | 26 % |
-| 4 | 🔵 1 équipe | 33 % |
+| 1 | 🟡 attendre | 12 % |
+| 2 | 🟡 attendre | 23 % |
+| 3 | 🟡 attendre | 32 % |
+| 4 | 🟡 attendre | 37 % |
 
 </details>
 
-### 👥 Squad · vendredi 13 · 196 pts attendus
+### 👥 Squad · samedi 14 · 198 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson | sam. 02:00 | 4 | 48,9 |
-| Karl-Anthony Towns | sam. 01:00 | 3,5 | 43,6 |
-| Bam Adebayo ✨ | sam. 02:00 | 3,5 | 43,5 |
-| Jalen Smith | sam. 02:00 | 2,5 | 37,4 |
-| Anthony Black ✨ | sam. 01:00 | 2,5 | 33,6 |
-| | | **16** | **196,3** |
+| LaMelo Ball ✨ | dim. 02:00 | 3 | 49,0 |
+| Bam Adebayo ✨ | dim. 02:00 | 3,5 | 42,5 |
+| Donovan Mitchell | dim. 01:30 | 3,5 | 41,9 |
+| James Harden | dim. 01:30 | 3 | 37,1 |
+| Julius Randle | dim. 02:00 | 3 | 37,1 |
+| | | **16** | **197,8** |
 
-### 🎯 Défi +7 · Jalen Smith
+### 🎯 Défi +7 · LaMelo Ball
 
-**58 %** de réussir · objectif **33 pts** (L10 26) · projeté 37,4 · sam. 02:00 vs Atlanta Hawks
+**59 %** de réussir · objectif **40 pts** (L10 33) · projeté 44,6 · dim. 02:00 vs Chicago Bulls
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jaylon Tyson | 20 | 23,6 | 55 % |
-| De'Andre Hunter | 26 | 28,1 | 51 % |
-| Ryan Conwell | 20 | 21,4 | 50 % |
+| Day'Ron Sharpe | 32 | 33,4 | 48 % |
+| Egor Dëmin | 26 | 27,5 | 48 % |
+| Keon Ellis | 24 | 25,1 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 27 093 essences, **2,8 €** espérés · palier 5 : 2,4 %
+📈 D'ici la fin du set : **34 💎**, 22 283 essences, **1,8 €** espérés · palier 5 : 1,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -101,49 +101,51 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir** · 3 vies gardées
+**⏳ Le plan : rien de plus ce soir**
 
-**27 %** de passer le palier avec ce plan · plafond 74 % en jouant tout (4 équipes)
+**74 %** de passer le palier avec ce plan · plafond 76 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 27 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 19 % à elles seules, comprises dans le plan.
+
+Ensuite, si rien n'est passé : samedi 14 → Jokić, Davis, Ball, Thompson, White (17 %) ; lundi 16 → Mitchell, Davis, Ball, Harden, Thompson (41 %) ; mardi 17 → Mitchell, Gilgeous-Alexander, Ball, Garland, Thompson (38 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 15 % |
-| 2 | 🔵 1 équipe | 37 % |
-| 3 | 🟡 attendre | 51 % |
-| 4 | 🟡 attendre | 58 % |
+| 1 | 🟡 attendre | 25 % |
+| 2 | 🟡 attendre | 38 % |
+| 3 | 🟡 attendre | 48 % |
+| 4 | 🟡 attendre | 61 % |
 
 </details>
 
-### 👥 Squad · vendredi 13 · 211 pts attendus
+### 👥 Squad · samedi 14 · 213 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | sam. 02:00 | 4 | 51,8 |
-| Jalen Johnson ✨ | sam. 02:00 | 4 | 51,4 |
-| Onyeka Okongwu ✨ | sam. 02:00 | 3 | 43,7 |
-| Jarrett Allen ✨ | sam. 02:00 | 2,5 | 38,4 |
-| Jalen Smith | sam. 02:00 | 2,5 | 37,4 |
-| | | **16** | **211,4** |
+| Nikola Jokić | dim. 01:00 | 5 | 57,4 |
+| LaMelo Ball ✨ | dim. 02:00 | 3 | 51,3 |
+| Donovan Mitchell ✨ | dim. 01:30 | 3,5 | 50,3 |
+| Daniss Jenkins | dim. 02:00 | 2,5 | 35,1 |
+| Matas Buzelis ✨ | dim. 02:00 | 2 | 30,4 |
+| | | **16** | **213,2** |
 
-### 🎯 Défi +7 · Jalen Smith
+### 🎯 Défi +7 · LaMelo Ball
 
-**58 %** de réussir · objectif **33 pts** (L10 26) · projeté 37,4 · sam. 02:00 vs Atlanta Hawks
+**59 %** de réussir · objectif **40 pts** (L10 33) · projeté 44,6 · dim. 02:00 vs Chicago Bulls
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jaylon Tyson | 20 | 23,6 | 55 % |
-| Isaiah Stewart | 23 | 26,2 | 54 % |
-| Tyrese Proctor | 20 | 21,3 | 49 % |
+| Day'Ron Sharpe | 32 | 33,4 | 48 % |
+| Keon Ellis | 24 | 25,1 | 47 % |
+| Matas Buzelis | 28 | 29,0 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **64 💎**, 24 389 essences, **19,5 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **59 💎**, 20 391 essences, **19,2 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -170,76 +172,49 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟠 Change tes équipes en jeu** : 61 % → **57 %** de passer le palier
+**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-- Refais l'équipe en attente Wagner, Williamson, Bane, Harden, George (sans coût) avec les équipes ci-dessous.
-- Refais l'équipe en attente Şengün, Lillard, Lendeborg, Harden, Smith (sans coût) avec les équipes ci-dessous.
+**79 %** de passer le palier avec ce plan · plafond 89 % en jouant tout (4 équipes)
 
-**🟢 Le plan : 2 équipes ce soir · 1 vie gardée**
-
-**57 %** de passer le palier avec ce plan · plafond 84 % en jouant tout (4 équipes)
-
-⏳ 1 équipe déjà en jeu gardée : 28 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 28 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Alperen Şengün | sam. 02:30 | 4 | 45,7 |
-| Franz Wagner | sam. 01:00 | 3,5 | 41,2 |
-| James Harden ✨ | sam. 02:00 | 3 | 39,6 |
-| Damian Lillard | sam. 04:00 | 3 | 39,5 |
-| Jalen Smith | sam. 02:00 | 2,5 | 37,4 |
-| | | **16** | **203,3** |
-
-Équipe 2 · 20 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | sam. 02:00 | 5 | 50,1 |
-| Desmond Bane ✨ | sam. 01:00 | 3 | 39,4 |
-| James Harden | sam. 02:00 | 3 | 37,7 |
-| Keyonte George | sam. 02:30 | 3 | 35,8 |
-| Matas Buzelis ✨ | sam. 02:00 | 2 | 32,9 |
-| | | **16** | **195,9** |
+⏳ 3 équipes déjà en jeu gardées : 79 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 25 % |
-| 2 | 🔵 1 équipe | 52 % |
-| 3 | 🔵 1 équipe | 63 % |
-| 4 | 🔵 1 équipe | 69 % |
+| 1 | 🟡 attendre | 20 % |
+| 2 | 🟡 attendre | 55 % |
+| 3 | 🟡 attendre | 66 % |
+| 4 | 🟡 attendre | 72 % |
 
 </details>
 
-### 👥 Squad · vendredi 13 · 198 pts attendus
+### 👥 Squad · samedi 14 · 192 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | sam. 04:30 | 4,5 | 48,7 |
-| Damian Lillard ✨ | sam. 04:00 | 3 | 43,5 |
-| James Harden ✨ | sam. 02:00 | 3 | 39,6 |
-| Desmond Bane ✨ | sam. 01:00 | 3 | 39,4 |
-| Jalen Smith | sam. 02:00 | 2,5 | 37,4 |
-| | | **16** | **198,2** |
+| Giannis Antetokounmpo | dim. 02:00 | 5 | 48,6 |
+| Julius Randle ✨ | dim. 02:00 | 3 | 40,8 |
+| Zion Williamson | dim. 01:00 | 3,5 | 40,7 |
+| Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,9 |
+| Aaron Gordon ✨ | dim. 01:00 | 2 | 36,0 |
+| | | **16** | **192,4** |
 
-### 🎯 Défi +7 · Jalen Smith
+### 🎯 Défi +7 · Day'Ron Sharpe
 
-**58 %** de réussir · objectif **33 pts** (L10 26) · projeté 37,4 · sam. 02:00 vs Atlanta Hawks
+**48 %** de réussir · objectif **32 pts** (L10 25) · projeté 33,4 · dim. 02:00 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jaylon Tyson | 20 | 23,6 | 55 % |
-| Isaiah Stewart | 23 | 26,2 | 54 % |
-| De'Andre Hunter | 26 | 28,1 | 51 % |
+| Egor Dëmin | 26 | 27,5 | 48 % |
+| Matas Buzelis | 28 | 29,0 | 46 % |
+| Kevin Huerter | 28 | 28,3 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 30 309 essences, **1,0 €** espérés · palier 5 : 0,7 %
+📈 D'ici la fin du set : **31 💎**, 29 811 essences, **0,7 €** espérés · palier 5 : 0,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -260,4 +235,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 1,9 % par jour et par joueur (mesuré sur 1303 cas (79 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,0 % par jour et par joueur (mesuré sur 1327 cas (81 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
