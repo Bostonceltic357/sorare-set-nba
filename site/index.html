@@ -312,6 +312,7 @@ async function lireSaisies() {
   } catch (e) { SERVICE = "absent"; }
 }
 async function enregistrer(c, liste) {
+  liste = sansVieillesEquipes(c, liste);       // ménage : les vieilles équipes ne bloquent plus de cartes
   const jeton = await jetonEcriture();
   if (!jeton) throw new Error("mot de passe absent");
   const r = await fetch("api/equipes?compte=" + encodeURIComponent(c.alias), {
@@ -616,7 +617,20 @@ function heureVeille(cartes) {
 function equipesVisibles(c) {
   const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
   const palierCourant = etat(c).palier;
-  return listeSaisie(c).filter(s => (!s.palier || s.palier >= palierCourant) && (suivies[s.id] || s.le > D.calcule_le));
+  // Palier en cours seulement : une équipe d'un autre palier (franchi, ou quitté après 4 échecs) n'existe plus
+  return listeSaisie(c).filter(s => (!s.palier || s.palier === palierCourant) && (suivies[s.id] || s.le > D.calcule_le));
+}
+// Équipes dont les cartes sont vraiment bloquées : visibles, et en jeu (ou enregistrées depuis le dernier calcul)
+function equipesBloquantes(c) {
+  const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
+  return equipesVisibles(c).filter(s => !suivies[s.id] || suivies[s.id].etat !== "terminee");
+}
+// Liste à enregistrer : sans les équipes oubliées par le calcul ni celles d'un autre palier que celui lu dans Sorare
+function sansVieillesEquipes(c, liste) {
+  const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
+  const palierLu = (c.etat_lu || {}).palier;
+  // une équipe enregistrée depuis le dernier calcul est toujours gardée (le calcul ne l'a pas encore vue)
+  return liste.filter(s => s.le > D.calcule_le || ((!s.palier || !palierLu || s.palier === palierLu) && suivies[s.id]));
 }
 function vueEquipes(c, z) {
   const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
@@ -696,8 +710,7 @@ async function reporterCarte(c, idEquipe, joueur) {
 function ouvrirSelection(c, fait) {
   const galerie = c.galerie || [], prises = [];
   const engagees = {};
-  listeSaisie(c).forEach(e => { const s = (c.equipes || []).find(x => x.id === e.id); if (s && s.etat === "terminee") return;
-    e.cartes.forEach(x => { const k = x.joueur + "|" + x.edition; engagees[k] = (engagees[k] || 0) + 1; }); });
+  equipesBloquantes(c).forEach(e => e.cartes.forEach(x => { const k = x.joueur + "|" + x.edition; engagees[k] = (engagees[k] || 0) + 1; }));
   let filtre = "", bonusSeul = false, mini = 0;
   const v = el("div", "voile");
   const barre = el("div", "barre"); barre.appendChild(el("h3", "", "Compose ton équipe")); const compteur = el("div", "compteur"); barre.appendChild(compteur); v.appendChild(barre);
