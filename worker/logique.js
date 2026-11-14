@@ -20,7 +20,7 @@ async function relancer(env, compte) {
                "User-Agent": "set-nba-veille", "X-GitHub-Api-Version": "2022-11-28", "content-type": "application/json" },
     body: JSON.stringify({ ref: "main", inputs: { compte } }),
   });
-  return r.status === 204;
+  return r.status;
 }
 
 export async function veiller(env, maintenant = Date.now()) {
@@ -39,7 +39,10 @@ export async function veiller(env, maintenant = Date.now()) {
   // Rien n'est encore à son heure de départ : on attend (les veilles proches partiront avec la première)
   if (!dues.some(d => d.depart <= maintenant)) return { relance: null, raison: "rien à l'heure" };
   const comptes = [...new Set(dues.map(d => d.compte))];
-  const ok = await relancer(env, comptes.length === 1 ? comptes[0] : "");
+  const statut = await relancer(env, comptes.length === 1 ? comptes[0] : "");
+  const ok = statut === 204;
   if (ok) for (const d of dues) await env.EQUIPES.put(d.cle, "1", { expirationTtl: 172800 });
+  // Trace du dernier essai, affichée dans le journal de chaque passage (publier.sh)
+  await env.EQUIPES.put("veille:derniere", JSON.stringify({ quand: new Date(maintenant).toISOString(), comptes, statut }));
   return { relance: comptes, ok };
 }

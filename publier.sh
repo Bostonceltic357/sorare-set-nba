@@ -62,7 +62,15 @@ fi
   fi
 } > wrangler.toml
 
+# Jeton GitHub (recalcul après enregistrement et veille de dernière minute) : dit clairement s'il manque
+if [ -z "${GITHUB_JETON_PAGE:-}" ]; then
+  echo "::warning::Secret GITHUB_JETON_PAGE absent du dépôt : ni recalcul après enregistrement, ni veille de dernière minute."
+fi
 if [ -n "$ID" ]; then
+  # Derniers essais de relance (page et robot de veille), pour voir s'ils aboutissent
+  for cle in relance:derniere veille:derniere; do
+    echo "Dernier essai $cle : $($WR kv key get "$cle" --namespace-id "$ID" --remote 2>/dev/null || echo 'aucun')"
+  done
   # Le service ne connaît que l'empreinte du jeton tiré du mot de passe
   secret_page ECRITURE_EMPREINTE "$(python equipes.py --empreinte)"
   echo "Service des équipes : stockage $ID, prêt."

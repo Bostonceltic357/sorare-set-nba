@@ -311,6 +311,7 @@ async function lireSaisies() {
     SAISIES = await r.json(); SERVICE = "ok";
   } catch (e) { SERVICE = "absent"; }
 }
+let avertissementRecalcul = "";
 async function enregistrer(c, liste) {
   liste = sansVieillesEquipes(c, liste);       // ménage : les vieilles équipes ne bloquent plus de cartes
   const jeton = await jetonEcriture();
@@ -321,6 +322,7 @@ async function enregistrer(c, liste) {
   SAISIES = SAISIES || {}; SAISIES[c.alias] = liste;
   const rep = await r.json().catch(() => ({}));
   if (rep.recalcul) { memo("recalcul", { depuis: Date.now(), avant: D.calcule_le, compte: c.alias }); surveiller(); }
+  else if (rep.raison) avertissementRecalcul = "⚠️ Recalcul automatique non lancé : " + rep.raison + ". L'équipe est bien enregistrée ; elle sera prise en compte au prochain passage.";
 }
 
 /* ---------- Recalcul déclenché par un enregistrement : on attend le nouveau calcul ---------- */
@@ -370,7 +372,7 @@ async function ajouterEquipe(c, cartes, le, fait) {
   const st = etat(c);
   const liste = listeSaisie(c).concat([{ id: nouvelId(), le: le || new Date().toISOString().replace(/\.\d+Z$/, "Z"), palier: st.palier,
     cible: D.cibles[st.palier], cartes: cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }]);
-  try { await enregistrer(c, liste); flash = "✓ Équipe enregistrée."; if (fait) fait(); }
+  try { avertissementRecalcul = ""; await enregistrer(c, liste); flash = avertissementRecalcul || "✓ Équipe enregistrée."; if (fait) fait(); }
   catch (e) { flash = "⚠️ Enregistrement impossible (" + e.message + ")."; }
   afficher();
   const m = document.getElementById("mes-equipes"); if (m) m.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -527,7 +529,7 @@ function vueConseil(c, z, mesEquipes) {
         const gardees = liste.filter(e => !p.annuler.includes(e.id) && !p.refaire.includes(e.id));
         const neuves = ceSoir.map(l => ({ id: nouvelId(), le: maintenant, palier: st.palier, cible: D.cibles[st.palier],
           cartes: l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })) }));
-        try { await enregistrer(c, gardees.concat(neuves)); flash = "✓ Équipes mises à jour."; marquer(ceSoir.map((l, i) => "p" + i))(); }
+        try { avertissementRecalcul = ""; await enregistrer(c, gardees.concat(neuves)); flash = avertissementRecalcul || "✓ Équipes mises à jour."; marquer(ceSoir.map((l, i) => "p" + i))(); }
         catch (e) { flash = "⚠️ Mise à jour impossible (" + e.message + ")."; }
         afficher();
       };

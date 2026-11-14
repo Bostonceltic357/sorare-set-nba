@@ -35,18 +35,22 @@ function valide(equipes) {
 // Après un enregistrement, relance le robot GitHub pour ce compte (secret GITHUB_JETON : jeton limité au dépôt,
 // droit « Actions : écriture » seulement). GitHub ne garde qu'un passage en attente : des enregistrements
 // rapprochés ne lancent pas des passages en rafale.
+// Renvoie { ok, raison } : la page affiche la raison si le recalcul n'est pas parti (jeton absent, refusé…).
 async function relancer(env, compte) {
-  if (!env.GITHUB_JETON) return false;
+  if (!env.GITHUB_JETON) return { ok: false, raison: "jeton GitHub absent de Cloudflare (secret GITHUB_JETON_PAGE)" };
   const r = await fetch("https://api.github.com/repos/Bostonceltic357/sorare-set-nba/actions/workflows/passage.yml/dispatches", {
     method: "POST",
     headers: { Authorization: "Bearer " + env.GITHUB_JETON, Accept: "application/vnd.github+json",
                "User-Agent": "set-nba-page", "X-GitHub-Api-Version": "2022-11-28", "content-type": "application/json" },
     body: JSON.stringify({ ref: "main", inputs: { compte } }),
   });
-  return r.status === 204;
+  if (r.status === 204) return { ok: true };
+  const motifs = { 401: "jeton GitHub refusé (expiré ou invalide)", 403: "jeton GitHub sans le droit « Actions : écriture »",
+                   404: "jeton GitHub sans accès au dépôt sorare-set-nba", 422: "GitHub a refusé la demande" };
+  return { ok: false, raison: motifs[r.status] || "GitHub a répondu " + r.status };
 }
 
-export async function onRequest({ request, env, waitUntil }) {
+export async function onRequest({ request, env }) {
   if (!env.EQUIPES || !env.ECRITURE_EMPREINTE) return reponse("service non configuré", 503);
   const jeton = (request.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
   if (!jeton) return reponse("refusé", 401);
@@ -69,9 +73,10 @@ export async function onRequest({ request, env, waitUntil }) {
     try { equipes = JSON.parse(texte); } catch (e) { return reponse("JSON invalide", 400); }
     if (!valide(equipes)) return reponse("équipes invalides", 400);
     await env.EQUIPES.put("equipes:" + compte, JSON.stringify(equipes));
-    const relance = env.GITHUB_JETON ? relancer(env, compte).catch(() => false) : Promise.resolve(false);
-    if (waitUntil) waitUntil(relance);
-    return reponse({ ok: true, compte, nombre: equipes.length, recalcul: !!env.GITHUB_JETON });
+    // On attend la réponse de GitHub (moins d'une seconde) pour dire à la page si le recalcul est vraiment parti
+    const relance = await relancer(env, compte).catch(e => ({ ok: false, raison: "GitHub injoignable" }));
+    await env.EQUIPES.put("relance:derniere", JSON.stringify({ quand: new Date().toISOString(), compte, ...relance }));
+    return reponse({ ok: true, compte, nombre: equipes.length, recalcul: relance.ok, raison: relance.raison || null });
   }
 
   return reponse("méthode non permise", 405);
