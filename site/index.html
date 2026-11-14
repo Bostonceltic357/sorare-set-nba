@@ -541,7 +541,8 @@ function vueConseil(c, z, mesEquipes) {
       h.appendChild(el("h2", "", "➕ À créer ce soir dans Sorare"));
       h.appendChild(el("span", "info", restantes.length + " nouvelle" + (restantes.length > 1 ? "s" : "") + " équipe" + (restantes.length > 1 ? "s" : "")));
       t.appendChild(h);
-      t.appendChild(el("div", "note", (equipesVisibles(c).length ? "En plus de tes équipes en jeu ci-dessus. " : "") +
+      const enJeuVisibles = (c.equipes || []).filter(e => e.etat !== "terminee").length;
+      t.appendChild(el("div", "note", (enJeuVisibles ? "En plus de tes équipes en jeu ci-dessus. " : "") +
         "Une fois faite dans Sorare, touche « Je l'ai faite »."));
       z.appendChild(t); dernier = t;
     }
