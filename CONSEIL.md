@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 14 novembre à 10:00** · 44 soirs de match avant la fin du set
+Mis à jour **samedi 14 novembre à 10:16** · 44 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 3 soirs résolus, 49 passages annoncés pour 67 réels · correction automatique à partir de 10 soirs
+🎯 Fiabilité des chances : 4 soirs résolus, 80 passages annoncés pour 114 réels · correction automatique à partir de 10 soirs
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 1 équipe · 66 % | 🔵 1 équipe · 40 % |
+| 🔥 Hot Streak | 🟢 4 équipes · 100 % | 🔵 1 équipe · 66 % | 🟡 attendre |
 | 👥 Squad | 201 pts | 213 pts | 191 pts |
-| 🎯 Défi +7 | Ball · 61 % | Ball · 61 % | Sharpe · 47 % |
+| 🎯 Défi +7 | Ball · 61 % | Ball · 61 % | Giddey · 47 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,21 +18,78 @@ Mis à jour **samedi 14 novembre à 10:00** · 44 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre | 47 | 6,6 € | 5,6 % |
+| William | P1 · 4 libres | 46 | 5,2 € | 4,6 % |
 | Martin | P4 · 3 libres + 1 en jeu | 66 | 16,3 € | 13 % |
-| Marie | P4 · 4 libres | 47 | 4,4 € | 3,7 % |
+| Marie | P4 · 3 libres + 1 en jeu | 51 | 3,6 € | 3,3 % |
 
-Martin porte 60 % de l'espérance en euros des comptes.
+Martin porte 65 % de l'espérance en euros des comptes.
 
 ---
 
 ## 👤 William
 
-### 🔥 Hot Streak · palier 4 (240 pts)
+### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 0 vie libre
+❤️ 4 vies libres
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**🟢 Le plan : 4 équipes ce soir**
+
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+
+Équipe 1 · 96 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| LaMelo Ball ✨ | dim. 02:00 | 3 | 49,8 |
+| Kyrie Irving ✨ | dim. 01:30 | 3,5 | 42,3 |
+| Donovan Mitchell | dim. 01:30 | 3,5 | 41,5 |
+| James Harden | dim. 01:30 | 3 | 36,8 |
+| Julius Randle | dim. 02:00 | 3 | 36,7 |
+| | | **16** | **207,2** |
+
+Équipe 2 · 86 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| LaMelo Ball ✨ | dim. 02:00 | 3 | 47,6 |
+| Bam Adebayo ✨ | dim. 02:00 | 3,5 | 42,1 |
+| Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,6 |
+| Day'Ron Sharpe | dim. 02:00 | 2,5 | 33,1 |
+| Rudy Gobert | dim. 02:00 | 2,5 | 33,1 |
+| | | **14** | **192,4** |
+
+Équipe 3 · 22 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Paul Reed | dim. 02:00 | 2,5 | 29,2 |
+| Kevin Huerter | dim. 02:00 | 2 | 28,1 |
+| Norman Powell | dim. 02:00 | 2,5 | 27,6 |
+| Christian Braun | dim. 01:00 | 2,5 | 27,4 |
+| Egor Dëmin | dim. 02:00 | 1,5 | 27,2 |
+| | | **11** | **139,4** |
+
+Équipe 4 · 42 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Jonathan Kuminga | dim. 02:00 | 2,5 | 33,1 |
+| Ayo Dosunmu | dim. 02:00 | 3 | 31,8 |
+| Ausar Thompson | dim. 02:00 | 3 | 30,2 |
+| Aaron Gordon | dim. 01:00 | 2 | 30,0 |
+| Derik Queen | dim. 01:00 | 2 | 29,9 |
+| | | **12,5** | **154,9** |
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🟢 1 équipe | 96 % |
+| 2 | 🟢 2 équipes | 99 % |
+| 3 | 🟢 2 équipes | 100 % |
+| 4 | 🟢 3 équipes | 100 % |
+
+</details>
 
 ### 👥 Squad · samedi 14 · 201 pts attendus
 
@@ -53,13 +110,13 @@ Martin porte 60 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Day'Ron Sharpe | 32 | 33,2 | 47 % |
-| Egor Dëmin | 26 | 27,3 | 47 % |
-| Keon Ellis | 24 | 24,9 | 47 % |
+| Egor Dëmin | 26 | 27,2 | 47 % |
+| Day'Ron Sharpe | 32 | 33,1 | 47 % |
+| Keon Ellis | 24 | 24,9 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 25 421 essences, **6,6 €** espérés · palier 5 : 5,6 %
+📈 D'ici la fin du set : **46 💎**, 27 262 essences, **5,2 €** espérés · palier 5 : 4,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -137,9 +194,9 @@ Ensuite, si rien n'est passé : dimanche 15 → Gilgeous-Alexander, Ball, Mitche
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Day'Ron Sharpe | 32 | 33,2 | 47 % |
 | Josh Giddey | 32 | 33,7 | 47 % |
-| Keon Ellis | 24 | 24,9 | 47 % |
+| Day'Ron Sharpe | 32 | 33,1 | 47 % |
+| Keon Ellis | 24 | 24,9 | 46 % |
 
 </details>
 
@@ -168,35 +225,24 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
+**🟡 Le plan : rien de plus ce soir**
 
-**40 %** de passer le palier avec ce plan · plafond 39 % en jouant tout (4 équipes)
+**36 %** de passer le palier avec ce plan · plafond 36 % en jouant tout (3 équipes)
 
-Équipe 1 · 9,3 % · résultat lundi 16
+Ensuite, si rien n'est passé : mercredi 18 → Antetokounmpo, Randle, Harden, Thompson, Reed (12 %) ; mercredi 18 → Gilgeous-Alexander, Booker, Lendeborg, Thompson, Rollins (13 %) ; vendredi 20 → Gilgeous-Alexander, Booker, Young, Giddey, Claxton (19 %).
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | lun. 03:00 | 4,5 | 51,7 |
-| Giannis Antetokounmpo | dim. 02:00 | 5 | 48,0 |
-| Damian Lillard ✨ | mar. 02:00 | 3 | 41,0 |
-| Aaron Gordon ✨ | dim. 01:00 | 2 | 36,0 |
-| Coby White ✨ | dim. 22:30 | 1,5 | 33,4 |
-| | | **16** | **210,1** |
-
-Ensuite, si rien n'est passé : mercredi 18 → Antetokounmpo, Randle, Lendeborg, Thompson, Rollins (11 %) ; mercredi 18 → Gilgeous-Alexander, Booker, Harden, Thompson, Reed (13 %) ; vendredi 20 → Gilgeous-Alexander, Booker, Young, Harden, White (17 %).
-
-⚡ Option rapide, tout résolu cette nuit : 5,2 % avec 2 équipes.
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🔵 1 équipe | 8,5 % |
-| 2 | 🟡 attendre | 27 % |
-| 3 | 🔵 1 équipe | 33 % |
-| 4 | 🔵 1 équipe | 39 % |
+| 2 | 🟡 attendre | 30 % |
+| 3 | 🔵 1 équipe | 36 % |
+| 4 | 🔵 1 équipe | 42 % |
 
 </details>
 
@@ -205,27 +251,27 @@ Ensuite, si rien n'est passé : mercredi 18 → Antetokounmpo, Randle, Lendeborg
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | dim. 02:00 | 5 | 48,0 |
-| Julius Randle ✨ | dim. 02:00 | 3 | 40,5 |
+| Julius Randle ✨ | dim. 02:00 | 3 | 40,4 |
 | Zion Williamson | dim. 01:00 | 3,5 | 40,2 |
 | Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,6 |
 | Aaron Gordon ✨ | dim. 01:00 | 2 | 36,0 |
-| | | **16** | **190,8** |
+| | | **16** | **190,7** |
 
-### 🎯 Défi +7 · Day'Ron Sharpe
+### 🎯 Défi +7 · Josh Giddey
 
-**47 %** de réussir · objectif **32 pts** (L10 25) · projeté 33,2 · dim. 02:00 @ Memphis Grizzlies
+**47 %** de réussir · objectif **32 pts** (L10 25) · projeté 33,7 · dim. 02:00 @ Minnesota Timberwolves
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Egor Dëmin | 26 | 27,3 | 47 % |
+| Egor Dëmin | 26 | 27,2 | 47 % |
+| Day'Ron Sharpe | 32 | 33,1 | 47 % |
 | Matas Buzelis | 28 | 28,8 | 45 % |
-| Kevin Huerter | 28 | 28,1 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 25 701 essences, **4,4 €** espérés · palier 5 : 3,7 %
+📈 D'ici la fin du set : **51 💎**, 29 679 essences, **3,6 €** espérés · palier 5 : 3,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
