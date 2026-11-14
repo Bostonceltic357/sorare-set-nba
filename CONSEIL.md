@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 14 novembre à 13:11** · 43 soirs de match avant la fin du set
+Mis à jour **samedi 14 novembre à 13:58** · 43 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 4 soirs résolus, 80 passages annoncés pour 114 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 14 novembre à 13:11** · 43 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 96 % | ⏳ garder · 36 % | ⏳ garder · 8,8 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 99 % | ⏳ garder · 36 % | ⏳ garder · 8,8 % |
 | 👥 Squad | 201 pts | 213 pts | 191 pts |
 | 🎯 Défi +7 | Ball · 61 % | Ball · 61 % | Dëmin · 47 % |
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 14 novembre à 13:11** · 43 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 47 | 5,5 € | 5,2 % |
+| William | P1 · 1 libre + 3 en jeu | 40 | 3,4 € | 2,7 % |
 | Martin | P4 · 2 libres + 2 en jeu | 59 | 5,4 € | 4,7 % |
 | Marie | P4 · 3 libres + 1 en jeu | 39 | 1,1 € | 1,1 % |
 
-William porte 46 % de l'espérance en euros des comptes.
+Martin porte 55 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,29 +34,29 @@ William porte 46 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**96 %** de passer le palier avec ce plan · plafond 96 % en jouant tout (1 équipe)
+**99 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (2 équipes)
 
-Équipe 1 · 96 % · résultat cette nuit
+⏳ 1 équipe déjà en jeu gardée : 96 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 86 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | dim. 02:00 | 3 | 49,7 |
-| Kyrie Irving ✨ | dim. 01:30 | 3,5 | 42,4 |
-| Donovan Mitchell | dim. 01:30 | 3,5 | 41,5 |
-| Julius Randle | dim. 02:00 | 3 | 36,8 |
-| James Harden | dim. 01:30 | 3 | 36,8 |
-| | | **16** | **207,1** |
-
-> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+| LaMelo Ball ✨ | dim. 02:00 | 3 | 47,5 |
+| Bam Adebayo ✨ | dim. 02:00 | 3,5 | 42,1 |
+| Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,6 |
+| Day'Ron Sharpe | dim. 02:00 | 2,5 | 33,2 |
+| Rudy Gobert | dim. 02:00 | 2,5 | 33,0 |
+| | | **14** | **192,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 96 % |
-| 2 | 🟢 2 équipes | 99 % |
-| 3 | 🟢 2 équipes | 100 % |
-| 4 | 🟢 3 équipes | 100 % |
+| 1 | 🟢 1 équipe | 86 % |
+| 2 | 🟢 2 équipes | 92 % |
+| 3 | 🟢 2 équipes | 99 % |
+| 4 | 🟢 3 équipes | 99 % |
 
 </details>
 
@@ -81,11 +81,11 @@ William porte 46 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Egor Dëmin | 26 | 27,3 | 47 % |
 | Day'Ron Sharpe | 32 | 33,2 | 47 % |
-| Keon Ellis | 24 | 24,9 | 46 % |
+| Keon Ellis | 24 | 24,9 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 26 831 essences, **5,5 €** espérés · palier 5 : 5,2 %
+📈 D'ici la fin du set : **40 💎**, 26 387 essences, **3,4 €** espérés · palier 5 : 2,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
