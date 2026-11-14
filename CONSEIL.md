@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 14 novembre à 13:05** · 43 soirs de match avant la fin du set
+Mis à jour **samedi 14 novembre à 13:11** · 43 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 4 soirs résolus, 80 passages annoncés pour 114 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 14 novembre à 13:05** · 43 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 96 % | ⏳ garder · 36 % | 🔵 1 équipe · 36 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 96 % | ⏳ garder · 36 % | ⏳ garder · 8,8 % |
 | 👥 Squad | 201 pts | 213 pts | 191 pts |
 | 🎯 Défi +7 | Ball · 61 % | Ball · 61 % | Dëmin · 47 % |
 
@@ -20,9 +20,9 @@ Mis à jour **samedi 14 novembre à 13:05** · 43 soirs de match avant la fin du
 | :-- | :-- | --: | --: | --: |
 | William | P1 · 1 libre + 3 en jeu | 47 | 5,5 € | 5,2 % |
 | Martin | P4 · 2 libres + 2 en jeu | 59 | 5,4 € | 4,7 % |
-| Marie | P4 · 3 libres + 1 en jeu | 51 | 3,8 € | 3,8 % |
+| Marie | P4 · 3 libres + 1 en jeu | 39 | 1,1 € | 1,1 % |
 
-William porte 37 % de l'espérance en euros des comptes.
+William porte 46 % de l'espérance en euros des comptes.
 
 ---
 
@@ -181,35 +181,20 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
+**⏳ Le plan : rien de plus ce soir** · 3 vies gardées
 
-**36 %** de passer le palier avec ce plan · plafond 36 % en jouant tout (3 équipes)
+**8,8 %** de passer le palier avec ce plan · plafond 41 % en jouant tout (4 équipes)
 
-Équipe 1 · 9,3 % · résultat lundi 16
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | lun. 03:00 | 4,5 | 51,7 |
-| Giannis Antetokounmpo | dim. 02:00 | 5 | 48,0 |
-| Damian Lillard ✨ | mar. 02:00 | 3 | 41,0 |
-| Aaron Gordon ✨ | dim. 01:00 | 2 | 36,0 |
-| Coby White ✨ | dim. 22:30 | 1,5 | 33,4 |
-| | | **16** | **210,1** |
-
-Ensuite, si rien n'est passé : mercredi 18 → Gilgeous-Alexander, Randle, Booker, Harden, Rollins (14 %) ; vendredi 20 → Gilgeous-Alexander, Booker, Young, Giddey, Claxton (19 %).
-
-⚡ Option rapide, tout résolu cette nuit : 5,6 % avec 3 équipes.
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+⏳ 1 équipe déjà en jeu gardée : 8,8 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 8,5 % |
-| 2 | 🟡 attendre | 30 % |
-| 3 | 🔵 1 équipe | 36 % |
-| 4 | 🔵 1 équipe | 41 % |
+| 1 | 🟡 attendre | 9,6 % |
+| 2 | 🟡 attendre | 21 % |
+| 3 | 🟡 attendre | 26 % |
+| 4 | 🟡 attendre | 30 % |
 
 </details>
 
@@ -219,10 +204,10 @@ Ensuite, si rien n'est passé : mercredi 18 → Gilgeous-Alexander, Randle, Book
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | dim. 02:00 | 5 | 48,0 |
 | Julius Randle ✨ | dim. 02:00 | 3 | 40,5 |
-| Zion Williamson | dim. 01:00 | 3,5 | 40,1 |
+| Zion Williamson | dim. 01:00 | 3,5 | 40,3 |
 | Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,6 |
-| Aaron Gordon ✨ | dim. 01:00 | 2 | 36,0 |
-| | | **16** | **190,7** |
+| Aaron Gordon ✨ | dim. 01:00 | 2 | 36,1 |
+| | | **16** | **191,0** |
 
 ### 🎯 Défi +7 · Egor Dëmin
 
@@ -238,7 +223,7 @@ Ensuite, si rien n'est passé : mercredi 18 → Gilgeous-Alexander, Randle, Book
 
 </details>
 
-📈 D'ici la fin du set : **51 💎**, 29 683 essences, **3,8 €** espérés · palier 5 : 3,8 %
+📈 D'ici la fin du set : **39 💎**, 34 917 essences, **1,1 €** espérés · palier 5 : 1,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
