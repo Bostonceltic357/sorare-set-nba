@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 14 novembre à 23:05** · 43 soirs de match avant la fin du set
+Mis à jour **samedi 14 novembre à 23:41** · 43 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 4 soirs résolus, 80 passages annoncés pour 114 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 14 novembre à 23:05** · 43 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 100 % | ⏳ garder · 36 % | ⏳ garder · 9,0 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 100 % | ⏳ garder · 38 % | ⏳ garder · 9,0 % |
 | 👥 Squad | 197 pts | 204 pts | 178 pts |
 | 🎯 Défi +7 | Tyson · 68 % | Tyson · 68 % | Tyson · 68 % |
 
@@ -19,10 +19,10 @@ Mis à jour **samedi 14 novembre à 23:05** · 43 soirs de match avant la fin du
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P1 · 1 libre + 3 en jeu | 32 | 0,7 € | 0,7 % |
-| Martin | P4 · 2 libres + 2 en jeu | 58 | 4,8 € | 4,5 % |
-| Marie | P4 · 3 libres + 1 en jeu | 38 | 0,9 € | 0,9 % |
+| Martin | P4 · 2 libres + 2 en jeu | 58 | 4,3 € | 4,3 % |
+| Marie | P4 · 3 libres + 1 en jeu | 37 | 1,1 € | 1,1 % |
 
-Martin porte 75 % de l'espérance en euros des comptes.
+Martin porte 71 % de l'espérance en euros des comptes.
 
 ---
 
@@ -85,7 +85,7 @@ Martin porte 75 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 32 127 essences, **0,7 €** espérés · palier 5 : 0,7 %
+📈 D'ici la fin du set : **32 💎**, 32 158 essences, **0,7 €** espérés · palier 5 : 0,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -114,9 +114,9 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 2 vies gardées
 
-**36 %** de passer le palier avec ce plan · plafond 69 % en jouant tout (4 équipes)
+**38 %** de passer le palier avec ce plan · plafond 70 % en jouant tout (4 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 36 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 38 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -138,7 +138,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Julius Randle | dim. 02:00 | 3 | 36,9 |
 | Daniss Jenkins | dim. 02:00 | 2,5 | 34,8 |
 | Day'Ron Sharpe | dim. 02:00 | 2,5 | 33,2 |
-| | | **16** | **204,1** |
+| | | **16** | **204,0** |
 
 ### 🎯 Défi +7 · Jaylon Tyson
 
@@ -154,7 +154,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **58 💎**, 31 876 essences, **4,8 €** espérés · palier 5 : 4,5 %
+📈 D'ici la fin du set : **58 💎**, 31 832 essences, **4,3 €** espérés · palier 5 : 4,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -194,7 +194,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | 1 | 🟡 attendre | 9,9 % |
 | 2 | 🟡 attendre | 21 % |
 | 3 | 🟡 attendre | 25 % |
-| 4 | 🟡 attendre | 28 % |
+| 4 | 🔵 1 équipe | 29 % |
 
 </details>
 
@@ -223,7 +223,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 34 716 essences, **0,9 €** espérés · palier 5 : 0,9 %
+📈 D'ici la fin du set : **37 💎**, 32 045 essences, **1,1 €** espérés · palier 5 : 1,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
