@@ -19,3 +19,18 @@ def test_statut_des_joueurs_pas_encore_joues():
     joueurs = {"x": {"nom": "X", "blessures": [{"status": "OUT"}]}, "y": {"nom": "Y"}, "z": {"nom": "Z"}}
     s = equipes.suivre(e, [], matchs, joueurs, "2026-11-13T12:00:00Z", np.zeros(50), 0.02)
     assert [c["statut"] for c in s[0]["cartes"]] == ["OUT", None, "ZERO"]
+
+
+def test_joueur_en_train_de_jouer_compte_sur_ce_match():
+    """Bug du 14/11/2026 : juste après les matchs, avant la publication des scores, un joueur était recompté
+    sur son match suivant et l'équipe repassait « en attente » (modifiable), alors qu'elle est figée."""
+    import numpy as np
+    e = [{"id": "a", "le": "2026-11-13T18:00:00Z", "palier": 4, "cible": 240,
+          "cartes": [{"joueur": "x", "edition": "s", "bonus": 1.0}, {"joueur": "y", "edition": "s", "bonus": 1.0}]}]
+    matchs = [{"id": "ce_soir", "date": "2026-11-14T01:00:00Z", "projections": {"x": 40.0}},
+              {"id": "demain", "date": "2026-11-15T01:00:00Z", "projections": {"x": 42.0, "y": 30.0}}]
+    joueurs = {"x": {"nom": "X"}, "y": {"nom": "Y"}}
+    s = equipes.suivre(e, [], matchs, joueurs, "2026-11-14T03:00:00Z", np.zeros(50), 0.02)[0]
+    x = s["cartes"][0]
+    assert x["date"] == "2026-11-14T01:00:00Z" and x.get("en_match")     # compté sur le match de ce soir
+    assert s["etat"] == "en_cours"                                          # équipe figée

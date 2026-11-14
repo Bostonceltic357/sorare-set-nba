@@ -280,6 +280,7 @@ function carteJeu(c, opts = {}) {
   if (opts.nom) k.appendChild(el("div", "nom-carte", c.nom));
   if (opts.score !== false) {
     if (c.joue) k.appendChild(el("div", "score joue" + (c.points < 20 ? " nul" : c.points < 35 ? " faible" : ""), nb(c.points, 0)));
+    else if (c.en_match) k.appendChild(el("div", "score prevu", "EN JEU"));
     else if (c.date) {
       const j = jourHeure(c.date); const s = el("div", "score prevu", j.jour);
       s.appendChild(el("small", "", j.heure + (opts.projete && c.points ? " · " + nb(c.points, 0) : ""))); k.appendChild(s);

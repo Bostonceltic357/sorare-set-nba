@@ -79,7 +79,9 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
     joues: dict[str, list[dict]] = {}
     for l in historique_lignes:
         joues.setdefault(l["joueur"], []).append(l)
-    a_venir = [m for m in matchs if m["date"] > lu_le]
+    # Matchs pas encore relevés, y compris ceux déjà commencés (score pas encore publié) : un joueur en train de jouer
+    # compte sur CE match, pas sur le suivant (bug du 14/11/2026 : passage juste après les matchs de la nuit)
+    a_venir = list(matchs)
     soir = modele.soir_de(lu_le)
     resultat = []
     for e in equipes:
@@ -94,6 +96,14 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
                 total += points
                 dernier = max(dernier, joue["date"])
                 ligne.update({"joue": True, "points": round(points, 1), "date": joue["date"]})
+            elif prevu and prevu["date"] <= lu_le:
+                # match commencé, score pas encore relevé : compté sur sa projection, sans risque d'absence
+                projection = prevu["projections"].get(c["joueur"]) or 0.0
+                mus.append(projection * c["bonus"])
+                sigmas.append(modele.dispersion_carte(j.get("scores15", ()), projection, c["bonus"], c["joueur"]) if projection else 0.0)
+                absences.append(0.0)
+                dernier = max(dernier, prevu["date"])
+                ligne.update({"joue": False, "en_match": True, "points": round(projection * c["bonus"], 1), "date": prevu["date"]})
             elif prevu:
                 projection = prevu["projections"].get(c["joueur"]) or 0.0
                 mus.append(projection * c["bonus"])
@@ -118,7 +128,8 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
             q = 0.0
         else:
             q = modele.proba_avec_absences(mus, sigmas, absences, reste, residus)
-        etat = "terminee" if termine else ("en_cours" if any(x["joue"] for x in cartes) else "en_attente")
+        # Une équipe est figée dès le premier match d'un de ses joueurs (joué ou en cours)
+        etat = "terminee" if termine else ("en_cours" if any(x["joue"] or x.get("en_match") for x in cartes) else "en_attente")
         resultat.append({"id": e["id"], "le": e["le"], "palier": e.get("palier"), "cible": cible,
                          "total": round(total, 1), "reste": round(reste, 1), "q": q, "etat": etat,
                          "reussie": termine and total >= cible, "fin": dernier or None, "cartes": cartes})
