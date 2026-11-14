@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 14 novembre à 14:02** · 43 soirs de match avant la fin du set
+Mis à jour **samedi 14 novembre à 17:54** · 43 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 4 soirs résolus, 80 passages annoncés pour 114 réels · correction automatique à partir de 10 soirs
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 14 novembre à 14:02** · 43 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 30 | 0,8 € | 0,8 % |
+| William | P1 · 1 libre + 3 en jeu | 31 | 1,0 € | 1,0 % |
 | Martin | P4 · 2 libres + 2 en jeu | 59 | 5,4 € | 4,7 % |
 | Marie | P4 · 3 libres + 1 en jeu | 39 | 1,1 € | 1,1 % |
 
-Martin porte 74 % de l'espérance en euros des comptes.
+Martin porte 72 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,28 +34,28 @@ Martin porte 74 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
 
-⏳ 3 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 99 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 17 % · résultat cette nuit
+Équipe 1 · 42 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Norman Powell | dim. 02:00 | 2,5 | 27,5 |
-| Egor Dëmin | dim. 02:00 | 1,5 | 27,3 |
-| Peyton Watson | dim. 01:30 | 2,5 | 27,2 |
-| John Collins | dim. 02:00 | 2 | 26,6 |
-| Jaylen Wells | dim. 02:00 | 2 | 26,4 |
-| | | **10,5** | **135,0** |
+| Jonathan Kuminga | dim. 02:00 | 2,5 | 33,0 |
+| Ayo Dosunmu | dim. 02:00 | 3 | 31,7 |
+| Ausar Thompson | dim. 02:00 | 3 | 30,2 |
+| Aaron Gordon | dim. 01:00 | 2 | 30,0 |
+| Derik Queen | dim. 01:00 | 2 | 29,9 |
+| | | **12,5** | **154,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 30 % |
-| 2 | 🟢 1 équipe | 93 % |
-| 3 | 🟢 2 équipes | 94 % |
+| 1 | 🟢 1 équipe | 42 % |
+| 2 | 🟢 1 équipe | 95 % |
+| 3 | 🟢 2 équipes | 96 % |
 | 4 | 🟢 2 équipes | 99 % |
 
 </details>
@@ -65,9 +65,9 @@ Martin porte 74 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | LaMelo Ball ✨ | dim. 02:00 | 3 | 49,7 |
-| Kyrie Irving ✨ | dim. 01:30 | 3,5 | 42,4 |
+| Kyrie Irving ✨ | dim. 01:30 | 3,5 | 42,5 |
 | Bam Adebayo ✨ | dim. 02:00 | 3,5 | 42,1 |
-| Donovan Mitchell | dim. 01:30 | 3,5 | 41,5 |
+| Donovan Mitchell | dim. 01:30 | 3,5 | 41,4 |
 | Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,6 |
 | | | **16** | **201,4** |
 
@@ -79,13 +79,13 @@ Martin porte 74 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Egor Dëmin | 26 | 27,3 | 47 % |
-| Day'Ron Sharpe | 32 | 33,2 | 47 % |
-| Keon Ellis | 24 | 24,9 | 47 % |
+| Egor Dëmin | 26 | 27,4 | 48 % |
+| Day'Ron Sharpe | 32 | 33,3 | 48 % |
+| Keon Ellis | 24 | 25,0 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **30 💎**, 32 006 essences, **0,8 €** espérés · palier 5 : 0,8 %
+📈 D'ici la fin du set : **31 💎**, 32 330 essences, **1,0 €** espérés · palier 5 : 1,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
