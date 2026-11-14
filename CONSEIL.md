@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 14 novembre à 13:58** · 43 soirs de match avant la fin du set
+Mis à jour **samedi 14 novembre à 14:02** · 43 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 4 soirs résolus, 80 passages annoncés pour 114 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 14 novembre à 13:58** · 43 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 99 % | ⏳ garder · 36 % | ⏳ garder · 8,8 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 100 % | ⏳ garder · 36 % | ⏳ garder · 8,8 % |
 | 👥 Squad | 201 pts | 213 pts | 191 pts |
 | 🎯 Défi +7 | Ball · 61 % | Ball · 61 % | Dëmin · 47 % |
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 14 novembre à 13:58** · 43 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 40 | 3,4 € | 2,7 % |
+| William | P1 · 1 libre + 3 en jeu | 30 | 0,8 € | 0,8 % |
 | Martin | P4 · 2 libres + 2 en jeu | 59 | 5,4 € | 4,7 % |
 | Marie | P4 · 3 libres + 1 en jeu | 39 | 1,1 € | 1,1 % |
 
-Martin porte 55 % de l'espérance en euros des comptes.
+Martin porte 74 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,29 +34,29 @@ Martin porte 55 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**99 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (2 équipes)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 96 % à elles seules, comprises dans le plan.
+⏳ 3 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 86 % · résultat cette nuit
+Équipe 1 · 17 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | dim. 02:00 | 3 | 47,5 |
-| Bam Adebayo ✨ | dim. 02:00 | 3,5 | 42,1 |
-| Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,6 |
-| Day'Ron Sharpe | dim. 02:00 | 2,5 | 33,2 |
-| Rudy Gobert | dim. 02:00 | 2,5 | 33,0 |
-| | | **14** | **192,4** |
+| Norman Powell | dim. 02:00 | 2,5 | 27,5 |
+| Egor Dëmin | dim. 02:00 | 1,5 | 27,3 |
+| Peyton Watson | dim. 01:30 | 2,5 | 27,2 |
+| John Collins | dim. 02:00 | 2 | 26,6 |
+| Jaylen Wells | dim. 02:00 | 2 | 26,4 |
+| | | **10,5** | **135,0** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 86 % |
-| 2 | 🟢 2 équipes | 92 % |
-| 3 | 🟢 2 équipes | 99 % |
-| 4 | 🟢 3 équipes | 99 % |
+| 1 | 🟢 1 équipe | 30 % |
+| 2 | 🟢 1 équipe | 93 % |
+| 3 | 🟢 2 équipes | 94 % |
+| 4 | 🟢 2 équipes | 99 % |
 
 </details>
 
@@ -85,7 +85,7 @@ Martin porte 55 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 26 387 essences, **3,4 €** espérés · palier 5 : 2,7 %
+📈 D'ici la fin du set : **30 💎**, 32 006 essences, **0,8 €** espérés · palier 5 : 0,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
