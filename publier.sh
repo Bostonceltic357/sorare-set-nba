@@ -63,8 +63,8 @@ fi
 } > wrangler.toml
 
 # Jeton GitHub (recalcul après enregistrement et veille de dernière minute) : dit clairement s'il manque
-if [ -z "${GITHUB_JETON_PAGE:-}" ]; then
-  echo "::warning::Secret GITHUB_JETON_PAGE absent du dépôt : ni recalcul après enregistrement, ni veille de dernière minute."
+if [ -z "${JETON_RELANCE:-}" ]; then
+  echo "::warning::Secret JETON_RELANCE absent du dépôt : ni recalcul après enregistrement, ni veille de dernière minute."
 fi
 if [ -n "$ID" ]; then
   # Derniers essais de relance (page et robot de veille), pour voir s'ils aboutissent
@@ -74,8 +74,8 @@ if [ -n "$ID" ]; then
   # Le service ne connaît que l'empreinte du jeton tiré du mot de passe
   secret_page ECRITURE_EMPREINTE "$(python equipes.py --empreinte)"
   echo "Service des équipes : stockage $ID, prêt."
-  if [ -n "${GITHUB_JETON_PAGE:-}" ]; then
-    secret_page GITHUB_JETON "$GITHUB_JETON_PAGE"
+  if [ -n "${JETON_RELANCE:-}" ]; then
+    secret_page GITHUB_JETON "$JETON_RELANCE"
     echo "Recalcul après enregistrement : activé."
   fi
 else
@@ -90,7 +90,7 @@ essayer $WR pages deploy --branch main --commit-dirty=true
 if [ -n "$ID" ] && [ -f donnees/veilles.json ]; then
   $WR kv key put veilles --namespace-id "$ID" --path donnees/veilles.json --remote >/dev/null \
     || echo "::warning::Heures de veille non publiées."
-  if [ -n "${GITHUB_JETON_PAGE:-}" ]; then
+  if [ -n "${JETON_RELANCE:-}" ]; then
     {
       echo 'name = "set-nba-veille"'
       echo 'main = "veille.js"'
@@ -102,7 +102,7 @@ if [ -n "$ID" ] && [ -f donnees/veilles.json ]; then
       echo 'crons = ["*/5 * * * *"]'
     } > worker/wrangler.toml
     if $WR deploy --config worker/wrangler.toml >/dev/null 2>&1; then
-      printf '%s' "$GITHUB_JETON_PAGE" | $WR secret put GITHUB_JETON --config worker/wrangler.toml >/dev/null 2>&1 \
+      printf '%s' "$JETON_RELANCE" | $WR secret put GITHUB_JETON --config worker/wrangler.toml >/dev/null 2>&1 \
         && echo "Robot de veille : actif." || echo "::warning::Robot de veille installé sans son jeton GitHub."
     else
       echo "::warning::Robot de veille non installé (droit « Workers Scripts : Edit » manquant sur le jeton Cloudflare ?)."

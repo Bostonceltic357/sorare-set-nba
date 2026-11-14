@@ -37,7 +37,7 @@ function valide(equipes) {
 // rapprochés ne lancent pas des passages en rafale.
 // Renvoie { ok, raison } : la page affiche la raison si le recalcul n'est pas parti (jeton absent, refusé…).
 async function relancer(env, compte) {
-  if (!env.GITHUB_JETON) return { ok: false, raison: "jeton GitHub absent de Cloudflare (secret GITHUB_JETON_PAGE)" };
+  if (!env.GITHUB_JETON) return { ok: false, raison: "jeton GitHub absent de Cloudflare (secret JETON_RELANCE du dépôt)" };
   const r = await fetch("https://api.github.com/repos/Bostonceltic357/sorare-set-nba/actions/workflows/passage.yml/dispatches", {
     method: "POST",
     headers: { Authorization: "Bearer " + env.GITHUB_JETON, Accept: "application/vnd.github+json",
