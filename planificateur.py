@@ -292,7 +292,8 @@ def planifier_avec_options(cartes: list[dict], joueurs: dict, matchs: list[dict]
 
     def plan(annulees, refaire, variantes, duree_max=None):
         gardees = [e for e in en_cours if e not in annulees] + ([] if refaire else en_attente)
-        vies = vies_libres + (len(en_attente) if refaire else 0)
+        # 4 vies au plus par palier : des équipes enregistrées en trop dans la page ne créent pas de vies
+        vies = min(4, vies_libres + (len(en_attente) if refaire else 0))
         if W is not None:
             if duree_max == 1:              # option rapide : tout résolu cette nuit, le plus de chance possible
                 return planifier(cartes, joueurs, matchs, lu_le, palier, cible, vies, V, r, residus, absence_par_jour,

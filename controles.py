@@ -72,6 +72,14 @@ def verifier(sortie: dict) -> list[str]:
                 j.split("-")[0].capitalize(), ed, en_meme_temps, nombre.get((j, ed), 1)))
             break
 
+    # 8. Plus d'équipes enregistrées dans la page que d'équipes engagées dans Sorare (doublons d'enregistrement)
+    lu8 = sortie.get("etat_lu") or {}
+    en_jeu_page = [s for s in sortie.get("equipes") or [] if s.get("etat") != "terminee"
+                   and (not s.get("palier") or s.get("palier") == lu8.get("palier"))]
+    if lu8.get("engagees") is not None and len(en_jeu_page) > lu8["engagees"]:
+        anomalies.append("%d équipes enregistrées dans la page pour %d engagées dans Sorare : retire celles en trop" % (
+            len(en_jeu_page), lu8["engagees"]))
+
     # 7. Équipe d'un palier déjà franchi encore comptée en jeu (cas Martin, 13/11)
     lu = sortie.get("etat_lu") or {}
     for s in sortie.get("equipes") or []:

@@ -186,7 +186,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                                                         v, r, residus, cfg["absence_par_jour"], cache=cache_plan, sim=sim_plan,
                                                         W=W, soirs_restants=soirs_restants)
         gardees = [e for e in en_jeu if e["id"] not in meilleur["annuler"] + meilleur["refaire"]]
-        vies_plan = lu[1] + len(meilleur["refaire"])
+        vies_plan = min(4, lu[1] + len(meilleur["refaire"]))
         plafond = planificateur.planifier(cartes_libres, joueurs, matchs, lu_le, lu[0], cible, vies_plan, v, r, residus,
                                           cfg["absence_par_jour"], critere="chance", en_jeu=gardees, variantes=1,
                                           cache=cache_plan, sim=sim_plan, largeur=1)
