@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 12:26** · 42 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 12:36** · 42 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 15 novembre à 12:26** · 42 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 90 % | ⏳ garder · 29 % | ⏳ garder · 48 % |
+| 🔥 Hot Streak | ⏳ garder · 98 % | ⏳ garder · 29 % | ⏳ garder · 48 % |
 | 👥 Squad | 196 pts | 210 pts | 196 pts |
 | 🎯 Défi +7 | Walker · 71 % | Walker · 71 % | White · 63 % |
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 12:26** · 42 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 2 libres + 2 en jeu | 49 | 3,5 € | 3,5 % |
+| William | P2 · 1 libre + 3 en jeu | 44 | 4,4 € | 3,4 % |
 | Martin | P4 · 1 libre + 2 en jeu | 63 | 23,2 € | 18 % |
 | Marie | P4 · 3 libres + 1 en jeu | 42 | 3,3 € | 2,9 % |
 
-Martin porte 77 % de l'espérance en euros des comptes.
+Martin porte 75 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,33 +30,24 @@ Martin porte 77 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**⏳ Le plan : rien de plus ce soir**
 
-**90 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
+**98 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 85 % à elles seules, comprises dans le plan.
+⏳ 3 équipes déjà en jeu gardées : 91 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 36 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Karl-Anthony Towns | lun. 00:00 | 4 | 40,5 |
-| Walker Kessler | dim. 22:00 | 3,5 | 36,5 |
-| Keyonte George | dim. 23:00 | 3 | 36,4 |
-| Paul George | lun. 00:00 | 3,5 | 34,8 |
-| Reed Sheppard ✨ | lun. 01:00 | 2 | 31,9 |
-| | | **16** | **180,1** |
+Ensuite, si rien n'est passé : lundi 16 → Davis, Ball, Clingan, Boozer, Suggs (78 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 36 % |
+| 1 | 🟡 attendre | 74 % |
 | 2 | 🟢 1 équipe | 80 % |
 | 3 | 🟢 1 équipe | 94 % |
-| 4 | 🟢 2 équipes | 95 % |
+| 4 | 🟢 2 équipes | 94 % |
 
 </details>
 
@@ -85,7 +76,7 @@ Martin porte 77 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 26 328 essences, **3,5 €** espérés · palier 5 : 3,5 %
+📈 D'ici la fin du set : **44 💎**, 24 530 essences, **4,4 €** espérés · palier 5 : 3,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
