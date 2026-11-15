@@ -79,3 +79,27 @@ Mesuré sur la saison 2025-26 (11 000 à 14 000 matchs) plutôt que supposé.
 | 21 | Recalculs d'étoiles (lundi et vendredi selon des sources tierces) ? | Aucun changement relevé depuis le 10 novembre | À exploiter après le premier recalcul observé (équipe engagée avant une hausse). |
 | 22 | Quota GitHub (2 000 min/mois) ? | Estimé ~1 900-2 000 min/mois | Passages doublés de 07:37 et 18:43 retirés ; états réglables à la main limités au palier lu (−1 min par passage). |
 | 23 | Faut-il acheter des packs ? | Chaque lundi (`budgets.py`) : gain espéré d'un pack or par compte (joueurs 4 étoiles et plus refaits aux paliers 4 à 6). 13 novembre : William +1,68 € pour 1 € de gemmes (acheter), Martin −0,44 € (il a déjà les cartes qui comptent), Marie +0,92 € | Conseil affiché sur la page quand le pack rapporte au moins 0,50 € de plus que les gemmes. |
+
+## Quatrième audit — 15 novembre 2026 : le cadre, règle par règle
+
+Question : au-delà de la justesse des calculs, le moteur exploite-t-il tout ce que les règles permettent ?
+Déclencheur : la stratégie « deux paliers dans la nuit » trouvée par le joueur (palier 2 : 92 % contre 93 %, et 39 % de chances de démarrer le palier 3 dès 01:00 avec 4 vies neuves).
+Cause de l'angle mort : le moteur raisonne soir par soir ; le jeu se joue heure par heure.
+
+| Règle | Ce qu'elle permet | Exploité ? | Levier |
+| :-- | :-- | :-- | :-- |
+| Un palier passé annule sans coût les autres équipes du palier et libère leurs cartes | Équipes de secours gratuites ; enchaîner le palier suivant dès la résolution | En partie (annulation comptée), pas l'enchaînement | **L1** : palier suivant au milieu de la nuit (équipe précoce + secours + gros joueurs tardifs réservés) |
+| Une équipe se résout ~5 min après son dernier match | Résolution à heure connue, pas le lendemain matin | Non (granularité : le soir) | L1 |
+| Une équipe se fige au premier match d'un de ses joueurs | Fenêtre de modification jusqu'à ce match | Non | **L2** : regrouper les joueurs par heure de match, pour que les équipes tardives restent modifiables jusqu'à leur premier match (forfait de dernière minute corrigé par la veille). Absence surprise : ~2,4 % par joueur et par match, soit ~11 % des équipes de 5 touchées. |
+| Une carte compte sur le prochain match de son joueur après l'engagement | Choisir le match compté par l'heure d'engagement (engager après le début d'un match = compter le suivant) | Non (fenêtres à 11:00 UTC) | **L3** : équipes engagées en cours de nuit, mêlant matchs tardifs du soir et matchs du lendemain |
+| Les essences ne servent qu'aux packs bronze | Valeur gratuite | Non vérifié | **L4** : dépenser les essences en packs bronze dès qu'elles sont là (Icon 0,1 %, Star 1,5 %, doublons utiles) |
+| Les gemmes achètent des packs ; une carte sert d'autant plus qu'elle arrive tôt | Acheter dès 50 gemmes | Conseil le lundi seulement | **L5** : conseil de pack à chaque passage |
+| Projections et blessures se précisent jusqu'au match | S'engager le plus tard possible | En partie (veille) | **L6** : « à faire avant HH:MM » sur chaque équipe (heure de son premier match) |
+| Étoiles recalculées (lundi et vendredi selon des tiers) | Engager avant une hausse d'étoiles | Non observé | L7 : à étudier au premier recalcul relevé |
+| Gemmes conservées au set suivant, cartes perdues | La valeur de la gemme peut monter en fin de set | Gemme à 0,02 € | L8 : revoir la valeur de la gemme près du 6 janvier |
+| Comptes indépendants, pas d'échange de cartes | — | — | Aucun levier |
+| Corrélations entre joueurs | Empiler un match | Mesuré : nulles | Écarté (audit 17) |
+
+Fréquence de L1 (8 soirs du 15 au 22 novembre) : coupure exploitable à une heure d'éveil le 15 (2 matchs puis 3), le 21 (1 puis 5) et le 22 (1 puis 5) ; en semaine, coupures vers 03:40-04:10 seulement.
+
+Priorité : L1 + L2 + L3 forment un seul chantier, le **moteur à l'heure** (le plan raisonne en heures de match : enchaînement de paliers, équipes regroupées par heure, match compté choisi par l'heure d'engagement). Puis L6, L5, L4 (action du joueur), L7 et L8 à leur moment.
