@@ -56,8 +56,9 @@ def verifier(sortie: dict) -> list[str]:
         nombre[(g["joueur"], g["edition"])] = nombre.get((g["joueur"], g["edition"]), 0) + g.get("nombre", 1)
     soir_actuel = (p.get("soirs") or [None])[0]
     periodes = []                       # (début, fin, joueur, édition)
+    remplacees = set(p.get("refaire") or []) | set(p.get("annuler") or [])     # refaites ou annulées : leurs cartes se libèrent
     for s in sortie.get("equipes") or []:
-        if s.get("etat") != "terminee":
+        if s.get("etat") != "terminee" and s.get("id") not in remplacees:
             fin = modele.soir_de(s["fin"]) if s.get("fin") else soir_actuel
             for c in s["cartes"]:          # une carte reste bloquée jusqu'au résultat de son équipe, même jouée
                 periodes.append((soir_actuel or "", fin or "", c["joueur"], c.get("edition")))

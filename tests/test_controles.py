@@ -81,3 +81,12 @@ def test_equipe_d_un_palier_franchi():
     s = bon_compte()
     s["equipes"] = [{"etat": "en_cours", "palier": 3, "fin": "2026-11-14T03:00:00Z", "cartes": []}]
     assert any("palier déjà franchi" in a for a in controles.verifier(s))
+
+
+def test_equipe_a_refaire_ne_bloque_pas_ses_cartes():
+    s = bon_compte()
+    s["equipes"] = [{"id": "x", "etat": "en_attente", "palier": 4, "fin": "2026-11-14T03:00:00Z",
+                     "cartes": [{"joueur": "a", "edition": "standard_base"}]}]
+    assert any("utilisée" in a for a in controles.verifier(s))
+    s["plan"]["refaire"] = ["x"]                     # l'équipe en attente sera refaite : sa carte « a » se libère
+    assert not any("utilisée" in a for a in controles.verifier(s))

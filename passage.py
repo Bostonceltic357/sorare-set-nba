@@ -78,6 +78,38 @@ def lineup_pour_la_page(l: dict, joueurs: dict, matchs_par_id: dict) -> dict:
             "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
 
 
+def plan_impose(alias, lu, lu_le, cartes, joueurs, matchs, residus, suivies, matchs_par_id):
+    """Plan choisi par le joueur pour un soir (donnees/plan_impose.json) : ses équipes à la place du plan calculé.
+
+    Valable seulement le soir et au palier indiqués. Les équipes en attente enregistrées sont à refaire (sans coût).
+    Si un joueur imposé n'est plus jouable (forfait, pas de match), le plan calculé reprend la main.
+    """
+    chemin = os.path.join(RACINE, "donnees", "plan_impose.json")
+    if not lu or not os.path.exists(chemin):
+        return None
+    with open(chemin, encoding="utf-8") as f:
+        p = json.load(f).get(alias)
+    if not p or p.get("soir") != modele.soir_de(lu_le) or int(p.get("palier", 0)) != lu[0]:
+        return None
+    soir, cible = p["soir"], CIBLES[lu[0]]
+    equipes = []
+    for eq in p["equipes"]:
+        cands, _ = modele.candidats_du_soir([dict(c) for c in eq], joueurs, matchs, soir, apres=lu_le)
+        if len(cands) != len(eq):
+            return None
+        mus = [c["mu"] for c in cands]
+        q = modele.proba_avec_absences(mus, [c["sigma"] for c in cands], [c.get("absence", 0.0) for c in cands], cible, residus)
+        l = {"q": q, "total": sum(mus), "etoiles": sum(c["etoiles"] for c in cands), "cartes": cands}
+        equipes.append({**lineup_pour_la_page(l, joueurs, matchs_par_id), "q": q, "debut": soir, "fin": soir, "ce_soir": True})
+    rate = 1.0
+    for e in equipes:
+        rate *= 1 - e["q"]
+    refaire = [e["id"] for e in suivies if e["etat"] == "en_attente"]
+    return {"equipes": equipes, "chance": 1 - rate, "refaire": refaire, "annuler": [], "change": bool(refaire),
+            "vies_gardees": 0, "nb_en_jeu": 0, "impose": p.get("note", "Plan choisi par toi."), "budget": None, "courbe": None,
+            "rapide": None}
+
+
 def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: dict, matchs: list[dict],
                   jours_de_match: list[str], lu_le: str, h: dict, cfg: dict, entrees_engages: dict | None = None,
                   equipes_saisies: list[dict] | None = None) -> dict:
@@ -173,6 +205,13 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                        "vies_gardees": vies_plan - len(meilleur["rapide"]["equipes"])} if meilleur.get("rapide") else None,
         }
 
+
+    # Plan imposé par le joueur pour un soir précis (donnees/plan_impose.json), à la place du plan calculé
+    impose = plan_impose(alias, lu, lu_le, cartes_libres, joueurs, matchs, residus, suivies, matchs_par_id)
+    if impose is not None:
+        plan = {**(plan or {"palier": lu[0], "vies": lu[1], "soirs": soirs_plan, "rapide": None, "plafond": None,
+                            "plafond_equipes": 0, "chance_en_jeu": 0.0, "en_jeu": [], "noms": {}, "garder_tel_quel": {"chance": 0.0}}),
+                **impose}
 
     # Mode Squad : indépendant du Hot Streak, mêmes cartes possibles, meilleur total attendu de la journée
     squad = None

@@ -429,6 +429,13 @@ const sVies = n => n + " vie" + (n > 1 ? "s" : "");
 // `mesEquipes` : dessine « Mes équipes », juste sous le message quand des équipes sont suivies, sinon après les propositions.
 function vueConseil(c, z, mesEquipes) {
   const enHaut = equipesVisibles(c).length > 0;
+  // Plan choisi par le joueur pour ce soir (donnees/plan_impose.json)
+  if (c.plan && c.plan.impose && !etatChoisi[c.alias]) {
+    const a = el("div", "panneau"); a.appendChild(el("div", "titre-centre", "🎯 Ton plan pour ce soir"));
+    a.appendChild(el("div", "note", c.plan.impose));
+    a.appendChild(el("div", "note", "Dans Sorare, transforme tes équipes en attente pour qu'elles correspondent aux équipes ci-dessous (modification gratuite) et engage les autres, puis valide ici."));
+    z.appendChild(a);
+  }
   // Équipes engagées dans Sorare mais pas enregistrées ici : le plan ne connaît pas leurs cartes
   const lu = c.etat_lu || {}, suiviesEnJeu = (c.equipes || []).filter(e => e.etat !== "terminee" && (!e.palier || e.palier === lu.palier)).length;
   if (!etatChoisi[c.alias] && (lu.engagees || 0) > suiviesEnJeu) {

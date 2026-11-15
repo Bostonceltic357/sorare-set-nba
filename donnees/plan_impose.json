@@ -1,0 +1,137 @@
+{
+ "William": {
+  "soir": "2026-11-15",
+  "palier": 2,
+  "note": "Plan choisi par toi : deux paliers dans la nuit. L'équipe 1 finit vers 00:40 ; si elle passe, les 3 autres s'annulent sans coût et William commence le palier 3 dès 01:00 avec Johnson, Davis, Durant… Si tu dors, rien n'est perdu : 92 % de passer le palier 2 cette nuit.",
+  "equipes": [
+   [
+    {
+     "joueur": "tyrese-maxey-20001104",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Tyrese Maxey"
+    },
+    {
+     "joueur": "devin-booker-19961030",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Devin Booker"
+    },
+    {
+     "joueur": "walker-kessler-20010726",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Walker Kessler"
+    },
+    {
+     "joueur": "vj-edgecombe-20050730",
+     "edition": "shiny_base",
+     "bonus": 1.05,
+     "nom": "VJ Edgecombe"
+    },
+    {
+     "joueur": "jalen-green-20020209",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Jalen Green"
+    }
+   ],
+   [
+    {
+     "joueur": "karl-anthony-towns-19951115",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Karl-Anthony Towns"
+    },
+    {
+     "joueur": "kyrie-irving-19920323",
+     "edition": "holo_base",
+     "bonus": 1.1,
+     "nom": "Kyrie Irving"
+    },
+    {
+     "joueur": "brandon-miller-20021122",
+     "edition": "holo_base",
+     "bonus": 1.1,
+     "nom": "Brandon Miller"
+    },
+    {
+     "joueur": "keyonte-george-20031108",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Keyonte George"
+    },
+    {
+     "joueur": "stephon-castle-20041101",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Stephon Castle"
+    }
+   ],
+   [
+    {
+     "joueur": "paul-george-19900502",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Paul George"
+    },
+    {
+     "joueur": "darryn-peterson-20070117",
+     "edition": "shiny_base",
+     "bonus": 1.05,
+     "nom": "Darryn Peterson"
+    },
+    {
+     "joueur": "miles-bridges-19980321",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Miles Bridges"
+    },
+    {
+     "joueur": "deaaron-fox-19971220",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "De'Aaron Fox"
+    },
+    {
+     "joueur": "immanuel-quickley-19990617",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Immanuel Quickley"
+    }
+   ],
+   [
+    {
+     "joueur": "jalen-johnson-20011218",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Jalen Johnson"
+    },
+    {
+     "joueur": "anthony-davis-19930311",
+     "edition": "shiny_variant_1",
+     "bonus": 1.15,
+     "nom": "Anthony Davis"
+    },
+    {
+     "joueur": "kevin-durant-19880929",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Kevin Durant"
+    },
+    {
+     "joueur": "isaiah-hartenstein-19980505",
+     "edition": "holo_base",
+     "bonus": 1.1,
+     "nom": "Isaiah Hartenstein"
+    },
+    {
+     "joueur": "jared-mccain-20040220",
+     "edition": "standard_base",
+     "bonus": 1.0,
+     "nom": "Jared McCain"
+    }
+   ]
+  ]
+ }
+}
