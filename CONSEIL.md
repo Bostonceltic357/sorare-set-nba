@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 10:52** · 43 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 10:56** · 43 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 15 novembre à 10:52** · 43 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 69 % | 🟠 changer les équipes en jeu · 28 % | ⏳ garder · 47 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 83 % | 🟢 1 équipe · 28 % | ⏳ garder · 47 % |
 | 👥 Squad | 196 pts | 210 pts | 196 pts |
 | 🎯 Défi +7 | Walker · 71 % | Walker · 71 % | White · 63 % |
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 10:52** · 43 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 4 libres | 67 | 13,5 € | 10 % |
-| Martin | P4 · 1 libre + 2 en jeu | 63 | 23,2 € | 18 % |
+| William | P2 · 3 libres + 1 en jeu | 53 | 7,2 € | 5,9 % |
+| Martin | P4 · 2 libres + 1 en jeu | 70 | 36,4 € | 25 % |
 | Marie | P4 · 3 libres + 1 en jeu | 42 | 3,2 € | 2,9 % |
 
-Martin porte 58 % de l'espérance en euros des comptes.
+Martin porte 78 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,31 +30,33 @@ Martin porte 58 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**69 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**83 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 69 % · résultat cette nuit
+⏳ 1 équipe déjà en jeu gardée : 64 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 52 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson | lun. 02:00 | 4 | 48,4 |
-| Anthony Davis ✨ | lun. 01:00 | 4 | 48,2 |
-| Brandon Miller ✨ | dim. 22:30 | 3 | 40,1 |
-| Kevin Durant | lun. 01:00 | 3 | 37,5 |
-| Jared McCain | lun. 03:00 | 2 | 32,5 |
-| | | **16** | **206,7** |
+| Tyrese Maxey | dim. 19:00 | 4 | 42,7 |
+| Kyrie Irving ✨ | lun. 00:00 | 3,5 | 40,2 |
+| Devin Booker | dim. 22:00 | 3,5 | 40,0 |
+| Isaiah Hartenstein ✨ | lun. 03:00 | 2,5 | 34,6 |
+| Stephon Castle | dim. 23:00 | 2,5 | 34,4 |
+| | | **16** | **191,9** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 69 % |
-| 2 | 🟢 2 équipes | 86 % |
-| 3 | 🟢 2 équipes | 97 % |
-| 4 | 🟢 3 équipes | 98 % |
+| 1 | 🟢 1 équipe | 52 % |
+| 2 | 🟢 1 équipe | 86 % |
+| 3 | 🟢 2 équipes | 91 % |
+| 4 | 🟢 2 équipes | 97 % |
 
 </details>
 
@@ -83,7 +85,7 @@ Martin porte 58 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **67 💎**, 29 322 essences, **13,5 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **53 💎**, 27 705 essences, **7,2 €** espérés · palier 5 : 5,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
