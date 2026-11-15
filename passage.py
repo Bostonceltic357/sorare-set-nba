@@ -92,9 +92,11 @@ def plan_impose(alias, lu, lu_le, cartes, joueurs, matchs, residus, suivies, mat
     if not p or p.get("soir") != modele.soir_de(lu_le) or int(p.get("palier", 0)) != lu[0]:
         return None
     soir, cible = p["soir"], CIBLES[lu[0]]
+    photos = {(c["joueur"], c["edition"]): c.get("photo") for c in cartes}
     equipes = []
     for eq in p["equipes"]:
-        cands, _ = modele.candidats_du_soir([dict(c) for c in eq], joueurs, matchs, soir, apres=lu_le)
+        avec_photo = [{**c, "photo": photos.get((c["joueur"], c["edition"]))} for c in eq]
+        cands, _ = modele.candidats_du_soir(avec_photo, joueurs, matchs, soir, apres=lu_le)
         if len(cands) != len(eq):
             return None
         mus = [c["mu"] for c in cands]
