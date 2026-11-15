@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 21:25** · 42 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 21:55** · 42 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 21:25** · 42 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 0 libre + 4 en jeu | 43 | 4,2 € | 3,9 % |
+| William | P2 · 0 libre + 4 en jeu | 41 | 3,1 € | 2,8 % |
 | Martin | P4 · 1 libre + 2 en jeu | 64 | 25,4 € | 19 % |
 | Marie | P4 · 3 libres + 1 en jeu | 42 | 2,8 € | 2,8 % |
 
-Martin porte 78 % de l'espérance en euros des comptes.
+Martin porte 81 % de l'espérance en euros des comptes.
 
 ---
 
@@ -74,7 +74,7 @@ Martin porte 78 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 24 306 essences, **4,2 €** espérés · palier 5 : 3,9 %
+📈 D'ici la fin du set : **41 💎**, 23 039 essences, **3,1 €** espérés · palier 5 : 2,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -235,4 +235,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 1502 cas (103 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 1517 cas (105 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
