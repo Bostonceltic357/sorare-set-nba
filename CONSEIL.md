@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 21:55** · 42 soirs de match avant la fin du set
+Mis à jour **lundi 16 novembre à 00:05** · 42 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 15 novembre à 21:55** · 42 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 91 % | ⏳ garder · 27 % | ⏳ garder · 45 % |
-| 👥 Squad | 196 pts | 207 pts | 192 pts |
-| 🎯 Défi +7 | White · 62 % | Walker · 71 % | White · 62 % |
+| 🔥 Hot Streak | ⏳ garder · 78 % | ⏳ garder · 42 % | ⏳ garder · 45 % |
+| 👥 Squad | 188 pts | 202 pts | 185 pts |
+| 🎯 Défi +7 | Sheppard · 54 % | Sheppard · 54 % | Sheppard · 54 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 21:55** · 42 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 0 libre + 4 en jeu | 41 | 3,1 € | 2,8 % |
-| Martin | P4 · 1 libre + 2 en jeu | 64 | 25,4 € | 19 % |
-| Marie | P4 · 3 libres + 1 en jeu | 42 | 2,8 € | 2,8 % |
+| William | P2 · 0 libre + 4 en jeu | 41 | 3,3 € | 2,6 % |
+| Martin | P4 · 1 libre + 2 en jeu | 57 | 20,9 € | 16 % |
+| Marie | P4 · 3 libres + 1 en jeu | 40 | 2,8 € | 2,4 % |
 
-Martin porte 81 % de l'espérance en euros des comptes.
+Martin porte 78 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,47 +34,47 @@ Martin porte 81 % de l'espérance en euros des comptes.
 
 **⏳ Le plan : rien de plus ce soir**
 
-**91 %** de passer le palier avec ce plan · plafond 91 % en jouant tout (4 équipes)
+**78 %** de passer le palier avec ce plan · plafond 78 % en jouant tout (4 équipes)
 
-⏳ 4 équipes déjà en jeu gardées : 91 % à elles seules, comprises dans le plan.
+⏳ 4 équipes déjà en jeu gardées : 78 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 74 % |
-| 2 | 🟢 1 équipe | 79 % |
+| 2 | 🟢 1 équipe | 78 % |
 | 3 | 🟢 1 équipe | 93 % |
-| 4 | 🟢 2 équipes | 94 % |
+| 4 | 🟢 1 équipe | 95 % |
 
 </details>
 
-### 👥 Squad · dimanche 15 · 196 pts attendus
+### 👥 Squad · dimanche 15 · 188 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | lun. 01:00 | 4 | 48,4 |
 | Jalen Johnson | lun. 02:00 | 4 | 48,4 |
-| Brandon Miller ✨ | dim. 22:30 | 3 | 40,0 |
-| Devin Booker | dim. 22:00 | 3,5 | 39,9 |
-| Coby White ✨ | dim. 22:30 | 1,5 | 30,8 |
-| | | **16** | **195,6** |
+| Kevin Durant | lun. 01:00 | 3 | 37,5 |
+| Isaiah Hartenstein ✨ | lun. 03:00 | 2,5 | 32,5 |
+| Reed Sheppard ✨ | lun. 01:00 | 2 | 32,0 |
+| | | **15,5** | **187,9** |
 
-### 🎯 Défi +7 · Coby White
+### 🎯 Défi +7 · Reed Sheppard
 
-**62 %** de réussir · objectif **23 pts** (L10 16) · projeté 29,3 · dim. 22:30 @ LA Clippers
+**54 %** de réussir · objectif **27 pts** (L10 20) · projeté 30,4 · lun. 01:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Reed Sheppard | 27 | 30,4 | 54 % |
-| Jalen Green | 27 | 29,4 | 49 % |
-| Mikal Bridges | 24 | 25,6 | 49 % |
+| Jalen Johnson | 47 | 48,4 | 47 % |
+| Jared McCain | 30 | 30,2 | 44 % |
+| CJ McCollum | 32 | 30,9 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 23 039 essences, **3,1 €** espérés · palier 5 : 2,8 %
+📈 D'ici la fin du set : **41 💎**, 22 731 essences, **3,3 €** espérés · palier 5 : 2,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -101,49 +101,51 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
+**⏳ Le plan : rien de plus ce soir**
 
-**27 %** de passer le palier avec ce plan · plafond 53 % en jouant tout (3 équipes)
+**42 %** de passer le palier avec ce plan · plafond 51 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 27 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 25 % à elles seules, comprises dans le plan.
+
+Ensuite, si rien n'est passé : lundi 16 → Mitchell, Ball, Davis, Lillard, Thompson (24 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 13 % |
-| 2 | 🟡 attendre | 37 % |
-| 3 | 🔵 1 équipe | 45 % |
-| 4 | 🔵 1 équipe | 49 % |
+| 1 | 🔵 1 équipe | 21 % |
+| 2 | 🟡 attendre | 31 % |
+| 3 | 🟡 attendre | 49 % |
+| 4 | 🟡 attendre | 53 % |
 
 </details>
 
-### 👥 Squad · dimanche 15 · 207 pts attendus
+### 👥 Squad · dimanche 15 · 202 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | lun. 03:00 | 4,5 | 51,7 |
-| Jalen Johnson ✨ | lun. 02:00 | 4 | 50,9 |
-| Anthony Davis ✨ | lun. 01:00 | 4 | 48,3 |
+| Jalen Johnson ✨ | lun. 02:00 | 4 | 50,8 |
+| Anthony Davis ✨ | lun. 01:00 | 4 | 48,4 |
+| Onyeka Okongwu ✨ | lun. 02:00 | 3,5 | 42,9 |
 | Amen Thompson ✨ | lun. 01:00 | 2,5 | 39,6 |
-| Jabari Walker | dim. 19:00 | 1 | 26,9 |
-| | | **16** | **206,8** |
+| Jared McCain ✨ | lun. 03:00 | 2 | 31,8 |
+| | | **16** | **202,2** |
 
-### 🎯 Défi +7 · Jabari Walker
+### 🎯 Défi +7 · Reed Sheppard
 
-**71 %** de réussir · objectif **20 pts** (L10 11) · projeté 26,9 · dim. 19:00 vs Indiana Pacers
+**54 %** de réussir · objectif **27 pts** (L10 20) · projeté 30,4 · lun. 01:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Coby White | 23 | 29,3 | 62 % |
-| Dean Wade | 22 | 25,5 | 58 % |
-| Reed Sheppard | 27 | 30,4 | 54 % |
+| Amen Thompson | 35 | 37,8 | 53 % |
+| Jalen Johnson | 47 | 48,4 | 47 % |
+| Jared McCain | 30 | 30,2 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **64 💎**, 23 245 essences, **25,4 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **57 💎**, 21 144 essences, **20,9 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -172,7 +174,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**45 %** de passer le palier avec ce plan · plafond 53 % en jouant tout (4 équipes)
+**45 %** de passer le palier avec ce plan · plafond 54 % en jouant tout (4 équipes)
 
 ⏳ 1 équipe déjà en jeu gardée : 19 % à elles seules, comprises dans le plan.
 
@@ -183,38 +185,38 @@ Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 11 % |
-| 2 | 🟡 attendre | 22 % |
-| 3 | 🟡 attendre | 27 % |
-| 4 | 🟡 attendre | 31 % |
+| 2 | 🟡 attendre | 23 % |
+| 3 | 🟡 attendre | 28 % |
+| 4 | 🟡 attendre | 33 % |
 
 </details>
 
-### 👥 Squad · dimanche 15 · 192 pts attendus
+### 👥 Squad · dimanche 15 · 185 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | lun. 03:00 | 4,5 | 51,7 |
-| Jayson Tatum | lun. 00:00 | 4,5 | 44,0 |
-| Amen Thompson | lun. 01:00 | 2,5 | 37,7 |
-| Keyonte George | dim. 23:00 | 3 | 36,7 |
-| Coby White ✨ | dim. 22:30 | 1,5 | 32,3 |
-| | | **16** | **191,9** |
+| Shai Gilgeous-Alexander | lun. 03:00 | 4,5 | 51,8 |
+| Alperen Şengün | lun. 01:00 | 4,5 | 41,7 |
+| Amen Thompson | lun. 01:00 | 2,5 | 37,8 |
+| Reed Sheppard ✨ | lun. 01:00 | 2 | 32,0 |
+| Jared McCain ✨ | lun. 03:00 | 2 | 31,8 |
+| | | **15,5** | **184,6** |
 
-### 🎯 Défi +7 · Coby White
+### 🎯 Défi +7 · Reed Sheppard
 
-**62 %** de réussir · objectif **23 pts** (L10 16) · projeté 29,3 · dim. 22:30 @ LA Clippers
+**54 %** de réussir · objectif **27 pts** (L10 20) · projeté 30,4 · lun. 01:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Dean Wade | 22 | 25,5 | 58 % |
-| Reed Sheppard | 27 | 30,4 | 54 % |
-| Amen Thompson | 35 | 37,7 | 53 % |
+| Amen Thompson | 35 | 37,8 | 53 % |
+| Jared McCain | 30 | 30,2 | 44 % |
+| Shai Gilgeous-Alexander | 52 | 51,8 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 28 041 essences, **2,8 €** espérés · palier 5 : 2,8 %
+📈 D'ici la fin du set : **40 💎**, 25 592 essences, **2,8 €** espérés · palier 5 : 2,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
