@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 17:27** · 42 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 17:55** · 42 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 15 novembre à 17:27** · 42 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟠 changer les équipes en jeu · 92 % | ⏳ garder · 29 % | ⏳ garder · 48 % |
+| 🔥 Hot Streak | 🟢 4 équipes · 92 % | ⏳ garder · 29 % | ⏳ garder · 48 % |
 | 👥 Squad | 196 pts | 210 pts | 196 pts |
 | 🎯 Défi +7 | Walker · 71 % | Walker · 71 % | White · 63 % |
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 17:27** · 42 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 4 libres | 45 | 3,3 € | 3,3 % |
+| William | P2 · 4 libres | 66 | 13,2 € | 11 % |
 | Martin | P4 · 1 libre + 2 en jeu | 64 | 25,2 € | 19 % |
 | Marie | P4 · 3 libres + 1 en jeu | 42 | 3,5 € | 3,2 % |
 
-Martin porte 79 % de l'espérance en euros des comptes.
+Martin porte 60 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,15 +32,9 @@ Martin porte 79 % de l'espérance en euros des comptes.
 
 ❤️ 4 vies libres
 
-**🟠 Change tes équipes en jeu** : 93 % → **92 %** de passer le palier
-
-- Refais l'équipe en attente Johnson, Davis, Miller, Durant, McCain (sans coût) avec les équipes ci-dessous.
-- Refais l'équipe en attente Maxey, Irving, Booker, Hartenstein, Castle (sans coût) avec les équipes ci-dessous.
-- Refais l'équipe en attente Towns, Kessler, George, George, Sheppard (sans coût) avec les équipes ci-dessous.
-
 **🟢 Le plan : 4 équipes ce soir**
 
-**92 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (7 équipes)
+**92 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
 Équipe 1 · 39 % · résultat cette nuit
 
@@ -90,10 +84,10 @@ Martin porte 79 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 74 % |
-| 2 | 🟢 1 équipe | 80 % |
-| 3 | 🟢 1 équipe | 94 % |
-| 4 | 🟢 2 équipes | 94 % |
+| 1 | 🟢 1 équipe | 69 % |
+| 2 | 🟢 2 équipes | 86 % |
+| 3 | 🟢 2 équipes | 96 % |
+| 4 | 🟢 3 équipes | 98 % |
 
 </details>
 
@@ -122,7 +116,7 @@ Martin porte 79 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 24 484 essences, **3,3 €** espérés · palier 5 : 3,3 %
+📈 D'ici la fin du set : **66 💎**, 29 476 essences, **13,2 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
