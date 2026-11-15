@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 11:07** · 43 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 11:11** · 43 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 15 novembre à 11:07** · 43 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 88 % | 🟢 1 équipe · 28 % | ⏳ garder · 47 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 83 % | 🟠 changer les équipes en jeu · 28 % | ⏳ garder · 47 % |
 | 👥 Squad | 196 pts | 210 pts | 196 pts |
 | 🎯 Défi +7 | Walker · 71 % | Walker · 71 % | White · 63 % |
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 11:07** · 43 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 2 libres + 2 en jeu | 48 | 3,8 € | 3,8 % |
-| Martin | P4 · 2 libres + 1 en jeu | 70 | 36,4 € | 25 % |
+| William | P2 · 3 libres + 1 en jeu | 53 | 7,2 € | 5,9 % |
+| Martin | P4 · 1 libre + 2 en jeu | 63 | 23,2 € | 18 % |
 | Marie | P4 · 3 libres + 1 en jeu | 42 | 3,2 € | 2,9 % |
 
-Martin porte 84 % de l'espérance en euros des comptes.
+Martin porte 69 % de l'espérance en euros des comptes.
 
 ---
 
