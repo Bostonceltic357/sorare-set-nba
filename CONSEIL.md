@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 14:04** · 42 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 17:27** · 42 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 14:04** · 42 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 1 libre + 3 en jeu | 44 | 4,6 € | 3,6 % |
-| Martin | P4 · 1 libre + 2 en jeu | 63 | 23,2 € | 18 % |
-| Marie | P4 · 3 libres + 1 en jeu | 42 | 3,3 € | 3,0 % |
+| William | P2 · 4 libres | 45 | 3,3 € | 3,3 % |
+| Martin | P4 · 1 libre + 2 en jeu | 64 | 25,2 € | 19 % |
+| Marie | P4 · 3 libres + 1 en jeu | 42 | 3,5 € | 3,2 % |
 
-Martin porte 75 % de l'espérance en euros des comptes.
+Martin porte 79 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,9 +30,9 @@ Martin porte 75 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
+❤️ 4 vies libres
 
-**🟠 Change tes équipes en jeu** : 98 % → **92 %** de passer le palier
+**🟠 Change tes équipes en jeu** : 93 % → **92 %** de passer le palier
 
 - Refais l'équipe en attente Johnson, Davis, Miller, Durant, McCain (sans coût) avec les équipes ci-dessous.
 - Refais l'équipe en attente Maxey, Irving, Booker, Hartenstein, Castle (sans coût) avec les équipes ci-dessous.
@@ -40,7 +40,7 @@ Martin porte 75 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 4 équipes ce soir**
 
-**92 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
+**92 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (7 équipes)
 
 Équipe 1 · 39 % · résultat cette nuit
 
@@ -53,40 +53,38 @@ Martin porte 75 % de l'espérance en euros des comptes.
 | Walker Kessler | dim. 22:00 | 3,5 | 36,6 |
 | | | **16** | **182,5** |
 
-Équipe 2 · 51 % · résultat cette nuit
+Équipe 2 · 52 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Brandon Miller ✨ | dim. 22:30 | 3 | 40,1 |
-| Stephon Castle | dim. 23:00 | 2,5 | 34,3 |
-| Keyonte George | dim. 23:00 | 3 | 36,3 |
+| Brandon Miller ✨ | dim. 22:30 | 3 | 40,0 |
+| Stephon Castle | dim. 23:00 | 2,5 | 34,5 |
+| Keyonte George | dim. 23:00 | 3 | 36,6 |
 | Karl-Anthony Towns | lun. 00:00 | 4 | 40,5 |
-| Kyrie Irving ✨ | lun. 00:00 | 3,5 | 40,2 |
-| | | **16** | **191,4** |
+| Kyrie Irving ✨ | lun. 00:00 | 3,5 | 40,3 |
+| | | **16** | **192,1** |
 
-Équipe 3 · 21 % · résultat cette nuit
+Équipe 3 · 22 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Miles Bridges | dim. 22:00 | 3,5 | 33,4 |
-| De'Aaron Fox | dim. 23:00 | 3 | 33,3 |
-| Darryn Peterson ✨ | dim. 23:00 | 3 | 34,5 |
+| De'Aaron Fox | dim. 23:00 | 3 | 33,5 |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 34,8 |
 | Immanuel Quickley | lun. 00:00 | 3 | 31,8 |
-| Paul George | lun. 00:00 | 3,5 | 34,9 |
-| | | **16** | **167,9** |
+| Paul George | lun. 00:00 | 3,5 | 35,0 |
+| | | **16** | **168,5** |
 
 Équipe 4 · 64 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | lun. 01:00 | 4 | 48,2 |
+| Anthony Davis ✨ | lun. 01:00 | 4 | 48,3 |
 | Kevin Durant | lun. 01:00 | 3 | 37,4 |
 | Jalen Johnson | lun. 02:00 | 4 | 48,4 |
 | Jared McCain | lun. 03:00 | 2 | 32,5 |
 | Isaiah Hartenstein ✨ | lun. 03:00 | 2,5 | 34,6 |
 | | | **15,5** | **201,2** |
-
-> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -104,11 +102,11 @@ Martin porte 75 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jalen Johnson | lun. 02:00 | 4 | 48,4 |
-| Anthony Davis ✨ | lun. 01:00 | 4 | 48,2 |
+| Anthony Davis ✨ | lun. 01:00 | 4 | 48,3 |
 | Devin Booker | dim. 22:00 | 3,5 | 40,1 |
-| Brandon Miller ✨ | dim. 22:30 | 3 | 40,1 |
-| Coby White ✨ | dim. 22:30 | 1,5 | 30,9 |
-| | | **16** | **196,0** |
+| Brandon Miller ✨ | dim. 22:30 | 3 | 40,0 |
+| Coby White ✨ | dim. 22:30 | 1,5 | 30,8 |
+| | | **16** | **195,9** |
 
 ### 🎯 Défi +7 · Jabari Walker
 
@@ -124,7 +122,7 @@ Martin porte 75 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 24 512 essences, **4,6 €** espérés · palier 5 : 3,6 %
+📈 D'ici la fin du set : **45 💎**, 24 484 essences, **3,3 €** espérés · palier 5 : 3,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -153,7 +151,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**29 %** de passer le palier avec ce plan · plafond 53 % en jouant tout (3 équipes)
+**29 %** de passer le palier avec ce plan · plafond 54 % en jouant tout (3 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 29 % à elles seules, comprises dans le plan.
 
@@ -161,10 +159,10 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 11 % |
-| 2 | 🟡 attendre | 32 % |
-| 3 | 🔵 1 équipe | 40 % |
-| 4 | 🔵 1 équipe | 45 % |
+| 1 | 🔵 1 équipe | 13 % |
+| 2 | 🟡 attendre | 37 % |
+| 3 | 🔵 1 équipe | 45 % |
+| 4 | 🔵 1 équipe | 49 % |
 
 </details>
 
@@ -174,7 +172,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | lun. 03:00 | 4,5 | 55,2 |
 | Jalen Johnson ✨ | lun. 02:00 | 4 | 50,9 |
-| Anthony Davis ✨ | lun. 01:00 | 4 | 48,2 |
+| Anthony Davis ✨ | lun. 01:00 | 4 | 48,3 |
 | Amen Thompson ✨ | lun. 01:00 | 2,5 | 39,6 |
 | Jabari Walker | dim. 19:00 | 1 | 26,9 |
 | | | **16** | **210,1** |
@@ -193,7 +191,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **63 💎**, 23 509 essences, **23,2 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **64 💎**, 23 270 essences, **25,2 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -264,7 +262,7 @@ Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, 
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 27 822 essences, **3,3 €** espérés · palier 5 : 3,0 %
+📈 D'ici la fin du set : **42 💎**, 27 822 essences, **3,5 €** espérés · palier 5 : 3,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
