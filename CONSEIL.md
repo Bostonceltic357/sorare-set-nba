@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 17:55** · 42 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 18:00** · 42 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 17:55** · 42 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 4 libres | 66 | 13,2 € | 11 % |
+| William | P2 · 3 libres + 1 en jeu | 66 | 14,8 € | 12 % |
 | Martin | P4 · 1 libre + 2 en jeu | 64 | 25,2 € | 19 % |
 | Marie | P4 · 3 libres + 1 en jeu | 42 | 3,5 € | 3,2 % |
 
-Martin porte 60 % de l'espérance en euros des comptes.
+Martin porte 58 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,11 +30,11 @@ Martin porte 60 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
 **🟢 Le plan : 4 équipes ce soir**
 
-**92 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**92 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (3 équipes)
 
 Équipe 1 · 39 % · résultat cette nuit
 
@@ -80,6 +80,8 @@ Martin porte 60 % de l'espérance en euros des comptes.
 | Isaiah Hartenstein ✨ | lun. 03:00 | 2,5 | 34,6 |
 | | | **15,5** | **201,2** |
 
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
@@ -116,7 +118,7 @@ Martin porte 60 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **66 💎**, 29 476 essences, **13,2 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **66 💎**, 29 164 essences, **14,8 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
