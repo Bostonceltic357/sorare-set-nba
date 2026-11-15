@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 00:55** · 43 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 01:25** · 43 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 4 soirs résolus, 80 passages annoncés pour 114 réels · correction automatique à partir de 10 soirs
 
@@ -9,8 +9,8 @@ Mis à jour **dimanche 15 novembre à 00:55** · 43 soirs de match avant la fin 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🟢 1 équipe · 94 % | ⏳ garder · 38 % | ⏳ garder · 9,0 % |
-| 👥 Squad | 197 pts | 208 pts | 178 pts |
-| 🎯 Défi +7 | Bryant · 87 % | Bryant · 87 % | Jr. · 83 % |
+| 👥 Squad | 192 pts | 208 pts | 178 pts |
+| 🎯 Défi +7 | Walker · 73 % | Bryant · 87 % | Jr. · 83 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 00:55** · 43 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 32 | 0,7 € | 0,7 % |
+| William | P1 · 1 libre + 3 en jeu | 31 | 0,6 € | 0,6 % |
 | Martin | P4 · 2 libres + 2 en jeu | 58 | 4,3 € | 4,3 % |
 | Marie | P4 · 3 libres + 1 en jeu | 39 | 1,1 € | 1,1 % |
 
-Martin porte 71 % de l'espérance en euros des comptes.
+Martin porte 72 % de l'espérance en euros des comptes.
 
 ---
 
@@ -60,32 +60,32 @@ Martin porte 71 % de l'espérance en euros des comptes.
 
 </details>
 
-### 👥 Squad · samedi 14 · 197 pts attendus
+### 👥 Squad · dimanche 15 · 192 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | dim. 02:00 | 3 | 49,7 |
-| Kyrie Irving ✨ | dim. 01:30 | 3,5 | 42,3 |
-| Bam Adebayo ✨ | dim. 02:00 | 3,5 | 41,7 |
-| Julius Randle | dim. 02:00 | 3 | 36,9 |
-| Daniss Jenkins ✨ | dim. 02:00 | 2,5 | 36,6 |
-| | | **15,5** | **196,6** |
+| Jalen Johnson | lun. 02:00 | 4 | 47,9 |
+| Tyrese Maxey | dim. 19:00 | 4 | 43,3 |
+| Kyrie Irving ✨ | lun. 00:00 | 3,5 | 41,5 |
+| Kevin Durant | lun. 01:00 | 3 | 38,1 |
+| Coby White ✨ | dim. 22:30 | 1,5 | 31,9 |
+| | | **16** | **192,3** |
 
-### 🎯 Défi +7 · Thomas Bryant
+### 🎯 Défi +7 · Jabari Walker
 
-**87 %** de réussir · objectif **20 pts** (L10 11) · projeté 31,4 · dim. 01:30 vs Dallas Mavericks
+**73 %** de réussir · objectif **20 pts** (L10 11) · projeté 27,3 · dim. 19:00 vs Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Craig Porter Jr. | 20 | 27,0 | 83 % |
-| Jaylon Tyson | 20 | 32,2 | 80 % |
-| LaMelo Ball | 40 | 45,2 | 61 % |
+| Coby White | 23 | 30,4 | 65 % |
+| Reed Sheppard | 27 | 30,9 | 56 % |
+| Jalen Green | 27 | 29,5 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 31 274 essences, **0,7 €** espérés · palier 5 : 0,7 %
+📈 D'ici la fin du set : **31 💎**, 31 007 essences, **0,6 €** espérés · palier 5 : 0,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
