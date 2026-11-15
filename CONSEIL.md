@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 16 novembre à 00:05** · 42 soirs de match avant la fin du set
+Mis à jour **lundi 16 novembre à 00:25** · 42 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **lundi 16 novembre à 00:05** · 42 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 78 % | ⏳ garder · 42 % | ⏳ garder · 45 % |
+| 🔥 Hot Streak | ⏳ garder · 77 % | ⏳ garder · 42 % | ⏳ garder · 45 % |
 | 👥 Squad | 188 pts | 202 pts | 185 pts |
 | 🎯 Défi +7 | Sheppard · 54 % | Sheppard · 54 % | Sheppard · 54 % |
 
@@ -18,11 +18,11 @@ Mis à jour **lundi 16 novembre à 00:05** · 42 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 0 libre + 4 en jeu | 41 | 3,3 € | 2,6 % |
+| William | P2 · 0 libre + 4 en jeu | 43 | 4,3 € | 3,6 % |
 | Martin | P4 · 1 libre + 2 en jeu | 57 | 20,9 € | 16 % |
 | Marie | P4 · 3 libres + 1 en jeu | 40 | 2,8 € | 2,4 % |
 
-Martin porte 78 % de l'espérance en euros des comptes.
+Martin porte 75 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,18 +34,18 @@ Martin porte 78 % de l'espérance en euros des comptes.
 
 **⏳ Le plan : rien de plus ce soir**
 
-**78 %** de passer le palier avec ce plan · plafond 78 % en jouant tout (4 équipes)
+**77 %** de passer le palier avec ce plan · plafond 77 % en jouant tout (4 équipes)
 
-⏳ 4 équipes déjà en jeu gardées : 78 % à elles seules, comprises dans le plan.
+⏳ 4 équipes déjà en jeu gardées : 77 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 74 % |
-| 2 | 🟢 1 équipe | 78 % |
-| 3 | 🟢 1 équipe | 93 % |
-| 4 | 🟢 1 équipe | 95 % |
+| 1 | 🟡 attendre | 78 % |
+| 2 | 🟢 1 équipe | 81 % |
+| 3 | 🟢 1 équipe | 95 % |
+| 4 | 🟢 1 équipe | 97 % |
 
 </details>
 
@@ -53,12 +53,12 @@ Martin porte 78 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | lun. 01:00 | 4 | 48,4 |
 | Jalen Johnson | lun. 02:00 | 4 | 48,4 |
+| Anthony Davis ✨ | lun. 01:00 | 4 | 47,9 |
 | Kevin Durant | lun. 01:00 | 3 | 37,5 |
 | Isaiah Hartenstein ✨ | lun. 03:00 | 2,5 | 32,5 |
 | Reed Sheppard ✨ | lun. 01:00 | 2 | 32,0 |
-| | | **15,5** | **187,9** |
+| | | **15,5** | **187,5** |
 
 ### 🎯 Défi +7 · Reed Sheppard
 
@@ -68,13 +68,13 @@ Martin porte 78 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
+| Bub Carrington | 20 | 22,2 | 52 % |
 | Jalen Johnson | 47 | 48,4 | 47 % |
 | Jared McCain | 30 | 30,2 | 44 % |
-| CJ McCollum | 32 | 30,9 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 22 731 essences, **3,3 €** espérés · palier 5 : 2,6 %
+📈 D'ici la fin du set : **43 💎**, 22 584 essences, **4,3 €** espérés · palier 5 : 3,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
