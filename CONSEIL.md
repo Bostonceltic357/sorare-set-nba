@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 11:11** · 43 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 12:26** · 42 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 15 novembre à 11:11** · 43 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 83 % | 🟠 changer les équipes en jeu · 28 % | ⏳ garder · 47 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 90 % | ⏳ garder · 29 % | ⏳ garder · 48 % |
 | 👥 Squad | 196 pts | 210 pts | 196 pts |
 | 🎯 Défi +7 | Walker · 71 % | Walker · 71 % | White · 63 % |
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 11:11** · 43 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 3 libres + 1 en jeu | 53 | 7,2 € | 5,9 % |
+| William | P2 · 2 libres + 2 en jeu | 49 | 3,5 € | 3,5 % |
 | Martin | P4 · 1 libre + 2 en jeu | 63 | 23,2 € | 18 % |
-| Marie | P4 · 3 libres + 1 en jeu | 42 | 3,2 € | 2,9 % |
+| Marie | P4 · 3 libres + 1 en jeu | 42 | 3,3 € | 2,9 % |
 
-Martin porte 69 % de l'espérance en euros des comptes.
+Martin porte 77 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,9 +34,9 @@ Martin porte 69 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**88 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
+**90 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 81 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 85 % à elles seules, comprises dans le plan.
 
 Équipe 1 · 36 % · résultat cette nuit
 
@@ -47,7 +47,7 @@ Martin porte 69 % de l'espérance en euros des comptes.
 | Keyonte George | dim. 23:00 | 3 | 36,4 |
 | Paul George | lun. 00:00 | 3,5 | 34,8 |
 | Reed Sheppard ✨ | lun. 01:00 | 2 | 31,9 |
-| | | **16** | **180,2** |
+| | | **16** | **180,1** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -64,12 +64,12 @@ Martin porte 69 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson | lun. 02:00 | 4 | 48,4 |
+| Jalen Johnson | lun. 02:00 | 4 | 48,5 |
 | Anthony Davis ✨ | lun. 01:00 | 4 | 48,2 |
 | Brandon Miller ✨ | dim. 22:30 | 3 | 40,1 |
 | Devin Booker | dim. 22:00 | 3,5 | 40,0 |
 | Coby White ✨ | dim. 22:30 | 1,5 | 30,9 |
-| | | **16** | **195,8** |
+| | | **16** | **195,9** |
 
 ### 🎯 Défi +7 · Jabari Walker
 
@@ -85,7 +85,7 @@ Martin porte 69 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 25 988 essences, **3,8 €** espérés · palier 5 : 3,8 %
+📈 D'ici la fin du set : **49 💎**, 26 328 essences, **3,5 €** espérés · palier 5 : 3,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -110,33 +110,22 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**28 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (3 équipes)
+**29 %** de passer le palier avec ce plan · plafond 53 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 18 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 12 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | lun. 03:00 | 4,5 | 55,2 |
-| Jalen Johnson ✨ | lun. 02:00 | 4 | 50,9 |
-| Anthony Davis ✨ | lun. 01:00 | 4 | 46,1 |
-| Darius Garland ✨ | dim. 22:30 | 2,5 | 36,4 |
-| Jabari Walker | dim. 19:00 | 1 | 26,9 |
-| | | **16** | **215,4** |
+⏳ 2 équipes déjà en jeu gardées : 29 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 20 % |
-| 2 | 🔵 1 équipe | 47 % |
-| 3 | 🔵 1 équipe | 56 % |
-| 4 | 🔵 1 équipe | 60 % |
+| 1 | 🔵 1 équipe | 11 % |
+| 2 | 🟡 attendre | 32 % |
+| 3 | 🔵 1 équipe | 40 % |
+| 4 | 🔵 1 équipe | 45 % |
 
 </details>
 
@@ -145,11 +134,11 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | lun. 03:00 | 4,5 | 55,2 |
-| Jalen Johnson ✨ | lun. 02:00 | 4 | 50,9 |
+| Jalen Johnson ✨ | lun. 02:00 | 4 | 51,0 |
 | Anthony Davis ✨ | lun. 01:00 | 4 | 48,2 |
 | Amen Thompson ✨ | lun. 01:00 | 2,5 | 39,6 |
 | Jabari Walker | dim. 19:00 | 1 | 26,9 |
-| | | **16** | **210,1** |
+| | | **16** | **210,2** |
 
 ### 🎯 Défi +7 · Jabari Walker
 
@@ -165,7 +154,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **70 💎**, 21 484 essences, **36,4 €** espérés · palier 5 : 25 %
+📈 D'ici la fin du set : **63 💎**, 23 509 essences, **23,2 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -194,9 +183,9 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**47 %** de passer le palier avec ce plan · plafond 51 % en jouant tout (4 équipes)
+**48 %** de passer le palier avec ce plan · plafond 56 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 22 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 24 % à elles seules, comprises dans le plan.
 
 Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, Randle, Ware, White (17 %) ; jeudi 19 → Gilgeous-Alexander, Booker, Young, Giddey, Ware (18 %).
 
@@ -207,7 +196,7 @@ Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, 
 | 1 | 🟡 attendre | 11 % |
 | 2 | 🟡 attendre | 22 % |
 | 3 | 🟡 attendre | 27 % |
-| 4 | 🟡 attendre | 30 % |
+| 4 | 🟡 attendre | 31 % |
 
 </details>
 
@@ -236,7 +225,7 @@ Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, 
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 27 724 essences, **3,2 €** espérés · palier 5 : 2,9 %
+📈 D'ici la fin du set : **42 💎**, 27 720 essences, **3,3 €** espérés · palier 5 : 2,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
