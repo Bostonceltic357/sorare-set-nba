@@ -227,5 +227,7 @@ def test_meilleure_moyenne_impossible():
 def test_journee_squad():
     matchs = [{"date": "2026-11-11T00:30:00Z"}, {"date": "2026-11-11T03:00:00Z"}, {"date": "2026-11-12T01:00:00Z"}]
     assert modele.journee_squad(matchs, "2026-11-10T20:00:00Z") == "2026-11-10"   # avant le premier match du soir
-    assert modele.journee_squad(matchs, "2026-11-11T01:00:00Z") == "2026-11-11"   # le soir a commencé : journée suivante
+    # le soir a commencé mais un match reste à venir (03:00) : on reste sur la journée, avec les joueurs pas encore partis
+    assert modele.journee_squad(matchs, "2026-11-11T01:00:00Z") == "2026-11-10"
+    assert modele.journee_squad(matchs, "2026-11-11T04:00:00Z") == "2026-11-11"   # tous les matchs commencés : suivante
     assert modele.journee_squad(matchs, "2026-11-13T00:00:00Z") is None

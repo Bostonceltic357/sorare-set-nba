@@ -574,16 +574,17 @@ def meilleure_moyenne(candidats: Sequence[dict], residus: np.ndarray | None = No
 
 
 def journee_squad(matchs: Iterable[dict], apres: str) -> str | None:
-    """Prochaine journée Squad (de 8 h à 8 h, heure de Paris) dont aucun match n'a commencé.
+    """Journée Squad à proposer (de 8 h à 8 h, heure de Paris) : la première qui a encore un match à venir.
 
-    Les matchs NBA se jouent entre la fin d'après-midi et le petit matin, heure de Paris :
-    une journée Squad couvre donc exactement un soir NBA (voir soir_de).
+    Une squad se fige au premier match de SES joueurs, pas au premier match de la journée (règle du joueur,
+    15/11/2026) : tant qu'il reste des matchs dans la journée, on propose une squad avec les joueurs dont le match
+    n'a pas commencé (le passage ne garde que les matchs après `apres`). Une journée Squad couvre un soir NBA.
     """
-    debuts: dict[str, str] = {}
+    derniers: dict[str, str] = {}
     for m in matchs:
         s = soir_de(m["date"])
-        debuts[s] = min(debuts.get(s, m["date"]), m["date"])
-    a_venir = sorted(s for s, d in debuts.items() if d > apres)
+        derniers[s] = max(derniers.get(s, m["date"]), m["date"])
+    a_venir = sorted(s for s, d in derniers.items() if d > apres)
     return a_venir[0] if a_venir else None
 
 
