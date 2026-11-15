@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 15 novembre à 19:00** · 42 soirs de match avant la fin du set
+Mis à jour **dimanche 15 novembre à 21:25** · 42 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 5 soirs résolus, 112 passages annoncés pour 153 réels · correction automatique à partir de 10 soirs
 
@@ -9,8 +9,8 @@ Mis à jour **dimanche 15 novembre à 19:00** · 42 soirs de match avant la fin 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | ⏳ garder · 91 % | ⏳ garder · 27 % | ⏳ garder · 45 % |
-| 👥 Squad | 205 pts | 207 pts | 192 pts |
-| 🎯 Défi +7 | Ball · 54 % | Walker · 71 % | White · 62 % |
+| 👥 Squad | 196 pts | 207 pts | 192 pts |
+| 🎯 Défi +7 | White · 62 % | Walker · 71 % | White · 62 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 15 novembre à 19:00** · 42 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 0 libre + 4 en jeu | 44 | 3,8 € | 3,4 % |
+| William | P2 · 0 libre + 4 en jeu | 43 | 4,2 € | 3,9 % |
 | Martin | P4 · 1 libre + 2 en jeu | 64 | 25,4 € | 19 % |
 | Marie | P4 · 3 libres + 1 en jeu | 42 | 2,8 € | 2,8 % |
 
-Martin porte 80 % de l'espérance en euros des comptes.
+Martin porte 78 % de l'espérance en euros des comptes.
 
 ---
 
@@ -49,32 +49,32 @@ Martin porte 80 % de l'espérance en euros des comptes.
 
 </details>
 
-### 👥 Squad · lundi 16 · 205 pts attendus
+### 👥 Squad · dimanche 15 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | mar. 01:00 | 4 | 48,9 |
-| LaMelo Ball ✨ | mar. 02:00 | 3 | 47,6 |
-| Donovan Clingan ✨ | mar. 02:00 | 3 | 42,9 |
-| Devin Booker | mar. 03:00 | 3,5 | 40,8 |
-| Jalen Suggs ✨ | mar. 01:00 | 2,5 | 36,2 |
-| | | **16** | **205,3** |
+| Anthony Davis ✨ | lun. 01:00 | 4 | 48,4 |
+| Jalen Johnson | lun. 02:00 | 4 | 48,4 |
+| Brandon Miller ✨ | dim. 22:30 | 3 | 40,0 |
+| Devin Booker | dim. 22:00 | 3,5 | 39,9 |
+| Coby White ✨ | dim. 22:30 | 1,5 | 30,8 |
+| | | **16** | **195,6** |
 
-### 🎯 Défi +7 · LaMelo Ball
+### 🎯 Défi +7 · Coby White
 
-**54 %** de réussir · objectif **40 pts** (L10 33) · projeté 43,2 · mar. 02:00 vs Portland Trail Blazers
+**62 %** de réussir · objectif **23 pts** (L10 16) · projeté 29,3 · dim. 22:30 @ LA Clippers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jalen Suggs | 32 | 34,5 | 52 % |
-| Jalen Green | 27 | 30,0 | 51 % |
-| Andrew Wiggins | 25 | 26,1 | 47 % |
+| Reed Sheppard | 27 | 30,4 | 54 % |
+| Jalen Green | 27 | 29,4 | 49 % |
+| Mikal Bridges | 24 | 25,6 | 49 % |
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 24 034 essences, **3,8 €** espérés · palier 5 : 3,4 %
+📈 D'ici la fin du set : **43 💎**, 24 306 essences, **4,2 €** espérés · palier 5 : 3,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
