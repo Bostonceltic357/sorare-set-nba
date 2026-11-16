@@ -1,14 +1,14 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 16 novembre à 08:28** · 42 soirs de match avant la fin du set
+Mis à jour **lundi 16 novembre à 09:22** · 42 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 6 soirs résolus, 116 passages annoncés pour 157 réels · correction automatique à partir de 10 soirs
+🎯 Fiabilité des chances : 6 soirs résolus, 142 passages annoncés pour 180 réels · correction automatique à partir de 10 soirs
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 97 % | 🟢 1 équipe · 22 % | ⏳ garder · 32 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 97 % | ⏳ garder · 19 % | ⏳ garder · 32 % |
 | 👥 Squad | 204 pts | 215 pts | 190 pts |
 | 🎯 Défi +7 | Poole · 51 % | Green · 50 % | Poole · 51 % |
 
@@ -19,10 +19,10 @@ Mis à jour **lundi 16 novembre à 08:28** · 42 soirs de match avant la fin du 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P1 · 4 libres | 59 | 12,3 € | 11 % |
-| Martin | P4 · 1 libre | 73 | 54,2 € | 31 % |
+| Martin | P4 · 0 libre + 1 en jeu | 56 | 12,5 € | 9,9 % |
 | Marie | P4 · 3 libres + 1 en jeu | 39 | 3,8 € | 3,8 % |
 
-Martin porte 77 % de l'espérance en euros des comptes.
+Martin porte 44 % de l'espérance en euros des comptes.
 
 ---
 
@@ -108,31 +108,22 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 1 vie libre
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**⏳ Le plan : rien de plus ce soir**
 
-**22 %** de passer le palier avec ce plan · plafond 39 % en jouant tout (1 équipe)
+**19 %** de passer le palier avec ce plan · plafond 19 % en jouant tout (1 équipe)
 
-Équipe 1 · 22 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | mar. 01:00 | 3,5 | 52,2 |
-| LaMelo Ball ✨ | mar. 02:00 | 3 | 48,3 |
-| Anthony Davis ✨ | mar. 01:00 | 4 | 48,1 |
-| Damian Lillard ✨ | mar. 02:00 | 3 | 40,7 |
-| Amen Thompson ✨ | mar. 01:30 | 2,5 | 36,9 |
-| | | **16** | **226,3** |
+⏳ 1 équipe déjà en jeu gardée : 19 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 22 % |
-| 2 | 🟡 attendre | 58 % |
-| 3 | 🟢 1 équipe | 67 % |
-| 4 | 🟢 1 équipe | 72 % |
+| 1 | 🟡 attendre | 27 % |
+| 2 | 🟡 attendre | 43 % |
+| 3 | 🔵 1 équipe | 50 % |
+| 4 | 🔵 1 équipe | 55 % |
 
 </details>
 
@@ -161,7 +152,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **73 💎**, 20 348 essences, **54,2 €** espérés · palier 5 : 31 %
+📈 D'ici la fin du set : **56 💎**, 25 086 essences, **12,5 €** espérés · palier 5 : 9,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
