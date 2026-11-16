@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 16 novembre à 09:22** · 42 soirs de match avant la fin du set
+Mis à jour **lundi 16 novembre à 18:37** · 41 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 6 soirs résolus, 142 passages annoncés pour 180 réels · correction automatique à partir de 10 soirs
 
@@ -8,9 +8,9 @@ Mis à jour **lundi 16 novembre à 09:22** · 42 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 97 % | ⏳ garder · 19 % | ⏳ garder · 32 % |
-| 👥 Squad | 204 pts | 215 pts | 190 pts |
-| 🎯 Défi +7 | Poole · 51 % | Green · 50 % | Poole · 51 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 95 % | ⏳ garder · 21 % | ⏳ garder · 41 % |
+| 👥 Squad | 200 pts | 213 pts | 186 pts |
+| 🎯 Défi +7 | Conwell · 50 % | Buzelis · 52 % | Buzelis · 52 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **lundi 16 novembre à 09:22** · 42 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 4 libres | 59 | 12,3 € | 11 % |
-| Martin | P4 · 0 libre + 1 en jeu | 56 | 12,5 € | 9,9 % |
-| Marie | P4 · 3 libres + 1 en jeu | 39 | 3,8 € | 3,8 % |
+| William | P1 · 1 libre + 3 en jeu | 56 | 10,9 € | 9,3 % |
+| Martin | P4 · 0 libre + 1 en jeu | 56 | 12,0 € | 9,7 % |
+| Marie | P4 · 3 libres + 1 en jeu | 39 | 1,9 € | 1,9 % |
 
-Martin porte 44 % de l'espérance en euros des comptes.
+Martin porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,60 +30,62 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 4 vies libres
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir**
 
-**97 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
+**95 %** de passer le palier avec ce plan · plafond 95 % en jouant tout (1 équipe)
 
-Équipe 1 · 97 % · résultat cette nuit
+Équipe 1 · 95 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | mar. 02:00 | 3 | 46,2 |
-| Donovan Mitchell | mar. 01:00 | 3,5 | 43,5 |
-| Donovan Clingan ✨ | mar. 02:00 | 3 | 42,5 |
-| Cameron Boozer | mar. 01:00 | 3,5 | 39,7 |
-| James Harden | mar. 01:00 | 3 | 39,2 |
-| | | **16** | **211,1** |
+| Anthony Davis ✨ | mar. 01:00 | 4 | 49,9 |
+| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,6 |
+| Bam Adebayo ✨ | mar. 01:30 | 3,5 | 43,4 |
+| Donovan Mitchell | mar. 01:00 | 3,5 | 43,3 |
+| Cam Spencer | mar. 01:00 | 2 | 30,1 |
+| | | **16** | **210,3** |
+
+> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 97 % |
-| 2 | 🟢 2 équipes | 100 % |
-| 3 | 🟢 3 équipes | 100 % |
+| 1 | 🟢 1 équipe | 95 % |
+| 2 | 🟢 2 équipes | 99 % |
+| 3 | 🟢 2 équipes | 100 % |
 | 4 | 🟢 3 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · lundi 16 · 204 pts attendus
+### 👥 Squad · lundi 16 · 200 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | mar. 01:00 | 4 | 48,1 |
-| LaMelo Ball ✨ | mar. 02:00 | 3 | 46,2 |
-| Donovan Mitchell | mar. 01:00 | 3,5 | 43,5 |
-| Donovan Clingan ✨ | mar. 02:00 | 3 | 42,5 |
-| Jalen Suggs ✨ | mar. 01:00 | 2,5 | 34,8 |
-| | | **16** | **204,3** |
+| Anthony Davis ✨ | mar. 01:00 | 4 | 49,9 |
+| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,6 |
+| Bam Adebayo ✨ | mar. 01:30 | 3,5 | 43,4 |
+| Donovan Mitchell | mar. 01:00 | 3,5 | 43,3 |
+| Cam Spencer | mar. 01:00 | 2 | 30,1 |
+| | | **16** | **199,6** |
 
-### 🎯 Défi +7 · Jordan Poole
+### 🎯 Défi +7 · Ryan Conwell
 
-**51 %** de réussir · objectif **26 pts** (L10 19) · projeté 28,7 · mar. 02:00 vs Golden State Warriors
+**50 %** de réussir · objectif **20 pts** (L10 10) · projeté 21,8 · mar. 01:30 vs Houston Rockets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jalen Green | 27 | 29,6 | 50 % |
-| Cam Spencer | 30 | 31,7 | 50 % |
-| LaMelo Ball | 40 | 42,0 | 50 % |
+| Cam Spencer | 30 | 30,1 | 43 % |
+| Damian Lillard | 37 | 36,9 | 43 % |
+| Buddy Hield | 20 | 19,8 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 28 147 essences, **12,3 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **56 💎**, 26 103 essences, **10,9 €** espérés · palier 5 : 9,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -112,47 +114,47 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**19 %** de passer le palier avec ce plan · plafond 19 % en jouant tout (1 équipe)
+**21 %** de passer le palier avec ce plan · plafond 21 % en jouant tout (1 équipe)
 
-⏳ 1 équipe déjà en jeu gardée : 19 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 21 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 27 % |
-| 2 | 🟡 attendre | 43 % |
-| 3 | 🔵 1 équipe | 50 % |
-| 4 | 🔵 1 équipe | 55 % |
+| 1 | 🟡 attendre | 22 % |
+| 2 | 🟡 attendre | 44 % |
+| 3 | 🔵 1 équipe | 51 % |
+| 4 | 🔵 1 équipe | 57 % |
 
 </details>
 
-### 👥 Squad · lundi 16 · 215 pts attendus
+### 👥 Squad · lundi 16 · 213 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | mar. 01:00 | 3,5 | 52,2 |
-| LaMelo Ball ✨ | mar. 02:00 | 3 | 48,3 |
-| Anthony Davis ✨ | mar. 01:00 | 4 | 48,1 |
-| Damian Lillard ✨ | mar. 02:00 | 3 | 40,7 |
-| Amen Thompson ✨ | mar. 01:30 | 2,5 | 36,9 |
-| | | **16** | **214,9** |
+| Donovan Mitchell ✨ | mar. 01:00 | 3,5 | 52,0 |
+| Anthony Davis ✨ | mar. 01:00 | 4 | 49,9 |
+| LaMelo Ball ✨ | mar. 02:00 | 3 | 45,6 |
+| Damian Lillard ✨ | mar. 02:00 | 3 | 40,6 |
+| Amen Thompson ✨ | mar. 01:30 | 2,5 | 36,7 |
+| | | **16** | **213,4** |
 
-### 🎯 Défi +7 · Jalen Green
+### 🎯 Défi +7 · Matas Buzelis
 
-**50 %** de réussir · objectif **27 pts** (L10 20) · projeté 29,6 · mar. 03:00 @ Denver Nuggets
+**52 %** de réussir · objectif **28 pts** (L10 21) · projeté 30,7 · mar. 01:00 @ Cleveland Cavaliers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Cam Spencer | 30 | 31,7 | 50 % |
-| LaMelo Ball | 40 | 42,0 | 50 % |
-| Matas Buzelis | 28 | 29,6 | 48 % |
+| Josh Giddey | 32 | 33,9 | 48 % |
+| LJ Cryer | 20 | 20,2 | 44 % |
+| Cam Spencer | 30 | 30,1 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **56 💎**, 25 086 essences, **12,5 €** espérés · palier 5 : 9,9 %
+📈 D'ici la fin du set : **56 💎**, 24 597 essences, **12,0 €** espérés · palier 5 : 9,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -179,51 +181,51 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
+**⏳ Le plan : rien de plus ce soir**
 
-**32 %** de passer le palier avec ce plan · plafond 42 % en jouant tout (4 équipes)
+**41 %** de passer le palier avec ce plan · plafond 38 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 1,6 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 1,7 % à elles seules, comprises dans le plan.
 
-Ensuite, si rien n'est passé : mercredi 18 → Gilgeous-Alexander, Antetokounmpo, Thompson, Ware, Spencer (20 %) ; jeudi 19 → Gilgeous-Alexander, Booker, Young, Giddey, Ware (20 %).
+Ensuite, si rien n'est passé : jeudi 19 → Gilgeous-Alexander, Lillard, Young, Harden, Ware (19 %) ; samedi 21 → Gilgeous-Alexander, Tatum, Bane, Gordon, Ware (18 %) ; lundi 23 → Gilgeous-Alexander, Harden, Booker, Lillard, Ware (20 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 9,9 % |
-| 2 | 🟡 attendre | 21 % |
-| 3 | 🟡 attendre | 26 % |
-| 4 | 🟡 attendre | 30 % |
+| 1 | 🟡 attendre | 8,9 % |
+| 2 | 🟡 attendre | 15 % |
+| 3 | 🟡 attendre | 22 % |
+| 4 | 🟡 attendre | 26 % |
 
 </details>
 
-### 👥 Squad · lundi 16 · 190 pts attendus
+### 👥 Squad · lundi 16 · 186 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | mar. 01:30 | 5 | 48,6 |
-| James Harden ✨ | mar. 01:00 | 3 | 41,1 |
-| Damian Lillard ✨ | mar. 02:00 | 3 | 40,7 |
-| Amen Thompson | mar. 01:30 | 2,5 | 35,1 |
-| Cam Spencer ✨ | mar. 01:00 | 2 | 34,9 |
-| | | **15,5** | **190,3** |
+| Giannis Antetokounmpo | mar. 01:30 | 5 | 46,5 |
+| Damian Lillard ✨ | mar. 02:00 | 3 | 40,6 |
+| James Harden ✨ | mar. 01:00 | 3 | 39,8 |
+| Desmond Bane ✨ | mar. 01:00 | 3 | 35,6 |
+| Aaron Gordon ✨ | mar. 03:00 | 2 | 34,8 |
+| | | **16** | **186,5** |
 
-### 🎯 Défi +7 · Jordan Poole
+### 🎯 Défi +7 · Matas Buzelis
 
-**51 %** de réussir · objectif **26 pts** (L10 19) · projeté 28,7 · mar. 02:00 vs Golden State Warriors
+**52 %** de réussir · objectif **28 pts** (L10 21) · projeté 30,7 · mar. 01:00 @ Cleveland Cavaliers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jalen Green | 27 | 29,6 | 50 % |
-| Cam Spencer | 30 | 31,7 | 50 % |
-| Matas Buzelis | 28 | 29,6 | 48 % |
+| Ryan Conwell | 20 | 21,8 | 50 % |
+| Josh Giddey | 32 | 33,9 | 48 % |
+| LJ Cryer | 20 | 20,2 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 27 010 essences, **3,8 €** espérés · palier 5 : 3,8 %
+📈 D'ici la fin du set : **39 💎**, 30 690 essences, **1,9 €** espérés · palier 5 : 1,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
