@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 16 novembre à 21:12** · 41 soirs de match avant la fin du set
+Mis à jour **lundi 16 novembre à 23:46** · 41 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 6 soirs résolus, 142 passages annoncés pour 180 réels · correction automatique à partir de 10 soirs
 
@@ -18,11 +18,11 @@ Mis à jour **lundi 16 novembre à 21:12** · 41 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 57 | 11,1 € | 10 % |
-| Martin | P4 · 0 libre + 1 en jeu | 57 | 14,3 € | 11 % |
-| Marie | P4 · 3 libres + 1 en jeu | 40 | 2,6 € | 2,3 % |
+| William | P1 · 1 libre + 3 en jeu | 56 | 12,1 € | 10 % |
+| Martin | P4 · 0 libre + 1 en jeu | 57 | 12,7 € | 9,4 % |
+| Marie | P4 · 3 libres + 1 en jeu | 39 | 1,8 € | 1,8 % |
 
-Martin porte 51 % de l'espérance en euros des comptes.
+Martin porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -41,7 +41,7 @@ Martin porte 51 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mar. 01:00 | 4 | 49,9 |
-| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,7 |
+| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,8 |
 | Donovan Mitchell | mar. 01:00 | 3,5 | 43,4 |
 | Cameron Boozer | mar. 01:00 | 3,5 | 41,7 |
 | Cam Spencer | mar. 01:00 | 2 | 29,8 |
@@ -66,10 +66,10 @@ Martin porte 51 % de l'espérance en euros des comptes.
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mar. 01:00 | 4 | 49,9 |
 | Bam Adebayo ✨ | mar. 01:30 | 3,5 | 44,3 |
-| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,7 |
+| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,8 |
 | Donovan Mitchell | mar. 01:00 | 3,5 | 43,4 |
 | Cam Spencer | mar. 01:00 | 2 | 29,8 |
-| | | **16** | **200,3** |
+| | | **16** | **200,4** |
 
 ### 🎯 Défi +7 · Jabari Walker
 
@@ -80,12 +80,12 @@ Martin porte 51 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Ryan Conwell | 20 | 22,4 | 53 % |
-| Damian Lillard | 37 | 36,8 | 43 % |
+| Damian Lillard | 37 | 36,9 | 43 % |
 | Buddy Hield | 20 | 19,8 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **57 💎**, 25 953 essences, **11,1 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **56 💎**, 26 143 essences, **12,1 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -136,9 +136,9 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Nikola Jokić | mar. 03:00 | 5 | 55,6 |
 | Donovan Mitchell ✨ | mar. 01:00 | 3,5 | 52,0 |
 | LaMelo Ball ✨ | mar. 02:00 | 3 | 45,7 |
-| Damian Lillard ✨ | mar. 02:00 | 3 | 40,5 |
+| Damian Lillard ✨ | mar. 02:00 | 3 | 40,6 |
 | Dean Wade | mar. 01:30 | 1,5 | 27,7 |
-| | | **16** | **210,8** |
+| | | **16** | **211,0** |
 
 ### 🎯 Défi +7 · Jabari Walker
 
@@ -154,7 +154,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **57 💎**, 25 292 essences, **14,3 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **57 💎**, 25 433 essences, **12,7 €** espérés · palier 5 : 9,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -205,11 +205,11 @@ Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | mar. 01:30 | 5 | 48,1 |
-| Damian Lillard ✨ | mar. 02:00 | 3 | 40,5 |
+| Damian Lillard ✨ | mar. 02:00 | 3 | 40,6 |
 | James Harden ✨ | mar. 01:00 | 3 | 39,6 |
 | Desmond Bane ✨ | mar. 01:00 | 3 | 35,6 |
 | Aaron Gordon ✨ | mar. 03:00 | 2 | 34,8 |
-| | | **16** | **187,8** |
+| | | **16** | **187,9** |
 
 ### 🎯 Défi +7 · Dean Wade
 
@@ -225,7 +225,7 @@ Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, 
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 30 490 essences, **2,6 €** espérés · palier 5 : 2,3 %
+📈 D'ici la fin du set : **39 💎**, 30 755 essences, **1,8 €** espérés · palier 5 : 1,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
