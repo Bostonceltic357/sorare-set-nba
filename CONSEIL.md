@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 16 novembre à 23:46** · 41 soirs de match avant la fin du set
+Mis à jour **mardi 17 novembre à 00:25** · 41 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 6 soirs résolus, 142 passages annoncés pour 180 réels · correction automatique à partir de 10 soirs
 
@@ -18,11 +18,11 @@ Mis à jour **lundi 16 novembre à 23:46** · 41 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 56 | 12,1 € | 10 % |
-| Martin | P4 · 0 libre + 1 en jeu | 57 | 12,7 € | 9,4 % |
-| Marie | P4 · 3 libres + 1 en jeu | 39 | 1,8 € | 1,8 % |
+| William | P1 · 1 libre + 3 en jeu | 57 | 14,1 € | 10 % |
+| Martin | P4 · 0 libre + 1 en jeu | 58 | 13,6 € | 11 % |
+| Marie | P4 · 3 libres + 1 en jeu | 40 | 2,2 € | 2,2 % |
 
-Martin porte 48 % de l'espérance en euros des comptes.
+William porte 47 % de l'espérance en euros des comptes.
 
 ---
 
@@ -41,7 +41,7 @@ Martin porte 48 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mar. 01:00 | 4 | 49,9 |
-| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,8 |
+| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,7 |
 | Donovan Mitchell | mar. 01:00 | 3,5 | 43,4 |
 | Cameron Boozer | mar. 01:00 | 3,5 | 41,7 |
 | Cam Spencer | mar. 01:00 | 2 | 29,8 |
@@ -65,8 +65,8 @@ Martin porte 48 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mar. 01:00 | 4 | 49,9 |
-| Bam Adebayo ✨ | mar. 01:30 | 3,5 | 44,3 |
-| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,8 |
+| Bam Adebayo ✨ | mar. 01:30 | 3,5 | 44,4 |
+| LaMelo Ball ✨ | mar. 02:00 | 3 | 43,7 |
 | Donovan Mitchell | mar. 01:00 | 3,5 | 43,4 |
 | Cam Spencer | mar. 01:00 | 2 | 29,8 |
 | | | **16** | **200,4** |
@@ -79,13 +79,13 @@ Martin porte 48 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ryan Conwell | 20 | 22,4 | 53 % |
-| Damian Lillard | 37 | 36,9 | 43 % |
-| Buddy Hield | 20 | 19,8 | 42 % |
+| Mitchell Robinson | 23 | 26,3 | 57 % |
+| Ryan Conwell | 20 | 22,5 | 53 % |
+| Damian Lillard | 37 | 36,8 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **56 💎**, 26 143 essences, **12,1 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **57 💎**, 25 656 essences, **14,1 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -124,8 +124,8 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 9,9 % |
 | 2 | 🟡 attendre | 41 % |
-| 3 | 🔵 1 équipe | 50 % |
-| 4 | 🔵 1 équipe | 56 % |
+| 3 | 🟡 attendre | 51 % |
+| 4 | 🟡 attendre | 56 % |
 
 </details>
 
@@ -136,9 +136,9 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Nikola Jokić | mar. 03:00 | 5 | 55,6 |
 | Donovan Mitchell ✨ | mar. 01:00 | 3,5 | 52,0 |
 | LaMelo Ball ✨ | mar. 02:00 | 3 | 45,7 |
-| Damian Lillard ✨ | mar. 02:00 | 3 | 40,6 |
+| Damian Lillard ✨ | mar. 02:00 | 3 | 40,5 |
 | Dean Wade | mar. 01:30 | 1,5 | 27,7 |
-| | | **16** | **211,0** |
+| | | **16** | **210,9** |
 
 ### 🎯 Défi +7 · Jabari Walker
 
@@ -149,12 +149,12 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Dean Wade | 22 | 27,7 | 66 % |
+| Mitchell Robinson | 23 | 26,3 | 57 % |
 | Matas Buzelis | 28 | 30,7 | 52 % |
-| Josh Giddey | 32 | 33,9 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **57 💎**, 25 433 essences, **12,7 €** espérés · palier 5 : 9,4 %
+📈 D'ici la fin du set : **58 💎**, 25 834 essences, **13,6 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -185,18 +185,18 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **37 %** de passer le palier avec ce plan · plafond 38 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 1,7 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 1,6 % à elles seules, comprises dans le plan.
 
-Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, Lillard, Ware, White (12 %) ; jeudi 19 → Gilgeous-Alexander, Lillard, Young, Harden, Ware (19 %) ; samedi 21 → Gilgeous-Alexander, Tatum, Bane, Gordon, Ware (18 %).
+Ensuite, si rien n'est passé : mercredi 18 → Gilgeous-Alexander, Antetokounmpo, Jenkins, Ware, Gordon (13 %) ; jeudi 19 → Gilgeous-Alexander, Lillard, Young, Harden, Ware (19 %) ; samedi 21 → Gilgeous-Alexander, Tatum, Bane, Gordon, Ware (18 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 9,1 % |
+| 1 | 🟢 1 équipe | 3,0 % |
 | 2 | 🟡 attendre | 15 % |
 | 3 | 🟡 attendre | 22 % |
-| 4 | 🟡 attendre | 26 % |
+| 4 | 🟡 attendre | 27 % |
 
 </details>
 
@@ -205,10 +205,10 @@ Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | mar. 01:30 | 5 | 48,1 |
-| Damian Lillard ✨ | mar. 02:00 | 3 | 40,6 |
+| Damian Lillard ✨ | mar. 02:00 | 3 | 40,5 |
 | James Harden ✨ | mar. 01:00 | 3 | 39,6 |
-| Desmond Bane ✨ | mar. 01:00 | 3 | 35,6 |
-| Aaron Gordon ✨ | mar. 03:00 | 2 | 34,8 |
+| Desmond Bane ✨ | mar. 01:00 | 3 | 35,7 |
+| Aaron Gordon ✨ | mar. 03:00 | 2 | 34,7 |
 | | | **16** | **187,9** |
 
 ### 🎯 Défi +7 · Dean Wade
@@ -219,13 +219,13 @@ Ensuite, si rien n'est passé : mardi 17 → Gilgeous-Alexander, Antetokounmpo, 
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ryan Conwell | 20 | 22,4 | 53 % |
+| Ryan Conwell | 20 | 22,5 | 53 % |
 | Matas Buzelis | 28 | 30,7 | 52 % |
 | Josh Giddey | 32 | 33,9 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 30 755 essences, **1,8 €** espérés · palier 5 : 1,8 %
+📈 D'ici la fin du set : **40 💎**, 30 942 essences, **2,2 €** espérés · palier 5 : 2,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
