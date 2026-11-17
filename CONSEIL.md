@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 17 novembre à 19:23** · 40 soirs de match avant la fin du set
+Mis à jour **mardi 17 novembre à 20:26** · 40 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 7 soirs résolus, 178 passages annoncés pour 210 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **mardi 17 novembre à 19:23** · 40 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 81 % | ⏳ garder · 99 % | 🟡 attendre |
+| 🔥 Hot Streak | 🟢 1 équipe · 81 % | ⏳ garder · 100 % | 🟡 attendre |
 | 👥 Squad | 184 pts | 184 pts | 179 pts |
 | 🎯 Défi +7 | Walter · 48 % | Sensabaugh · 52 % | Sensabaugh · 52 % |
 
@@ -19,10 +19,10 @@ Mis à jour **mardi 17 novembre à 19:23** · 40 soirs de match avant la fin du 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P2 · 2 libres + 2 en jeu | 43 | 3,0 € | 3,0 % |
-| Martin | P1 · 0 libre + 4 en jeu | 58 | 12,2 € | 9,5 % |
-| Marie | P4 · 3 libres | 42 | 2,6 € | 2,6 % |
+| Martin | P1 · 0 libre + 4 en jeu | 57 | 13,2 € | 8,9 % |
+| Marie | P4 · 3 libres | 44 | 3,9 € | 3,3 % |
 
-Martin porte 69 % de l'espérance en euros des comptes.
+Martin porte 66 % de l'espérance en euros des comptes.
 
 ---
 
@@ -114,7 +114,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**99 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (3 équipes)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
 ⏳ 4 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
 
@@ -200,9 +200,9 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Brunson | mer. 01:30 | 4 | 41,6 |
+| Jalen Brunson | mer. 01:30 | 4 | 41,7 |
 | Keyonte George | mer. 04:30 | 3 | 37,5 |
-| Damian Lillard ✨ | mer. 02:00 | 3 | 37,4 |
+| Damian Lillard ✨ | mer. 02:00 | 3 | 37,3 |
 | Ausar Thompson ✨ | mer. 02:00 | 3 | 36,5 |
 | OG Anunoby ✨ | mer. 01:30 | 2,5 | 36,0 |
 | | | **15,5** | **178,5** |
@@ -215,13 +215,13 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ja'Kobe Walter | 27 | 28,3 | 48 % |
+| Ja'Kobe Walter | 27 | 28,2 | 48 % |
 | John Collins | 28 | 27,5 | 42 % |
 | Daniss Jenkins | 35 | 34,3 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 27 596 essences, **2,6 €** espérés · palier 5 : 2,6 %
+📈 D'ici la fin du set : **44 💎**, 28 016 essences, **3,9 €** espérés · palier 5 : 3,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
