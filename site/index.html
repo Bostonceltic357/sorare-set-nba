@@ -386,7 +386,9 @@ async function retirerEquipe(c, id) {
 
 /* ---------- Scène et paliers ---------- */
 function vueScene(c, z) {
-  const st = etat(c), t = c.tableau || [];
+  const st = etat(c), echec = (c.tableau || []).some(s => s.etat === "FAILED");
+  // Palier échoué (4 échecs) : le compte repart du palier 1 avec 4 vies, tableau affiché remis à zéro
+  const t = echec ? (c.tableau || []).map(s => ({ ...s, etat: s.palier === 1 ? "PLAYABLE" : "LOCKED", restantes: 4, en_jeu: 0 })) : (c.tableau || []);
   const courant = t.find(s => s.etat !== "CLAIMED" && s.etat !== "LOCKED");
   const s = el("div", "scene");
   s.appendChild(el("div", "badge-mode", "🔥 Hot Streak"));

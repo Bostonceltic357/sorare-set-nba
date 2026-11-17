@@ -12,6 +12,7 @@ Deux façons de calculer q, la probabilité que le total des 5 cartes atteigne l
 from __future__ import annotations
 
 import math
+from datetime import datetime, timedelta
 from typing import Iterable, Sequence
 
 import numpy as np
@@ -467,6 +468,65 @@ def equipes_par_soir(lignes: Iterable[dict], matchs: Iterable[dict]) -> dict[str
 def proba_absence(jours: int, par_jour: float = PROBA_ABSENCE_PAR_JOUR) -> float:
     """Chance qu'un joueur aujourd'hui disponible soit absent à un match situé `jours` jours plus tard."""
     return 1.0 - (1.0 - par_jour) ** max(0, jours)
+
+
+# --------------------------------------------------------------------------
+# Étoiles à venir (relevé du 17/11/2026, audit L7)
+# --------------------------------------------------------------------------
+# Les étoiles sont recalculées dans la nuit du vendredi soir et dans celle du lundi soir (nuits NBA), et valent
+# alors la moyenne des 10 derniers matchs par tranches de 5 points (étoiles = L10 / 10, à la demi-étoile
+# inférieure, de 1 à 5 ; vérifié sur 299 joueurs sur 301). Un joueur absent (OUT) au recalcul est mis à 1 étoile.
+# Une équipe engagée garde les étoiles du moment où elle l'a été (règle du joueur, 17/11/2026).
+SOIRS_DE_RECALCUL = (4, 0)          # vendredi, lundi (datetime.weekday du soir NBA)
+
+
+def etoiles_du_bareme(l10: float | None) -> float | None:
+    """Étoiles qu'un joueur aura au prochain recalcul, d'après la moyenne de ses 10 derniers matchs."""
+    if l10 is None:
+        return None
+    return max(1.0, min(5.0, math.floor(float(l10) / 5.0) / 2.0))
+
+
+def prochain_recalcul(soir_actuel: str) -> str:
+    """Premier soir NBA où les étoiles ont changé : le lendemain du prochain vendredi ou lundi soir (inclus aujourd'hui)."""
+    d = datetime.strptime(soir_actuel, "%Y-%m-%d")
+    while d.weekday() not in SOIRS_DE_RECALCUL:
+        d += timedelta(days=1)
+    return (d + timedelta(days=1)).strftime("%Y-%m-%d")
+
+
+def etoiles_au_recalcul(j: dict, soir_effectif: str) -> float | None:
+    """Étoiles prévues pour un joueur à partir du soir `soir_effectif` (après un recalcul)."""
+    blessure = (j.get("blessures") or [{}])[0]
+    if blessure.get("status") == "OUT":
+        fin = blessure.get("expectedEndDate")
+        if not fin or soir_de(fin) >= soir_effectif:      # encore absent au recalcul : 1 étoile
+            return 1.0
+    return etoiles_du_bareme(j.get("l10")) or j.get("etoiles")
+
+
+_ETOILES_PREVUES: dict = {}
+
+
+def joueurs_au_soir(joueurs: dict, soir_engagement: str, soir_actuel: str) -> dict:
+    """Joueurs avec les étoiles qu'ils auront le soir où une équipe est engagée.
+
+    Avant le prochain recalcul : les étoiles d'aujourd'hui. Après : les étoiles prévues par le barème.
+    (Au-delà de deux recalculs, la prévision reste celle du premier : la L10 future n'est pas connue.)
+    """
+    effectif = prochain_recalcul(soir_actuel)
+    if soir_engagement < effectif:
+        return joueurs
+    cle = (id(joueurs), effectif)
+    if cle not in _ETOILES_PREVUES:
+        prevus = {}
+        for s, j in joueurs.items():
+            e = etoiles_au_recalcul(j, effectif) if j.get("etoiles") else None
+            prevus[s] = {**j, "etoiles": e} if e and e != j.get("etoiles") else j
+        if len(_ETOILES_PREVUES) > 64:
+            _ETOILES_PREVUES.clear()
+        _ETOILES_PREVUES[cle] = (joueurs, prevus)
+    return _ETOILES_PREVUES[cle][1]
 
 
 def ecart_jours(soir_a: str, soir_b: str) -> int:

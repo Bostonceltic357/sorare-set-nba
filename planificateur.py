@@ -95,6 +95,8 @@ def construire(cartes: list[dict], occupations: dict[int, list[tuple[int, int]]]
     fin_max = debut + duree - 1
     libres = [{**c, "_i": i} for i, c in enumerate(cartes) if _libre(occupations, i, debut, fin_max)]
     apres = lu_le if debut == 0 else soirs[debut] + "T11:00:00Z"
+    # Étoiles du soir où l'équipe sera engagée : celles d'aujourd'hui avant le prochain recalcul, prévues après
+    joueurs = modele.joueurs_au_soir(joueurs, soirs[debut], modele.soir_de(lu_le))
     cands, _ = modele.candidats_fenetre(libres, joueurs, matchs, soirs[debut:debut + duree], apres=apres,
                                         par_jour=absence_par_jour, soir_du_jour=soirs[0])
     # candidats_du_soir ne garde qu'une carte par joueur : on retrouve l'indice de la carte choisie

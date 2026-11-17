@@ -56,7 +56,13 @@ def collecter(slug: str) -> dict:
 
 
 def palier_en_cours(tableau: list[dict]) -> tuple[int, int] | None:
-    """Palier et vies du compte, lus dans le tableau du Set."""
+    """Palier et vies du compte, lus dans le tableau du Set.
+
+    Un palier « FAILED » (4 échecs) : le compte repart du palier 1 avec 4 vies, même si le tableau n'est pas encore
+    remis à zéro (Martin, 17/11/2026 : palier 4 FAILED, paliers 1 à 3 encore CLAIMED).
+    """
+    if any(s["state"] == "FAILED" for s in tableau):
+        return 1, 4
     for s in tableau:
         if s["state"] not in ("CLAIMED", "LOCKED"):
             return s["level"] + 1, s["remainingLineupsCount"]
@@ -65,6 +71,8 @@ def palier_en_cours(tableau: list[dict]) -> tuple[int, int] | None:
 
 def engagees(tableau: list[dict]) -> int:
     """Équipes déjà engagées au palier en cours, pas encore résolues (l'outil ne voit pas leurs joueurs)."""
+    if any(s["state"] == "FAILED" for s in tableau):
+        return 0
     for s in tableau:
         if s["state"] not in ("CLAIMED", "LOCKED"):
             return s.get("pendingLineupsCount", 0)
