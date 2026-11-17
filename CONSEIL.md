@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 17 novembre à 09:29** · 41 soirs de match avant la fin du set
+Mis à jour **mardi 17 novembre à 13:10** · 40 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 7 soirs résolus, 172 passages annoncés pour 202 réels · correction automatique à partir de 10 soirs
+🎯 Fiabilité des chances : 7 soirs résolus, 178 passages annoncés pour 210 réels · correction automatique à partir de 10 soirs
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 62 % | 🟢 1 équipe · 92 % | 🟡 attendre |
-| 👥 Squad | 190 pts | 193 pts | 183 pts |
-| 🎯 Défi +7 | White · 63 % | White · 63 % | White · 63 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 56 % | 🟢 2 équipes · 100 % | 🟡 attendre |
+| 👥 Squad | 185 pts | 187 pts | 177 pts |
+| 🎯 Défi +7 | White · 52 % | White · 52 % | White · 52 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 17 novembre à 09:29** · 41 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 4 libres | 62 | 18,7 € | 14 % |
-| Martin | P1 · 4 libres | 72 | 62,4 € | 36 % |
-| Marie | P4 · 3 libres | 52 | 8,1 € | 7,1 % |
+| William | P2 · 3 libres + 1 en jeu | 49 | 4,6 € | 4,3 % |
+| Martin | P1 · 4 libres | 64 | 16,0 € | 13 % |
+| Marie | P4 · 3 libres | 42 | 2,4 € | 2,4 % |
 
-Martin porte 70 % de l'espérance en euros des comptes.
+Martin porte 69 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,60 +30,62 @@ Martin porte 70 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**62 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**56 %** de passer le palier avec ce plan · plafond 96 % en jouant tout (3 équipes)
 
-Équipe 1 · 62 % · résultat cette nuit
+Équipe 1 · 56 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | mer. 02:00 | 3 | 43,6 |
-| Karl-Anthony Towns | mer. 01:30 | 4,5 | 41,5 |
-| Brandon Miller ✨ | mer. 05:00 | 3 | 40,1 |
-| Daniss Jenkins ✨ | mer. 02:00 | 2,5 | 38,3 |
-| Keyonte George | mer. 04:30 | 3 | 37,5 |
-| | | **16** | **200,9** |
+| Karl-Anthony Towns | mer. 01:30 | 4,5 | 42,9 |
+| LaMelo Ball ✨ | mer. 02:00 | 3 | 42,1 |
+| Brandon Miller ✨ | mer. 05:00 | 3 | 38,2 |
+| Keyonte George | mer. 04:30 | 3 | 36,6 |
+| Daniss Jenkins ✨ | mer. 02:00 | 2,5 | 36,0 |
+| | | **16** | **195,8** |
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 62 % |
-| 2 | 🟢 2 équipes | 77 % |
-| 3 | 🟢 2 équipes | 93 % |
+| 1 | 🟢 1 équipe | 56 % |
+| 2 | 🟢 2 équipes | 71 % |
+| 3 | 🟢 2 équipes | 89 % |
 | 4 | 🟢 2 équipes | 97 % |
 
 </details>
 
-### 👥 Squad · mardi 17 · 190 pts attendus
+### 👥 Squad · mardi 17 · 185 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | mer. 02:00 | 3 | 43,6 |
-| Karl-Anthony Towns | mer. 01:30 | 4,5 | 41,5 |
-| Brandon Miller ✨ | mer. 05:00 | 3 | 40,1 |
-| Daniss Jenkins ✨ | mer. 02:00 | 2,5 | 38,3 |
-| Keyonte George | mer. 04:30 | 3 | 37,5 |
-| | | **16** | **189,8** |
+| Karl-Anthony Towns | mer. 01:30 | 4,5 | 42,9 |
+| LaMelo Ball ✨ | mer. 02:00 | 3 | 42,1 |
+| Brandon Miller ✨ | mer. 05:00 | 3 | 38,2 |
+| Keyonte George | mer. 04:30 | 3 | 36,6 |
+| Daniss Jenkins ✨ | mer. 02:00 | 2,5 | 36,0 |
+| | | **16** | **184,7** |
 
 ### 🎯 Défi +7 · Coby White
 
-**63 %** de réussir · objectif **23 pts** (L10 16) · projeté 29,4 · mer. 05:00 @ Los Angeles Lakers
+**52 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,9 · mer. 05:00 @ Los Angeles Lakers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Quentin Grimes | 23 | 26,0 | 53 % |
-| Sandro Mamukelashvili | 29 | 31,7 | 53 % |
-| Keaton Wagler | 28 | 29,2 | 50 % |
+| Kyle Filipowski | 20 | 22,1 | 49 % |
+| Sandro Mamukelashvili | 29 | 29,4 | 45 % |
+| John Collins | 28 | 27,5 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **62 💎**, 22 433 essences, **18,7 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **49 💎**, 28 243 essences, **4,6 €** espérés · palier 5 : 4,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -110,58 +112,71 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ❤️ 4 vies libres
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 2 équipes ce soir**
 
-**92 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 92 % · résultat cette nuit
+Équipe 1 · 90 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | mer. 02:00 | 3 | 45,5 |
-| Damian Lillard ✨ | mer. 02:00 | 3 | 40,4 |
-| Scottie Barnes ✨ | mer. 01:30 | 4 | 40,1 |
-| Darius Garland ✨ | mer. 04:30 | 2,5 | 38,2 |
-| Ausar Thompson ✨ | mer. 02:00 | 3 | 37,5 |
-| | | **15,5** | **201,8** |
+| LaMelo Ball ✨ | mer. 02:00 | 3 | 44,0 |
+| Scottie Barnes ✨ | mer. 01:30 | 4 | 42,3 |
+| Darryn Peterson ✨ | mer. 04:30 | 3,5 | 38,8 |
+| Ausar Thompson ✨ | mer. 02:00 | 3 | 36,6 |
+| Darius Garland ✨ | mer. 04:30 | 2,5 | 35,1 |
+| | | **16** | **196,7** |
+
+Équipe 2 · 75 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Cade Cunningham | mer. 02:00 | 5 | 43,8 |
+| Damian Lillard ✨ | mer. 02:00 | 3 | 37,3 |
+| Keyonte George | mer. 04:30 | 3 | 36,6 |
+| Ayo Dosunmu ✨ | mer. 02:00 | 3 | 35,7 |
+| Kevin Huerter ✨ | mer. 02:00 | 2 | 31,1 |
+| | | **16** | **184,5** |
+
+Ensuite, si rien n'est passé : mercredi 18 → Mitchell, Johnson, Ball, Thompson, Durant (96 %) ; vendredi 20 → Davis, Gilgeous-Alexander, Mitchell, Buzelis, Jones (97 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 92 % |
-| 2 | 🟢 2 équipes | 97 % |
-| 3 | 🟢 2 équipes | 100 % |
-| 4 | 🟢 3 équipes | 100 % |
+| 1 | 🟢 1 équipe | 90 % |
+| 2 | 🟢 2 équipes | 90 % |
+| 3 | 🟢 1 équipe | 100 % |
+| 4 | 🟢 1 équipe | 100 % |
 
 </details>
 
-### 👥 Squad · mardi 17 · 193 pts attendus
+### 👥 Squad · mardi 17 · 187 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | mer. 02:00 | 3 | 45,5 |
-| Cade Cunningham | mer. 02:00 | 5 | 43,3 |
-| Damian Lillard ✨ | mer. 02:00 | 3 | 40,4 |
-| Darius Garland ✨ | mer. 04:30 | 2,5 | 38,2 |
-| Daniss Jenkins | mer. 02:00 | 2,5 | 36,5 |
-| | | **16** | **192,9** |
+| LaMelo Ball ✨ | mer. 02:00 | 3 | 44,0 |
+| Scottie Barnes ✨ | mer. 01:30 | 4 | 42,3 |
+| Darryn Peterson ✨ | mer. 04:30 | 3,5 | 38,8 |
+| Damian Lillard ✨ | mer. 02:00 | 3 | 37,3 |
+| Darius Garland ✨ | mer. 04:30 | 2,5 | 35,1 |
+| | | **16** | **187,0** |
 
 ### 🎯 Défi +7 · Coby White
 
-**63 %** de réussir · objectif **23 pts** (L10 16) · projeté 29,4 · mer. 05:00 @ Los Angeles Lakers
+**52 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,9 · mer. 05:00 @ Los Angeles Lakers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Quentin Grimes | 23 | 26,0 | 53 % |
-| Sandro Mamukelashvili | 29 | 31,7 | 53 % |
-| Keaton Wagler | 28 | 29,2 | 50 % |
+| Kyle Filipowski | 20 | 22,1 | 49 % |
+| Sandro Mamukelashvili | 29 | 29,4 | 45 % |
+| John Collins | 28 | 27,5 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **72 💎**, 21 072 essences, **62,4 €** espérés · palier 5 : 36 %
+📈 D'ici la fin du set : **64 💎**, 26 338 essences, **16,0 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -188,49 +203,47 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 3 vies libres
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
+**🟡 Le plan : rien de plus ce soir** · 3 vies gardées
 
-**23 %** de passer le palier avec ce plan · plafond 37 % en jouant tout (3 équipes)
-
-Ensuite, si rien n'est passé : mercredi 18 → Gilgeous-Alexander, Tatum, Jenkins, Harden, Ware (13 %) ; jeudi 19 → Gilgeous-Alexander, Young, Lillard, Lendeborg, Ware (18 %).
+**< 0,1 %** de passer le palier avec ce plan · plafond 26 % en jouant tout (3 équipes)
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 11 % |
-| 2 | 🟡 attendre | 23 % |
-| 3 | 🟡 attendre | 38 % |
-| 4 | 🟡 attendre | 44 % |
+| 1 | 🔵 1 équipe | 7,4 % |
+| 2 | 🟡 attendre | 19 % |
+| 3 | 🟡 attendre | 26 % |
+| 4 | 🟡 attendre | 32 % |
 
 </details>
 
-### 👥 Squad · mardi 17 · 183 pts attendus
+### 👥 Squad · mardi 17 · 177 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Damian Lillard ✨ | mer. 02:00 | 3 | 40,4 |
-| Jalen Brunson | mer. 01:30 | 4 | 39,5 |
-| Daniss Jenkins ✨ | mer. 02:00 | 2,5 | 38,3 |
-| Ausar Thompson ✨ | mer. 02:00 | 3 | 37,5 |
-| Keyonte George | mer. 04:30 | 3 | 37,5 |
-| | | **15,5** | **182,5** |
+| Jalen Brunson | mer. 01:30 | 4 | 41,3 |
+| Damian Lillard ✨ | mer. 02:00 | 3 | 37,3 |
+| Keyonte George | mer. 04:30 | 3 | 36,6 |
+| Ausar Thompson ✨ | mer. 02:00 | 3 | 36,6 |
+| OG Anunoby ✨ | mer. 01:30 | 2,5 | 35,9 |
+| | | **15,5** | **177,2** |
 
 ### 🎯 Défi +7 · Coby White
 
-**63 %** de réussir · objectif **23 pts** (L10 16) · projeté 29,4 · mer. 05:00 @ Los Angeles Lakers
+**52 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,9 · mer. 05:00 @ Los Angeles Lakers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Sandro Mamukelashvili | 29 | 31,7 | 53 % |
-| Keaton Wagler | 28 | 29,2 | 50 % |
-| Javonte Green | 20 | 21,4 | 50 % |
+| Kyle Filipowski | 20 | 22,1 | 49 % |
+| Sandro Mamukelashvili | 29 | 29,4 | 45 % |
+| John Collins | 28 | 27,5 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 22 184 essences, **8,1 €** espérés · palier 5 : 7,1 %
+📈 D'ici la fin du set : **42 💎**, 27 144 essences, **2,4 €** espérés · palier 5 : 2,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
