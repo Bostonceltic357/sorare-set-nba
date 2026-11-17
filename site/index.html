@@ -368,9 +368,10 @@ function listeSaisie(c) {
 }
 const nouvelId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 // `fait` : appelé une fois l'équipe enregistrée (la proposition correspondante disparaît alors du conseil)
-async function ajouterEquipe(c, cartes, le, fait) {
+// `remplace` : identifiant d'une équipe en attente que celle-ci remplace (modifiée dans Sorare, sans coût)
+async function ajouterEquipe(c, cartes, le, fait, remplace) {
   const st = etat(c);
-  const liste = listeSaisie(c).concat([{ id: nouvelId(), le: le || new Date().toISOString().replace(/\.\d+Z$/, "Z"), palier: st.palier,
+  const liste = listeSaisie(c).filter(e => e.id !== remplace).concat([{ id: nouvelId(), le: le || new Date().toISOString().replace(/\.\d+Z$/, "Z"), palier: st.palier,
     cible: D.cibles[st.palier], cartes: cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }]);
   try { avertissementRecalcul = ""; await enregistrer(c, liste); flash = avertissementRecalcul || "✓ Équipe enregistrée."; if (fait) fait(); }
   catch (e) { flash = "⚠️ Enregistrement impossible (" + e.message + ")."; }
@@ -567,7 +568,8 @@ function vueConseil(c, z, mesEquipes) {
         "Une fois faite dans Sorare, touche « Je l'ai faite »."));
       z.appendChild(t); dernier = t;
     }
-    restantes.forEach(i => { const q = panneauEquipe(c, ceSoir[i], i, ceSoir.length, palier, !manuel && !changer, marquer(["p" + i])); z.appendChild(q); dernier = q; });
+    const aRefaire = changer ? (p.refaire || []).filter(id => ids.has(id)) : [];
+    restantes.forEach((i, k) => { const q = panneauEquipe(c, ceSoir[i], i, ceSoir.length, palier, !manuel, marquer(["p" + i]), aRefaire[k]); z.appendChild(q); dernier = q; });
     // Équipes des soirs suivants : intentions recalculées à chaque passage, non affichées (elles apparaîtront le soir venu).
     const rapideRestantes = (p.rapide && !manuel && !planEntame) ? p.rapide.equipes.map((l, i) => i).filter(i => !faites.includes("r" + i)) : [];
     if (rapideRestantes.length) {
@@ -583,7 +585,7 @@ function vueConseil(c, z, mesEquipes) {
   dernier.appendChild(choixEtat(c, palier, Math.max(1, vies)));
   if (!enHaut) mesEquipes();
 }
-function panneauEquipe(c, l, i, n, palier, boutons, fait) {
+function panneauEquipe(c, l, i, n, palier, boutons, fait, remplace) {
   const q = el("div", "panneau");
   q.appendChild(el("div", "titre-centre", (n > 1 ? "Équipe " + (i + 1) + " · " : "Équipe · ") + pct(l.q) + " · " + (l.fin === l.debut ? "résultat cette nuit" : "résultat " + soirLong(l.fin))));
   q.appendChild(rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }));
@@ -595,8 +597,9 @@ function panneauEquipe(c, l, i, n, palier, boutons, fait) {
   if (SERVICE === "ok" && boutons) {
     const a = el("div", "actions");
     const oui = el("button", "bouton plein", "✓ Je l'ai faite");
-    oui.onclick = () => ajouterEquipe(c, l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })), null, fait);
-    const autre = el("button", "bouton", "J'en ai fait une autre"); autre.onclick = () => ouvrirSelection(c, fait);
+    oui.onclick = () => ajouterEquipe(c, l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })), null, fait, remplace);
+    const autre = el("button", "bouton", "J'en ai fait une autre"); autre.onclick = () => ouvrirSelection(c, fait, remplace);
+    if (remplace) q.appendChild(el("div", "note", "✏️ Elle remplace ton équipe en attente " + (((c.plan || {}).noms || {})[remplace] || "") + " (à modifier dans Sorare, sans coût)."));
     a.appendChild(oui); a.appendChild(autre); q.appendChild(a);
   }
   return q;
@@ -718,7 +721,7 @@ async function reporterCarte(c, idEquipe, joueur) {
 }
 
 /* ---------- Composer une équipe avec sa galerie ---------- */
-function ouvrirSelection(c, fait) {
+function ouvrirSelection(c, fait, remplace) {
   const galerie = c.galerie || [], prises = [];
   const engagees = {};
   equipesBloquantes(c).forEach(e => e.cartes.forEach(x => { const k = x.joueur + "|" + x.edition; engagees[k] = (engagees[k] || 0) + 1; }));
@@ -754,7 +757,7 @@ function ouvrirSelection(c, fait) {
   const bas = el("div", "bas"); const annuler = el("button", "bouton", "Annuler"); const valider = el("button", "bouton plein", "Enregistrer l'équipe");
   bas.appendChild(annuler); bas.appendChild(valider); v.appendChild(bas);
   annuler.onclick = () => { v.remove(); document.body.style.overflow = ""; };
-  valider.onclick = async () => { v.remove(); document.body.style.overflow = ""; await ajouterEquipe(c, prises, dateEngagement(), fait); };
+  valider.onclick = async () => { v.remove(); document.body.style.overflow = ""; await ajouterEquipe(c, prises, dateEngagement(), fait, remplace); };
   function dessiner() {
     const somme = prises.reduce((s, x) => s + x.etoiles, 0);
     compteur.textContent = prises.length + " / 5 · " + nb(somme, somme % 1 ? 1 : 0) + " ★ sur 16";
