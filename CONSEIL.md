@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 17 novembre à 15:07** · 40 soirs de match avant la fin du set
+Mis à jour **mardi 17 novembre à 17:39** · 40 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 7 soirs résolus, 178 passages annoncés pour 210 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **mardi 17 novembre à 15:07** · 40 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 56 % | 🟢 1 équipe · 90 % | 🟡 attendre |
+| 🔥 Hot Streak | 🟢 1 équipe · 75 % | 🟢 1 équipe · 90 % | 🟡 attendre |
 | 👥 Squad | 185 pts | 187 pts | 177 pts |
 | 🎯 Défi +7 | White · 52 % | White · 52 % | White · 52 % |
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 17 novembre à 15:07** · 40 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 3 libres + 1 en jeu | 48 | 7,3 € | 5,0 % |
+| William | P2 · 3 libres + 1 en jeu | 46 | 3,3 € | 3,3 % |
 | Martin | P1 · 4 libres | 64 | 16,0 € | 13 % |
 | Marie | P4 · 3 libres | 42 | 2,2 € | 2,2 % |
 
-Martin porte 63 % de l'espérance en euros des comptes.
+Martin porte 75 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,29 +34,29 @@ Martin porte 63 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**56 %** de passer le palier avec ce plan · plafond 96 % en jouant tout (3 équipes)
+**75 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (4 équipes)
 
-Équipe 1 · 56 % · résultat cette nuit
+⏳ 1 équipe déjà en jeu gardée : 54 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 45 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Karl-Anthony Towns | mer. 01:30 | 4,5 | 42,9 |
-| LaMelo Ball ✨ | mer. 02:00 | 3 | 42,1 |
+| Deni Avdija ✨ | mer. 02:00 | 4 | 40,7 |
+| LaMelo Ball ✨ | mer. 02:00 | 3 | 40,1 |
 | Brandon Miller ✨ | mer. 05:00 | 3 | 38,2 |
-| Keyonte George | mer. 04:30 | 3 | 36,6 |
-| Daniss Jenkins ✨ | mer. 02:00 | 2,5 | 36,0 |
-| | | **16** | **195,9** |
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+| Ausar Thompson | mer. 02:00 | 3 | 34,8 |
+| Damian Lillard | mer. 02:00 | 3 | 33,9 |
+| | | **16** | **187,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 56 % |
-| 2 | 🟢 2 équipes | 71 % |
-| 3 | 🟢 2 équipes | 89 % |
-| 4 | 🟢 2 équipes | 97 % |
+| 1 | 🟢 1 équipe | 45 % |
+| 2 | 🔵 2 équipes | 74 % |
+| 3 | 🔵 2 équipes | 91 % |
+| 4 | 🔵 2 équipes | 96 % |
 
 </details>
 
@@ -65,11 +65,11 @@ Martin porte 63 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Karl-Anthony Towns | mer. 01:30 | 4,5 | 42,9 |
-| LaMelo Ball ✨ | mer. 02:00 | 3 | 42,1 |
+| LaMelo Ball ✨ | mer. 02:00 | 3 | 42,0 |
 | Brandon Miller ✨ | mer. 05:00 | 3 | 38,2 |
 | Keyonte George | mer. 04:30 | 3 | 36,6 |
 | Daniss Jenkins ✨ | mer. 02:00 | 2,5 | 36,0 |
-| | | **16** | **184,8** |
+| | | **16** | **184,7** |
 
 ### 🎯 Défi +7 · Coby White
 
@@ -85,7 +85,7 @@ Martin porte 63 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 28 279 essences, **7,3 €** espérés · palier 5 : 5,0 %
+📈 D'ici la fin du set : **46 💎**, 28 693 essences, **3,3 €** espérés · palier 5 : 3,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
