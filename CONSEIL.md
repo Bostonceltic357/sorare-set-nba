@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 17 novembre à 19:16** · 40 soirs de match avant la fin du set
+Mis à jour **mardi 17 novembre à 19:20** · 40 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 7 soirs résolus, 178 passages annoncés pour 210 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **mardi 17 novembre à 19:16** · 40 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 73 % | ⏳ garder · 99 % | 🟡 attendre |
+| 🔥 Hot Streak | 🟢 1 équipe · 73 % | ⏳ garder · 100 % | 🟡 attendre |
 | 👥 Squad | 184 pts | 184 pts | 179 pts |
 | 🎯 Défi +7 | Walter · 48 % | Sensabaugh · 52 % | Sensabaugh · 52 % |
 
@@ -19,10 +19,10 @@ Mis à jour **mardi 17 novembre à 19:16** · 40 soirs de match avant la fin du 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P2 · 3 libres + 1 en jeu | 45 | 4,5 € | 3,5 % |
-| Martin | P1 · 0 libre + 4 en jeu | 58 | 12,2 € | 9,5 % |
+| Martin | P1 · 0 libre + 4 en jeu | 57 | 13,2 € | 8,9 % |
 | Marie | P4 · 3 libres | 42 | 2,6 € | 2,6 % |
 
-Martin porte 63 % de l'espérance en euros des comptes.
+Martin porte 65 % de l'espérance en euros des comptes.
 
 ---
 
@@ -116,7 +116,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **99 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (3 équipes)
 
-⏳ 3 équipes déjà en jeu gardées : 99 % à elles seules, comprises dans le plan.
+⏳ 4 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -125,7 +125,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | 1 | 🟢 1 équipe | 80 % |
 | 2 | 🟢 2 équipes | 91 % |
 | 3 | 🟢 2 équipes | 99 % |
-| 4 | 🟢 3 équipes | 100 % |
+| 4 | 🟢 3 équipes | 99 % |
 
 </details>
 
@@ -154,7 +154,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **58 💎**, 25 990 essences, **12,2 €** espérés · palier 5 : 9,5 %
+📈 D'ici la fin du set : **57 💎**, 25 719 essences, **13,2 €** espérés · palier 5 : 8,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
