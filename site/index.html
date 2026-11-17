@@ -367,16 +367,25 @@ function listeSaisie(c) {
     cartes: e.cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }));
 }
 const nouvelId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-// `fait` : appelé une fois l'équipe enregistrée (la proposition correspondante disparaît alors du conseil)
+// `fait(id, ancienne)` : appelé une fois l'équipe enregistrée (la proposition passe alors « en cours »)
 // `remplace` : identifiant d'une équipe en attente que celle-ci remplace (modifiée dans Sorare, sans coût)
 async function ajouterEquipe(c, cartes, le, fait, remplace) {
-  const st = etat(c);
-  const liste = listeSaisie(c).filter(e => e.id !== remplace).concat([{ id: nouvelId(), le: le || new Date().toISOString().replace(/\.\d+Z$/, "Z"), palier: st.palier,
+  const st = etat(c), id = nouvelId();
+  const ancienne = remplace ? listeSaisie(c).find(e => e.id === remplace) || null : null;
+  const liste = listeSaisie(c).filter(e => e.id !== remplace).concat([{ id, le: le || new Date().toISOString().replace(/\.\d+Z$/, "Z"), palier: st.palier,
     cible: D.cibles[st.palier], cartes: cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }]);
-  try { avertissementRecalcul = ""; await enregistrer(c, liste); flash = avertissementRecalcul || "✓ Équipe enregistrée."; if (fait) fait(); }
+  try { avertissementRecalcul = ""; await enregistrer(c, liste); flash = avertissementRecalcul || (ancienne ? "✓ Équipe remplacée." : "✓ Équipe en cours."); if (fait) fait(id, ancienne); }
   catch (e) { flash = "⚠️ Enregistrement impossible (" + e.message + ")."; }
   afficher();
-  const m = document.getElementById("mes-equipes"); if (m) m.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+// « Finalement je ne l'ai pas faite » : retire l'équipe enregistrée et remet celle qu'elle remplaçait
+async function defaireEquipe(c, id, ancienne) {
+  if (!confirm(ancienne ? "Annuler le remplacement ? Ton ancienne équipe revient dans le suivi." : "Retirer cette équipe du suivi ? (Si tu ne l'as pas faite dans Sorare.)")) return;
+  let liste = listeSaisie(c).filter(e => e.id !== id);
+  if (ancienne && !liste.some(e => e.id === ancienne.id)) liste = liste.concat([ancienne]);
+  try { await enregistrer(c, liste); flash = ancienne ? "Remplacement annulé." : "Équipe retirée."; }
+  catch (e) { flash = "⚠️ Impossible (" + e.message + ")."; }
+  afficher();
 }
 async function retirerEquipe(c, id) {
   if (!confirm("Retirer cette équipe du suivi ? (À faire si tu l'as annulée dans Sorare.)")) return;
@@ -478,40 +487,51 @@ function vueConseil(c, z, mesEquipes) {
     return;
   }
   const liste = listeSaisie(c), ids = new Set(liste.map(e => e.id));
-  const aChanger = (p.annuler || []).length + (p.refaire || []).length > 0;
-  const perime = !manuel && (p.en_jeu || []).some(id => !ids.has(id));
-  const cleGarde = "arb-garde:" + c.alias + ":" + D.calcule_le;
-  const garde = !manuel && aChanger && memo(cleGarde);
-  const changer = !manuel && aChanger && !perime && !garde;
-  const ceSoir = p.equipes.filter(e => e.ce_soir), ensuite = p.equipes.filter(e => !e.ce_soir);
-  // Propositions déjà traitées depuis ce calcul (« Je l'ai faite », « J'en ai fait une autre ») : elles disparaissent.
-  // Clés « p<i> » pour le plan, « r<i> » pour l'option rapide ; remises à zéro par le calcul suivant.
-  const cleFaites = "faites:" + c.alias + ":" + D.calcule_le;
-  const faites = manuel ? [] : (memo(cleFaites) || []);
-  const marquer = cles => () => memo(cleFaites, Array.from(new Set(faites.concat(cles))));
-  const rapideChoisi = faites.some(k => k[0] === "r"), planEntame = faites.some(k => k[0] === "p");
-  const restantes = rapideChoisi ? [] : ceSoir.map((l, i) => i).filter(i => !faites.includes("p" + i));
-  const nbFaites = faites.length;
+  const annuler = p.annuler || [], refaire = p.refaire || [];
+  // Une équipe du plan absente de la liste : changée ailleurs, sauf si c'est une de celles que le plan voulait annuler ou remplacer
+  const perime = !manuel && (p.en_jeu || []).some(id => !ids.has(id) && !annuler.includes(id) && !refaire.includes(id));
+  const changer = !manuel && annuler.length + refaire.length > 0 && !perime;
+  const ceSoir = p.equipes.filter(e => e.ce_soir);
+  // Suivi des propositions depuis ce calcul (remis à zéro par le calcul suivant), clés « p<i> » (plan) et « r<i> » (option rapide) :
+  // - faites : clé -> { id de l'équipe enregistrée, équipe remplacée } ; une équipe enregistrée avec les mêmes cartes compte aussi
+  // - gardees : propositions de remplacement refusées et équipes à annuler que le joueur garde
+  const cleFaites = "faites2:" + c.alias + ":" + D.calcule_le, cleGardees = "gardees:" + c.alias + ":" + D.calcule_le;
+  const faitesMemo = memo(cleFaites) || {}, gardees = memo(cleGardees) || [];
+  const marquer = cle => (id, ancienne) => memo(cleFaites, { ...(memo(cleFaites) || {}), [cle]: { id, ancienne } });
+  const basculer = (cles, oui) => () => { cles = [].concat(cles).filter(Boolean); const g2 = (memo(cleGardees) || []).filter(k => !cles.includes(k)); memo(cleGardees, oui ? g2.concat(cles) : g2); afficher(); };
+  const cleCartes = cs => cs.map(x => x.joueur + "|" + (x.edition_brute !== undefined ? x.edition_brute : x.edition)).sort().join(",");
+  const recentes = liste.filter(s => s.le > D.calcule_le);
+  const faite = (cle, l) => {
+    const m = faitesMemo[cle];
+    if (m && ids.has(m.id)) return m;
+    const k = cleCartes(l.cartes), s = recentes.find(s => cleCartes(s.cartes) === k);
+    return s ? { id: s.id, ancienne: null } : null;
+  };
+  // Équipe en attente que la proposition i remplace (dans l'ordre du plan)
+  const remplacee = i => changer && i < refaire.length ? refaire[i] : null;
+  const etats = ceSoir.map((l, i) => ({ i, f: faite("p" + i, l), gardee: gardees.includes("p" + i) }));
+  const etatsRapide = (p.rapide && p.rapide.equipes || []).map((l, i) => ({ i, f: faite("r" + i, l) }));
+  const rapideChoisi = etatsRapide.some(x => x.f), planEntame = etats.some(x => x.f);
+  const aFaire = rapideChoisi ? [] : etats.filter(x => !x.f && !x.gardee);
+  const nbFaites = etats.filter(x => x.f).length + etatsRapide.filter(x => x.f).length;
+  const annulerAFaire = changer ? annuler.filter(id => ids.has(id) && !gardees.includes(id)) : [];
   const g = p.vies_gardees;
   let action;
-  if (changer) action = "Change tes équipes en jeu";
-  else if (garde) action = "Tu gardes tes équipes";
-  else if (nbFaites && !restantes.length) action = "C'est fait pour ce soir";
-  else if (nbFaites) action = restantes.length + " équipe" + (restantes.length > 1 ? "s" : "") + " encore à faire";
-  else if (ceSoir.length) action = ceSoir.length + " équipe" + (ceSoir.length > 1 ? "s" : "") + " ce soir";
+  if (annulerAFaire.length || aFaire.some(x => remplacee(x.i) && ids.has(remplacee(x.i)))) action = "Change tes équipes en jeu";
+  else if (nbFaites && !aFaire.length) action = "C'est fait pour ce soir";
+  else if (nbFaites) action = aFaire.length + " équipe" + (aFaire.length > 1 ? "s" : "") + " encore à faire";
+  else if (aFaire.length) action = aFaire.length + " équipe" + (aFaire.length > 1 ? "s" : "") + " ce soir";
   else action = p.nb_en_jeu ? "Garde tes équipes" : "Attendre";
   b.appendChild(el("div", "action", action));
   const derniere = ceSoir.reduce((m, e) => e.fin > m ? e.fin : m, "");
   let detail;
-  if (garde) detail = pct(p.garder_tel_quel.chance) + " de passer le palier avec tes équipes actuelles.";
-  else if (nbFaites) detail = "✓ " + nbFaites + " équipe" + (nbFaites > 1 ? "s" : "") + " enregistrée" + (nbFaites > 1 ? "s" : "") +
-    " (dans « Mes équipes »)" + (restantes.length ? "" : " · nouveau plan au prochain passage");
+  if (nbFaites) detail = "✓ " + nbFaites + " équipe" + (nbFaites > 1 ? "s" : "") + " en cours" + (aFaire.length ? "" : " · nouveau plan au prochain passage");
   else if (ceSoir.length) detail = (ceSoir.every(e => e.fin === e.debut) ? "Résultat cette nuit" : "Dernier résultat " + soirLong(derniere)) + (g ? " · " + sVies(g) + " gardée" + (g > 1 ? "s" : "") : "");
   else detail = p.nb_en_jeu ? "Rien de plus à engager ce soir." : "Aucune équipe ne vaut sa vie ce soir : mieux vaut garder tes vies pour les prochains soirs.";
   b.appendChild(el("div", "detail", detail));
-  const hv = !manuel && restantes.length && heureVeille([].concat(...restantes.map(i => ceSoir[i].cartes)));
+  const hv = !manuel && aFaire.length && heureVeille([].concat(...aFaire.map(x => ceSoir[x.i].cartes)));
   if (hv) b.appendChild(el("div", "detail", "🔎 Absences revérifiées vers " + hv + ", 30 min avant le premier match."));
-  if (!garde && !nbFaites && (ceSoir.length || p.nb_en_jeu)) {
+  if (!nbFaites && !gardees.length && (ceSoir.length || p.nb_en_jeu)) {
     const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(p.chance))); ch.appendChild(el("span", "", "de passer avec ce plan")); b.appendChild(ch);
   }
   z.appendChild(b);
@@ -522,62 +542,63 @@ function vueConseil(c, z, mesEquipes) {
   // Stratégie interne (budget de soirs, courbe, plafond) : non affichée, seules les équipes et leur timing comptent.
   if (changer) {
     const k = el("div", "arbitrage");
-    k.appendChild(el("div", "titre", "⚖️ Change tes équipes en jeu (voir « Mes équipes »)"));
+    k.appendChild(el("div", "titre", "⚖️ Le plan change des équipes en jeu"));
     k.appendChild(el("div", "note", p.chance >= p.garder_tel_quel.chance
-      ? "Ta chance de passer le palier monte de " + pct(p.garder_tel_quel.chance) + " à " + pct(p.chance) + "."
+      ? "Ta chance de passer le palier monte de " + pct(p.garder_tel_quel.chance) + " à " + pct(p.chance) + " si tu suis tout."
       : "Ta chance de passer le palier ce cycle-ci baisse un peu (" + pct(p.garder_tel_quel.chance) + " → " + pct(p.chance) + "), mais tu gardes " +
         (g ? sVies(g) + " pour les prochains soirs" : "de meilleures cartes pour la suite") + " : ça rapporte plus sur le set."));
-    const ol = el("ol");
-    p.annuler.forEach(id => ol.appendChild(el("li", "", "Annule l'équipe en cours " + (p.noms[id] || "") + " : sa vie reste perdue, ses cartes se libèrent.")));
-    p.refaire.forEach(id => ol.appendChild(el("li", "", "Modifie l'équipe en attente " + (p.noms[id] || "") + " (sans coût) pour en faire une des équipes ci-dessous.")));
-    ol.appendChild(el("li", "", ceSoir.length ? "Engage " + (ceSoir.length > 1 ? "les " + ceSoir.length + " équipes" : "l'équipe") + " ci-dessous." : "N'engage rien d'autre ce soir."));
-    k.appendChild(ol);
-    if (SERVICE === "ok") {
-      const bt = el("button", "bouton plein", "✓ J'ai fait ça dans Sorare"); bt.style.width = "100%"; bt.style.marginTop = "10px";
-      bt.onclick = async () => {
-        const maintenant = new Date().toISOString().replace(/\.\d+Z$/, "Z"), st = etat(c);
-        const gardees = liste.filter(e => !p.annuler.includes(e.id) && !p.refaire.includes(e.id));
-        const neuves = ceSoir.map(l => ({ id: nouvelId(), le: maintenant, palier: st.palier, cible: D.cibles[st.palier],
-          cartes: l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })) }));
-        try { avertissementRecalcul = ""; await enregistrer(c, gardees.concat(neuves)); flash = avertissementRecalcul || "✓ Équipes mises à jour."; marquer(ceSoir.map((l, i) => "p" + i))(); }
-        catch (e) { flash = "⚠️ Mise à jour impossible (" + e.message + ")."; }
-        afficher();
-      };
-      k.appendChild(bt);
-    }
-    const bg = el("button", "bouton", "Je garde mes équipes"); bg.style.width = "100%"; bg.style.marginTop = "8px";
-    bg.onclick = () => { memo(cleGarde, true); flash = "C'est noté : tu gardes tes équipes. Nouveau plan au prochain passage."; afficher(); };
-    k.appendChild(bg);
-    ref.appendChild(k);
-  } else if (garde) {
-    const k = el("div", "arbitrage calme");
-    k.appendChild(el("div", "titre", "⚖️ Le plan proposait " + pct(p.chance) + " en changeant tes équipes en jeu"));
-    const r = el("button", "lien-texte", "Revoir la proposition"); r.onclick = () => { memo(cleGarde, null); afficher(); }; k.appendChild(r);
+    k.appendChild(el("div", "note", "À chaque proposition, choisis « Remplacer » ou « Garder » : tes équipes en cours sont mises à jour aussitôt."));
+    // Équipes en cours à annuler : une décision chacune
+    annuler.filter(id => ids.has(id)).forEach(id => {
+      const ligne = el("div", "panneau"); ligne.style.background = "var(--panneau-2)"; ligne.style.marginTop = "8px";
+      if (gardees.includes(id)) {
+        ligne.appendChild(el("div", "note", "✓ Tu gardes ton équipe " + (p.noms[id] || "") + "."));
+        const r = el("button", "lien-texte", "Revoir"); r.onclick = basculer(id, false); ligne.appendChild(r);
+      } else {
+        ligne.appendChild(el("div", "note", "✖ Proposition : annuler ton équipe " + (p.noms[id] || "") + " (la vie reste perdue, ses cartes se libèrent pour une équipe ci-dessous)."));
+        if (SERVICE === "ok") {
+          const a = el("div", "actions");
+          const oui = el("button", "bouton plein", "Annulée dans Sorare");
+          oui.onclick = async () => {
+            try { await enregistrer(c, listeSaisie(c).filter(e => e.id !== id)); flash = "✓ Équipe annulée."; }
+            catch (e) { flash = "⚠️ Impossible (" + e.message + ")."; }
+            afficher();
+          };
+          const non = el("button", "bouton", "Garder"); non.onclick = basculer(id, true);
+          a.appendChild(oui); a.appendChild(non); ligne.appendChild(a);
+        }
+      }
+      k.appendChild(ligne);
+    });
     ref.appendChild(k);
   }
   z.appendChild(ref);
   let dernier = ref;
-  if (!garde) {
-    if (restantes.length) {
-      const t = el("div", "panneau"); const h = el("div", "entete");
-      h.appendChild(el("h2", "", "➕ À créer ce soir dans Sorare"));
-      h.appendChild(el("span", "info", restantes.length + " nouvelle" + (restantes.length > 1 ? "s" : "") + " équipe" + (restantes.length > 1 ? "s" : "")));
-      t.appendChild(h);
-      const enJeuVisibles = (c.equipes || []).filter(e => e.etat !== "terminee").length;
-      t.appendChild(el("div", "note", (enJeuVisibles ? "En plus de tes équipes en jeu ci-dessus. " : "") +
-        "Une fois faite dans Sorare, touche « Je l'ai faite »."));
-      z.appendChild(t); dernier = t;
-    }
-    const aRefaire = changer ? (p.refaire || []).filter(id => ids.has(id)) : [];
-    restantes.forEach((i, k) => { const q = panneauEquipe(c, ceSoir[i], i, ceSoir.length, palier, !manuel, marquer(["p" + i]), aRefaire[k]); z.appendChild(q); dernier = q; });
-    // Équipes des soirs suivants : intentions recalculées à chaque passage, non affichées (elles apparaîtront le soir venu).
-    const rapideRestantes = (p.rapide && !manuel && !planEntame) ? p.rapide.equipes.map((l, i) => i).filter(i => !faites.includes("r" + i)) : [];
-    if (rapideRestantes.length) {
-      const d = el("details"); d.appendChild(el("summary", "", "⚡ Option rapide : " + pct(p.rapide.chance) + ", tout résolu cette nuit"));
-      if (rapideChoisi) d.open = true;
-      rapideRestantes.forEach(i => d.appendChild(panneauEquipe(c, p.rapide.equipes[i], i, p.rapide.equipes.length, palier, !changer, marquer(["r" + i]))));
-      dernier.appendChild(d);
-    }
+  if (aFaire.length) {
+    const t = el("div", "panneau"); const h = el("div", "entete");
+    h.appendChild(el("h2", "", "➕ À faire ce soir dans Sorare"));
+    h.appendChild(el("span", "info", aFaire.length + " équipe" + (aFaire.length > 1 ? "s" : "")));
+    t.appendChild(h);
+    t.appendChild(el("div", "note", "Une fois faite dans Sorare, touche « Je l'ai faite » : elle passe en cours."));
+    z.appendChild(t); dernier = t;
+  }
+  etats.forEach(x => {
+    const l = ceSoir[x.i], rem = remplacee(x.i), nomRem = rem ? (p.noms[rem] || "") : "";
+    let q;
+    if (x.f) q = panneauTraite(c, "✓ Équipe " + (ceSoir.length > 1 ? x.i + 1 + " " : "") + "en cours" + (x.f.ancienne ? " (remplace " + nomRem + ")" : ""), "Finalement, je ne l'ai pas faite", () => defaireEquipe(c, x.f.id, x.f.ancienne));
+    else if (x.gardee) q = panneauTraite(c, "✓ Tu gardes ton équipe " + nomRem + ".", "Revoir la proposition", basculer(["p" + x.i, rem], false));
+    else if (rapideChoisi) return;
+    else q = panneauEquipe(c, l, x.i, ceSoir.length, palier, { fait: marquer("p" + x.i), remplace: rem && ids.has(rem) ? rem : null, garder: basculer(["p" + x.i, rem], true) });
+    z.appendChild(q); dernier = q;
+  });
+  // Équipes des soirs suivants : intentions recalculées à chaque passage, non affichées (elles apparaîtront le soir venu).
+  if (p.rapide && !planEntame) {
+    const d = el("details"); d.appendChild(el("summary", "", "⚡ Option rapide : " + pct(p.rapide.chance) + ", tout résolu cette nuit"));
+    if (rapideChoisi) d.open = true;
+    etatsRapide.forEach(x => d.appendChild(x.f
+      ? panneauTraite(c, "✓ Équipe rapide " + (x.i + 1) + " en cours", "Finalement, je ne l'ai pas faite", () => defaireEquipe(c, x.f.id, x.f.ancienne))
+      : panneauEquipe(c, p.rapide.equipes[x.i], x.i, p.rapide.equipes.length, palier, { fait: marquer("r" + x.i) })));
+    dernier.appendChild(d);
   }
   const lien = el("a", "lien-texte", "Comment l'assistant décide"); lien.href = "comment.html"; lien.style.display = "inline-block"; dernier.appendChild(lien);
   const eng = c.engages || {};
@@ -585,22 +606,34 @@ function vueConseil(c, z, mesEquipes) {
   dernier.appendChild(choixEtat(c, palier, Math.max(1, vies)));
   if (!enHaut) mesEquipes();
 }
-function panneauEquipe(c, l, i, n, palier, boutons, fait, remplace) {
+// Proposition déjà traitée : une ligne, et de quoi revenir en arrière
+function panneauTraite(c, texte, lienTexte, action) {
+  const q = el("div", "panneau");
+  q.appendChild(el("div", "ok", texte));
+  if (SERVICE === "ok") { const r = el("button", "lien-texte", lienTexte); r.onclick = action; q.appendChild(r); }
+  return q;
+}
+// `o` : { fait(id, ancienne), remplace : id de l'équipe en attente qu'elle remplacerait, garder() : refuser le remplacement }
+function panneauEquipe(c, l, i, n, palier, o) {
   const q = el("div", "panneau");
   q.appendChild(el("div", "titre-centre", (n > 1 ? "Équipe " + (i + 1) + " · " : "Équipe · ") + pct(l.q) + " · " + (l.fin === l.debut ? "résultat cette nuit" : "résultat " + soirLong(l.fin))));
   q.appendChild(rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }));
   q.appendChild(barreTotal(l.total, D.cibles[palier], nb(l.total, 0) + " pts", etoiles(l.etoiles) + " / 16 · cible " + D.cibles[palier]));
   // Joueur déjà dans une équipe en jeu : c'est une autre carte de lui (le compte en a plusieurs)
-  const enJeu = new Set((c.equipes || []).filter(e => e.etat !== "terminee").flatMap(e => e.cartes.map(x => x.joueur)));
+  const enJeu = new Set((c.equipes || []).filter(e => e.etat !== "terminee" && e.id !== o.remplace).flatMap(e => e.cartes.map(x => x.joueur)));
   const doubles = l.cartes.filter(x => enJeu.has(x.joueur)).map(x => x.nom.split(" ").slice(-1)[0]);
   if (doubles.length) q.appendChild(el("div", "note", "🃏 " + doubles.join(", ") + " : ta 2e carte" + (doubles.length > 1 ? "s" : "") + " (l'autre est déjà en jeu)."));
-  if (SERVICE === "ok" && boutons) {
+  if (o.remplace) q.appendChild(el("div", "verdict modifier", "✏️ Proposition : remplacer ton équipe en attente " + (((c.plan || {}).noms || {})[o.remplace] || "") +
+    " par celle-ci (modification gratuite dans Sorare, avant son premier match)."));
+  if (SERVICE === "ok") {
     const a = el("div", "actions");
-    const oui = el("button", "bouton plein", "✓ Je l'ai faite");
-    oui.onclick = () => ajouterEquipe(c, l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom })), null, fait, remplace);
-    const autre = el("button", "bouton", "J'en ai fait une autre"); autre.onclick = () => ouvrirSelection(c, fait, remplace);
-    if (remplace) q.appendChild(el("div", "note", "✏️ Elle remplace ton équipe en attente " + (((c.plan || {}).noms || {})[remplace] || "") + " (à modifier dans Sorare, sans coût)."));
-    a.appendChild(oui); a.appendChild(autre); q.appendChild(a);
+    const cartes = l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom }));
+    const oui = el("button", "bouton plein", o.remplace ? "✏️ Remplacer" : "✓ Je l'ai faite");
+    oui.onclick = () => ajouterEquipe(c, cartes, null, o.fait, o.remplace);
+    a.appendChild(oui);
+    if (o.remplace) { const non = el("button", "bouton", "Garder la mienne"); non.onclick = o.garder; a.appendChild(non); }
+    else { const autre = el("button", "bouton", "J'en ai fait une autre"); autre.onclick = () => ouvrirSelection(c, o.fait, null); a.appendChild(autre); }
+    q.appendChild(a);
   }
   return q;
 }
@@ -651,9 +684,9 @@ function vueEquipes(c, z) {
   const liste = equipesVisibles(c);
   const { p: plan, manuel } = planAffiche(c);
   const verdict = id => {
-    if (manuel || !plan || !(plan.en_jeu || []).includes(id) || memo("arb-garde:" + c.alias + ":" + D.calcule_le)) return null;
+    if (manuel || !plan || !(plan.en_jeu || []).includes(id) || (memo("gardees:" + c.alias + ":" + D.calcule_le) || []).includes(id)) return null;
     if ((plan.annuler || []).includes(id)) return ["annuler", "✖ À annuler : ses cartes servent mieux dans une nouvelle équipe (la vie reste perdue)"];
-    if ((plan.refaire || []).includes(id)) return ["modifier", "✏️ À modifier (gratuit, elle n'a pas commencé) : remplace-la par l'équipe proposée ci-dessous"];
+    if ((plan.refaire || []).includes(id)) return ["modifier", "✏️ Le plan propose de la remplacer : choisis « Remplacer » ou « Garder la mienne » plus bas"];
     return ["garder", "✓ À garder telle quelle"];
   };
   const galerie = {}; (c.galerie || []).forEach(g => galerie[g.joueur + "|" + g.edition] = g);
@@ -668,8 +701,8 @@ function vueEquipes(c, z) {
   liste.slice().sort((a, b) => ordre[(suivies[a.id] || { etat: "nouvelle" }).etat] - ordre[(suivies[b.id] || { etat: "nouvelle" }).etat]).forEach(s => {
     const e = suivies[s.id], et = e ? e.etat : "nouvelle";
     const bloc = el("div", "panneau"); bloc.style.background = "var(--panneau-2)"; bloc.style.marginTop = "10px";
-    const lib = { en_cours: "En cours", en_attente: "En attente", terminee: e && e.reussie ? "Réussie 🎉" : "Échouée", nouvelle: "Enregistrée" }[et];
-    bloc.appendChild(el("div", "titre-centre", "")).appendChild(el("span", "etiquette-etat " + (et === "terminee" && !(e && e.reussie) ? "echouee" : et), lib));
+    const lib = { en_cours: "En cours", en_attente: "En attente", terminee: e && e.reussie ? "Réussie 🎉" : "Échouée", nouvelle: "En cours" }[et];
+    bloc.appendChild(el("div", "titre-centre", "")).appendChild(el("span", "etiquette-etat " + (et === "terminee" && !(e && e.reussie) ? "echouee" : et === "nouvelle" ? "en_cours" : et), lib));
     const cartes = e ? e.cartes : s.cartes.map(x => ({ ...(galerie[x.joueur + "|" + x.edition] || {}), ...x, joue: false, date: null }));
     bloc.appendChild(rangeeCartes(cartes, {}));
     if (e) {
