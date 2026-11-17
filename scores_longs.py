@@ -85,6 +85,33 @@ def sans_hors_journee(scores15: list[float], hors: list[float]) -> list[float]:
     return reste
 
 
+FORME_MATCHS = 30           # matchs joués pour le biais de projection d'un joueur
+FORME_L10 = 10
+
+
+def corrections_forme(longs: dict, h: dict) -> dict:
+    """Par joueur : (biais moyen score - projection sur ses 30 derniers matchs joués, nombre de matchs, moyenne des 10
+    derniers). Matchs officiels projetés à 15 ou plus : saison passée et début de saison (relevé du lundi), puis le set
+    (relevé quotidien, prioritaire)."""
+    par: dict[str, dict[str, tuple[float, float, bool]]] = {}
+    for slug, v in longs.items():
+        for d, p, sc in v.get("ecarts", ()):
+            par.setdefault(slug, {})[d[:10]] = (p, sc, sc > 0)
+    for l in h.get("lignes", ()):
+        if (l.get("projection") or 0) >= PROJECTION_ECARTS:
+            par.setdefault(l["joueur"], {})[l["date"][:10]] = (l["projection"], l["score"] or 0.0, bool(l.get("a_joue", (l["score"] or 0) > 0)))
+    sortie = {}
+    for slug, jours in par.items():
+        joues = [(p, sc) for d, (p, sc, j) in sorted(jours.items(), reverse=True) if j and sc > 0]
+        if len(joues) < 5:
+            continue
+        recents = joues[:FORME_MATCHS]
+        biais = sum(sc - p for p, sc in recents) / len(recents)
+        l10 = sum(sc for _, sc in joues[:FORME_L10]) / min(FORME_L10, len(joues)) if len(joues) >= 5 else None
+        sortie[slug] = (round(biais, 2), len(recents), round(l10, 2) if l10 is not None else None)
+    return sortie
+
+
 def appliquer(longs: dict, h: dict | None = None, joueurs: dict | None = None) -> None:
     """Branche les scores longs dans le modèle et nettoie les 15 derniers scores du relevé et des joueurs lus.
 
@@ -93,6 +120,7 @@ def appliquer(longs: dict, h: dict | None = None, joueurs: dict | None = None) -
     """
     modele.SCORES_LONGS = {s: v["scores"] for s, v in longs.items() if v.get("scores")}
     if h is not None:
+        modele.CORRECTIONS = corrections_forme(longs, h)
         debut_set = h.get("depuis", "")
         modele.ECARTS_LONGS = [(s, p, sc) for s, v in longs.items() for d, p, sc in v.get("ecarts", ()) if d < debut_set]
     for slug, v in longs.items():

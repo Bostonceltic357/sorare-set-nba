@@ -62,7 +62,31 @@ def derive_avance(jours: int) -> tuple[float, float] | None:
         b, e = DERIVE_AVANCE[max(mesures)]
         return (b, max(e, defaut[1]))
     return defaut
-REGLAGES = ("DECALAGE", "SCORES_LONGS", "ECARTS_LONGS", "EQUIPES_PAR_SOIR", "DERIVE_AVANCE")
+# Forme et biais de chaque joueur (17/11/2026) : la projection Sorare est corrigée de la moitié de l'écart habituel du
+# joueur (score réel - projection, 30 derniers matchs joués, réduit s'il en a peu) et mêlée à 30 % de sa moyenne des
+# 10 derniers matchs. Rejeu sur 17 000 matchs (réglage avant mars 2026, contrôle après) : erreur moyenne -1,5 %
+# (8,92 -> 8,79 points). Rempli par scores_longs.appliquer à chaque passage : slug -> (biais, nombre de matchs, L10).
+CORRECTIONS: dict[str, tuple[float, int, float | None]] = {}
+POIDS_BIAIS = 0.5
+N0_BIAIS = 10
+POIDS_FORME = 0.3
+# La banque d'écarts est mesurée sur la projection brute (écart moyen -1,14 point chez les joueurs qui jouent) ; la
+# projection corrigée n'a plus que -0,65 d'écart moyen : on lui rend la différence pour ne pas compter deux fois.
+RECALAGE_BANQUE = 0.49
+
+
+def projection_corrigee(joueur: str, projection: float | None) -> float | None:
+    """Projection Sorare corrigée du biais habituel du joueur et mêlée à sa forme du moment."""
+    if not projection or joueur not in CORRECTIONS:
+        return projection
+    biais, n, l10 = CORRECTIONS[joueur]
+    p = projection + POIDS_BIAIS * biais * n / (n + N0_BIAIS)
+    if l10 is not None:
+        p = (1 - POIDS_FORME) * p + POIDS_FORME * l10
+    return max(0.0, p + RECALAGE_BANQUE)
+
+
+REGLAGES = ("DECALAGE", "SCORES_LONGS", "ECARTS_LONGS", "EQUIPES_PAR_SOIR", "DERIVE_AVANCE", "CORRECTIONS")
 
 
 def reglages() -> dict:
@@ -426,6 +450,7 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
                 continue
             statut = (j.get("blessures") or [{}])[0].get("status")
             bonus = carte["bonus"]
+            projection = projection_corrigee(slug, projection)
             ligne = {
                 "joueur": slug, "nom": j["nom"], "edition": carte["edition"], "bonus": bonus, "photo": carte.get("photo"),
                 "etoiles": j["etoiles"], "demi": int(round(j["etoiles"] * 2)),

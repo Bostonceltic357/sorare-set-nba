@@ -98,14 +98,14 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
                 ligne.update({"joue": True, "points": round(points, 1), "date": joue["date"]})
             elif prevu and prevu["date"] <= lu_le:
                 # match commencé, score pas encore relevé : compté sur sa projection, sans risque d'absence
-                projection = prevu["projections"].get(c["joueur"]) or 0.0
+                projection = modele.projection_corrigee(c["joueur"], prevu["projections"].get(c["joueur"])) or 0.0
                 mus.append(projection * c["bonus"])
                 sigmas.append(modele.dispersion_carte(j.get("scores15", ()), projection, c["bonus"], c["joueur"]) if projection else 0.0)
                 absences.append(0.0)
                 dernier = max(dernier, prevu["date"])
                 ligne.update({"joue": False, "en_match": True, "points": round(projection * c["bonus"], 1), "date": prevu["date"]})
             elif prevu:
-                projection = prevu["projections"].get(c["joueur"]) or 0.0
+                projection = modele.projection_corrigee(c["joueur"], prevu["projections"].get(c["joueur"])) or 0.0
                 mus.append(projection * c["bonus"])
                 sigmas.append(modele.dispersion_carte(j.get("scores15", ()), projection, c["bonus"], c["joueur"]) if projection else 0.0)
                 absences.append(modele.proba_absence(modele.ecart_jours(soir, modele.soir_de(prevu["date"])), absence_par_jour))
