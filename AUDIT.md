@@ -103,3 +103,12 @@ Cause de l'angle mort : le moteur raisonne soir par soir ; le jeu se joue heure 
 Fréquence de L1 (8 soirs du 15 au 22 novembre) : coupure exploitable à une heure d'éveil le 15 (2 matchs puis 3), le 21 (1 puis 5) et le 22 (1 puis 5) ; en semaine, coupures vers 03:40-04:10 seulement.
 
 Priorité : L1 + L2 + L3 forment un seul chantier, le **moteur à l'heure** (le plan raisonne en heures de match : enchaînement de paliers, équipes regroupées par heure, match compté choisi par l'heure d'engagement). Puis L6, L5, L4 (action du joueur), L7 et L8 à leur moment.
+
+## Recalcul des étoiles observé — 17 novembre 2026 (levier L7)
+
+- **Quand** : deux recalculs relevés, dans la nuit du vendredi 13 au samedi 14 (entre 23:19 et 04:19, heure de Paris) et dans la nuit du lundi 16 au mardi 17 (entre 00:36 et 03:10). C'est le rythme « lundi et vendredi » des sources tierces.
+- **Règle** : le barème est fixe, les étoiles suivent la moyenne des 10 derniers matchs (L10) par tranches : 1,5 étoile pour 14-19 ; 2 pour 19-24 ; 2,5 pour 25-29 ; 3 pour 30-34 ; 3,5 pour 35-39 ; 4 pour 40-44 ; 4,5 pour 45-49 ; 5 à partir de 50. Un joueur déclaré absent (OUT) est à 1 étoile quelle que soit sa L10 (Banchero 47, Haliburton 46, Edwards 40, Jackson Jr. 35).
+- **Recalcul du 17** : 124 joueurs du Set changés, 70 en hausse et 54 en baisse (4,5 étoiles : 3 → 7 ; 5 étoiles : 4 → 6 ; 4 étoiles : 12 → 8). Ce n'est pas un durcissement : des joueurs en forme ont franchi une tranche, d'autres sont redescendus (Mitchell et Johnson 4 → 3,5, Sabonis 4 → 3).
+- **Effet mesuré** (meilleure équipe d'un soir, étoiles de lundi contre étoiles actuelles, 4 soirs) : neutre pour les trois comptes, à ±2 points près (Martin, vendredi 20, cible 240 : 29,4 % → 30,9 % ; Marie, mercredi 18 : 11,6 % → 10,2 % ; William, vendredi 20 : 16,5 % → 20,0 %).
+- **L'outil** relit les étoiles à chaque passage : les plans les utilisent d'eux-mêmes. Le relevé hebdomadaire `joueurs_set.json` et les budgets du lundi datent d'avant le recalcul du mardi (écart faible).
+- **Levier** : entre deux recalculs, un joueur dont la L10 a franchi une tranche est sous-coté (ou sur-coté) jusqu'au recalcul suivant ; un blessé qui revient reste à 1 étoile jusqu'au premier recalcul qui suit son retour (au plus 3 à 4 jours). À vérifier : une équipe engagée avant un recalcul garde-t-elle ses étoiles ?
