@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 17 novembre à 17:39** · 40 soirs de match avant la fin du set
+Mis à jour **mardi 17 novembre à 17:47** · 40 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 7 soirs résolus, 178 passages annoncés pour 210 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **mardi 17 novembre à 17:39** · 40 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 75 % | 🟢 1 équipe · 90 % | 🟡 attendre |
+| 🔥 Hot Streak | 🟢 1 équipe · 75 % | 🟢 4 équipes · 99 % | 🟡 attendre |
 | 👥 Squad | 185 pts | 187 pts | 177 pts |
 | 🎯 Défi +7 | White · 52 % | White · 52 % | White · 52 % |
 
@@ -19,8 +19,8 @@ Mis à jour **mardi 17 novembre à 17:39** · 40 soirs de match avant la fin du 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P2 · 3 libres + 1 en jeu | 46 | 3,3 € | 3,3 % |
-| Martin | P1 · 4 libres | 64 | 16,0 € | 13 % |
-| Marie | P4 · 3 libres | 42 | 2,2 € | 2,2 % |
+| Martin | P1 · 4 libres | 64 | 18,2 € | 13 % |
+| Marie | P4 · 3 libres | 42 | 2,6 € | 2,6 % |
 
 Martin porte 75 % de l'espérance en euros des comptes.
 
@@ -112,20 +112,53 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ❤️ 4 vies libres
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 4 équipes ce soir**
 
-**90 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**99 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 90 % · résultat cette nuit
+Équipe 1 · 75 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Cade Cunningham | mer. 02:00 | 5 | 43,8 |
+| Damian Lillard ✨ | mer. 02:00 | 3 | 37,3 |
+| Keyonte George | mer. 04:30 | 3 | 36,6 |
+| Ayo Dosunmu ✨ | mer. 02:00 | 3 | 35,7 |
+| Kevin Huerter ✨ | mer. 02:00 | 2 | 31,1 |
+| | | **16** | **184,5** |
+
+Équipe 2 · 90 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | LaMelo Ball ✨ | mer. 02:00 | 3 | 44,0 |
-| Scottie Barnes ✨ | mer. 01:30 | 4 | 42,3 |
+| Scottie Barnes ✨ | mer. 01:30 | 4 | 42,2 |
 | Darryn Peterson ✨ | mer. 04:30 | 3,5 | 38,8 |
 | Ausar Thompson ✨ | mer. 02:00 | 3 | 36,5 |
 | Darius Garland ✨ | mer. 04:30 | 2,5 | 35,1 |
-| | | **16** | **196,7** |
+| | | **16** | **196,6** |
+
+Équipe 3 · 58 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Donovan Clingan | mer. 02:00 | 3 | 34,3 |
+| Jaden McDaniels ✨ | mer. 02:00 | 3 | 34,1 |
+| Damian Lillard | mer. 02:00 | 3 | 33,9 |
+| Immanuel Quickley | mer. 01:30 | 3 | 32,9 |
+| Dylan Harper | mer. 02:00 | 3,5 | 31,7 |
+| | | **15,5** | **166,9** |
+
+Équipe 4 · 74 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Cade Cunningham | mer. 02:00 | 5 | 43,8 |
+| Keyonte George | mer. 04:30 | 3 | 36,6 |
+| RJ Barrett | mer. 01:30 | 3,5 | 34,4 |
+| Daniss Jenkins | mer. 02:00 | 2,5 | 34,3 |
+| Keaton Wagler ✨ | mer. 04:30 | 2 | 28,3 |
+| | | **16** | **177,5** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -143,11 +176,11 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | LaMelo Ball ✨ | mer. 02:00 | 3 | 44,0 |
-| Scottie Barnes ✨ | mer. 01:30 | 4 | 42,3 |
+| Scottie Barnes ✨ | mer. 01:30 | 4 | 42,2 |
 | Darryn Peterson ✨ | mer. 04:30 | 3,5 | 38,8 |
 | Damian Lillard ✨ | mer. 02:00 | 3 | 37,3 |
 | Darius Garland ✨ | mer. 04:30 | 2,5 | 35,1 |
-| | | **16** | **187,1** |
+| | | **16** | **186,9** |
 
 ### 🎯 Défi +7 · Coby White
 
@@ -163,7 +196,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **64 💎**, 26 338 essences, **16,0 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **64 💎**, 26 297 essences, **18,2 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -198,7 +231,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 7,4 % |
+| 1 | 🟡 attendre | 7,4 % |
 | 2 | 🟡 attendre | 19 % |
 | 3 | 🟡 attendre | 26 % |
 | 4 | 🟡 attendre | 32 % |
@@ -214,7 +247,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | Keyonte George | mer. 04:30 | 3 | 36,6 |
 | Ausar Thompson ✨ | mer. 02:00 | 3 | 36,5 |
 | OG Anunoby ✨ | mer. 01:30 | 2,5 | 35,9 |
-| | | **15,5** | **177,2** |
+| | | **15,5** | **177,1** |
 
 ### 🎯 Défi +7 · Coby White
 
@@ -230,7 +263,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 27 241 essences, **2,2 €** espérés · palier 5 : 2,2 %
+📈 D'ici la fin du set : **42 💎**, 27 370 essences, **2,6 €** espérés · palier 5 : 2,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
