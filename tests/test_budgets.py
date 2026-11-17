@@ -93,8 +93,7 @@ def test_equipe_faible_pas_ajoutee_quand_garder_la_vie_vaut_plus():
     assert len(pl["equipes"]) == 1 and pl["equipes"][0].q > 0.3          # la forte seule, une vie gardée
 
 
-def test_pas_d_equipe_en_plus_pour_presque_rien():
-    """Palier 1 (14/11/2026, William) : une 2e équipe n'est proposée que si elle rapporte au moins 0,25 €."""
+def _dix_joueurs_egaux(palier):
     joueurs, proj = {}, {}
     for i in range(10):
         joueurs["j%d" % i] = {"nom": "J%d" % i, "etoiles": 3.0, "scores15": [30.0, 50.0] * 5}
@@ -105,6 +104,16 @@ def test_pas_d_equipe_en_plus_pour_presque_rien():
     W = np.zeros((6, 41))
     W[0, :] = np.linspace(0, 1.0, 41)                    # palier 1
     W[1, :] = np.linspace(0, 1.5, 41)                    # palier 2 : un peu mieux, mais presque rien en euros
-    pl = planificateur.planifier_budget(cartes, joueurs, matchs, "2026-11-13T12:00:00Z", 1, 150.0, 4, W, [0.0] * 6,
-                                        residus, 0.02, soirs_restants=40, variantes=2, largeur=2)
-    assert len(pl["equipes"]) == 1                        # 200 projetés pour 150 : une seule suffit
+    W[2, :] = np.linspace(0, 2.0, 41)
+    return planificateur.planifier_budget(cartes, joueurs, matchs, "2026-11-13T12:00:00Z", palier, 150.0, 4, W, [0.0] * 6,
+                                          residus, 0.02, soirs_restants=40, variantes=2, largeur=2)
+
+
+def test_pas_d_equipe_en_plus_pour_presque_rien():
+    """Palier 2 et plus : une 2e équipe n'est proposée que si elle rapporte au moins 0,25 € (vies précieuses)."""
+    assert len(_dix_joueurs_egaux(2)["equipes"]) == 1     # 200 projetés pour 150 : une seule suffit
+
+
+def test_palier_1_toutes_les_equipes_utiles():
+    """Palier 1 (17/11/2026, Martin) : une vie perdue ne coûte rien, la 2e équipe est proposée même pour peu."""
+    assert len(_dix_joueurs_egaux(1)["equipes"]) == 2     # 10 joueurs : deux équipes distinctes

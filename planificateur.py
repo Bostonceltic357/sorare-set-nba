@@ -411,7 +411,9 @@ def planifier_budget(cartes: list[dict], joueurs: dict, matchs: list[dict], lu_l
             p, d_ok, d_ko = issue(plan_u, sim, cible)
             notes.append((note_budget(p, d_ok, max(1.0, d_ko), vies - u, W, r, palier, soirs_restants), T, pl, plan_u, p))
         u = max(range(len(notes)), key=lambda i: notes[i][0])
-        while u > 1 and notes[u][0] - notes[u - 1][0] < GAIN_PAR_EQUIPE:
+        # Palier 1 : les vies ne coûtent rien (4 échecs ramènent au palier 1), toutes les équipes utiles sont gardées
+        # (décision de William, 17/11/2026 : Martin, 90 % avec une équipe, 97,5 % avec deux).
+        while palier > 1 and u > 1 and notes[u][0] - notes[u - 1][0] < GAIN_PAR_EQUIPE:
             u -= 1
         return notes[u]
 
