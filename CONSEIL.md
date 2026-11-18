@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 18 novembre à 21:51** · 39 soirs de match avant la fin du set
+Mis à jour **mercredi 18 novembre à 22:06** · 39 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 8 soirs résolus, 209 passages annoncés pour 248 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **mercredi 18 novembre à 21:51** · 39 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 33 % | 🟢 2 équipes · 94 % | 🟢 1 équipe · 16 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 33 % | 🟢 2 équipes · 94 % | ⏳ garder · 17 % |
 | 👥 Squad | 198 pts | 208 pts | 204 pts |
 | 🎯 Défi +7 | Thompson · 55 % | Thompson · 55 % | Thompson · 55 % |
 
@@ -20,9 +20,9 @@ Mis à jour **mercredi 18 novembre à 21:51** · 39 soirs de match avant la fin 
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 4 libres | 47 | 5,5 € | 4,5 % |
 | Martin | P2 · 4 libres | 60 | 14,8 € | 11 % |
-| Marie | P4 · 2 libres + 1 en jeu | 40 | 2,1 € | 1,7 % |
+| Marie | P4 · 1 libre + 2 en jeu | 32 | 0,7 € | 0,7 % |
 
-Martin porte 66 % de l'espérance en euros des comptes.
+Martin porte 70 % de l'espérance en euros des comptes.
 
 ---
 
@@ -197,33 +197,22 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**16 %** de passer le palier avec ce plan · plafond 28 % en jouant tout (3 équipes)
+**17 %** de passer le palier avec ce plan · plafond 25 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 11 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 5,7 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,6 |
-| Yaxel Lendeborg | jeu. 02:00 | 3,5 | 40,8 |
-| Ausar Thompson | jeu. 02:00 | 3 | 40,2 |
-| Joel Embiid ✨ | jeu. 01:00 | 3 | 37,9 |
-| Tyrese Proctor ✨ | jeu. 01:00 | 2 | 32,7 |
-| | | **16** | **202,2** |
+⏳ 2 équipes déjà en jeu gardées : 17 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 5,5 % |
-| 2 | 🟡 attendre | 14 % |
-| 3 | 🔵 1 équipe | 19 % |
-| 4 | 🔵 1 équipe | 25 % |
+| 1 | 🟢 1 équipe | 3,7 % |
+| 2 | 🟡 attendre | 11 % |
+| 3 | 🔵 1 équipe | 15 % |
+| 4 | 🔵 1 équipe | 18 % |
 
 </details>
 
@@ -252,7 +241,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 31 507 essences, **2,1 €** espérés · palier 5 : 1,7 %
+📈 D'ici la fin du set : **32 💎**, 33 920 essences, **0,7 €** espérés · palier 5 : 0,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
