@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 18 novembre à 22:06** · 39 soirs de match avant la fin du set
+Mis à jour **mercredi 18 novembre à 22:11** · 39 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 8 soirs résolus, 209 passages annoncés pour 248 réels · correction automatique à partir de 10 soirs
 
@@ -8,9 +8,9 @@ Mis à jour **mercredi 18 novembre à 22:06** · 39 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 33 % | 🟢 2 équipes · 94 % | ⏳ garder · 17 % |
-| 👥 Squad | 198 pts | 208 pts | 204 pts |
-| 🎯 Défi +7 | Thompson · 55 % | Thompson · 55 % | Thompson · 55 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 50 % | 🟢 2 équipes · 94 % | 🟢 1 équipe · 16 % |
+| 👥 Squad | 197 pts | 208 pts | 204 pts |
+| 🎯 Défi +7 | Thompson · 54 % | Thompson · 55 % | Thompson · 55 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,7 +18,7 @@ Mis à jour **mercredi 18 novembre à 22:06** · 39 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 4 libres | 47 | 5,5 € | 4,5 % |
+| William | P3 · 3 libres + 1 en jeu | 41 | 4,2 € | 3,2 % |
 | Martin | P2 · 4 libres | 60 | 14,8 € | 11 % |
 | Marie | P4 · 1 libre + 2 en jeu | 32 | 0,7 € | 0,7 % |
 
@@ -30,48 +30,50 @@ Martin porte 70 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**33 %** de passer le palier avec ce plan · plafond 73 % en jouant tout (4 équipes)
+**50 %** de passer le palier avec ce plan · plafond 73 % en jouant tout (4 équipes)
 
-Équipe 1 · 33 % · résultat cette nuit
+⏳ 1 équipe déjà en jeu gardée : 33 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 25 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Kyrie Irving ✨ | jeu. 02:00 | 4 | 44,9 |
-| Donovan Mitchell | jeu. 01:00 | 3,5 | 43,2 |
-| Cameron Boozer | jeu. 01:00 | 3 | 41,1 |
-| Ausar Thompson | jeu. 02:00 | 3 | 40,2 |
-| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
-| | | **16** | **207,6** |
+| Anthony Davis ✨ | jeu. 01:30 | 4,5 | 49,4 |
+| Jalen Johnson | jeu. 02:00 | 3,5 | 41,7 |
+| Ausar Thompson | jeu. 02:00 | 3 | 40,0 |
+| Dyson Daniels | jeu. 02:00 | 3 | 38,4 |
+| Collin Murray-Boyles | jeu. 01:30 | 2 | 31,4 |
+| | | **16** | **200,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 33 % |
-| 2 | 🔵 2 équipes | 49 % |
-| 3 | 🔵 2 équipes | 62 % |
-| 4 | 🔵 2 équipes | 69 % |
+| 1 | 🟢 1 équipe | 25 % |
+| 2 | 🔵 2 équipes | 38 % |
+| 3 | 🔵 2 équipes | 54 % |
+| 4 | 🔵 2 équipes | 65 % |
 
 </details>
 
-### 👥 Squad · mercredi 18 · 198 pts attendus
+### 👥 Squad · mercredi 18 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Kyrie Irving ✨ | jeu. 02:00 | 4 | 44,9 |
 | Donovan Mitchell | jeu. 01:00 | 3,5 | 43,2 |
-| Cameron Boozer | jeu. 01:00 | 3 | 41,1 |
-| Ausar Thompson | jeu. 02:00 | 3 | 40,2 |
-| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
-| | | **16** | **197,7** |
+| Cameron Boozer | jeu. 01:00 | 3 | 41,2 |
+| Ausar Thompson | jeu. 02:00 | 3 | 40,0 |
+| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,0 |
+| | | **16** | **197,3** |
 
 ### 🎯 Défi +7 · Ausar Thompson
 
-**55 %** de réussir · objectif **37 pts** (L10 30) · projeté 40,2 · jeu. 02:00 @ New Orleans Pelicans
+**54 %** de réussir · objectif **37 pts** (L10 30) · projeté 40,0 · jeu. 02:00 @ New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
@@ -79,11 +81,11 @@ Martin porte 70 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Collin Murray-Boyles | 29 | 31,4 | 52 % |
 | Ryan Conwell | 20 | 21,4 | 49 % |
-| Daniss Jenkins | 35 | 36,4 | 47 % |
+| Daniss Jenkins | 35 | 36,2 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 24 241 essences, **5,5 €** espérés · palier 5 : 4,5 %
+📈 D'ici la fin du set : **41 💎**, 25 081 essences, **4,2 €** espérés · palier 5 : 3,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
