@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 18 novembre à 02:12** · 40 soirs de match avant la fin du set
+Mis à jour **mercredi 18 novembre à 04:05** · 40 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 7 soirs résolus, 178 passages annoncés pour 210 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **mercredi 18 novembre à 02:12** · 40 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 92 % | ⏳ garder · 100 % | 🟡 attendre |
+| 🔥 Hot Streak | ⏳ garder · 93 % | ⏳ garder · 100 % | 🟡 attendre |
 | 👥 Squad | 154 pts | 156 pts | 152 pts |
 | 🎯 Défi +7 | Grimes · 36 % | Sensabaugh · 47 % | Sensabaugh · 47 % |
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 18 novembre à 02:12** · 40 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 2 libres + 2 en jeu | 40 | 2,0 € | 2,0 % |
-| Martin | P1 · 0 libre + 4 en jeu | 55 | 8,6 € | 7,0 % |
-| Marie | P4 · 3 libres | 42 | 3,4 € | 3,4 % |
+| William | P2 · 2 libres + 2 en jeu | 38 | 1,9 € | 1,9 % |
+| Martin | P1 · 0 libre + 4 en jeu | 53 | 7,6 € | 6,6 % |
+| Marie | P4 · 3 libres | 41 | 3,1 € | 3,1 % |
 
-Martin porte 62 % de l'espérance en euros des comptes.
+Martin porte 60 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,19 +34,19 @@ Martin porte 62 % de l'espérance en euros des comptes.
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**92 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (4 équipes)
+**93 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (4 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 74 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 79 % à elles seules, comprises dans le plan.
 
-Ensuite, si rien n'est passé : mercredi 18 → Davis, Boozer, Daniels, Thompson, Jenkins (72 %).
+Ensuite, si rien n'est passé : mercredi 18 → Davis, Boozer, Thompson, Daniels, Jenkins (71 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 66 % |
-| 2 | 🟡 attendre | 83 % |
-| 3 | 🟢 1 équipe | 85 % |
+| 1 | 🟡 attendre | 65 % |
+| 2 | 🟡 attendre | 82 % |
+| 3 | 🟡 attendre | 92 % |
 | 4 | 🟢 1 équipe | 93 % |
 
 </details>
@@ -76,7 +76,7 @@ Ensuite, si rien n'est passé : mercredi 18 → Davis, Boozer, Daniels, Thompson
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 27 479 essences, **2,0 €** espérés · palier 5 : 2,0 %
+📈 D'ici la fin du set : **38 💎**, 27 008 essences, **1,9 €** espérés · palier 5 : 1,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -145,7 +145,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **55 💎**, 26 464 essences, **8,6 €** espérés · palier 5 : 7,0 %
+📈 D'ici la fin du set : **53 💎**, 25 631 essences, **7,6 €** espérés · palier 5 : 6,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -174,15 +174,15 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**10 %** de passer le palier avec ce plan · plafond 24 % en jouant tout (3 équipes)
+**10,0 %** de passer le palier avec ce plan · plafond 23 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : mercredi 18 → Antetokounmpo, Daniels, Thompson, Jenkins, Spencer (13 %).
+Ensuite, si rien n'est passé : mercredi 18 → Antetokounmpo, Daniels, Thompson, Jenkins, Spencer (12 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 10 % |
+| 1 | 🟡 attendre | 10,0 % |
 | 2 | 🟡 attendre | 15 % |
 | 3 | 🟡 attendre | 23 % |
 | 4 | 🟡 attendre | 27 % |
@@ -214,7 +214,7 @@ Ensuite, si rien n'est passé : mercredi 18 → Antetokounmpo, Daniels, Thompson
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 25 298 essences, **3,4 €** espérés · palier 5 : 3,4 %
+📈 D'ici la fin du set : **41 💎**, 24 953 essences, **3,1 €** espérés · palier 5 : 3,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -235,4 +235,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 1751 cas (123 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 1765 cas (123 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
