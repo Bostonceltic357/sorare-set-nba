@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 18 novembre à 04:05** · 40 soirs de match avant la fin du set
+Mis à jour **mercredi 18 novembre à 07:08** · 40 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 7 soirs résolus, 178 passages annoncés pour 210 réels · correction automatique à partir de 10 soirs
 
@@ -8,9 +8,9 @@ Mis à jour **mercredi 18 novembre à 04:05** · 40 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 93 % | ⏳ garder · 100 % | 🟡 attendre |
-| 👥 Squad | 154 pts | 156 pts | 152 pts |
-| 🎯 Défi +7 | Grimes · 36 % | Sensabaugh · 47 % | Sensabaugh · 47 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 32 % | 🟢 2 équipes · 93 % | 🟢 1 équipe · 11 % |
+| 👥 Squad | 196 pts | 206 pts | 203 pts |
+| 🎯 Défi +7 | Walker · 52 % | Walker · 52 % | Thompson · 51 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,65 +18,72 @@ Mis à jour **mercredi 18 novembre à 04:05** · 40 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 2 libres + 2 en jeu | 38 | 1,9 € | 1,9 % |
-| Martin | P1 · 0 libre + 4 en jeu | 53 | 7,6 € | 6,6 % |
-| Marie | P4 · 3 libres | 41 | 3,1 € | 3,1 % |
+| William | P3 · 4 libres | 45 | 4,6 € | 3,9 % |
+| Martin | P2 · 4 libres | 58 | 16,2 € | 12 % |
+| Marie | P4 · 3 libres | 44 | 3,4 € | 3,0 % |
 
-Martin porte 60 % de l'espérance en euros des comptes.
+Martin porte 67 % de l'espérance en euros des comptes.
 
 ---
 
 ## 👤 William
 
-### 🔥 Hot Streak · palier 2 (180 pts)
+### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
+❤️ 4 vies libres
 
-**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
+**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
 
-**93 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (4 équipes)
+**32 %** de passer le palier avec ce plan · plafond 71 % en jouant tout (4 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 79 % à elles seules, comprises dans le plan.
+Équipe 1 · 32 % · résultat cette nuit
 
-Ensuite, si rien n'est passé : mercredi 18 → Davis, Boozer, Thompson, Daniels, Jenkins (71 %).
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Anthony Davis ✨ | jeu. 01:30 | 4,5 | 49,6 |
+| Cameron Boozer | jeu. 01:00 | 3 | 41,0 |
+| Ausar Thompson | jeu. 02:00 | 3 | 39,3 |
+| Dyson Daniels | jeu. 02:00 | 3 | 38,4 |
+| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
+| | | **16** | **206,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 65 % |
-| 2 | 🟡 attendre | 82 % |
-| 3 | 🟡 attendre | 92 % |
-| 4 | 🟢 1 équipe | 93 % |
+| 1 | 🟢 1 équipe | 32 % |
+| 2 | 🔵 2 équipes | 46 % |
+| 3 | 🔵 2 équipes | 61 % |
+| 4 | 🔵 2 équipes | 67 % |
 
 </details>
 
-### 👥 Squad · mardi 17 · 154 pts attendus
+### 👥 Squad · mercredi 18 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Darryn Peterson ✨ | mer. 04:30 | 3,5 | 38,1 |
-| Keyonte George | mer. 04:30 | 3 | 35,5 |
-| Naz Reid | mer. 05:00 | 3 | 31,0 |
-| Brandon Miller ✨ | mer. 05:00 | 3 | 30,4 |
-| Ace Bailey | mer. 04:30 | 2,5 | 29,0 |
-| | | **15** | **153,6** |
+| Anthony Davis ✨ | jeu. 01:30 | 4,5 | 49,6 |
+| Cameron Boozer | jeu. 01:00 | 3 | 41,0 |
+| Ausar Thompson | jeu. 02:00 | 3 | 39,3 |
+| Dyson Daniels | jeu. 02:00 | 3 | 38,4 |
+| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
+| | | **16** | **195,9** |
 
-### 🎯 Défi +7 · Quentin Grimes
+### 🎯 Défi +7 · Jabari Walker
 
-**36 %** de réussir · objectif **23 pts** (L10 16) · projeté 20,6 · mer. 05:00 vs Charlotte Hornets
+**52 %** de réussir · objectif **20 pts** (L10 13) · projeté 22,2 · jeu. 01:00 @ Orlando Magic
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Sandro Mamukelashvili | 29 | 26,4 | 35 % |
-| Keyonte George | 39 | 35,5 | 34 % |
-| Coby White | 23 | 18,8 | 31 % |
+| Ausar Thompson | 37 | 39,3 | 51 % |
+| Ryan Conwell | 20 | 21,5 | 49 % |
+| Daniss Jenkins | 35 | 36,4 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 27 008 essences, **1,9 €** espérés · palier 5 : 1,9 %
+📈 D'ici la fin du set : **45 💎**, 24 150 essences, **4,6 €** espérés · palier 5 : 3,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -99,53 +106,73 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ## 👤 Martin
 
-### 🔥 Hot Streak · palier 1 (150 pts)
+### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
+❤️ 4 vies libres
 
-**⏳ Le plan : rien de plus ce soir**
+**🟢 Le plan : 2 équipes ce soir · 2 vies gardées**
 
-**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**93 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
 
-⏳ 4 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
+Équipe 1 · 67 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,5 |
+| Jalen Johnson ✨ | jeu. 02:00 | 3,5 | 43,7 |
+| Onyeka Okongwu ✨ | jeu. 02:00 | 3,5 | 42,8 |
+| Daniss Jenkins | jeu. 02:00 | 2,5 | 36,4 |
+| Kevin Huerter ✨ | jeu. 02:00 | 2 | 32,8 |
+| | | **16** | **206,2** |
+
+Équipe 2 · 80 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Giannis Antetokounmpo | jeu. 01:00 | 5 | 57,1 |
+| Donovan Mitchell ✨ | jeu. 01:00 | 3,5 | 49,0 |
+| Davion Mitchell ✨ | jeu. 01:00 | 3,5 | 43,9 |
+| Ausar Thompson ✨ | jeu. 02:00 | 3 | 41,2 |
+| Jabari Walker | jeu. 01:00 | 1 | 22,2 |
+| | | **16** | **213,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 52 % |
-| 2 | 🟢 1 équipe | 98 % |
-| 3 | 🟢 2 équipes | 98 % |
-| 4 | 🟢 2 équipes | 100 % |
+| 1 | 🟢 1 équipe | 80 % |
+| 2 | 🟢 2 équipes | 92 % |
+| 3 | 🔵 3 équipes | 96 % |
+| 4 | 🔵 3 équipes | 99 % |
 
 </details>
 
-### 👥 Squad · mardi 17 · 156 pts attendus
+### 👥 Squad · mercredi 18 · 206 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Darryn Peterson ✨ | mer. 04:30 | 3,5 | 39,9 |
-| Keyonte George | mer. 04:30 | 3 | 35,5 |
-| Darius Garland ✨ | mer. 04:30 | 2,5 | 32,7 |
-| Brandon Miller ✨ | mer. 05:00 | 3 | 29,0 |
-| Ace Bailey | mer. 04:30 | 2,5 | 29,0 |
-| | | **14,5** | **155,9** |
+| Giannis Antetokounmpo | jeu. 01:00 | 5 | 57,1 |
+| Donovan Mitchell ✨ | jeu. 01:00 | 3,5 | 49,0 |
+| Ausar Thompson ✨ | jeu. 02:00 | 3 | 41,2 |
+| Daniss Jenkins | jeu. 02:00 | 2,5 | 36,4 |
+| Kevin Huerter ✨ | jeu. 02:00 | 2 | 32,8 |
+| | | **16** | **205,7** |
 
-### 🎯 Défi +7 · Brice Sensabaugh
+### 🎯 Défi +7 · Jabari Walker
 
-**47 %** de réussir · objectif **23 pts** (L10 16) · projeté 24,0 · mer. 04:30 @ LA Clippers
+**52 %** de réussir · objectif **20 pts** (L10 13) · projeté 22,2 · jeu. 01:00 @ Orlando Magic
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Collin Sexton | 25 | 23,5 | 37 % |
-| Quentin Grimes | 23 | 20,6 | 36 % |
-| Sandro Mamukelashvili | 29 | 26,4 | 35 % |
+| Ausar Thompson | 37 | 39,3 | 51 % |
+| Brice Sensabaugh | 23 | 25,5 | 50 % |
+| Ryan Conwell | 20 | 21,5 | 49 % |
 
 </details>
 
-📈 D'ici la fin du set : **53 💎**, 25 631 essences, **7,6 €** espérés · palier 5 : 6,6 %
+📈 D'ici la fin du set : **58 💎**, 25 368 essences, **16,2 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -172,49 +199,58 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 3 vies libres
 
-**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**10,0 %** de passer le palier avec ce plan · plafond 23 % en jouant tout (3 équipes)
+**11 %** de passer le palier avec ce plan · plafond 24 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : mercredi 18 → Antetokounmpo, Daniels, Thompson, Jenkins, Spencer (12 %).
+Équipe 1 · 11 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Giannis Antetokounmpo | jeu. 01:00 | 5 | 57,1 |
+| Dyson Daniels ✨ | jeu. 02:00 | 3 | 42,2 |
+| Ausar Thompson ✨ | jeu. 02:00 | 3 | 41,2 |
+| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
+| Cam Spencer ✨ | jeu. 01:00 | 2,5 | 34,9 |
+| | | **16** | **213,5** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 10,0 % |
-| 2 | 🟡 attendre | 15 % |
-| 3 | 🟡 attendre | 23 % |
-| 4 | 🟡 attendre | 27 % |
+| 1 | 🟢 1 équipe | 11 % |
+| 2 | 🔵 1 équipe | 16 % |
+| 3 | 🔵 1 équipe | 23 % |
+| 4 | 🔵 2 équipes | 27 % |
 
 </details>
 
-### 👥 Squad · mardi 17 · 152 pts attendus
+### 👥 Squad · mercredi 18 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Darryn Peterson | mer. 04:30 | 3,5 | 36,2 |
-| Keyonte George | mer. 04:30 | 3 | 35,5 |
-| Naz Reid | mer. 05:00 | 3 | 31,0 |
-| Ace Bailey ✨ | mer. 04:30 | 2,5 | 30,4 |
-| Brook Lopez ✨ | mer. 04:30 | 2,5 | 29,1 |
-| | | **14,5** | **152,4** |
+| Giannis Antetokounmpo | jeu. 01:00 | 5 | 57,1 |
+| Dyson Daniels ✨ | jeu. 02:00 | 3 | 42,2 |
+| Ausar Thompson ✨ | jeu. 02:00 | 3 | 41,2 |
+| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
+| Cam Spencer ✨ | jeu. 01:00 | 2,5 | 34,9 |
+| | | **16** | **203,1** |
 
-### 🎯 Défi +7 · Brice Sensabaugh
+### 🎯 Défi +7 · Ausar Thompson
 
-**47 %** de réussir · objectif **23 pts** (L10 16) · projeté 24,0 · mer. 04:30 @ LA Clippers
+**51 %** de réussir · objectif **37 pts** (L10 30) · projeté 39,3 · jeu. 02:00 @ New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Collin Sexton | 25 | 23,5 | 37 % |
-| Sandro Mamukelashvili | 29 | 26,4 | 35 % |
-| Keyonte George | 39 | 35,5 | 34 % |
+| Brice Sensabaugh | 23 | 25,5 | 50 % |
+| Ryan Conwell | 20 | 21,5 | 49 % |
+| Daniss Jenkins | 35 | 36,4 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 24 953 essences, **3,1 €** espérés · palier 5 : 3,1 %
+📈 D'ici la fin du set : **44 💎**, 28 113 essences, **3,4 €** espérés · palier 5 : 3,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -235,4 +271,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 1765 cas (123 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 1814 cas (127 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
