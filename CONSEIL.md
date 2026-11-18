@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 18 novembre à 22:16** · 39 soirs de match avant la fin du set
+Mis à jour **jeudi 19 novembre à 00:25** · 39 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 8 soirs résolus, 209 passages annoncés pour 248 réels · correction automatique à partir de 10 soirs
 
@@ -8,9 +8,9 @@ Mis à jour **mercredi 18 novembre à 22:16** · 39 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 33 % | 🟢 1 équipe · 98 % | ⏳ garder · 17 % |
-| 👥 Squad | 198 pts | 208 pts | 204 pts |
-| 🎯 Défi +7 | Thompson · 55 % | Thompson · 54 % | Thompson · 55 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 49 % | 🟢 1 équipe · 98 % | ⏳ garder · 16 % |
+| 👥 Squad | 197 pts | 208 pts | 204 pts |
+| 🎯 Défi +7 | Thompson · 54 % | Thompson · 54 % | Thompson · 54 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 18 novembre à 22:16** · 39 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 4 libres | 47 | 5,5 € | 4,5 % |
-| Martin | P2 · 2 libres + 2 en jeu | 44 | 5,2 € | 4,2 % |
-| Marie | P4 · 1 libre + 2 en jeu | 32 | 0,7 € | 0,7 % |
+| William | P3 · 3 libres + 1 en jeu | 41 | 3,8 € | 3,1 % |
+| Martin | P2 · 2 libres + 2 en jeu | 44 | 4,0 € | 3,7 % |
+| Marie | P4 · 1 libre + 2 en jeu | 33 | 0,5 € | 0,5 % |
 
-William porte 48 % de l'espérance en euros des comptes.
+Martin porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,16 +34,16 @@ William porte 48 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**50 %** de passer le palier avec ce plan · plafond 73 % en jouant tout (4 équipes)
+**49 %** de passer le palier avec ce plan · plafond 73 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 33 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 32 % à elles seules, comprises dans le plan.
 
 Équipe 1 · 25 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | jeu. 01:30 | 4,5 | 49,4 |
-| Jalen Johnson | jeu. 02:00 | 3,5 | 41,7 |
+| Jalen Johnson | jeu. 02:00 | 3,5 | 41,6 |
 | Ausar Thompson | jeu. 02:00 | 3 | 40,0 |
 | Dyson Daniels | jeu. 02:00 | 3 | 38,4 |
 | Collin Murray-Boyles | jeu. 01:30 | 2 | 31,4 |
@@ -54,9 +54,9 @@ William porte 48 % de l'espérance en euros des comptes.
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 25 % |
-| 2 | 🔵 2 équipes | 38 % |
+| 2 | 🔵 2 équipes | 39 % |
 | 3 | 🔵 2 équipes | 54 % |
-| 4 | 🔵 2 équipes | 65 % |
+| 4 | 🔵 2 équipes | 66 % |
 
 </details>
 
@@ -79,13 +79,13 @@ William porte 48 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
+| Quentin Grimes | 23 | 26,4 | 52 % |
 | Collin Murray-Boyles | 29 | 31,4 | 52 % |
 | Ryan Conwell | 20 | 21,4 | 49 % |
-| Daniss Jenkins | 35 | 36,2 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 25 081 essences, **4,2 €** espérés · palier 5 : 3,2 %
+📈 D'ici la fin du set : **41 💎**, 24 966 essences, **3,8 €** espérés · palier 5 : 3,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -127,16 +127,16 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Ausar Thompson | jeu. 02:00 | 3 | 40,0 |
 | Daniss Jenkins | jeu. 02:00 | 2,5 | 36,2 |
 | Collin Murray-Boyles | jeu. 01:30 | 2 | 31,4 |
-| | | **16** | **202,8** |
+| | | **16** | **202,9** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 66 % |
-| 2 | 🔵 2 équipes | 85 % |
+| 2 | 🟢 2 équipes | 80 % |
 | 3 | 🟢 2 équipes | 93 % |
-| 4 | 🟢 3 équipes | 95 % |
+| 4 | 🟢 3 équipes | 96 % |
 
 </details>
 
@@ -159,13 +159,13 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Brice Sensabaugh | 23 | 26,4 | 53 % |
+| Brice Sensabaugh | 23 | 26,5 | 53 % |
+| Quentin Grimes | 23 | 26,4 | 52 % |
 | Collin Murray-Boyles | 29 | 31,4 | 52 % |
-| Ryan Conwell | 20 | 21,4 | 49 % |
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 28 725 essences, **5,2 €** espérés · palier 5 : 4,2 %
+📈 D'ici la fin du set : **44 💎**, 29 018 essences, **4,0 €** espérés · palier 5 : 3,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -194,17 +194,17 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**17 %** de passer le palier avec ce plan · plafond 25 % en jouant tout (3 équipes)
+**16 %** de passer le palier avec ce plan · plafond 25 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 17 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 16 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 3,7 % |
+| 1 | 🟢 1 équipe | 3,6 % |
 | 2 | 🟡 attendre | 11 % |
-| 3 | 🔵 1 équipe | 15 % |
+| 3 | 🟡 attendre | 15 % |
 | 4 | 🔵 1 équipe | 18 % |
 
 </details>
@@ -214,27 +214,27 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | jeu. 01:00 | 5 | 56,8 |
-| Ausar Thompson ✨ | jeu. 02:00 | 3 | 42,2 |
 | Dyson Daniels ✨ | jeu. 02:00 | 3 | 42,2 |
-| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
-| Cam Spencer ✨ | jeu. 01:00 | 2,5 | 35,0 |
-| | | **16** | **204,1** |
+| Ausar Thompson ✨ | jeu. 02:00 | 3 | 42,0 |
+| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,0 |
+| Cam Spencer ✨ | jeu. 01:00 | 2,5 | 35,1 |
+| | | **16** | **203,7** |
 
 ### 🎯 Défi +7 · Ausar Thompson
 
-**55 %** de réussir · objectif **37 pts** (L10 30) · projeté 40,2 · jeu. 02:00 @ New Orleans Pelicans
+**54 %** de réussir · objectif **37 pts** (L10 30) · projeté 40,0 · jeu. 02:00 @ New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Brice Sensabaugh | 23 | 26,4 | 53 % |
+| Brice Sensabaugh | 23 | 26,5 | 53 % |
 | Collin Murray-Boyles | 29 | 31,4 | 52 % |
 | Ryan Conwell | 20 | 21,4 | 49 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 33 920 essences, **0,7 €** espérés · palier 5 : 0,7 %
+📈 D'ici la fin du set : **33 💎**, 34 050 essences, **0,5 €** espérés · palier 5 : 0,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
