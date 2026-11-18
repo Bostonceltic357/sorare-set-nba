@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 18 novembre à 00:55** · 40 soirs de match avant la fin du set
+Mis à jour **mercredi 18 novembre à 01:25** · 40 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 7 soirs résolus, 178 passages annoncés pour 210 réels · correction automatique à partir de 10 soirs
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 18 novembre à 00:55** · 40 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 2 libres + 2 en jeu | 42 | 2,0 € | 2,0 % |
+| William | P2 · 2 libres + 2 en jeu | 42 | 2,3 € | 2,3 % |
 | Martin | P1 · 0 libre + 4 en jeu | 57 | 8,1 € | 7,1 % |
 | Marie | P4 · 3 libres | 40 | 4,6 € | 3,6 % |
 
-Martin porte 55 % de l'espérance en euros des comptes.
+Martin porte 54 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,7 +34,7 @@ Martin porte 55 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**83 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (4 équipes)
+**83 %** de passer le palier avec ce plan · plafond 96 % en jouant tout (4 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 74 % à elles seules, comprises dans le plan.
 
@@ -54,9 +54,9 @@ Martin porte 55 % de l'espérance en euros des comptes.
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 33 % |
-| 2 | 🟢 1 équipe | 73 % |
-| 3 | 🟢 1 équipe | 88 % |
-| 4 | 🟢 2 équipes | 90 % |
+| 2 | 🟢 1 équipe | 75 % |
+| 3 | 🔵 2 équipes | 88 % |
+| 4 | 🔵 3 équipes | 90 % |
 
 </details>
 
@@ -85,7 +85,7 @@ Martin porte 55 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 29 121 essences, **2,0 €** espérés · palier 5 : 2,0 %
+📈 D'ici la fin du set : **42 💎**, 29 060 essences, **2,3 €** espérés · palier 5 : 2,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
