@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 18 novembre à 20:43** · 39 soirs de match avant la fin du set
+Mis à jour **mercredi 18 novembre à 21:51** · 39 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 8 soirs résolus, 209 passages annoncés pour 248 réels · correction automatique à partir de 10 soirs
 
@@ -9,7 +9,7 @@ Mis à jour **mercredi 18 novembre à 20:43** · 39 soirs de match avant la fin 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🟢 1 équipe · 33 % | 🟢 2 équipes · 94 % | 🟢 1 équipe · 16 % |
-| 👥 Squad | 197 pts | 206 pts | 204 pts |
+| 👥 Squad | 198 pts | 208 pts | 204 pts |
 | 🎯 Défi +7 | Thompson · 55 % | Thompson · 55 % | Thompson · 55 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mercredi 18 novembre à 20:43** · 39 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 4 libres | 47 | 4,7 € | 4,7 % |
-| Martin | P2 · 4 libres | 58 | 15,8 € | 11 % |
-| Marie | P4 · 2 libres + 1 en jeu | 40 | 1,5 € | 1,5 % |
+| William | P3 · 4 libres | 47 | 5,5 € | 4,5 % |
+| Martin | P2 · 4 libres | 60 | 14,8 € | 11 % |
+| Marie | P4 · 2 libres + 1 en jeu | 40 | 2,1 € | 1,7 % |
 
-Martin porte 72 % de l'espérance en euros des comptes.
+Martin porte 66 % de l'espérance en euros des comptes.
 
 ---
 
@@ -40,34 +40,34 @@ Martin porte 72 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | jeu. 01:30 | 4,5 | 49,4 |
+| Kyrie Irving ✨ | jeu. 02:00 | 4 | 44,9 |
+| Donovan Mitchell | jeu. 01:00 | 3,5 | 43,2 |
 | Cameron Boozer | jeu. 01:00 | 3 | 41,1 |
 | Ausar Thompson | jeu. 02:00 | 3 | 40,2 |
-| Dyson Daniels | jeu. 02:00 | 3 | 38,4 |
-| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,3 |
-| | | **16** | **207,3** |
+| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
+| | | **16** | **207,6** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 33 % |
-| 2 | 🔵 2 équipes | 48 % |
+| 2 | 🔵 2 équipes | 49 % |
 | 3 | 🔵 2 équipes | 62 % |
-| 4 | 🔵 3 équipes | 67 % |
+| 4 | 🔵 2 équipes | 69 % |
 
 </details>
 
-### 👥 Squad · mercredi 18 · 197 pts attendus
+### 👥 Squad · mercredi 18 · 198 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | jeu. 01:30 | 4,5 | 49,4 |
+| Kyrie Irving ✨ | jeu. 02:00 | 4 | 44,9 |
+| Donovan Mitchell | jeu. 01:00 | 3,5 | 43,2 |
 | Cameron Boozer | jeu. 01:00 | 3 | 41,1 |
 | Ausar Thompson | jeu. 02:00 | 3 | 40,2 |
-| Dyson Daniels | jeu. 02:00 | 3 | 38,4 |
-| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,3 |
-| | | **16** | **196,9** |
+| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
+| | | **16** | **197,7** |
 
 ### 🎯 Défi +7 · Ausar Thompson
 
@@ -83,7 +83,7 @@ Martin porte 72 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 24 247 essences, **4,7 €** espérés · palier 5 : 4,7 %
+📈 D'ici la fin du set : **47 💎**, 24 241 essences, **5,5 €** espérés · palier 5 : 4,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -122,41 +122,41 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Jalen Johnson ✨ | jeu. 02:00 | 3,5 | 43,7 |
 | Onyeka Okongwu ✨ | jeu. 02:00 | 3,5 | 42,8 |
 | Daniss Jenkins | jeu. 02:00 | 2,5 | 36,4 |
-| Collin Murray-Boyles | jeu. 01:30 | 2 | 31,4 |
-| | | **16** | **204,9** |
+| Tyrese Proctor | jeu. 01:00 | 2 | 31,1 |
+| | | **16** | **204,6** |
 
-Équipe 2 · 80 % · résultat cette nuit
+Équipe 2 · 83 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | jeu. 01:00 | 5 | 56,8 |
-| Donovan Mitchell ✨ | jeu. 01:00 | 3,5 | 49,2 |
+| Donovan Mitchell ✨ | jeu. 01:00 | 3,5 | 51,8 |
 | Davion Mitchell ✨ | jeu. 01:00 | 3,5 | 43,8 |
 | Ausar Thompson ✨ | jeu. 02:00 | 3 | 42,2 |
 | Ryan Conwell | jeu. 01:00 | 1 | 21,4 |
-| | | **16** | **213,4** |
+| | | **16** | **216,1** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 80 % |
-| 2 | 🟢 2 équipes | 92 % |
-| 3 | 🟢 2 équipes | 98 % |
-| 4 | 🔵 3 équipes | 99 % |
+| 1 | 🟢 1 équipe | 83 % |
+| 2 | 🟢 2 équipes | 91 % |
+| 3 | 🟢 2 équipes | 97 % |
+| 4 | 🟢 3 équipes | 99 % |
 
 </details>
 
-### 👥 Squad · mercredi 18 · 206 pts attendus
+### 👥 Squad · mercredi 18 · 208 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | jeu. 01:00 | 5 | 56,8 |
-| Donovan Mitchell ✨ | jeu. 01:00 | 3,5 | 49,2 |
+| Donovan Mitchell ✨ | jeu. 01:00 | 3,5 | 51,8 |
 | Ausar Thompson ✨ | jeu. 02:00 | 3 | 42,2 |
 | Daniss Jenkins | jeu. 02:00 | 2,5 | 36,4 |
-| Kevin Huerter ✨ | jeu. 02:00 | 2 | 31,8 |
-| | | **16** | **205,6** |
+| Collin Murray-Boyles | jeu. 01:30 | 2 | 31,4 |
+| | | **16** | **208,2** |
 
 ### 🎯 Défi +7 · Ausar Thompson
 
@@ -172,7 +172,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **58 💎**, 25 388 essences, **15,8 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **60 💎**, 25 410 essences, **14,8 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -213,8 +213,8 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | Yaxel Lendeborg | jeu. 02:00 | 3,5 | 40,8 |
 | Ausar Thompson | jeu. 02:00 | 3 | 40,2 |
 | Joel Embiid ✨ | jeu. 01:00 | 3 | 37,9 |
-| Collin Murray-Boyles ✨ | jeu. 01:30 | 2 | 33,0 |
-| | | **16** | **202,5** |
+| Tyrese Proctor ✨ | jeu. 01:00 | 2 | 32,7 |
+| | | **16** | **202,2** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -232,9 +232,9 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | jeu. 01:00 | 5 | 56,8 |
-| Dyson Daniels ✨ | jeu. 02:00 | 3 | 42,2 |
 | Ausar Thompson ✨ | jeu. 02:00 | 3 | 42,2 |
-| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,3 |
+| Dyson Daniels ✨ | jeu. 02:00 | 3 | 42,2 |
+| Daniss Jenkins ✨ | jeu. 02:00 | 2,5 | 38,2 |
 | Cam Spencer ✨ | jeu. 01:00 | 2,5 | 35,0 |
 | | | **16** | **204,1** |
 
@@ -252,7 +252,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 31 277 essences, **1,5 €** espérés · palier 5 : 1,5 %
+📈 D'ici la fin du set : **40 💎**, 31 507 essences, **2,1 €** espérés · palier 5 : 1,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
