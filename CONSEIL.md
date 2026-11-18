@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 18 novembre à 22:11** · 39 soirs de match avant la fin du set
+Mis à jour **mercredi 18 novembre à 22:16** · 39 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 8 soirs résolus, 209 passages annoncés pour 248 réels · correction automatique à partir de 10 soirs
 
@@ -8,9 +8,9 @@ Mis à jour **mercredi 18 novembre à 22:11** · 39 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 50 % | 🟢 2 équipes · 94 % | 🟢 1 équipe · 16 % |
-| 👥 Squad | 197 pts | 208 pts | 204 pts |
-| 🎯 Défi +7 | Thompson · 54 % | Thompson · 55 % | Thompson · 55 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 33 % | 🟢 1 équipe · 98 % | ⏳ garder · 17 % |
+| 👥 Squad | 198 pts | 208 pts | 204 pts |
+| 🎯 Défi +7 | Thompson · 55 % | Thompson · 54 % | Thompson · 55 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 18 novembre à 22:11** · 39 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 41 | 4,2 € | 3,2 % |
-| Martin | P2 · 4 libres | 60 | 14,8 € | 11 % |
+| William | P3 · 4 libres | 47 | 5,5 € | 4,5 % |
+| Martin | P2 · 2 libres + 2 en jeu | 44 | 5,2 € | 4,2 % |
 | Marie | P4 · 1 libre + 2 en jeu | 32 | 0,7 € | 0,7 % |
 
-Martin porte 70 % de l'espérance en euros des comptes.
+William porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -110,42 +110,33 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 2 équipes ce soir · 2 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**94 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
+**98 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 67 % · résultat cette nuit
+⏳ 2 équipes déjà en jeu gardées : 94 % à elles seules, comprises dans le plan.
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,6 |
-| Jalen Johnson ✨ | jeu. 02:00 | 3,5 | 43,7 |
-| Onyeka Okongwu ✨ | jeu. 02:00 | 3,5 | 42,8 |
-| Daniss Jenkins | jeu. 02:00 | 2,5 | 36,4 |
-| Tyrese Proctor | jeu. 01:00 | 2 | 31,1 |
-| | | **16** | **204,6** |
-
-Équipe 2 · 83 % · résultat cette nuit
+Équipe 1 · 66 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | jeu. 01:00 | 5 | 56,8 |
-| Donovan Mitchell ✨ | jeu. 01:00 | 3,5 | 51,8 |
-| Davion Mitchell ✨ | jeu. 01:00 | 3,5 | 43,8 |
-| Ausar Thompson ✨ | jeu. 02:00 | 3 | 42,2 |
-| Ryan Conwell | jeu. 01:00 | 1 | 21,4 |
-| | | **16** | **216,1** |
+| Nikola Jokić | jeu. 03:30 | 5 | 52,1 |
+| Donovan Mitchell | jeu. 01:00 | 3,5 | 43,2 |
+| Ausar Thompson | jeu. 02:00 | 3 | 40,0 |
+| Daniss Jenkins | jeu. 02:00 | 2,5 | 36,2 |
+| Collin Murray-Boyles | jeu. 01:30 | 2 | 31,4 |
+| | | **16** | **202,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 83 % |
-| 2 | 🟢 2 équipes | 91 % |
-| 3 | 🟢 2 équipes | 97 % |
-| 4 | 🟢 3 équipes | 99 % |
+| 1 | 🟢 1 équipe | 66 % |
+| 2 | 🔵 2 équipes | 85 % |
+| 3 | 🟢 2 équipes | 93 % |
+| 4 | 🟢 3 équipes | 95 % |
 
 </details>
 
@@ -154,15 +145,15 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | jeu. 01:00 | 5 | 56,8 |
-| Donovan Mitchell ✨ | jeu. 01:00 | 3,5 | 51,8 |
-| Ausar Thompson ✨ | jeu. 02:00 | 3 | 42,2 |
-| Daniss Jenkins | jeu. 02:00 | 2,5 | 36,4 |
+| Donovan Mitchell ✨ | jeu. 01:00 | 3,5 | 51,9 |
+| Ausar Thompson ✨ | jeu. 02:00 | 3 | 42,0 |
+| Daniss Jenkins | jeu. 02:00 | 2,5 | 36,2 |
 | Collin Murray-Boyles | jeu. 01:30 | 2 | 31,4 |
-| | | **16** | **208,2** |
+| | | **16** | **207,8** |
 
 ### 🎯 Défi +7 · Ausar Thompson
 
-**55 %** de réussir · objectif **37 pts** (L10 30) · projeté 40,2 · jeu. 02:00 @ New Orleans Pelicans
+**54 %** de réussir · objectif **37 pts** (L10 30) · projeté 40,0 · jeu. 02:00 @ New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
@@ -174,7 +165,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **60 💎**, 25 410 essences, **14,8 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **44 💎**, 28 725 essences, **5,2 €** espérés · palier 5 : 4,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
