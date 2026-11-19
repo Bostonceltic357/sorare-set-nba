@@ -1,14 +1,14 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 19 novembre à 07:28** · 39 soirs de match avant la fin du set
+Mis à jour **jeudi 19 novembre à 10:34** · 39 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 9 soirs résolus, 210 passages annoncés pour 248 réels · correction automatique à partir de 10 soirs
+🎯 Fiabilité des chances : 9 soirs résolus, 250 passages annoncés pour 281 réels · correction automatique à partir de 10 soirs
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 13 % | 🟢 1 équipe · 47 % | 🟡 attendre |
+| 🔥 Hot Streak | ⏳ garder · 11 % | 🟢 1 équipe · 47 % | 🟡 attendre |
 | 👥 Squad | 180 pts | 178 pts | 180 pts |
 | 🎯 Défi +7 | Lillard · 36 % | Cryer · 40 % | Cryer · 40 % |
 
@@ -18,11 +18,11 @@ Mis à jour **jeudi 19 novembre à 07:28** · 39 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres | 43 | 4,4 € | 3,7 % |
+| William | P3 · 2 libres + 1 en jeu | 40 | 2,9 € | 2,9 % |
 | Martin | P2 · 2 libres | 57 | 13,9 € | 11 % |
 | Marie | P4 · 1 libre | 43 | 3,6 € | 3,6 % |
 
-Martin porte 64 % de l'espérance en euros des comptes.
+Martin porte 68 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,31 +30,22 @@ Martin porte 64 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres
+❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**⏳ Le plan : rien de plus ce soir** · 2 vies gardées
 
-**13 %** de passer le palier avec ce plan · plafond 60 % en jouant tout (3 équipes)
+**11 %** de passer le palier avec ce plan · plafond 51 % en jouant tout (3 équipes)
 
-Équipe 1 · 13 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Karl-Anthony Towns | ven. 02:00 | 4,5 | 44,2 |
-| LaMelo Ball ✨ | ven. 02:00 | 3 | 39,3 |
-| Cameron Boozer | ven. 02:00 | 3 | 38,8 |
-| Donovan Clingan ✨ | ven. 02:00 | 3 | 37,2 |
-| De'Aaron Fox | ven. 02:00 | 2,5 | 29,6 |
-| | | **16** | **189,1** |
+⏳ 1 équipe déjà en jeu gardée : 11 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 26 % |
-| 2 | 🔵 2 équipes | 38 % |
-| 3 | 🔵 2 équipes | 54 % |
-| 4 | 🔵 2 équipes | 64 % |
+| 1 | 🟡 attendre | 23 % |
+| 2 | 🔵 1 équipe | 37 % |
+| 3 | 🔵 1 équipe | 52 % |
+| 4 | 🔵 1 équipe | 59 % |
 
 </details>
 
@@ -66,8 +57,8 @@ Martin porte 64 % de l'espérance en euros des comptes.
 | LaMelo Ball ✨ | ven. 02:00 | 3 | 39,3 |
 | Cameron Boozer | ven. 02:00 | 3 | 38,8 |
 | Donovan Clingan ✨ | ven. 02:00 | 3 | 37,2 |
-| De'Aaron Fox | ven. 02:00 | 2,5 | 29,6 |
-| | | **16** | **179,8** |
+| De'Aaron Fox | ven. 02:00 | 2,5 | 29,7 |
+| | | **16** | **179,9** |
 
 ### 🎯 Défi +7 · Damian Lillard
 
@@ -78,12 +69,12 @@ Martin porte 64 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Cameron Boozer | 41 | 38,8 | 35 % |
-| Stephon Castle | 39 | 36,3 | 34 % |
+| Stephon Castle | 39 | 36,4 | 35 % |
 | Julian Champagnie | 26 | 23,0 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 25 847 essences, **4,4 €** espérés · palier 5 : 3,7 %
+📈 D'ici la fin du set : **40 💎**, 26 246 essences, **2,9 €** espérés · palier 5 : 2,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
