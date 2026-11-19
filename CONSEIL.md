@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 19 novembre à 21:21** · 38 soirs de match avant la fin du set
+Mis à jour **jeudi 19 novembre à 21:28** · 38 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 9 soirs résolus, 250 passages annoncés pour 281 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **jeudi 19 novembre à 21:21** · 38 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 15 % | 🟢 1 équipe · 16 % | 🟡 attendre |
+| 🔥 Hot Streak | ⏳ garder · 15 % | ⏳ garder · 16 % | 🟡 attendre |
 | 👥 Squad | 183 pts | 181 pts | 179 pts |
 | 🎯 Défi +7 | Boozer · 45 % | Lillard · 38 % | Lillard · 38 % |
 
@@ -19,10 +19,10 @@ Mis à jour **jeudi 19 novembre à 21:21** · 38 soirs de match avant la fin du 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 2 libres + 1 en jeu | 40 | 2,4 € | 2,4 % |
-| Martin | P3 · 3 libres + 1 en jeu | 60 | 16,7 € | 11 % |
+| Martin | P3 · 3 libres + 1 en jeu | 57 | 9,3 € | 6,9 % |
 | Marie | P4 · 1 libre | 41 | 4,0 € | 3,0 % |
 
-Martin porte 72 % de l'espérance en euros des comptes.
+Martin porte 59 % de l'espérance en euros des comptes.
 
 ---
 
@@ -101,31 +101,20 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**⏳ Le plan : rien de plus ce soir** · 3 vies gardées
 
-**16 %** de passer le palier avec ce plan · plafond 78 % en jouant tout (3 équipes)
+**16 %** de passer le palier avec ce plan · plafond 80 % en jouant tout (4 équipes)
 
-Équipe 1 · 16 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | ven. 02:00 | 3 | 41,0 |
-| Damian Lillard ✨ | ven. 02:00 | 3 | 40,0 |
-| Cedric Coward | ven. 02:00 | 3,5 | 37,4 |
-| Ayo Dosunmu ✨ | ven. 02:00 | 3 | 36,3 |
-| Stephon Castle | ven. 02:00 | 3 | 36,3 |
-| | | **15,5** | **191,0** |
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+⏳ 1 équipe déjà en jeu gardée : 16 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 38 % |
-| 2 | 🔵 2 équipes | 48 % |
-| 3 | 🔵 1 équipe | 74 % |
-| 4 | 🔵 2 équipes | 81 % |
+| 1 | 🟡 attendre | 36 % |
+| 2 | 🟡 attendre | 45 % |
+| 3 | 🟡 attendre | 72 % |
+| 4 | 🟡 attendre | 78 % |
 
 </details>
 
@@ -154,7 +143,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **60 💎**, 21 393 essences, **16,7 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **57 💎**, 23 550 essences, **9,3 €** espérés · palier 5 : 6,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -162,12 +151,12 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | :-- | --: | --: | --: |
 | Victor Wembanyama | 5 | 51,7 | +11,95 € |
 | Franz Wagner | 3,5 | 43,2 | +0,75 € |
-| Scoot Henderson | 1 | 22,2 | +0,70 € |
 | Luka Dončić | 5 | 43,8 | +0,42 € |
 | Karl-Anthony Towns | 3,5 | 44,1 | +0,29 € |
 | Domantas Sabonis | 4 | 44,1 | +0,20 € |
 | Isaiah Collier | 1 | 18,5 | +0,11 € |
 | Bam Adebayo | 3,5 | 40,1 | +0,04 € |
+| Devin Booker | 3,5 | 38,6 | +0,03 € |
 
 Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 gemmes) · 10 packs bronze ≈ 0,11 € (10 000 essences).
 
