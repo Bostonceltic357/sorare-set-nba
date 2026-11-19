@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 19 novembre à 21:10** · 38 soirs de match avant la fin du set
+Mis à jour **jeudi 19 novembre à 21:21** · 38 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 9 soirs résolus, 250 passages annoncés pour 281 réels · correction automatique à partir de 10 soirs
 
@@ -8,7 +8,7 @@ Mis à jour **jeudi 19 novembre à 21:10** · 38 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 15 % | 🟢 1 équipe · 51 % | 🟡 attendre |
+| 🔥 Hot Streak | ⏳ garder · 15 % | 🟢 1 équipe · 16 % | 🟡 attendre |
 | 👥 Squad | 183 pts | 181 pts | 179 pts |
 | 🎯 Défi +7 | Boozer · 45 % | Lillard · 38 % | Lillard · 38 % |
 
@@ -19,10 +19,10 @@ Mis à jour **jeudi 19 novembre à 21:10** · 38 soirs de match avant la fin du 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 2 libres + 1 en jeu | 40 | 2,4 € | 2,4 % |
-| Martin | P2 · 2 libres | 59 | 13,1 € | 12 % |
+| Martin | P3 · 3 libres + 1 en jeu | 60 | 16,7 € | 11 % |
 | Marie | P4 · 1 libre | 41 | 4,0 € | 3,0 % |
 
-Martin porte 67 % de l'espérance en euros des comptes.
+Martin porte 72 % de l'espérance en euros des comptes.
 
 ---
 
@@ -97,15 +97,15 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ## 👤 Martin
 
-### 🔥 Hot Streak · palier 2 (180 pts)
+### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 2 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**51 %** de passer le palier avec ce plan · plafond 93 % en jouant tout (2 équipes)
+**16 %** de passer le palier avec ce plan · plafond 78 % en jouant tout (3 équipes)
 
-Équipe 1 · 51 % · résultat cette nuit
+Équipe 1 · 16 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -116,14 +116,16 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Stephon Castle | ven. 02:00 | 3 | 36,3 |
 | | | **15,5** | **191,0** |
 
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 51 % |
-| 2 | 🔵 2 équipes | 83 % |
-| 3 | 🔵 3 équipes | 85 % |
-| 4 | 🔵 3 équipes | 95 % |
+| 1 | 🔵 1 équipe | 38 % |
+| 2 | 🔵 2 équipes | 48 % |
+| 3 | 🔵 1 équipe | 74 % |
+| 4 | 🔵 2 équipes | 81 % |
 
 </details>
 
@@ -152,7 +154,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 25 491 essences, **13,1 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **60 💎**, 21 393 essences, **16,7 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
