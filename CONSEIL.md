@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 19 novembre à 03:44** · 39 soirs de match avant la fin du set
+Mis à jour **jeudi 19 novembre à 07:28** · 39 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 8 soirs résolus, 209 passages annoncés pour 248 réels · correction automatique à partir de 10 soirs
+🎯 Fiabilité des chances : 9 soirs résolus, 210 passages annoncés pour 248 réels · correction automatique à partir de 10 soirs
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 46 % | 🟢 1 équipe · 95 % | ⏳ garder · 22 % |
-| 👥 Squad | 166 pts | 169 pts | 152 pts |
-| 🎯 Défi +7 | Grimes · 53 % | Sensabaugh · 53 % | Sensabaugh · 53 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 13 % | 🟢 1 équipe · 47 % | 🟡 attendre |
+| 👥 Squad | 180 pts | 178 pts | 180 pts |
+| 🎯 Défi +7 | Lillard · 36 % | Cryer · 40 % | Cryer · 40 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **jeudi 19 novembre à 03:44** · 39 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 36 | 2,9 € | 2,9 % |
-| Martin | P2 · 2 libres + 2 en jeu | 41 | 3,5 € | 3,5 % |
-| Marie | P4 · 1 libre + 2 en jeu | 28 | 0,2 € | 0,2 % |
+| William | P3 · 3 libres | 43 | 4,4 € | 3,7 % |
+| Martin | P2 · 2 libres | 57 | 13,9 € | 11 % |
+| Marie | P4 · 1 libre | 43 | 3,6 € | 3,6 % |
 
-Martin porte 53 % de l'espérance en euros des comptes.
+Martin porte 64 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,51 +30,60 @@ Martin porte 53 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 3 vies libres
 
-**⏳ Le plan : rien de plus ce soir** · 3 vies gardées
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**46 %** de passer le palier avec ce plan · plafond 78 % en jouant tout (4 équipes)
+**13 %** de passer le palier avec ce plan · plafond 60 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 46 % à elles seules, comprises dans le plan.
+Équipe 1 · 13 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Karl-Anthony Towns | ven. 02:00 | 4,5 | 44,2 |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 39,3 |
+| Cameron Boozer | ven. 02:00 | 3 | 38,8 |
+| Donovan Clingan ✨ | ven. 02:00 | 3 | 37,2 |
+| De'Aaron Fox | ven. 02:00 | 2,5 | 29,6 |
+| | | **16** | **189,1** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 24 % |
-| 2 | 🔵 1 équipe | 36 % |
-| 3 | 🔵 1 équipe | 51 % |
-| 4 | 🔵 1 équipe | 57 % |
+| 1 | 🔵 1 équipe | 26 % |
+| 2 | 🔵 2 équipes | 38 % |
+| 3 | 🔵 2 équipes | 54 % |
+| 4 | 🔵 2 équipes | 64 % |
 
 </details>
 
-### 👥 Squad · mercredi 18 · 166 pts attendus
+### 👥 Squad · jeudi 19 · 180 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Walker Kessler | jeu. 04:00 | 3,5 | 39,9 |
-| Darryn Peterson ✨ | jeu. 04:00 | 3,5 | 36,6 |
-| Keyonte George | jeu. 04:00 | 3 | 36,2 |
-| Devin Booker | jeu. 04:00 | 3,5 | 35,3 |
-| Ace Bailey | jeu. 04:00 | 2,5 | 28,1 |
-| | | **16** | **166,1** |
+| Karl-Anthony Towns | ven. 02:00 | 4,5 | 44,2 |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 39,3 |
+| Cameron Boozer | ven. 02:00 | 3 | 38,8 |
+| Donovan Clingan ✨ | ven. 02:00 | 3 | 37,2 |
+| De'Aaron Fox | ven. 02:00 | 2,5 | 29,6 |
+| | | **16** | **179,8** |
 
-### 🎯 Défi +7 · Quentin Grimes
+### 🎯 Défi +7 · Damian Lillard
 
-**53 %** de réussir · objectif **23 pts** (L10 16) · projeté 26,4 · jeu. 04:00 vs Utah Jazz
+**36 %** de réussir · objectif **38 pts** (L10 31) · projeté 35,7 · ven. 02:00 @ Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Keyonte George | 39 | 36,2 | 36 % |
-| Ryan Dunn | 23 | 21,2 | 36 % |
-| Jalen Green | 27 | 22,2 | 31 % |
+| Cameron Boozer | 41 | 38,8 | 35 % |
+| Stephon Castle | 39 | 36,3 | 34 % |
+| Julian Champagnie | 26 | 23,0 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 22 549 essences, **2,9 €** espérés · palier 5 : 2,9 %
+📈 D'ici la fin du set : **43 💎**, 25 847 essences, **4,4 €** espérés · palier 5 : 3,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -99,62 +108,60 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
+❤️ 2 vies libres
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**95 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
+**47 %** de passer le palier avec ce plan · plafond 92 % en jouant tout (2 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 93 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 34 % · résultat cette nuit
+Équipe 1 · 47 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Walker Kessler | jeu. 04:00 | 3,5 | 39,9 |
-| Darryn Peterson ✨ | jeu. 04:00 | 3,5 | 38,3 |
-| Miles Bridges ✨ | jeu. 04:00 | 3,5 | 37,4 |
-| Keyonte George | jeu. 04:00 | 3 | 36,2 |
-| Ace Bailey | jeu. 04:00 | 2,5 | 28,1 |
-| | | **16** | **179,9** |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 41,1 |
+| Damian Lillard ✨ | ven. 02:00 | 3 | 39,2 |
+| Ayo Dosunmu ✨ | ven. 02:00 | 3 | 36,3 |
+| Stephon Castle | ven. 02:00 | 3 | 36,3 |
+| Donovan Clingan | ven. 02:00 | 3 | 35,4 |
+| | | **15** | **188,3** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 34 % |
-| 2 | 🔵 1 équipe | 77 % |
-| 3 | 🔵 2 équipes | 88 % |
-| 4 | 🔵 2 équipes | 95 % |
+| 1 | 🟢 1 équipe | 47 % |
+| 2 | 🔵 2 équipes | 81 % |
+| 3 | 🔵 3 équipes | 83 % |
+| 4 | 🔵 3 équipes | 94 % |
 
 </details>
 
-### 👥 Squad · mercredi 18 · 169 pts attendus
+### 👥 Squad · jeudi 19 · 178 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Walker Kessler | jeu. 04:00 | 3,5 | 39,9 |
-| Darryn Peterson ✨ | jeu. 04:00 | 3,5 | 38,3 |
-| Miles Bridges ✨ | jeu. 04:00 | 3,5 | 37,4 |
-| Keyonte George | jeu. 04:00 | 3 | 36,2 |
-| Ace Bailey | jeu. 04:00 | 2,5 | 28,1 |
-| | | **16** | **169,3** |
+| LaMelo Ball ✨ | ven. 02:00 | 3 | 41,1 |
+| Damian Lillard ✨ | ven. 02:00 | 3 | 39,2 |
+| Ayo Dosunmu ✨ | ven. 02:00 | 3 | 36,3 |
+| Stephon Castle | ven. 02:00 | 3 | 36,3 |
+| Donovan Clingan | ven. 02:00 | 3 | 35,4 |
+| | | **15** | **177,7** |
 
-### 🎯 Défi +7 · Brice Sensabaugh
+### 🎯 Défi +7 · LJ Cryer
 
-**53 %** de réussir · objectif **23 pts** (L10 16) · projeté 26,5 · jeu. 04:00 @ Los Angeles Lakers
+**40 %** de réussir · objectif **20 pts** (L10 11) · projeté 19,0 · ven. 02:00 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Quentin Grimes | 23 | 26,4 | 53 % |
-| Collin Sexton | 25 | 24,9 | 43 % |
-| Keyonte George | 39 | 36,2 | 36 % |
+| Gui Santos | 20 | 18,3 | 38 % |
+| Damian Lillard | 38 | 35,7 | 36 % |
+| Stephon Castle | 39 | 36,3 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 26 304 essences, **3,5 €** espérés · palier 5 : 3,5 %
+📈 D'ici la fin du set : **57 💎**, 24 860 essences, **13,9 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -179,51 +186,49 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 1 vie libre
 
-**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**22 %** de passer le palier avec ce plan · plafond 30 % en jouant tout (3 équipes)
-
-⏳ 2 équipes déjà en jeu gardées : 22 % à elles seules, comprises dans le plan.
+**< 0,1 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (1 équipe)
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 2,1 % |
-| 2 | 🟡 attendre | 9,7 % |
-| 3 | 🟡 attendre | 12 % |
-| 4 | 🟡 attendre | 14 % |
+| 1 | 🔵 1 équipe | 4,9 % |
+| 2 | 🟡 attendre | 18 % |
+| 3 | 🟡 attendre | 23 % |
+| 4 | 🔵 1 équipe | 27 % |
 
 </details>
 
-### 👥 Squad · mercredi 18 · 152 pts attendus
+### 👥 Squad · jeudi 19 · 180 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Keyonte George | jeu. 04:00 | 3 | 36,2 |
-| Devin Booker | jeu. 04:00 | 3,5 | 35,3 |
-| Darryn Peterson | jeu. 04:00 | 3,5 | 34,8 |
-| Ace Bailey ✨ | jeu. 04:00 | 2,5 | 29,5 |
-| Keegan Murray ✨ | jeu. 04:00 | 2 | 26,2 |
-| | | **14,5** | **152,2** |
+| Jalen Brunson | ven. 02:00 | 4 | 42,2 |
+| Yaxel Lendeborg | ven. 02:00 | 3,5 | 39,8 |
+| Damian Lillard ✨ | ven. 02:00 | 3 | 39,2 |
+| Jaden McDaniels ✨ | ven. 02:00 | 3 | 35,0 |
+| OG Anunoby ✨ | ven. 02:00 | 2,5 | 33,9 |
+| | | **16** | **179,5** |
 
-### 🎯 Défi +7 · Brice Sensabaugh
+### 🎯 Défi +7 · LJ Cryer
 
-**53 %** de réussir · objectif **23 pts** (L10 16) · projeté 26,5 · jeu. 04:00 @ Los Angeles Lakers
+**40 %** de réussir · objectif **20 pts** (L10 11) · projeté 19,0 · ven. 02:00 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Collin Sexton | 25 | 24,9 | 43 % |
-| Keyonte George | 39 | 36,2 | 36 % |
-| Ryan Dunn | 23 | 21,2 | 36 % |
+| Yaxel Lendeborg | 42 | 39,8 | 38 % |
+| Gui Santos | 20 | 18,3 | 38 % |
+| Damian Lillard | 38 | 35,7 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 30 905 essences, **0,2 €** espérés · palier 5 : 0,2 %
+📈 D'ici la fin du set : **43 💎**, 29 358 essences, **3,6 €** espérés · palier 5 : 3,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -244,4 +249,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 1875 cas (133 absences au match suivant, hors 2.6 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 2008 cas (140 absences au match suivant, hors 2.6 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
