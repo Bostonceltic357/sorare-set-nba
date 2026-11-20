@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 20 novembre à 19:22** · 37 soirs de match avant la fin du set
+Mis à jour **vendredi 20 novembre à 19:27** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 20 novembre à 19:22** · 37 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 35 % | ⏳ garder · 66 % | 🔵 1 équipe · 10 % |
+| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 45 % | 🔵 1 équipe · 10 % |
 | 👥 Squad | 197 pts | 206 pts | 193 pts |
 | 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 20 novembre à 19:22** · 37 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres | 50 | 6,1 € | 5,4 % |
-| Martin | P3 · 0 libre + 3 en jeu | 50 | 5,7 € | 4,4 % |
+| William | P3 · 0 libre + 2 en jeu | 38 | 2,7 € | 2,4 % |
+| Martin | P3 · 0 libre + 3 en jeu | 52 | 10,3 € | 8,3 % |
 | Marie | P4 · 1 libre | 47 | 4,9 € | 4,9 % |
 
-William porte 36 % de l'espérance en euros des comptes.
+Martin porte 58 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,31 +30,22 @@ William porte 36 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 2 vies libres
+❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**⏳ Le plan : rien de plus ce soir**
 
-**35 %** de passer le palier avec ce plan · plafond 55 % en jouant tout (2 équipes)
+**45 %** de passer le palier avec ce plan · plafond 45 % en jouant tout (2 équipes)
 
-Équipe 1 · 35 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
-| Jalen Johnson | sam. 01:00 | 3,5 | 41,6 |
-| Donovan Mitchell | sam. 01:30 | 3,5 | 41,3 |
-| Naz Reid ✨ | sam. 01:00 | 3 | 39,6 |
-| Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **205,2** |
+⏳ 2 équipes déjà en jeu gardées : 45 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 35 % |
-| 2 | 🟢 2 équipes | 48 % |
-| 3 | 🟢 2 équipes | 64 % |
-| 4 | 🔵 2 équipes | 75 % |
+| 1 | 🔵 1 équipe | 26 % |
+| 2 | 🔵 2 équipes | 39 % |
+| 3 | 🔵 2 équipes | 55 % |
+| 4 | 🔵 2 équipes | 62 % |
 
 </details>
 
@@ -83,7 +74,7 @@ William porte 36 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 25 290 essences, **6,1 €** espérés · palier 5 : 5,4 %
+📈 D'ici la fin du set : **38 💎**, 26 179 essences, **2,7 €** espérés · palier 5 : 2,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
