@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 20 novembre à 23:14** · 37 soirs de match avant la fin du set
+Mis à jour **vendredi 20 novembre à 23:33** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 20 novembre à 23:14** · 37 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 45 % | 🟠 changer les équipes en jeu · 10 % |
+| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 55 % | 🟠 changer les équipes en jeu · 10 % |
 | 👥 Squad | 197 pts | 206 pts | 194 pts |
 | 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
 
@@ -19,10 +19,10 @@ Mis à jour **vendredi 20 novembre à 23:14** · 37 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 0 libre + 2 en jeu | 38 | 2,7 € | 2,4 % |
-| Martin | P3 · 0 libre + 3 en jeu | 52 | 10,3 € | 8,3 % |
+| Martin | P3 · 0 libre + 3 en jeu | 50 | 9,2 € | 7,2 % |
 | Marie | P4 · 0 libre + 1 en jeu | 41 | 3,3 € | 2,9 % |
 
-Martin porte 63 % de l'espérance en euros des comptes.
+Martin porte 60 % de l'espérance en euros des comptes.
 
 ---
 
@@ -103,9 +103,9 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**45 %** de passer le palier avec ce plan · plafond 45 % en jouant tout (1 équipe)
+**55 %** de passer le palier avec ce plan · plafond 55 % en jouant tout (2 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 45 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 55 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -113,8 +113,8 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 30 % |
 | 2 | 🔵 2 équipes | 53 % |
-| 3 | 🔵 2 équipes | 70 % |
-| 4 | 🔵 2 équipes | 79 % |
+| 3 | 🔵 2 équipes | 69 % |
+| 4 | 🔵 2 équipes | 77 % |
 
 </details>
 
@@ -127,11 +127,11 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Donovan Mitchell ✨ | sam. 01:30 | 3,5 | 49,6 |
 | Matas Buzelis ✨ | sam. 02:00 | 2 | 30,0 |
 | Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **206,2** |
+| | | **16** | **206,1** |
 
 ### 🎯 Défi +7 · Quentin Grimes
 
-**60 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,4 · sam. 04:00 vs Sacramento Kings
+**60 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,3 · sam. 04:00 vs Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
@@ -143,7 +143,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 23 353 essences, **10,3 €** espérés · palier 5 : 8,3 %
+📈 D'ici la fin du set : **50 💎**, 24 025 essences, **9,2 €** espérés · palier 5 : 7,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
