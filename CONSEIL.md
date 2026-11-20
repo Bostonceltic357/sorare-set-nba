@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 20 novembre à 14:09** · 37 soirs de match avant la fin du set
+Mis à jour **vendredi 20 novembre à 18:55** · 37 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 9 soirs résolus, 250 passages annoncés pour 281 réels · correction automatique à partir de 10 soirs
+🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 31 % | 🟢 2 équipes · 58 % | 🟡 attendre |
-| 👥 Squad | 194 pts | 204 pts | 188 pts |
-| 🎯 Défi +7 | Grimes · 58 % | Grimes · 58 % | Jones · 49 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 35 % | 🟢 2 équipes · 60 % | 🔵 1 équipe · 10 % |
+| 👥 Squad | 197 pts | 206 pts | 193 pts |
+| 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 20 novembre à 14:09** · 37 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres | 44 | 3,6 € | 3,2 % |
-| Martin | P3 · 3 libres | 61 | 13,6 € | 11 % |
-| Marie | P4 · 1 libre | 40 | 3,6 € | 3,3 % |
+| William | P3 · 2 libres | 50 | 6,1 € | 5,4 % |
+| Martin | P3 · 3 libres | 66 | 21,6 € | 16 % |
+| Marie | P4 · 1 libre | 47 | 4,9 € | 4,9 % |
 
-Martin porte 65 % de l'espérance en euros des comptes.
+Martin porte 66 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,56 +34,56 @@ Martin porte 65 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**31 %** de passer le palier avec ce plan · plafond 50 % en jouant tout (2 équipes)
+**35 %** de passer le palier avec ce plan · plafond 55 % en jouant tout (2 équipes)
 
-Équipe 1 · 31 % · résultat cette nuit
+Équipe 1 · 35 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,9 |
-| Jalen Johnson | sam. 01:00 | 3,5 | 41,7 |
+| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
+| Jalen Johnson | sam. 01:00 | 3,5 | 41,6 |
 | Donovan Mitchell | sam. 01:30 | 3,5 | 41,3 |
-| Naz Reid ✨ | sam. 01:00 | 3 | 39,8 |
+| Naz Reid ✨ | sam. 01:00 | 3 | 39,6 |
 | Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **205,5** |
+| | | **16** | **205,2** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 31 % |
-| 2 | 🔵 2 équipes | 48 % |
-| 3 | 🟢 2 équipes | 57 % |
-| 4 | 🟢 1 équipe | 68 % |
+| 1 | 🟢 1 équipe | 35 % |
+| 2 | 🟢 2 équipes | 48 % |
+| 3 | 🟢 2 équipes | 64 % |
+| 4 | 🔵 2 équipes | 75 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 194 pts attendus
+### 👥 Squad · vendredi 20 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,9 |
-| Jalen Johnson | sam. 01:00 | 3,5 | 41,7 |
+| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
+| Jalen Johnson | sam. 01:00 | 3,5 | 41,6 |
 | Donovan Mitchell | sam. 01:30 | 3,5 | 41,3 |
-| Naz Reid ✨ | sam. 01:00 | 3 | 39,8 |
+| Naz Reid ✨ | sam. 01:00 | 3 | 39,6 |
 | Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **194,1** |
+| | | **16** | **197,2** |
 
 ### 🎯 Défi +7 · Quentin Grimes
 
-**58 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,4 · sam. 04:00 vs Sacramento Kings
+**60 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,4 · sam. 04:00 vs Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tre Jones | 25 | 26,5 | 49 % |
-| Ja'Kobe Walter | 27 | 27,9 | 47 % |
-| Coby White | 23 | 23,0 | 43 % |
+| Coby White | 23 | 24,3 | 49 % |
+| Ja'Kobe Walter | 27 | 27,9 | 48 % |
+| Buddy Hield | 21 | 21,2 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 26 132 essences, **3,6 €** espérés · palier 5 : 3,2 %
+📈 D'ici la fin du set : **50 💎**, 25 290 essences, **6,1 €** espérés · palier 5 : 5,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -112,67 +112,67 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **🟢 Le plan : 2 équipes ce soir · 1 vie gardée**
 
-**58 %** de passer le palier avec ce plan · plafond 77 % en jouant tout (3 équipes)
+**60 %** de passer le palier avec ce plan · plafond 81 % en jouant tout (3 équipes)
 
-Équipe 1 · 28 % · résultat cette nuit
+Équipe 1 · 27 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | sam. 04:00 | 5 | 52,6 |
+| Scottie Barnes ✨ | sam. 01:30 | 4 | 45,2 |
 | Onyeka Okongwu ✨ | sam. 01:00 | 3,5 | 43,9 |
-| Jalen Johnson ✨ | sam. 01:00 | 3,5 | 43,8 |
-| Daniss Jenkins | sam. 01:30 | 2,5 | 33,2 |
-| Tre Jones ✨ | sam. 02:00 | 1,5 | 29,2 |
-| | | **16** | **202,7** |
+| Jalen Johnson ✨ | sam. 01:00 | 3,5 | 43,7 |
+| Brandon Miller ✨ | sam. 01:00 | 3 | 36,6 |
+| Ja'Kobe Walter ✨ | sam. 01:30 | 2 | 29,3 |
+| | | **16** | **198,7** |
 
-Équipe 2 · 42 % · résultat cette nuit
+Équipe 2 · 45 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,9 |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 52,0 |
+| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
+| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
 | Donovan Mitchell ✨ | sam. 01:30 | 3,5 | 49,6 |
-| Matas Buzelis ✨ | sam. 02:00 | 2 | 30,8 |
+| Matas Buzelis ✨ | sam. 02:00 | 2 | 30,0 |
 | Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **215,1** |
+| | | **16** | **214,1** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 42 % |
-| 2 | 🔵 2 équipes | 58 % |
-| 3 | 🔵 2 équipes | 74 % |
-| 4 | 🔵 2 équipes | 82 % |
+| 1 | 🟢 1 équipe | 45 % |
+| 2 | 🔵 2 équipes | 67 % |
+| 3 | 🔵 3 équipes | 73 % |
+| 4 | 🔵 2 équipes | 87 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 204 pts attendus
+### 👥 Squad · vendredi 20 · 206 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,9 |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 52,0 |
+| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
+| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
 | Donovan Mitchell ✨ | sam. 01:30 | 3,5 | 49,6 |
-| Matas Buzelis ✨ | sam. 02:00 | 2 | 30,8 |
+| Matas Buzelis ✨ | sam. 02:00 | 2 | 30,0 |
 | Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **203,7** |
+| | | **16** | **206,2** |
 
 ### 🎯 Défi +7 · Quentin Grimes
 
-**58 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,4 · sam. 04:00 vs Sacramento Kings
+**60 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,4 · sam. 04:00 vs Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tre Jones | 25 | 26,5 | 49 % |
-| Ja'Kobe Walter | 27 | 27,9 | 47 % |
-| Coby White | 23 | 23,0 | 43 % |
+| Coby White | 23 | 24,3 | 49 % |
+| Ja'Kobe Walter | 27 | 27,9 | 48 % |
+| Buddy Hield | 21 | 21,2 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **61 💎**, 20 714 essences, **13,6 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **66 💎**, 19 549 essences, **21,6 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -199,47 +199,60 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 1 vie libre
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
+**🔵 Le plan : 1 équipe ce soir**
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (1 équipe)
+**10 %** de passer le palier avec ce plan · plafond 13 % en jouant tout (1 équipe)
+
+Équipe 1 · 11 % · résultat samedi 21
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
+| Jayson Tatum | dim. 04:00 | 4,5 | 45,6 |
+| Joel Embiid ✨ | sam. 19:00 | 3 | 44,0 |
+| OG Anunoby ✨ | dim. 01:30 | 2,5 | 36,3 |
+| Kel'el Ware ✨ | sam. 19:00 | 1,5 | 31,2 |
+| | | **16** | **209,1** |
+
+⚡ Option rapide, tout résolu cette nuit : 6,0 % avec 1 équipe.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 11 % |
-| 2 | 🔵 1 équipe | 15 % |
-| 3 | 🔵 1 équipe | 27 % |
-| 4 | 🔵 1 équipe | 30 % |
+| 1 | 🔵 1 équipe | 10 % |
+| 2 | 🔵 1 équipe | 17 % |
+| 3 | 🔵 1 équipe | 32 % |
+| 4 | 🔵 1 équipe | 36 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 188 pts attendus
+### 👥 Squad · vendredi 20 · 193 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 52,0 |
-| Dyson Daniels ✨ | sam. 01:00 | 3 | 38,2 |
-| Keyonte George | sam. 03:30 | 3 | 36,6 |
-| Immanuel Quickley ✨ | sam. 01:30 | 3 | 36,5 |
+| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
+| Dyson Daniels ✨ | sam. 01:00 | 3 | 38,9 |
+| Immanuel Quickley ✨ | sam. 01:30 | 3 | 38,0 |
+| Keyonte George | sam. 03:30 | 3 | 36,5 |
 | Daniss Jenkins ✨ | sam. 01:30 | 2,5 | 34,9 |
-| | | **16** | **187,8** |
+| | | **16** | **192,9** |
 
-### 🎯 Défi +7 · Tre Jones
+### 🎯 Défi +7 · Coby White
 
-**49 %** de réussir · objectif **25 pts** (L10 18) · projeté 26,5 · sam. 02:00 vs Washington Wizards
+**49 %** de réussir · objectif **23 pts** (L10 16) · projeté 24,3 · sam. 01:00 @ Atlanta Hawks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ja'Kobe Walter | 27 | 27,9 | 47 % |
-| Coby White | 23 | 23,0 | 43 % |
-| Matas Buzelis | 30 | 29,3 | 41 % |
+| Ja'Kobe Walter | 27 | 27,9 | 48 % |
+| Buddy Hield | 21 | 21,2 | 45 % |
+| Goga Bitadze | 20 | 20,0 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 26 334 essences, **3,6 €** espérés · palier 5 : 3,3 %
+📈 D'ici la fin du set : **47 💎**, 26 102 essences, **4,9 €** espérés · palier 5 : 4,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
