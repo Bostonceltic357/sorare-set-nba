@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 20 novembre à 18:55** · 37 soirs de match avant la fin du set
+Mis à jour **vendredi 20 novembre à 19:18** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 20 novembre à 18:55** · 37 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 35 % | 🟢 2 équipes · 60 % | 🔵 1 équipe · 10 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 35 % | ⏳ garder · 45 % | 🔵 1 équipe · 10 % |
 | 👥 Squad | 197 pts | 206 pts | 193 pts |
 | 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
 
@@ -19,10 +19,10 @@ Mis à jour **vendredi 20 novembre à 18:55** · 37 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 2 libres | 50 | 6,1 € | 5,4 % |
-| Martin | P3 · 3 libres | 66 | 21,6 € | 16 % |
+| Martin | P3 · 0 libre + 3 en jeu | 52 | 10,3 € | 8,3 % |
 | Marie | P4 · 1 libre | 47 | 4,9 € | 4,9 % |
 
-Martin porte 66 % de l'espérance en euros des comptes.
+Martin porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -108,42 +108,22 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres
+❤️ 0 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 2 équipes ce soir · 1 vie gardée**
+**⏳ Le plan : rien de plus ce soir**
 
-**60 %** de passer le palier avec ce plan · plafond 81 % en jouant tout (3 équipes)
+**45 %** de passer le palier avec ce plan · plafond 45 % en jouant tout (1 équipe)
 
-Équipe 1 · 27 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Scottie Barnes ✨ | sam. 01:30 | 4 | 45,2 |
-| Onyeka Okongwu ✨ | sam. 01:00 | 3,5 | 43,9 |
-| Jalen Johnson ✨ | sam. 01:00 | 3,5 | 43,7 |
-| Brandon Miller ✨ | sam. 01:00 | 3 | 36,6 |
-| Ja'Kobe Walter ✨ | sam. 01:30 | 2 | 29,3 |
-| | | **16** | **198,7** |
-
-Équipe 2 · 45 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
-| Donovan Mitchell ✨ | sam. 01:30 | 3,5 | 49,6 |
-| Matas Buzelis ✨ | sam. 02:00 | 2 | 30,0 |
-| Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **214,1** |
+⏳ 1 équipe déjà en jeu gardée : 45 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 45 % |
-| 2 | 🔵 2 équipes | 67 % |
-| 3 | 🔵 3 équipes | 73 % |
-| 4 | 🔵 2 équipes | 87 % |
+| 1 | 🟢 1 équipe | 30 % |
+| 2 | 🔵 2 équipes | 53 % |
+| 3 | 🔵 2 équipes | 70 % |
+| 4 | 🔵 2 équipes | 79 % |
 
 </details>
 
@@ -172,7 +152,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **66 💎**, 19 549 essences, **21,6 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **52 💎**, 23 353 essences, **10,3 €** espérés · palier 5 : 8,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
