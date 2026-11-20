@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 20 novembre à 23:37** · 37 soirs de match avant la fin du set
+Mis à jour **vendredi 20 novembre à 23:51** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 20 novembre à 23:37** · 37 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 66 % | 🟠 changer les équipes en jeu · 10 % |
+| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 66 % | ⚪ tout est en jeu |
 | 👥 Squad | 197 pts | 206 pts | 194 pts |
 | 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
 
@@ -20,9 +20,9 @@ Mis à jour **vendredi 20 novembre à 23:37** · 37 soirs de match avant la fin 
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 0 libre + 2 en jeu | 38 | 2,5 € | 2,1 % |
 | Martin | P3 · 0 libre + 3 en jeu | 50 | 5,0 € | 4,0 % |
-| Marie | P4 · 0 libre + 1 en jeu | 41 | 3,3 € | 2,9 % |
+| Marie | P4 · 0 libre + 1 en jeu | 46 | 4,1 € | 4,1 % |
 
-Martin porte 47 % de l'espérance en euros des comptes.
+Martin porte 44 % de l'espérance en euros des comptes.
 
 ---
 
@@ -170,39 +170,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟠 Change tes équipes en jeu** : 4,6 % → **10 %** de passer le palier
-
-- Refais l'équipe en attente Gilgeous-Alexander, Wagner, Embiid, Anunoby, Champagnie (sans coût) avec les équipes ci-dessous.
-
-**🔵 Le plan : 1 équipe ce soir**
-
-**10 %** de passer le palier avec ce plan · plafond 9,9 % en jouant tout (1 équipe)
-
-Équipe 1 · 11 % · résultat samedi 21
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
-| Joel Embiid ✨ | sam. 19:00 | 3 | 44,0 |
-| Jalen Brunson | dim. 01:30 | 4 | 43,2 |
-| Dyson Daniels ✨ | sam. 01:00 | 3 | 39,0 |
-| Kel'el Ware ✨ | sam. 19:00 | 1,5 | 31,2 |
-| | | **16** | **209,2** |
-
-⚡ Option rapide, tout résolu cette nuit : 2,2 % avec 1 équipe.
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟡 attendre | 8,2 % |
-| 2 | 🟡 attendre | 18 % |
-| 3 | 🟡 attendre | 25 % |
-| 4 | 🔵 1 équipe | 29 % |
-
-</details>
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 ### 👥 Squad · vendredi 20 · 194 pts attendus
 
@@ -229,7 +197,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 26 917 essences, **3,3 €** espérés · palier 5 : 2,9 %
+📈 D'ici la fin du set : **46 💎**, 25 331 essences, **4,1 €** espérés · palier 5 : 4,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
