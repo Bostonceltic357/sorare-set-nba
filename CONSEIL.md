@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 20 novembre à 19:18** · 37 soirs de match avant la fin du set
+Mis à jour **vendredi 20 novembre à 19:22** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 20 novembre à 19:18** · 37 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 35 % | ⏳ garder · 45 % | 🔵 1 équipe · 10 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 35 % | ⏳ garder · 66 % | 🔵 1 équipe · 10 % |
 | 👥 Squad | 197 pts | 206 pts | 193 pts |
 | 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
 
@@ -19,10 +19,10 @@ Mis à jour **vendredi 20 novembre à 19:18** · 37 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 2 libres | 50 | 6,1 € | 5,4 % |
-| Martin | P3 · 0 libre + 3 en jeu | 52 | 10,3 € | 8,3 % |
+| Martin | P3 · 0 libre + 3 en jeu | 50 | 5,7 € | 4,4 % |
 | Marie | P4 · 1 libre | 47 | 4,9 € | 4,9 % |
 
-Martin porte 48 % de l'espérance en euros des comptes.
+William porte 36 % de l'espérance en euros des comptes.
 
 ---
 
@@ -112,18 +112,18 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**45 %** de passer le palier avec ce plan · plafond 45 % en jouant tout (1 équipe)
+**66 %** de passer le palier avec ce plan · plafond 66 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 45 % à elles seules, comprises dans le plan.
+⏳ 3 équipes déjà en jeu gardées : 66 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 30 % |
-| 2 | 🔵 2 équipes | 53 % |
-| 3 | 🔵 2 équipes | 70 % |
-| 4 | 🔵 2 équipes | 79 % |
+| 1 | 🟢 1 équipe | 23 % |
+| 2 | 🔵 2 équipes | 45 % |
+| 3 | 🔵 2 équipes | 64 % |
+| 4 | 🔵 2 équipes | 73 % |
 
 </details>
 
@@ -152,7 +152,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 23 353 essences, **10,3 €** espérés · palier 5 : 8,3 %
+📈 D'ici la fin du set : **50 💎**, 27 803 essences, **5,7 €** espérés · palier 5 : 4,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
