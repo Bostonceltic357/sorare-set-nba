@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 20 novembre à 23:33** · 37 soirs de match avant la fin du set
+Mis à jour **vendredi 20 novembre à 23:37** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 20 novembre à 23:33** · 37 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 55 % | 🟠 changer les équipes en jeu · 10 % |
+| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 66 % | 🟠 changer les équipes en jeu · 10 % |
 | 👥 Squad | 197 pts | 206 pts | 194 pts |
 | 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 20 novembre à 23:33** · 37 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 0 libre + 2 en jeu | 38 | 2,7 € | 2,4 % |
-| Martin | P3 · 0 libre + 3 en jeu | 50 | 9,2 € | 7,2 % |
+| William | P3 · 0 libre + 2 en jeu | 38 | 2,5 € | 2,1 % |
+| Martin | P3 · 0 libre + 3 en jeu | 50 | 5,0 € | 4,0 % |
 | Marie | P4 · 0 libre + 1 en jeu | 41 | 3,3 € | 2,9 % |
 
-Martin porte 60 % de l'espérance en euros des comptes.
+Martin porte 47 % de l'espérance en euros des comptes.
 
 ---
 
@@ -54,15 +54,15 @@ Martin porte 60 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
-| Jalen Johnson | sam. 01:00 | 3,5 | 41,6 |
+| Jalen Johnson | sam. 01:00 | 3,5 | 41,7 |
 | Donovan Mitchell | sam. 01:30 | 3,5 | 41,3 |
 | Naz Reid ✨ | sam. 01:00 | 3 | 39,6 |
 | Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **197,2** |
+| | | **16** | **197,3** |
 
 ### 🎯 Défi +7 · Quentin Grimes
 
-**60 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,4 · sam. 04:00 vs Sacramento Kings
+**60 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,3 · sam. 04:00 vs Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
@@ -74,7 +74,7 @@ Martin porte 60 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 26 179 essences, **2,7 €** espérés · palier 5 : 2,4 %
+📈 D'ici la fin du set : **38 💎**, 26 268 essences, **2,5 €** espérés · palier 5 : 2,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -103,18 +103,18 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**55 %** de passer le palier avec ce plan · plafond 55 % en jouant tout (2 équipes)
+**66 %** de passer le palier avec ce plan · plafond 66 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 55 % à elles seules, comprises dans le plan.
+⏳ 3 équipes déjà en jeu gardées : 66 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 30 % |
-| 2 | 🔵 2 équipes | 53 % |
-| 3 | 🔵 2 équipes | 69 % |
-| 4 | 🔵 2 équipes | 77 % |
+| 1 | 🟢 1 équipe | 23 % |
+| 2 | 🔵 2 équipes | 45 % |
+| 3 | 🔵 2 équipes | 64 % |
+| 4 | 🔵 2 équipes | 73 % |
 
 </details>
 
@@ -143,7 +143,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 24 025 essences, **9,2 €** espérés · palier 5 : 7,2 %
+📈 D'ici la fin du set : **50 💎**, 27 867 essences, **5,0 €** espérés · palier 5 : 4,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
