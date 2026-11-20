@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 20 novembre à 23:56** · 37 soirs de match avant la fin du set
+Mis à jour **samedi 21 novembre à 00:25** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **vendredi 20 novembre à 23:56** · 37 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 66 % | ⚪ tout est en jeu |
-| 👥 Squad | 197 pts | 206 pts | 194 pts |
+| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 66 % | 🟠 changer les équipes en jeu · < 0,1 % |
+| 👥 Squad | 198 pts | 206 pts | 194 pts |
 | 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **vendredi 20 novembre à 23:56** · 37 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 0 libre + 2 en jeu | 38 | 2,5 € | 2,1 % |
-| Martin | P3 · 0 libre + 3 en jeu | 50 | 5,0 € | 4,0 % |
-| Marie | P4 · 0 libre + 1 en jeu | 41 | 3,2 € | 3,2 % |
+| William | P3 · 0 libre + 2 en jeu | 38 | 1,7 € | 1,7 % |
+| Martin | P3 · 0 libre + 3 en jeu | 50 | 5,0 € | 4,3 % |
+| Marie | P4 · 0 libre + 1 en jeu | 40 | 2,2 € | 2,2 % |
 
-Martin porte 44 % de l'espérance en euros des comptes.
+Martin porte 56 % de l'espérance en euros des comptes.
 
 ---
 
@@ -42,23 +42,23 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 26 % |
+| 1 | 🔵 1 équipe | 25 % |
 | 2 | 🔵 2 équipes | 39 % |
 | 3 | 🔵 2 équipes | 55 % |
 | 4 | 🔵 2 équipes | 62 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 197 pts attendus
+### 👥 Squad · vendredi 20 · 198 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
-| Jalen Johnson | sam. 01:00 | 3,5 | 41,7 |
+| Jalen Johnson | sam. 01:00 | 3,5 | 42,0 |
 | Donovan Mitchell | sam. 01:30 | 3,5 | 41,3 |
 | Naz Reid ✨ | sam. 01:00 | 3 | 39,6 |
 | Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **197,3** |
+| | | **16** | **197,5** |
 
 ### 🎯 Défi +7 · Quentin Grimes
 
@@ -74,7 +74,7 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 26 268 essences, **2,5 €** espérés · palier 5 : 2,1 %
+📈 D'ici la fin du set : **38 💎**, 26 153 essences, **1,7 €** espérés · palier 5 : 1,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -113,8 +113,8 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 23 % |
 | 2 | 🔵 2 équipes | 45 % |
-| 3 | 🔵 2 équipes | 64 % |
-| 4 | 🔵 2 équipes | 73 % |
+| 3 | 🔵 2 équipes | 63 % |
+| 4 | 🔵 2 équipes | 72 % |
 
 </details>
 
@@ -123,7 +123,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
+| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,8 |
 | Donovan Mitchell ✨ | sam. 01:30 | 3,5 | 49,6 |
 | Matas Buzelis ✨ | sam. 02:00 | 2 | 30,0 |
 | Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
@@ -143,7 +143,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 27 867 essences, **5,0 €** espérés · palier 5 : 4,0 %
+📈 D'ici la fin du set : **50 💎**, 28 136 essences, **5,0 €** espérés · palier 5 : 4,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -170,26 +170,13 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟠 Change tes équipes en jeu** : 2,4 % → **10 %** de passer le palier
+**🟠 Change tes équipes en jeu** : 2,3 % → **< 0,1 %** de passer le palier
 
 - Refais l'équipe en attente Gilgeous-Alexander, Wagner, Embiid, Dybantsa, Champagnie (sans coût) avec les équipes ci-dessous.
 
-**🔵 Le plan : 1 équipe ce soir**
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**10 %** de passer le palier avec ce plan · plafond 9,9 % en jouant tout (1 équipe)
-
-Équipe 1 · 11 % · résultat samedi 21
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
-| Joel Embiid ✨ | sam. 19:00 | 3 | 44,0 |
-| Jalen Brunson | dim. 01:30 | 4 | 43,2 |
-| Dyson Daniels ✨ | sam. 01:00 | 3 | 39,0 |
-| Kel'el Ware ✨ | sam. 19:00 | 1,5 | 31,2 |
-| | | **16** | **209,2** |
-
-⚡ Option rapide, tout résolu cette nuit : 2,2 % avec 1 équipe.
+**< 0,1 %** de passer le palier avec ce plan · plafond 9,7 % en jouant tout (1 équipe)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -197,10 +184,10 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 8,2 % |
+| 1 | 🟡 attendre | 7,7 % |
 | 2 | 🟡 attendre | 18 % |
 | 3 | 🟡 attendre | 25 % |
-| 4 | 🔵 1 équipe | 29 % |
+| 4 | 🟡 attendre | 29 % |
 
 </details>
 
@@ -208,7 +195,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
+| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,8 |
 | Dyson Daniels ✨ | sam. 01:00 | 3 | 39,0 |
 | Immanuel Quickley ✨ | sam. 01:30 | 3 | 38,0 |
 | Keyonte George | sam. 03:30 | 3 | 37,3 |
@@ -229,7 +216,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 26 785 essences, **3,2 €** espérés · palier 5 : 3,2 %
+📈 D'ici la fin du set : **40 💎**, 26 745 essences, **2,2 €** espérés · palier 5 : 2,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
