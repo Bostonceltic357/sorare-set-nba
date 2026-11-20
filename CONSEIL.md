@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 20 novembre à 21:22** · 37 soirs de match avant la fin du set
+Mis à jour **vendredi 20 novembre à 23:10** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 20 novembre à 21:22** · 37 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 45 % | ⏳ garder · 9,9 % |
+| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 45 % | ⚪ tout est en jeu |
 | 👥 Squad | 197 pts | 206 pts | 194 pts |
 | 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
 
@@ -20,9 +20,9 @@ Mis à jour **vendredi 20 novembre à 21:22** · 37 soirs de match avant la fin 
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 0 libre + 2 en jeu | 38 | 2,7 € | 2,4 % |
 | Martin | P3 · 0 libre + 3 en jeu | 52 | 10,3 € | 8,3 % |
-| Marie | P4 · 0 libre + 1 en jeu | 38 | 2,5 € | 2,5 % |
+| Marie | P4 · 0 libre + 1 en jeu | 46 | 4,1 € | 4,1 % |
 
-Martin porte 67 % de l'espérance en euros des comptes.
+Martin porte 60 % de l'espérance en euros des comptes.
 
 ---
 
@@ -170,22 +170,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir**
-
-**9,9 %** de passer le palier avec ce plan · plafond 9,9 % en jouant tout (1 équipe)
-
-⏳ 1 équipe déjà en jeu gardée : 9,9 % à elles seules, comprises dans le plan.
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟡 attendre | 7,7 % |
-| 2 | 🟡 attendre | 16 % |
-| 3 | 🟡 attendre | 22 % |
-| 4 | 🔵 1 équipe | 25 % |
-
-</details>
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 ### 👥 Squad · vendredi 20 · 194 pts attendus
 
@@ -193,10 +178,10 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,9 |
 | Dyson Daniels ✨ | sam. 01:00 | 3 | 39,0 |
-| Immanuel Quickley ✨ | sam. 01:30 | 3 | 37,9 |
+| Immanuel Quickley ✨ | sam. 01:30 | 3 | 38,0 |
 | Keyonte George | sam. 03:30 | 3 | 37,3 |
 | Daniss Jenkins ✨ | sam. 01:30 | 2,5 | 34,9 |
-| | | **16** | **193,6** |
+| | | **16** | **193,7** |
 
 ### 🎯 Défi +7 · Coby White
 
@@ -212,7 +197,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 27 218 essences, **2,5 €** espérés · palier 5 : 2,5 %
+📈 D'ici la fin du set : **46 💎**, 25 331 essences, **4,1 €** espérés · palier 5 : 4,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
