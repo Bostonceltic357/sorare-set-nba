@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 21 novembre à 10:14** · 37 soirs de match avant la fin du set
+Mis à jour **samedi 21 novembre à 17:59** · 36 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
+🎯 Fiabilité des chances : 11 soirs résolus, 295 passages annoncés pour 321 réels · correction appliquée (+0.06 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 3 équipes · 99 % | 🟡 attendre | ⏳ garder · 15 % |
-| 👥 Squad | 189 pts | 193 pts | 192 pts |
-| 🎯 Défi +7 | Prosper · 49 % | Prosper · 49 % | Prosper · 49 % |
+| 🔥 Hot Streak | 🟢 4 équipes · 99 % | 🟡 attendre | ⏳ garder · 16 % |
+| 👥 Squad | 190 pts | 192 pts | 195 pts |
+| 🎯 Défi +7 | Prosper · 50 % | Prosper · 50 % | Prosper · 50 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 21 novembre à 10:14** · 37 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 3 libres + 1 en jeu | 41 | 3,0 € | 3,0 % |
-| Martin | P4 · 4 libres | 59 | 9,5 € | 8,9 % |
-| Marie | P4 · 0 libre + 1 en jeu | 44 | 3,6 € | 3,3 % |
+| William | P1 · 4 libres | 42 | 3,6 € | 3,2 % |
+| Martin | P4 · 3 libres + 1 en jeu | 60 | 11,6 € | 9,2 % |
+| Marie | P4 · 0 libre + 1 en jeu | 46 | 7,7 € | 6,3 % |
 
-Martin porte 59 % de l'espérance en euros des comptes.
+Martin porte 51 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,46 +30,55 @@ Martin porte 59 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 4 vies libres
 
-**🟢 Le plan : 3 équipes ce soir**
+**🟢 Le plan : 4 équipes ce soir**
 
-**99 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
+**99 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 92 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Karl-Anthony Towns | dim. 01:30 | 4,5 | 45,7 |
-| Joel Embiid | sam. 19:00 | 3 | 40,0 |
-| Stephon Castle | dim. 02:00 | 3 | 39,0 |
-| VJ Edgecombe ✨ | sam. 19:00 | 3 | 37,3 |
-| Trey Murphy III ✨ | dim. 02:00 | 2,5 | 33,8 |
-| | | **16** | **195,8** |
-
-Équipe 2 · 73 % · résultat cette nuit
+Équipe 1 · 78 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Paul George | dim. 04:00 | 3,5 | 37,4 |
-| Jaden McDaniels ✨ | dim. 02:00 | 3 | 35,8 |
+| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,3 |
+| Paul George | dim. 04:00 | 3,5 | 37,5 |
 | Donovan Clingan ✨ | dim. 01:30 | 3,5 | 34,9 |
-| Ayo Dosunmu | dim. 02:00 | 3 | 33,4 |
-| Damian Lillard | dim. 01:30 | 3 | 32,8 |
-| | | **16** | **174,3** |
+| Trey Murphy III ✨ | dim. 02:00 | 2,5 | 33,9 |
+| Ayo Dosunmu | dim. 02:00 | 3 | 33,5 |
+| | | **16** | **180,0** |
 
-Équipe 3 · 88 % · résultat cette nuit
+Équipe 2 · 92 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,4 |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,2 |
-| Stephon Castle | dim. 02:00 | 3 | 39,0 |
-| VJ Edgecombe ✨ | sam. 19:00 | 3 | 37,3 |
-| Cam Spencer | dim. 02:00 | 2,5 | 29,9 |
-| | | **16** | **189,8** |
+| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,5 |
+| Joel Embiid | sam. 19:00 | 3 | 39,9 |
+| Stephon Castle | dim. 02:00 | 3 | 39,1 |
+| VJ Edgecombe ✨ | sam. 19:00 | 3 | 37,2 |
+| Jaden McDaniels ✨ | dim. 02:00 | 3 | 35,9 |
+| | | **16** | **195,7** |
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+Équipe 3 · 37 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Domantas Sabonis ✨ | dim. 04:00 | 3 | 30,8 |
+| Tyler Herro | sam. 19:00 | 2,5 | 30,5 |
+| Brook Lopez | dim. 02:00 | 3 | 28,9 |
+| De'Aaron Fox | dim. 02:00 | 2 | 28,5 |
+| Brayden Burries ✨ | sam. 19:00 | 2,5 | 28,5 |
+| | | **13** | **147,2** |
+
+Équipe 4 · 79 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Stephon Castle | dim. 02:00 | 3 | 39,1 |
+| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 38,5 |
+| VJ Edgecombe ✨ | sam. 19:00 | 3 | 37,2 |
+| Damian Lillard | dim. 01:30 | 3 | 32,7 |
+| Cam Spencer | dim. 02:00 | 2,5 | 30,0 |
+| | | **15** | **177,5** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -82,32 +91,32 @@ Martin porte 59 % de l'espérance en euros des comptes.
 
 </details>
 
-### 👥 Squad · samedi 21 · 189 pts attendus
+### 👥 Squad · samedi 21 · 190 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,4 |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,2 |
-| Joel Embiid | sam. 19:00 | 3 | 40,0 |
-| Stephon Castle | dim. 02:00 | 3 | 39,0 |
-| Trey Murphy III ✨ | dim. 02:00 | 2,5 | 33,8 |
-| | | **16** | **189,2** |
+| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,5 |
+| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,3 |
+| Joel Embiid | sam. 19:00 | 3 | 39,9 |
+| Stephon Castle | dim. 02:00 | 3 | 39,1 |
+| Trey Murphy III ✨ | dim. 02:00 | 2,5 | 33,9 |
+| | | **16** | **190,3** |
 
 ### 🎯 Défi +7 · Olivier-Maxence Prosper
 
-**49 %** de réussir · objectif **20 pts** (L10 9) · projeté 21,1 · dim. 02:00 @ Minnesota Timberwolves
+**50 %** de réussir · objectif **20 pts** (L10 9) · projeté 21,1 · dim. 02:00 @ Minnesota Timberwolves
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Joel Embiid | 41 | 40,0 | 42 % |
+| Stephon Castle | 40 | 39,1 | 42 % |
 | Taylor Hendricks | 24 | 23,0 | 42 % |
-| Stephon Castle | 40 | 39,0 | 42 % |
+| Joel Embiid | 41 | 39,9 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 28 966 essences, **3,0 €** espérés · palier 5 : 3,0 %
+📈 D'ici la fin du set : **42 💎**, 29 280 essences, **3,6 €** espérés · palier 5 : 3,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -132,49 +141,51 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 4 vies gardées
+**🟡 Le plan : rien de plus ce soir** · 3 vies gardées
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 34 % en jouant tout (4 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 28 % en jouant tout (3 équipes)
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 9,9 % |
+| 1 | 🔵 1 équipe | 10 % |
 | 2 | 🔵 1 équipe | 19 % |
-| 3 | 🔵 1 équipe | 28 % |
+| 3 | 🔵 1 équipe | 27 % |
 | 4 | 🔵 1 équipe | 34 % |
 
 </details>
 
-### 👥 Squad · samedi 21 · 193 pts attendus
+### 👥 Squad · samedi 21 · 192 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Karl-Anthony Towns | dim. 01:30 | 4,5 | 45,7 |
-| VJ Edgecombe ✨ | sam. 19:00 | 3 | 40,9 |
-| Joel Embiid | sam. 19:00 | 3 | 40,0 |
-| Stephon Castle | dim. 02:00 | 3 | 39,0 |
-| Trey Murphy III ✨ | dim. 02:00 | 2,5 | 33,8 |
-| | | **16** | **192,5** |
+| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 42,2 |
+| VJ Edgecombe ✨ | sam. 19:00 | 3 | 40,8 |
+| Joel Embiid | sam. 19:00 | 3 | 39,9 |
+| Stephon Castle | dim. 02:00 | 3 | 39,1 |
+| Cedric Coward | dim. 02:00 | 3,5 | 36,5 |
+| | | **16** | **192,2** |
 
 ### 🎯 Défi +7 · Olivier-Maxence Prosper
 
-**49 %** de réussir · objectif **20 pts** (L10 9) · projeté 21,1 · dim. 02:00 @ Minnesota Timberwolves
+**50 %** de réussir · objectif **20 pts** (L10 9) · projeté 21,1 · dim. 02:00 @ Minnesota Timberwolves
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Joel Embiid | 41 | 40,0 | 42 % |
+| Stephon Castle | 40 | 39,1 | 42 % |
 | Taylor Hendricks | 24 | 23,0 | 42 % |
-| Stephon Castle | 40 | 39,0 | 42 % |
+| Joel Embiid | 41 | 39,9 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 26 291 essences, **9,5 €** espérés · palier 5 : 8,9 %
+📈 D'ici la fin du set : **60 💎**, 26 138 essences, **11,6 €** espérés · palier 5 : 9,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -203,47 +214,47 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**15 %** de passer le palier avec ce plan · plafond 15 % en jouant tout (1 équipe)
+**16 %** de passer le palier avec ce plan · plafond 16 % en jouant tout (1 équipe)
 
-⏳ 1 équipe déjà en jeu gardée : 15 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 16 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 9,0 % |
-| 2 | 🟡 attendre | 19 % |
-| 3 | 🟡 attendre | 28 % |
-| 4 | 🟡 attendre | 31 % |
+| 1 | 🟡 attendre | 10 % |
+| 2 | 🟡 attendre | 22 % |
+| 3 | 🟡 attendre | 32 % |
+| 4 | 🔵 1 équipe | 37 % |
 
 </details>
 
-### 👥 Squad · samedi 21 · 192 pts attendus
+### 👥 Squad · samedi 21 · 195 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg | dim. 02:00 | 4 | 46,9 |
-| Joel Embiid ✨ | sam. 19:00 | 3 | 44,0 |
-| Jalen Brunson | dim. 01:30 | 4 | 42,3 |
-| Jaden McDaniels ✨ | dim. 02:00 | 3 | 35,8 |
-| De'Aaron Fox ✨ | dim. 02:00 | 2 | 29,8 |
-| | | **16** | **191,7** |
+| Cooper Flagg ✨ | dim. 02:00 | 4 | 49,4 |
+| Joel Embiid ✨ | sam. 19:00 | 3 | 43,9 |
+| Jalen Brunson | dim. 01:30 | 4 | 42,2 |
+| Jaden McDaniels ✨ | dim. 02:00 | 3 | 35,9 |
+| De'Aaron Fox ✨ | dim. 02:00 | 2 | 29,9 |
+| | | **16** | **194,9** |
 
 ### 🎯 Défi +7 · Olivier-Maxence Prosper
 
-**49 %** de réussir · objectif **20 pts** (L10 9) · projeté 21,1 · dim. 02:00 @ Minnesota Timberwolves
+**50 %** de réussir · objectif **20 pts** (L10 9) · projeté 21,1 · dim. 02:00 @ Minnesota Timberwolves
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Joel Embiid | 41 | 40,0 | 42 % |
 | Taylor Hendricks | 24 | 23,0 | 42 % |
+| Joel Embiid | 41 | 39,9 | 42 % |
 | Luka Garza | 23 | 21,1 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 25 026 essences, **3,6 €** espérés · palier 5 : 3,3 %
+📈 D'ici la fin du set : **46 💎**, 24 767 essences, **7,7 €** espérés · palier 5 : 6,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
