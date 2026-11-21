@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 21 novembre à 00:55** · 37 soirs de match avant la fin du set
+Mis à jour **samedi 21 novembre à 01:08** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 21 novembre à 00:55** · 37 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 45 % | ⏳ garder · 66 % | 🟠 changer les équipes en jeu · < 0,1 % |
-| 👥 Squad | 198 pts | 206 pts | 194 pts |
-| 🎯 Défi +7 | Grimes · 60 % | Grimes · 60 % | White · 49 % |
+| 🔥 Hot Streak | ⏳ garder · 44 % | ⏳ garder · 66 % | 🟠 changer les équipes en jeu · < 0,1 % |
+| 👥 Squad | 187 pts | 197 pts | 184 pts |
+| 🎯 Défi +7 | Hield · 39 % | Bitadze · 45 % | Bitadze · 45 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 21 novembre à 00:55** · 37 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 0 libre + 2 en jeu | 38 | 1,7 € | 1,7 % |
-| Martin | P3 · 0 libre + 3 en jeu | 50 | 5,0 € | 4,3 % |
-| Marie | P4 · 0 libre + 1 en jeu | 40 | 2,2 € | 2,2 % |
+| William | P3 · 0 libre + 2 en jeu | 35 | 1,5 € | 1,5 % |
+| Martin | P3 · 0 libre + 3 en jeu | 47 | 3,3 € | 3,3 % |
+| Marie | P4 · 0 libre + 1 en jeu | 40 | 2,7 € | 2,4 % |
 
-Martin porte 56 % de l'espérance en euros des comptes.
+Martin porte 44 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,47 +34,47 @@ Martin porte 56 % de l'espérance en euros des comptes.
 
 **⏳ Le plan : rien de plus ce soir**
 
-**45 %** de passer le palier avec ce plan · plafond 45 % en jouant tout (2 équipes)
+**44 %** de passer le palier avec ce plan · plafond 44 % en jouant tout (2 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 45 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 44 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 25 % |
-| 2 | 🔵 2 équipes | 39 % |
-| 3 | 🔵 2 équipes | 55 % |
-| 4 | 🔵 2 équipes | 62 % |
+| 1 | 🔵 1 équipe | 23 % |
+| 2 | 🔵 1 équipe | 35 % |
+| 3 | 🔵 1 équipe | 49 % |
+| 4 | 🔵 1 équipe | 57 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 198 pts attendus
+### 👥 Squad · vendredi 20 · 187 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
-| Jalen Johnson | sam. 01:00 | 3,5 | 42,0 |
-| Donovan Mitchell | sam. 01:30 | 3,5 | 41,3 |
-| Naz Reid ✨ | sam. 01:00 | 3 | 39,6 |
-| Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **197,5** |
+| Walker Kessler | sam. 04:00 | 3,5 | 40,3 |
+| Anthony Black ✨ | sam. 01:30 | 3 | 38,1 |
+| Isaiah Hartenstein ✨ | sam. 02:00 | 3 | 35,3 |
+| Ja'Kobe Walter | sam. 01:30 | 2 | 27,9 |
+| | | **16** | **186,9** |
 
-### 🎯 Défi +7 · Quentin Grimes
+### 🎯 Défi +7 · Buddy Hield
 
-**60 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,3 · sam. 04:00 vs Sacramento Kings
+**39 %** de réussir · objectif **23 pts** (L10 16) · projeté 21,2 · sam. 02:00 vs Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Coby White | 23 | 24,3 | 49 % |
-| Ja'Kobe Walter | 27 | 27,9 | 48 % |
-| Buddy Hield | 21 | 21,2 | 45 % |
+| Trae Young | 37 | 34,7 | 38 % |
+| Quentin Grimes | 32 | 28,3 | 36 % |
+| Allen Graves | 20 | 17,8 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 26 153 essences, **1,7 €** espérés · palier 5 : 1,7 %
+📈 D'ici la fin du set : **35 💎**, 29 992 essences, **1,5 €** espérés · palier 5 : 1,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -111,39 +111,39 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 23 % |
-| 2 | 🔵 2 équipes | 45 % |
-| 3 | 🔵 2 équipes | 63 % |
-| 4 | 🔵 2 équipes | 72 % |
+| 1 | 🟢 1 équipe | 24 % |
+| 2 | 🔵 2 équipes | 42 % |
+| 3 | 🔵 1 équipe | 63 % |
+| 4 | 🔵 2 équipes | 68 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 206 pts attendus
+### 👥 Squad · vendredi 20 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
 | Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,8 |
-| Donovan Mitchell ✨ | sam. 01:30 | 3,5 | 49,6 |
-| Matas Buzelis ✨ | sam. 02:00 | 2 | 30,0 |
-| Quentin Grimes ✨ | sam. 04:00 | 1,5 | 29,8 |
-| | | **16** | **206,1** |
+| Donovan Mitchell ✨ | sam. 01:30 | 4 | 49,6 |
+| Ja'Kobe Walter ✨ | sam. 01:30 | 2 | 29,3 |
+| Goga Bitadze | sam. 01:30 | 1 | 20,0 |
+| | | **16** | **196,6** |
 
-### 🎯 Défi +7 · Quentin Grimes
+### 🎯 Défi +7 · Goga Bitadze
 
-**60 %** de réussir · objectif **23 pts** (L10 16) · projeté 28,3 · sam. 04:00 vs Sacramento Kings
+**45 %** de réussir · objectif **20 pts** (L10 13) · projeté 20,0 · sam. 01:30 @ Brooklyn Nets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Coby White | 23 | 24,3 | 49 % |
-| Ja'Kobe Walter | 27 | 27,9 | 48 % |
-| Buddy Hield | 21 | 21,2 | 45 % |
+| Buddy Hield | 23 | 21,2 | 39 % |
+| Collin Sexton | 24 | 22,0 | 37 % |
+| Quentin Grimes | 32 | 28,3 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 28 136 essences, **5,0 €** espérés · palier 5 : 4,3 %
+📈 D'ici la fin du set : **47 💎**, 29 909 essences, **3,3 €** espérés · palier 5 : 3,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -176,7 +176,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 9,7 % en jouant tout (1 équipe)
+**< 0,1 %** de passer le palier avec ce plan · plafond 10 % en jouant tout (1 équipe)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -184,39 +184,39 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 7,7 % |
-| 2 | 🟡 attendre | 18 % |
+| 1 | 🟡 attendre | 5,3 % |
+| 2 | 🟡 attendre | 17 % |
 | 3 | 🟡 attendre | 25 % |
-| 4 | 🟡 attendre | 29 % |
+| 4 | 🟡 attendre | 28 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 194 pts attendus
+### 👥 Squad · vendredi 20 · 184 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,8 |
-| Dyson Daniels ✨ | sam. 01:00 | 3 | 39,0 |
-| Immanuel Quickley ✨ | sam. 01:30 | 3 | 38,0 |
-| Keyonte George | sam. 03:30 | 3 | 37,3 |
-| Daniss Jenkins ✨ | sam. 01:30 | 2,5 | 34,9 |
-| | | **16** | **193,7** |
+| Pascal Siakam | sam. 01:30 | 3,5 | 38,4 |
+| Desmond Bane ✨ | sam. 01:30 | 3 | 35,9 |
+| James Harden ✨ | sam. 01:30 | 3 | 35,8 |
+| Tyrese Proctor ✨ | sam. 01:30 | 2 | 28,6 |
+| | | **16** | **183,9** |
 
-### 🎯 Défi +7 · Coby White
+### 🎯 Défi +7 · Goga Bitadze
 
-**49 %** de réussir · objectif **23 pts** (L10 16) · projeté 24,3 · sam. 01:00 @ Atlanta Hawks
+**45 %** de réussir · objectif **20 pts** (L10 13) · projeté 20,0 · sam. 01:30 @ Brooklyn Nets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ja'Kobe Walter | 27 | 27,9 | 48 % |
-| Buddy Hield | 21 | 21,2 | 45 % |
-| Goga Bitadze | 20 | 20,0 | 45 % |
+| Buddy Hield | 23 | 21,2 | 39 % |
+| Trae Young | 37 | 34,7 | 38 % |
+| Collin Sexton | 24 | 22,0 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 26 745 essences, **2,2 €** espérés · palier 5 : 2,2 %
+📈 D'ici la fin du set : **40 💎**, 26 874 essences, **2,7 €** espérés · palier 5 : 2,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
