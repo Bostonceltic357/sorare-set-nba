@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 21 novembre à 01:08** · 37 soirs de match avant la fin du set
+Mis à jour **samedi 21 novembre à 03:43** · 37 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 10 soirs résolus, 271 passages annoncés pour 291 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 21 novembre à 01:08** · 37 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 44 % | ⏳ garder · 66 % | 🟠 changer les équipes en jeu · < 0,1 % |
-| 👥 Squad | 187 pts | 197 pts | 184 pts |
-| 🎯 Défi +7 | Hield · 39 % | Bitadze · 45 % | Bitadze · 45 % |
+| 🔥 Hot Streak | ⏳ garder · 47 % | ⏳ garder · 64 % | ⏳ garder · 2,8 % |
+| 👥 Squad | 157 pts | 175 pts | 151 pts |
+| 🎯 Défi +7 | Grimes · 36 % | Sexton · 37 % | Sexton · 37 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 21 novembre à 01:08** · 37 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 0 libre + 2 en jeu | 35 | 1,5 € | 1,5 % |
-| Martin | P3 · 0 libre + 3 en jeu | 47 | 3,3 € | 3,3 % |
-| Marie | P4 · 0 libre + 1 en jeu | 40 | 2,7 € | 2,4 % |
+| William | P3 · 0 libre + 2 en jeu | 32 | 0,9 € | 0,9 % |
+| Martin | P3 · 0 libre + 3 en jeu | 44 | 3,4 € | 3,1 % |
+| Marie | P4 · 0 libre + 1 en jeu | 38 | 2,9 € | 2,6 % |
 
-Martin porte 44 % de l'espérance en euros des comptes.
+Martin porte 47 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,47 +34,47 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 **⏳ Le plan : rien de plus ce soir**
 
-**44 %** de passer le palier avec ce plan · plafond 44 % en jouant tout (2 équipes)
+**47 %** de passer le palier avec ce plan · plafond 47 % en jouant tout (2 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 44 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 47 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 23 % |
-| 2 | 🔵 1 équipe | 35 % |
-| 3 | 🔵 1 équipe | 49 % |
-| 4 | 🔵 1 équipe | 57 % |
+| 1 | 🔵 1 équipe | 22 % |
+| 2 | 🟡 attendre | 36 % |
+| 3 | 🟡 attendre | 48 % |
+| 4 | 🟡 attendre | 54 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 187 pts attendus
+### 👥 Squad · vendredi 20 · 157 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
 | Walker Kessler | sam. 04:00 | 3,5 | 40,3 |
-| Anthony Black ✨ | sam. 01:30 | 3 | 38,1 |
-| Isaiah Hartenstein ✨ | sam. 02:00 | 3 | 35,3 |
-| Ja'Kobe Walter | sam. 01:30 | 2 | 27,9 |
-| | | **16** | **186,9** |
+| Kevin Durant | sam. 04:00 | 3 | 32,9 |
+| Domantas Sabonis ✨ | sam. 04:00 | 3 | 32,2 |
+| Quentin Grimes ✨ | sam. 04:00 | 2,5 | 29,8 |
+| Fred VanVleet | sam. 04:00 | 3 | 29,0 |
+| | | **15** | **157,2** |
 
-### 🎯 Défi +7 · Buddy Hield
+### 🎯 Défi +7 · Quentin Grimes
 
-**39 %** de réussir · objectif **23 pts** (L10 16) · projeté 21,2 · sam. 02:00 vs Washington Wizards
+**36 %** de réussir · objectif **32 pts** (L10 25) · projeté 28,3 · sam. 04:00 vs Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Trae Young | 37 | 34,7 | 38 % |
-| Quentin Grimes | 32 | 28,3 | 36 % |
-| Allen Graves | 20 | 17,8 | 36 % |
+| Marvin Bagley III | 20 | 16,0 | 31 % |
+| Walker Kessler | 45 | 40,3 | 31 % |
+| Sandro Mamukelashvili | 26 | 21,1 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 29 992 essences, **1,5 €** espérés · palier 5 : 1,5 %
+📈 D'ici la fin du set : **32 💎**, 27 644 essences, **0,9 €** espérés · palier 5 : 0,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -103,47 +103,47 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**66 %** de passer le palier avec ce plan · plafond 66 % en jouant tout (3 équipes)
+**64 %** de passer le palier avec ce plan · plafond 64 % en jouant tout (3 équipes)
 
-⏳ 3 équipes déjà en jeu gardées : 66 % à elles seules, comprises dans le plan.
+⏳ 3 équipes déjà en jeu gardées : 64 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 24 % |
-| 2 | 🔵 2 équipes | 42 % |
-| 3 | 🔵 1 équipe | 63 % |
-| 4 | 🔵 2 équipes | 68 % |
+| 1 | 🔵 1 équipe | 27 % |
+| 2 | 🔵 1 équipe | 44 % |
+| 3 | 🔵 1 équipe | 60 % |
+| 4 | 🔵 1 équipe | 69 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 197 pts attendus
+### 👥 Squad · vendredi 20 · 175 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 02:00 | 4,5 | 52,8 |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,8 |
-| Donovan Mitchell ✨ | sam. 01:30 | 4 | 49,6 |
-| Ja'Kobe Walter ✨ | sam. 01:30 | 2 | 29,3 |
-| Goga Bitadze | sam. 01:30 | 1 | 20,0 |
-| | | **16** | **196,6** |
+| Nikola Jokić | sam. 04:00 | 5 | 52,8 |
+| Walker Kessler | sam. 04:00 | 3,5 | 40,3 |
+| Amen Thompson ✨ | sam. 04:00 | 3 | 34,0 |
+| Kevin Durant | sam. 04:00 | 3 | 32,9 |
+| Collin Sexton | sam. 04:00 | 1,5 | 22,0 |
+| | | **16** | **175,4** |
 
-### 🎯 Défi +7 · Goga Bitadze
+### 🎯 Défi +7 · Collin Sexton
 
-**45 %** de réussir · objectif **20 pts** (L10 13) · projeté 20,0 · sam. 01:30 @ Brooklyn Nets
+**37 %** de réussir · objectif **24 pts** (L10 17) · projeté 22,0 · sam. 04:00 vs Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Buddy Hield | 23 | 21,2 | 39 % |
-| Collin Sexton | 24 | 22,0 | 37 % |
 | Quentin Grimes | 32 | 28,3 | 36 % |
+| Marvin Bagley III | 20 | 16,0 | 31 % |
+| Walker Kessler | 45 | 40,3 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 29 909 essences, **3,3 €** espérés · palier 5 : 3,3 %
+📈 D'ici la fin du set : **44 💎**, 26 893 essences, **3,4 €** espérés · palier 5 : 3,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -170,53 +170,49 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟠 Change tes équipes en jeu** : 2,3 % → **< 0,1 %** de passer le palier
+**⏳ Le plan : rien de plus ce soir**
 
-- Refais l'équipe en attente Gilgeous-Alexander, Wagner, Embiid, Dybantsa, Champagnie (sans coût) avec les équipes ci-dessous.
+**2,8 %** de passer le palier avec ce plan · plafond 2,8 % en jouant tout (1 équipe)
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
-
-**< 0,1 %** de passer le palier avec ce plan · plafond 10 % en jouant tout (1 équipe)
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+⏳ 1 équipe déjà en jeu gardée : 2,8 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 5,3 % |
-| 2 | 🟡 attendre | 17 % |
+| 1 | 🟡 attendre | 7,8 % |
+| 2 | 🟡 attendre | 18 % |
 | 3 | 🟡 attendre | 25 % |
 | 4 | 🟡 attendre | 28 % |
 
 </details>
 
-### 👥 Squad · vendredi 20 · 184 pts attendus
+### 👥 Squad · vendredi 20 · 151 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | sam. 02:00 | 4,5 | 51,8 |
-| Pascal Siakam | sam. 01:30 | 3,5 | 38,4 |
-| Desmond Bane ✨ | sam. 01:30 | 3 | 35,9 |
-| James Harden ✨ | sam. 01:30 | 3 | 35,8 |
-| Tyrese Proctor ✨ | sam. 01:30 | 2 | 28,6 |
-| | | **16** | **183,9** |
+| Alperen Şengün | sam. 04:00 | 4 | 40,8 |
+| Amen Thompson | sam. 04:00 | 3 | 30,9 |
+| Jabari Smith Jr. | sam. 04:00 | 3 | 29,0 |
+| Fred VanVleet | sam. 04:00 | 3 | 29,0 |
+| Aaron Gordon ✨ | sam. 04:00 | 2 | 27,7 |
+| | | **15** | **150,6** |
 
-### 🎯 Défi +7 · Goga Bitadze
+### 🎯 Défi +7 · Collin Sexton
 
-**45 %** de réussir · objectif **20 pts** (L10 13) · projeté 20,0 · sam. 01:30 @ Brooklyn Nets
+**37 %** de réussir · objectif **24 pts** (L10 17) · projeté 22,0 · sam. 04:00 vs Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Buddy Hield | 23 | 21,2 | 39 % |
-| Trae Young | 37 | 34,7 | 38 % |
-| Collin Sexton | 24 | 22,0 | 37 % |
+| Marvin Bagley III | 20 | 16,0 | 31 % |
+| Sandro Mamukelashvili | 26 | 21,1 | 29 % |
+| Jake LaRavia | 26 | 21,7 | 28 % |
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 26 874 essences, **2,7 €** espérés · palier 5 : 2,4 %
+📈 D'ici la fin du set : **38 💎**, 25 062 essences, **2,9 €** espérés · palier 5 : 2,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -237,4 +233,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 2068 cas (146 absences au match suivant, hors 2.6 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 2079 cas (146 absences au match suivant, hors 2.6 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
