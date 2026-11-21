@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 21 novembre à 18:25** · 36 soirs de match avant la fin du set
+Mis à jour **dimanche 22 novembre à 00:33** · 36 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 11 soirs résolus, 295 passages annoncés pour 321 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 21 novembre à 18:25** · 36 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 2 équipes · 98 % | 🟡 attendre | ⏳ garder · 16 % |
-| 👥 Squad | 190 pts | 192 pts | 195 pts |
-| 🎯 Défi +7 | Prosper · 50 % | Prosper · 50 % | Prosper · 50 % |
+| 🔥 Hot Streak | 🟢 2 équipes · 98 % | 🟡 attendre | ⏳ garder · 79 % |
+| 👥 Squad | 188 pts | 189 pts | 190 pts |
+| 🎯 Défi +7 | Pritchard · 50 % | Pritchard · 50 % | Pritchard · 50 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 21 novembre à 18:25** · 36 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 2 libres + 2 en jeu | 43 | 3,5 € | 3,5 % |
-| Martin | P4 · 3 libres + 1 en jeu | 60 | 11,6 € | 9,2 % |
-| Marie | P4 · 0 libre + 1 en jeu | 46 | 7,7 € | 6,3 % |
+| William | P1 · 2 libres + 2 en jeu | 42 | 4,1 € | 4,1 % |
+| Martin | P4 · 2 libres + 2 en jeu | 57 | 11,9 € | 9,9 % |
+| Marie | P4 · 0 libre + 1 en jeu | 44 | 5,1 € | 4,8 % |
 
-Martin porte 51 % de l'espérance en euros des comptes.
+Martin porte 57 % de l'espérance en euros des comptes.
 
 ---
 
@@ -36,27 +36,27 @@ Martin porte 51 % de l'espérance en euros des comptes.
 
 **98 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (2 équipes)
 
-Équipe 1 · 78 % · résultat cette nuit
+Équipe 1 · 77 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,4 |
-| Paul George | dim. 04:00 | 3,5 | 37,5 |
-| Donovan Clingan ✨ | dim. 01:30 | 3,5 | 34,8 |
-| Trey Murphy III ✨ | dim. 02:00 | 2,5 | 33,9 |
+| Deni Avdija ✨ | dim. 01:30 | 4 | 42,1 |
+| Jaden McDaniels ✨ | dim. 02:00 | 3 | 35,9 |
+| Donovan Clingan ✨ | dim. 01:30 | 3,5 | 34,9 |
 | Ayo Dosunmu | dim. 02:00 | 3 | 33,5 |
-| | | **16** | **180,1** |
+| Cam Spencer | dim. 02:00 | 2,5 | 30,0 |
+| | | **16** | **176,3** |
 
-Équipe 2 · 92 % · résultat cette nuit
+Équipe 2 · 91 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,5 |
-| Joel Embiid | sam. 19:00 | 3 | 39,9 |
+| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,6 |
+| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,3 |
+| Paul George | dim. 04:00 | 3,5 | 39,5 |
 | Stephon Castle | dim. 02:00 | 3 | 39,1 |
-| VJ Edgecombe ✨ | sam. 19:00 | 3 | 37,2 |
-| Jaden McDaniels ✨ | dim. 02:00 | 3 | 36,0 |
-| | | **16** | **195,7** |
+| Payton Pritchard | dim. 04:00 | 2 | 32,3 |
+| | | **16** | **194,8** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -64,39 +64,39 @@ Martin porte 51 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 92 % |
+| 1 | 🟢 1 équipe | 91 % |
 | 2 | 🟢 2 équipes | 97 % |
 | 3 | 🟢 2 équipes | 100 % |
 | 4 | 🟢 3 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · samedi 21 · 190 pts attendus
+### 👥 Squad · samedi 21 · 188 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,5 |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,4 |
-| Joel Embiid | sam. 19:00 | 3 | 39,9 |
+| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,6 |
+| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,3 |
+| Paul George | dim. 04:00 | 3,5 | 39,5 |
 | Stephon Castle | dim. 02:00 | 3 | 39,1 |
-| Trey Murphy III ✨ | dim. 02:00 | 2,5 | 33,9 |
-| | | **16** | **190,3** |
+| Payton Pritchard | dim. 04:00 | 2 | 32,3 |
+| | | **16** | **188,5** |
 
-### 🎯 Défi +7 · Olivier-Maxence Prosper
+### 🎯 Défi +7 · Payton Pritchard
 
-**50 %** de réussir · objectif **20 pts** (L10 9) · projeté 21,1 · dim. 02:00 @ Minnesota Timberwolves
+**50 %** de réussir · objectif **31 pts** (L10 24) · projeté 32,3 · dim. 04:00 @ Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Stephon Castle | 40 | 39,1 | 42 % |
-| Taylor Hendricks | 24 | 23,0 | 42 % |
-| Joel Embiid | 41 | 39,9 | 42 % |
+| Olivier-Maxence Prosper | 20 | 21,1 | 50 % |
+| Luka Garza | 23 | 23,9 | 49 % |
+| Jordan Walsh | 20 | 20,1 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 28 809 essences, **3,5 €** espérés · palier 5 : 3,5 %
+📈 D'ici la fin du set : **42 💎**, 28 426 essences, **4,1 €** espérés · palier 5 : 4,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -121,51 +121,51 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 3 vies gardées
+**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 28 % en jouant tout (3 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 22 % en jouant tout (2 équipes)
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 10 % |
-| 2 | 🔵 1 équipe | 19 % |
-| 3 | 🔵 1 équipe | 27 % |
-| 4 | 🔵 1 équipe | 34 % |
+| 1 | 🔵 1 équipe | 11 % |
+| 2 | 🔵 1 équipe | 21 % |
+| 3 | 🔵 1 équipe | 29 % |
+| 4 | 🔵 1 équipe | 37 % |
 
 </details>
 
-### 👥 Squad · samedi 21 · 192 pts attendus
+### 👥 Squad · samedi 21 · 189 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | LaMelo Ball ✨ | dim. 02:00 | 3,5 | 42,2 |
-| VJ Edgecombe ✨ | sam. 19:00 | 3 | 40,8 |
-| Joel Embiid | sam. 19:00 | 3 | 39,9 |
+| Ty Jerome | dim. 02:00 | 3 | 40,6 |
 | Stephon Castle | dim. 02:00 | 3 | 39,1 |
+| Ayo Dosunmu ✨ | dim. 02:00 | 3 | 36,8 |
 | Cedric Coward | dim. 02:00 | 3,5 | 36,5 |
-| | | **16** | **192,2** |
+| | | **16** | **188,9** |
 
-### 🎯 Défi +7 · Olivier-Maxence Prosper
+### 🎯 Défi +7 · Payton Pritchard
 
-**50 %** de réussir · objectif **20 pts** (L10 9) · projeté 21,1 · dim. 02:00 @ Minnesota Timberwolves
+**50 %** de réussir · objectif **31 pts** (L10 24) · projeté 32,3 · dim. 04:00 @ Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Stephon Castle | 40 | 39,1 | 42 % |
-| Taylor Hendricks | 24 | 23,0 | 42 % |
-| Joel Embiid | 41 | 39,9 | 42 % |
+| Olivier-Maxence Prosper | 20 | 21,1 | 50 % |
+| Luka Garza | 23 | 23,9 | 49 % |
+| Jordan Walsh | 20 | 20,1 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **60 💎**, 26 138 essences, **11,6 €** espérés · palier 5 : 9,2 %
+📈 D'ici la fin du set : **57 💎**, 24 848 essences, **11,9 €** espérés · palier 5 : 9,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -194,47 +194,47 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**16 %** de passer le palier avec ce plan · plafond 16 % en jouant tout (1 équipe)
+**79 %** de passer le palier avec ce plan · plafond 79 % en jouant tout (1 équipe)
 
-⏳ 1 équipe déjà en jeu gardée : 16 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 79 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 10 % |
-| 2 | 🟡 attendre | 22 % |
-| 3 | 🟡 attendre | 32 % |
-| 4 | 🔵 1 équipe | 37 % |
+| 1 | 🟡 attendre | 7,9 % |
+| 2 | 🟡 attendre | 19 % |
+| 3 | 🟡 attendre | 27 % |
+| 4 | 🟡 attendre | 32 % |
 
 </details>
 
-### 👥 Squad · samedi 21 · 195 pts attendus
+### 👥 Squad · samedi 21 · 190 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Cooper Flagg ✨ | dim. 02:00 | 4 | 49,4 |
-| Joel Embiid ✨ | sam. 19:00 | 3 | 43,9 |
-| Jalen Brunson | dim. 01:30 | 4 | 42,2 |
+| Jalen Brunson | dim. 01:30 | 4 | 42,7 |
+| Damian Lillard ✨ | dim. 01:30 | 3 | 36,0 |
 | Jaden McDaniels ✨ | dim. 02:00 | 3 | 35,9 |
-| De'Aaron Fox ✨ | dim. 02:00 | 2 | 29,9 |
-| | | **16** | **194,9** |
+| Payton Pritchard | dim. 04:00 | 2 | 32,3 |
+| | | **16** | **189,9** |
 
-### 🎯 Défi +7 · Olivier-Maxence Prosper
+### 🎯 Défi +7 · Payton Pritchard
 
-**50 %** de réussir · objectif **20 pts** (L10 9) · projeté 21,1 · dim. 02:00 @ Minnesota Timberwolves
+**50 %** de réussir · objectif **31 pts** (L10 24) · projeté 32,3 · dim. 04:00 @ Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Taylor Hendricks | 24 | 23,0 | 42 % |
-| Joel Embiid | 41 | 39,9 | 42 % |
-| Luka Garza | 23 | 21,1 | 38 % |
+| Olivier-Maxence Prosper | 20 | 21,1 | 50 % |
+| Luka Garza | 23 | 23,9 | 49 % |
+| Jordan Walsh | 20 | 20,1 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **46 💎**, 24 767 essences, **7,7 €** espérés · palier 5 : 6,3 %
+📈 D'ici la fin du set : **44 💎**, 23 784 essences, **5,1 €** espérés · palier 5 : 4,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -255,4 +255,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 2196 cas (150 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 2209 cas (150 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
