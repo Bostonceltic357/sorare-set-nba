@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 21 novembre à 17:59** · 36 soirs de match avant la fin du set
+Mis à jour **samedi 21 novembre à 18:25** · 36 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 11 soirs résolus, 295 passages annoncés pour 321 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 21 novembre à 17:59** · 36 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 4 équipes · 99 % | 🟡 attendre | ⏳ garder · 16 % |
+| 🔥 Hot Streak | 🟢 2 équipes · 98 % | 🟡 attendre | ⏳ garder · 16 % |
 | 👥 Squad | 190 pts | 192 pts | 195 pts |
 | 🎯 Défi +7 | Prosper · 50 % | Prosper · 50 % | Prosper · 50 % |
 
@@ -18,7 +18,7 @@ Mis à jour **samedi 21 novembre à 17:59** · 36 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 4 libres | 42 | 3,6 € | 3,2 % |
+| William | P1 · 2 libres + 2 en jeu | 43 | 3,5 € | 3,5 % |
 | Martin | P4 · 3 libres + 1 en jeu | 60 | 11,6 € | 9,2 % |
 | Marie | P4 · 0 libre + 1 en jeu | 46 | 7,7 € | 6,3 % |
 
@@ -30,22 +30,22 @@ Martin porte 51 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 4 équipes ce soir**
+**🟢 Le plan : 2 équipes ce soir**
 
-**99 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**98 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (2 équipes)
 
 Équipe 1 · 78 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,3 |
+| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,4 |
 | Paul George | dim. 04:00 | 3,5 | 37,5 |
-| Donovan Clingan ✨ | dim. 01:30 | 3,5 | 34,9 |
+| Donovan Clingan ✨ | dim. 01:30 | 3,5 | 34,8 |
 | Trey Murphy III ✨ | dim. 02:00 | 2,5 | 33,9 |
 | Ayo Dosunmu | dim. 02:00 | 3 | 33,5 |
-| | | **16** | **180,0** |
+| | | **16** | **180,1** |
 
 Équipe 2 · 92 % · résultat cette nuit
 
@@ -55,30 +55,10 @@ Martin porte 51 % de l'espérance en euros des comptes.
 | Joel Embiid | sam. 19:00 | 3 | 39,9 |
 | Stephon Castle | dim. 02:00 | 3 | 39,1 |
 | VJ Edgecombe ✨ | sam. 19:00 | 3 | 37,2 |
-| Jaden McDaniels ✨ | dim. 02:00 | 3 | 35,9 |
+| Jaden McDaniels ✨ | dim. 02:00 | 3 | 36,0 |
 | | | **16** | **195,7** |
 
-Équipe 3 · 37 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Domantas Sabonis ✨ | dim. 04:00 | 3 | 30,8 |
-| Tyler Herro | sam. 19:00 | 2,5 | 30,5 |
-| Brook Lopez | dim. 02:00 | 3 | 28,9 |
-| De'Aaron Fox | dim. 02:00 | 2 | 28,5 |
-| Brayden Burries ✨ | sam. 19:00 | 2,5 | 28,5 |
-| | | **13** | **147,2** |
-
-Équipe 4 · 79 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Stephon Castle | dim. 02:00 | 3 | 39,1 |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 38,5 |
-| VJ Edgecombe ✨ | sam. 19:00 | 3 | 37,2 |
-| Damian Lillard | dim. 01:30 | 3 | 32,7 |
-| Cam Spencer | dim. 02:00 | 2,5 | 30,0 |
-| | | **15** | **177,5** |
+> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -96,7 +76,7 @@ Martin porte 51 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Kyrie Irving ✨ | dim. 02:00 | 4 | 43,5 |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,3 |
+| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,4 |
 | Joel Embiid | sam. 19:00 | 3 | 39,9 |
 | Stephon Castle | dim. 02:00 | 3 | 39,1 |
 | Trey Murphy III ✨ | dim. 02:00 | 2,5 | 33,9 |
@@ -116,7 +96,7 @@ Martin porte 51 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 29 280 essences, **3,6 €** espérés · palier 5 : 3,2 %
+📈 D'ici la fin du set : **43 💎**, 28 809 essences, **3,5 €** espérés · palier 5 : 3,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
