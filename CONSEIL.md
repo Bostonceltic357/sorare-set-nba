@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 22 novembre à 00:33** · 36 soirs de match avant la fin du set
+Mis à jour **dimanche 22 novembre à 00:55** · 36 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 11 soirs résolus, 295 passages annoncés pour 321 réels · correction appliquée (+0.06 écart-type)
+🎯 Fiabilité des chances : 11 soirs résolus, 303 passages annoncés pour 334 réels · correction appliquée (+0.07 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🟢 2 équipes · 98 % | 🟡 attendre | ⏳ garder · 79 % |
-| 👥 Squad | 188 pts | 189 pts | 190 pts |
+| 👥 Squad | 189 pts | 189 pts | 190 pts |
 | 🎯 Défi +7 | Pritchard · 50 % | Pritchard · 50 % | Pritchard · 50 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **dimanche 22 novembre à 00:33** · 36 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 2 libres + 2 en jeu | 42 | 4,1 € | 4,1 % |
+| William | P1 · 2 libres + 2 en jeu | 43 | 4,7 € | 4,4 % |
 | Martin | P4 · 2 libres + 2 en jeu | 57 | 11,9 € | 9,9 % |
 | Marie | P4 · 0 libre + 1 en jeu | 44 | 5,1 € | 4,8 % |
 
-Martin porte 57 % de l'espérance en euros des comptes.
+Martin porte 55 % de l'espérance en euros des comptes.
 
 ---
 
@@ -36,7 +36,7 @@ Martin porte 57 % de l'espérance en euros des comptes.
 
 **98 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (2 équipes)
 
-Équipe 1 · 77 % · résultat cette nuit
+Équipe 1 · 78 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -71,7 +71,7 @@ Martin porte 57 % de l'espérance en euros des comptes.
 
 </details>
 
-### 👥 Squad · samedi 21 · 188 pts attendus
+### 👥 Squad · samedi 21 · 189 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -80,7 +80,7 @@ Martin porte 57 % de l'espérance en euros des comptes.
 | Paul George | dim. 04:00 | 3,5 | 39,5 |
 | Stephon Castle | dim. 02:00 | 3 | 39,1 |
 | Payton Pritchard | dim. 04:00 | 2 | 32,3 |
-| | | **16** | **188,5** |
+| | | **16** | **188,9** |
 
 ### 🎯 Défi +7 · Payton Pritchard
 
@@ -96,7 +96,7 @@ Martin porte 57 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 28 426 essences, **4,1 €** espérés · palier 5 : 4,1 %
+📈 D'ici la fin du set : **43 💎**, 27 849 essences, **4,7 €** espérés · palier 5 : 4,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
