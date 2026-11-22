@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 22 novembre à 19:51** · 35 soirs de match avant la fin du set
+Mis à jour **dimanche 22 novembre à 20:56** · 35 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 12 soirs résolus, 331 passages annoncés pour 361 réels · correction appliquée (+0.07 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 22 novembre à 19:51** · 35 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 1 libre + 3 en jeu | 47 | 10,4 € | 8,7 % |
-| Martin | P4 · 1 libre + 3 en jeu | 59 | 14,8 € | 12 % |
-| Marie | P5 · 3 libres + 1 en jeu | 30 | 9,1 € | 8,1 % |
+| William | P2 · 1 libre + 3 en jeu | 48 | 11,2 € | 8,8 % |
+| Martin | P4 · 1 libre + 3 en jeu | 60 | 14,2 € | 11 % |
+| Marie | P5 · 3 libres + 1 en jeu | 30 | 9,1 € | 8,4 % |
 
-Martin porte 43 % de l'espérance en euros des comptes.
+Martin porte 41 % de l'espérance en euros des comptes.
 
 ---
 
@@ -80,12 +80,12 @@ Martin porte 43 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Buddy Hield | 23 | 23,0 | 46 % |
+| Andre Drummond | 20 | 18,8 | 42 % |
 | Daniss Jenkins | 37 | 34,9 | 40 % |
-| Cameron Johnson | 28 | 26,1 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 25 688 essences, **10,4 €** espérés · palier 5 : 8,7 %
+📈 D'ici la fin du set : **48 💎**, 26 212 essences, **11,2 €** espérés · palier 5 : 8,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -149,12 +149,12 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Buddy Hield | 23 | 23,0 | 46 % |
+| Andre Drummond | 20 | 18,8 | 42 % |
 | Daniss Jenkins | 37 | 34,9 | 40 % |
-| Cameron Johnson | 28 | 26,1 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 24 948 essences, **14,8 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **60 💎**, 25 142 essences, **14,2 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -204,12 +204,12 @@ Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Embiid, Sharpe, 
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | lun. 01:00 | 4 | 48,4 |
+| Cooper Flagg ✨ | lun. 01:00 | 4 | 48,3 |
 | Jalen Johnson ✨ | dim. 21:30 | 3,5 | 46,6 |
 | Dyson Daniels ✨ | dim. 21:30 | 3 | 38,8 |
 | Desmond Bane ✨ | lun. 01:00 | 3 | 38,2 |
 | AJ Dybantsa | lun. 01:00 | 2,5 | 29,8 |
-| | | **16** | **195,7** |
+| | | **16** | **195,6** |
 
 ### 🎯 Défi +7 · Tre Jones
 
@@ -225,7 +225,7 @@ Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Embiid, Sharpe, 
 
 </details>
 
-📈 D'ici la fin du set : **30 💎**, 17 940 essences, **9,1 €** espérés · palier 5 : 8,1 %
+📈 D'ici la fin du set : **30 💎**, 17 856 essences, **9,1 €** espérés · palier 5 : 8,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
