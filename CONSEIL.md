@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 22 novembre à 02:29** · 36 soirs de match avant la fin du set
+Mis à jour **dimanche 22 novembre à 03:25** · 36 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 11 soirs résolus, 303 passages annoncés pour 334 réels · correction appliquée (+0.07 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 22 novembre à 02:29** · 36 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 2 libres + 2 en jeu | 42 | 4,5 € | 3,8 % |
+| William | P1 · 2 libres + 2 en jeu | 42 | 5,4 € | 4,4 % |
 | Martin | P4 · 2 libres + 2 en jeu | 57 | 12,3 € | 9,3 % |
 | Marie | P4 · 0 libre + 1 en jeu | 43 | 5,6 € | 5,0 % |
 
-Martin porte 55 % de l'espérance en euros des comptes.
+Martin porte 53 % de l'espérance en euros des comptes.
 
 ---
 
@@ -47,7 +47,7 @@ Martin porte 55 % de l'espérance en euros des comptes.
 | Luka Garza | dim. 04:00 | 1,5 | 23,9 |
 | | | **12,5** | **155,3** |
 
-Équipe 2 · 3,6 % · résultat cette nuit
+Équipe 2 · 3,9 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -55,8 +55,8 @@ Martin porte 55 % de l'espérance en euros des comptes.
 | Sam Hauser | dim. 04:00 | 1,5 | 22,3 |
 | Keegan Murray ✨ | dim. 04:00 | 2 | 21,7 |
 | Baylor Scheierman | dim. 04:00 | 1,5 | 21,3 |
-| De'Andre Hunter | dim. 04:00 | 2 | 20,3 |
-| | | **9,5** | **113,0** |
+| Precious Achiuwa | dim. 04:00 | 2 | 18,5 |
+| | | **9,5** | **111,3** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -96,7 +96,7 @@ Martin porte 55 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 27 262 essences, **4,5 €** espérés · palier 5 : 3,8 %
+📈 D'ici la fin du set : **42 💎**, 27 355 essences, **5,4 €** espérés · palier 5 : 4,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
