@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 22 novembre à 09:38** · 36 soirs de match avant la fin du set
+Mis à jour **dimanche 22 novembre à 18:31** · 35 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 12 soirs résolus, 331 passages annoncés pour 361 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 22 novembre à 09:38** · 36 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 70 % | 🟢 1 équipe · 11 % | 🔵 1 équipe · 17 % |
-| 👥 Squad | 198 pts | 201 pts | 198 pts |
-| 🎯 Défi +7 | Drummond · 62 % | Drummond · 62 % | Pritchard · 47 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 69 % | 🟡 attendre | 🔵 1 équipe · 24 % |
+| 👥 Squad | 197 pts | 195 pts | 196 pts |
+| 🎯 Défi +7 | Jones · 46 % | Jones · 46 % | Jones · 46 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 22 novembre à 09:38** · 36 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 4 libres | 47 | 11,2 € | 9,2 % |
-| Martin | P4 · 2 libres + 2 en jeu | 59 | 12,5 € | 10 % |
-| Marie | P5 · 4 libres | 45 | 74,8 € | 39 % |
+| William | P2 · 1 libre + 3 en jeu | 47 | 10,4 € | 8,7 % |
+| Martin | P4 · 1 libre + 3 en jeu | 59 | 14,8 € | 12 % |
+| Marie | P5 · 4 libres | 46 | 76,7 € | 41 % |
 
-Marie porte 76 % de l'espérance en euros des comptes.
+Marie porte 75 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,60 +30,62 @@ Marie porte 76 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 4 vies libres
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir**
 
-**70 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (4 équipes)
+**69 %** de passer le palier avec ce plan · plafond 70 % en jouant tout (1 équipe)
 
-Équipe 1 · 70 % · résultat cette nuit
+Équipe 1 · 69 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | lun. 01:00 | 4,5 | 50,4 |
+| Anthony Davis ✨ | lun. 01:00 | 4,5 | 51,2 |
 | Jalen Johnson ✨ | dim. 21:30 | 3,5 | 46,6 |
-| Bam Adebayo ✨ | lun. 00:00 | 4 | 44,1 |
-| Anthony Black ✨ | lun. 01:00 | 3 | 39,3 |
-| Andre Drummond | lun. 02:00 | 1 | 24,6 |
-| | | **16** | **204,9** |
+| Anthony Black ✨ | lun. 01:00 | 3 | 39,2 |
+| Daniss Jenkins ✨ | dim. 21:30 | 3 | 36,6 |
+| Cameron Johnson ✨ | lun. 01:00 | 2 | 30,0 |
+| | | **16** | **203,6** |
+
+> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 70 % |
-| 2 | 🟢 2 équipes | 82 % |
+| 1 | 🟢 1 équipe | 69 % |
+| 2 | 🟢 2 équipes | 81 % |
 | 3 | 🟢 2 équipes | 93 % |
-| 4 | 🟢 3 équipes | 96 % |
+| 4 | 🟢 2 équipes | 97 % |
 
 </details>
 
-### 👥 Squad · dimanche 22 · 198 pts attendus
+### 👥 Squad · dimanche 22 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | lun. 01:00 | 4,5 | 50,4 |
+| Anthony Davis ✨ | lun. 01:00 | 4,5 | 51,2 |
 | Jalen Johnson ✨ | dim. 21:30 | 3,5 | 46,6 |
-| Bam Adebayo ✨ | lun. 00:00 | 4 | 44,1 |
-| Anthony Black ✨ | lun. 01:00 | 3 | 39,3 |
-| Andre Drummond | lun. 02:00 | 1 | 24,6 |
-| | | **16** | **198,1** |
+| Anthony Black ✨ | lun. 01:00 | 3 | 39,2 |
+| Daniss Jenkins ✨ | dim. 21:30 | 3 | 36,6 |
+| Cameron Johnson ✨ | lun. 01:00 | 2 | 30,0 |
+| | | **16** | **196,7** |
 
-### 🎯 Défi +7 · Andre Drummond
+### 🎯 Défi +7 · Tre Jones
 
-**62 %** de réussir · objectif **20 pts** (L10 13) · projeté 24,6 · lun. 02:00 vs Indiana Pacers
+**46 %** de réussir · objectif **28 pts** (L10 21) · projeté 28,1 · lun. 01:00 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Payton Pritchard | 31 | 31,4 | 47 % |
-| Paul Reed | 33 | 32,9 | 45 % |
-| Luka Garza | 23 | 22,8 | 45 % |
+| Buddy Hield | 23 | 23,0 | 46 % |
+| Daniss Jenkins | 37 | 34,9 | 40 % |
+| Cameron Johnson | 28 | 26,1 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 25 495 essences, **11,2 €** espérés · palier 5 : 9,2 %
+📈 D'ici la fin du set : **47 💎**, 25 688 essences, **10,4 €** espérés · palier 5 : 8,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -108,62 +110,51 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**11 %** de passer le palier avec ce plan · plafond 23 % en jouant tout (2 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 13 % en jouant tout (1 équipe)
 
-Équipe 1 · 11 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Nikola Jokić | lun. 01:00 | 5 | 57,0 |
-| Anthony Davis ✨ | lun. 01:00 | 4,5 | 50,4 |
-| Jalen Johnson ✨ | dim. 21:30 | 3,5 | 42,5 |
-| Payton Pritchard ✨ | lun. 02:30 | 2 | 32,9 |
-| Andre Drummond | lun. 02:00 | 1 | 24,6 |
-| | | **16** | **207,3** |
-
-> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 13 % |
-| 2 | 🔵 2 équipes | 21 % |
-| 3 | 🔵 1 équipe | 30 % |
-| 4 | 🔵 2 équipes | 36 % |
+| 1 | 🔵 1 équipe | 11 % |
+| 2 | 🔵 1 équipe | 23 % |
+| 3 | 🔵 1 équipe | 31 % |
+| 4 | 🔵 1 équipe | 38 % |
 
 </details>
 
-### 👥 Squad · dimanche 22 · 201 pts attendus
+### 👥 Squad · dimanche 22 · 195 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Nikola Jokić | lun. 01:00 | 5 | 57,0 |
-| Anthony Davis ✨ | lun. 01:00 | 4,5 | 50,4 |
 | Jalen Johnson ✨ | dim. 21:30 | 3,5 | 42,5 |
-| Payton Pritchard ✨ | lun. 02:30 | 2 | 32,9 |
-| Andre Drummond | lun. 02:00 | 1 | 24,6 |
-| | | **16** | **200,8** |
+| Anthony Black ✨ | lun. 01:00 | 3 | 39,2 |
+| AJ Dybantsa ✨ | lun. 01:00 | 2,5 | 31,3 |
+| Tre Jones ✨ | lun. 01:00 | 2 | 30,9 |
+| | | **16** | **194,9** |
 
-### 🎯 Défi +7 · Andre Drummond
+### 🎯 Défi +7 · Tre Jones
 
-**62 %** de réussir · objectif **20 pts** (L10 13) · projeté 24,6 · lun. 02:00 vs Indiana Pacers
+**46 %** de réussir · objectif **28 pts** (L10 21) · projeté 28,1 · lun. 01:00 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Payton Pritchard | 31 | 31,4 | 47 % |
-| Paul Reed | 33 | 32,9 | 45 % |
-| Luka Garza | 23 | 22,8 | 45 % |
+| Buddy Hield | 23 | 23,0 | 46 % |
+| Daniss Jenkins | 37 | 34,9 | 40 % |
+| Cameron Johnson | 28 | 26,1 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 24 184 essences, **12,5 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **59 💎**, 24 948 essences, **14,8 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -190,9 +181,9 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 4 vies libres
 
-**🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🔵 Le plan : 1 équipe ce soir**
 
-**17 %** de passer le palier avec ce plan · plafond 15 % en jouant tout (4 équipes)
+**24 %** de passer le palier avec ce plan · plafond 24 % en jouant tout (4 équipes)
 
 Équipe 1 · 7,2 % · résultat lundi 23
 
@@ -205,47 +196,47 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | Kel'el Ware ✨ | mar. 01:30 | 1,5 | 30,5 |
 | | | **16** | **222,9** |
 
-Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Şengün, Ware, White (6,4 %) ; vendredi 27 → Wembanyama, Johnson, Embiid, Daniels, Ware (7,0 %).
+Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Embiid, Sharpe, Ware (7,0 %) ; vendredi 27 → Wembanyama, Johnson, Embiid, Daniels, Ware (7,6 %) ; samedi 28 → Wembanyama, Johnson, Harden, Embiid, Ware (8,1 %).
 
-⚡ Option rapide, tout résolu cette nuit : 1,7 % avec 2 équipes.
+⚡ Option rapide, tout résolu cette nuit : 1,5 % avec 2 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🔵 1 équipe | 6,7 % |
-| 2 | 🔵 1 équipe | 12 % |
-| 3 | 🔵 1 équipe | 12 % |
-| 4 | 🔵 1 équipe | 12 % |
+| 2 | 🔵 1 équipe | 13 % |
+| 3 | 🔵 1 équipe | 19 % |
+| 4 | 🔵 1 équipe | 24 % |
 
 </details>
 
-### 👥 Squad · dimanche 22 · 198 pts attendus
+### 👥 Squad · dimanche 22 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Cooper Flagg ✨ | lun. 01:00 | 4 | 48,4 |
 | Jalen Johnson ✨ | dim. 21:30 | 3,5 | 46,6 |
-| Jalen Brunson | lun. 02:00 | 4 | 45,3 |
-| Paul Reed | dim. 21:30 | 2,5 | 32,9 |
-| Payton Pritchard | lun. 02:30 | 2 | 31,4 |
-| | | **16** | **198,1** |
+| Dyson Daniels ✨ | dim. 21:30 | 3 | 38,8 |
+| Desmond Bane ✨ | lun. 01:00 | 3 | 38,2 |
+| AJ Dybantsa | lun. 01:00 | 2,5 | 29,8 |
+| | | **16** | **195,6** |
 
-### 🎯 Défi +7 · Payton Pritchard
+### 🎯 Défi +7 · Tre Jones
 
-**47 %** de réussir · objectif **31 pts** (L10 24) · projeté 31,4 · lun. 02:30 @ Golden State Warriors
+**46 %** de réussir · objectif **28 pts** (L10 21) · projeté 28,1 · lun. 01:00 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Paul Reed | 33 | 32,9 | 45 % |
-| Luka Garza | 23 | 22,8 | 45 % |
-| Jordan Walsh | 20 | 19,1 | 42 % |
+| Buddy Hield | 23 | 23,0 | 46 % |
+| Daniss Jenkins | 37 | 34,9 | 40 % |
+| Cameron Johnson | 28 | 26,1 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 15 655 essences, **74,8 €** espérés · palier 5 : 39 %
+📈 D'ici la fin du set : **46 💎**, 15 682 essences, **76,7 €** espérés · palier 5 : 41 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
