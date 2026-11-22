@@ -112,8 +112,11 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
                 dernier = max(dernier, prevu["date"])
                 # blessure ou absence annoncée : à voir avant que l'équipe ne se fige (premier match de l'équipe)
                 statut = (j.get("blessures") or [{}])[0].get("status")
+                # projection gonflée par un titulaire incertain que Sorare compte absent (modele.titulaire_incertain)
+                dep = modele.titulaire_incertain(c["joueur"], j, prevu["projections"].get(c["joueur"]), prevu)
                 ligne.update({"joue": False, "points": round(projection * c["bonus"], 1), "date": prevu["date"],
-                              "statut": statut or ("ZERO" if not projection else None)})
+                              "statut": statut or ("ZERO" if not projection else None),
+                              "depend_de": {"nom": dep["nom"], "statut": dep["statut"]} if dep else None})
             else:
                 ligne.update({"joue": False, "points": None, "date": None})
             cartes.append(ligne)

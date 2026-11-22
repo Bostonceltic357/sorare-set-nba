@@ -464,6 +464,24 @@ function vueConseil(c, z, mesEquipes) {
     a.appendChild(el("div", "", "Ne suis pas ce plan les yeux fermés : préviens Claude avec une capture."));
     z.appendChild(a);
   }
+  // Opportunités du soir : cartes à 1 ou 1,5★ dont la projection monte parce qu'un titulaire de leur équipe manque
+  const opp = etatChoisi[c.alias] ? [] : (c.opportunites || []);
+  if (opp.length) {
+    const cleVues = "opp:" + c.alias + ":" + c.ce_soir, vues = new Set(memo(cleVues) || []);
+    const a = el("div", "panneau"); a.appendChild(el("div", "titre-centre", "💡 Opportunités du soir"));
+    const ul = el("ul");
+    opp.forEach(x => {
+      const qui = x.absents.map(t => t.nom + (t.statut === "OUT" ? " forfait" : " incertain, projeté absent")).join(", ");
+      const li = el("li", "", (vues.has(x.joueur) ? "" : "🆕 ") + x.nom + " (" + String(x.etoiles).replace(".", ",") + "★" + (x.bonus ? ", +" + x.bonus + " %" : "") + ", " + jourHeure(x.date).heure + ") : projeté " +
+        nb(x.projection, 0) + " pour " + nb(x.l10, 0) + " de moyenne · " + qui + (x.certain ? "" : " (à confirmer)") +
+        (x.dans_le_plan ? " · ✓ dans le plan" : " · pas dans le plan, qui fait mieux sans lui"));
+      ul.appendChild(li);
+    });
+    a.appendChild(ul);
+    a.appendChild(el("div", "note", "Le plan les compte déjà. Un titulaire seulement incertain est décoté tant que son statut n'est pas connu."));
+    z.appendChild(a);
+    memo(cleVues, opp.map(x => x.joueur));
+  }
   const { p, manuel, palier, vies } = planAffiche(c);
   const b = el("div", "conseil " + couleurPlan(p));
   b.appendChild(el("div", "sur", manuel ? "Le plan · état choisi à la main" : "Le plan · état Sorare de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le))));
@@ -623,6 +641,13 @@ function panneauEquipe(c, l, i, n, palier, o) {
   const enJeu = new Set((c.equipes || []).filter(e => e.etat !== "terminee" && e.id !== o.remplace).flatMap(e => e.cartes.map(x => x.joueur)));
   const doubles = l.cartes.filter(x => enJeu.has(x.joueur)).map(x => x.nom.split(" ").slice(-1)[0]);
   if (doubles.length) q.appendChild(el("div", "note", "🃏 " + doubles.join(", ") + " : ta 2e carte" + (doubles.length > 1 ? "s" : "") + " (l'autre est déjà en jeu)."));
+  // Remplaçant dont la projection suppose l'absence d'un titulaire encore incertain (cas Towns / Drummond)
+  l.cartes.filter(x => x.depend_de).forEach(x => {
+    const d = x.depend_de, nom = x.nom.split(" ").slice(-1)[0];
+    q.appendChild(el("div", "note", "⚠️ " + nom + " : projection gonflée par l'absence possible de " + d.nom + " (incertain). " + (d.decote
+      ? "Compté " + nb(x.points, 0) + " au lieu de " + nb(d.projection_pleine, 0) + " : son statut tombera après que l'équipe se sera figée."
+      : "Compté " + nb(d.projection_pleine, 0) + " : son match ouvre le soir, la veille 30 min avant revérifie et change l'équipe si " + d.nom.split(" ").slice(-1)[0] + " joue.")));
+  });
   if (o.remplace) q.appendChild(el("div", "verdict modifier", "✏️ Proposition : remplacer ton équipe en attente " + (((c.plan || {}).noms || {})[o.remplace] || "") +
     " par celle-ci (modification gratuite dans Sorare, avant son premier match)."));
   if (SERVICE === "ok") {
@@ -714,9 +739,10 @@ function vueEquipes(c, z) {
       bloc.appendChild(sl);
     } else bloc.appendChild(el("div", "note", "Suivie dès le prochain passage : scores, chance de passer, joueurs écartés des conseils."));
     // Blessure ou absence annoncée d'un joueur pas encore joué : à voir avant que l'équipe ne se fige
-    const touches = e && et !== "terminee" ? e.cartes.filter(x => !x.joue && x.statut) : [];
+    const touches = e && et !== "terminee" ? e.cartes.filter(x => !x.joue && (x.statut || x.depend_de)) : [];
     if (touches.length) {
-      const motif = x => x.statut === "OUT" ? "forfait" : x.statut === "ZERO" ? "projeté à 0, sans doute absent" : "incertain (" + x.statut.toLowerCase() + ")";
+      const motif = x => !x.statut ? "projection gonflée par l'absence possible de " + x.depend_de.nom + " (incertain)"
+        : x.statut === "OUT" ? "forfait" : x.statut === "ZERO" ? "projeté à 0, sans doute absent" : "incertain (" + x.statut.toLowerCase() + ")";
       const debut = e.cartes.filter(x => x.date).map(x => x.date).sort()[0];
       const a = el("div", "verdict annuler", "⚠️ " + touches.map(x => x.nom + " : " + motif(x)).join(" · "));
       a.appendChild(el("div", "", et === "en_attente"

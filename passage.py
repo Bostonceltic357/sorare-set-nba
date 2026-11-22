@@ -23,6 +23,7 @@ import avance
 import budgets
 import veille
 import calibrage
+import conditionnels
 import controles
 import conseil
 import engages
@@ -69,6 +70,10 @@ def carte_pour_la_page(c: dict, joueurs: dict, matchs_par_id: dict) -> dict:
         "bonus": round(100 * (c["bonus"] - 1)), "date": c["date"],
         "adversaire": ("vs " if a_domicile else "@ ") + nom_equipe(m["exterieur"] if a_domicile else m["domicile"]),
         "statut": c["statut"], "photo": c.get("photo"),
+        # projection gonflée par l'absence possible d'un titulaire incertain : qui, et si elle a été décotée
+        "depend_de": {"nom": c["depend_de"]["nom"], "statut": c["depend_de"]["statut"],
+                      "projection_pleine": round(c["depend_de"]["projection_pleine"] * c["bonus"], 1),
+                      "decote": c["depend_de"]["decote"]} if c.get("depend_de") else None,
         "joueur": c["joueur"], "edition_brute": c["edition"], "bonus_brut": c["bonus"],
     }
 
@@ -267,6 +272,9 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
         "nb_soirs_observes": p["nb_soirs_observes"],
         "absence_par_jour": cfg["absence_par_jour"],
     }
+    # Opportunités du soir : cartes à 1 ou 1,5 étoile gonflées par l'absence d'un titulaire (forfait ou incertain)
+    dans_le_plan = {x["joueur"] for e in ((plan or {}).get("equipes") or []) if e.get("ce_soir") for x in e["cartes"]}
+    sortie["opportunites"] = conditionnels.opportunites(cartes, joueurs, matchs, ce_soir, lu_le, dans_le_plan)
     # Garde-fous : le plan est vérifié avant publication ; une anomalie s'affiche « Plan à vérifier » sur la page
     sortie["controles"] = controles.verifier(sortie)
     return sortie, p
@@ -317,6 +325,18 @@ def main() -> int:
     # Communs à tous les comptes : matchs depuis le début du soir en cours, et calendrier du set
     matchs = lire_matchs(c, debut_du_soir(maintenant))
     jours_de_match = [j["date"] for j in c.appel(Q_JOURS)["cardSet"]["currentSet"]["gameDays"]]
+    # Statut de tous les joueurs des matchs (titulaires compris) : remplaçants à projection conditionnelle,
+    # opportunités du soir, et journal des titulaires incertains pour recaler leur chance d'absence
+    modele.STATUTS = conditionnels.lire_statuts(c, matchs, lire_joueurs)
+    cas = conditionnels.charger()
+    notes_cas = conditionnels.noter(cas, matchs, lu_le)
+    resolus_cas = conditionnels.resoudre(cas, h["lignes"])
+    conditionnels.ecrire(cas)
+    mes = conditionnels.mesure(cas)
+    modele.ABSENCE_TITULAIRE_INCERTAIN = mes["retenue"]
+    print("Titulaires incertains : %d remplaçants gonflés notés, %d cas résolus ; %d titulaires suivis, %d absents ; "
+          "chance d'absence retenue %.0f %%%s." % (notes_cas, resolus_cas, mes["cas"], mes["absents"], 100 * mes["retenue"],
+                                                   "" if mes["applique"] else " (hypothèse, %d cas requis)" % conditionnels.RECALAGE_MINIMUM))
     # Deuxième soir d'un back-to-back : absences surprises en plus
     modele.EQUIPES_PAR_SOIR = modele.equipes_par_soir(h["lignes"], matchs)
     # Projections lues à l'avance : relevé, résolution, et correction des équipes sur plusieurs soirs une fois mesurée

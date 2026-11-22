@@ -86,7 +86,79 @@ def projection_corrigee(joueur: str, projection: float | None) -> float | None:
     return max(0.0, p + RECALAGE_BANQUE)
 
 
-REGLAGES = ("DECALAGE", "SCORES_LONGS", "ECARTS_LONGS", "EQUIPES_PAR_SOIR", "DERIVE_AVANCE", "CORRECTIONS")
+# --------------------------------------------------------------------------
+# Joueurs conditionnels (22/11/2026, cas Towns / Drummond) : un remplaçant dont la projection est gonflée parce
+# que Sorare projette à 0 un titulaire de son équipe encore incertain (GTD). Relevé du 22/11 : un GTD projeté
+# normalement ne gonfle personne ; un GTD projeté à 0 fait monter ses remplaçants (Memphis, Dallas). Un titulaire
+# déclaré OUT ne change rien : la projection du remplaçant est alors la bonne.
+# --------------------------------------------------------------------------
+# Statut de tous les joueurs des matchs à venir (pas seulement ceux des galeries), branché par le passage :
+# slug -> {"nom", "equipe", "statut", "l10"}.
+STATUTS: dict[str, dict] = {}
+INCERTAINS = ("GTD", "QUESTIONABLE", "DOUBTFUL", "DAY_TO_DAY")
+SAUT_RAPPORT = 1.3            # projection au moins 1,3 fois la L10…
+SAUT_POINTS = 5.0             # …et au moins 5 points au-dessus
+L10_TITULAIRE = 20.0          # un titulaire dont l'absence compte : L10 d'au moins 20 (et au-dessus du remplaçant)
+PROJETE_ABSENT = 0.5          # titulaire projeté sous la moitié de sa L10 : Sorare le compte absent
+# Chance que le titulaire incertain soit vraiment absent. Hypothèse de départ, à recaler avec donnees/conditionnels.csv.
+ABSENCE_TITULAIRE_INCERTAIN = 0.5
+VEILLE_MINUTES = 10           # match à moins de 10 min du premier du soir : la veille de 30 min tranche à temps
+
+
+def titulaire_incertain(slug: str, j: dict, projection: float | None, m: dict) -> dict | None:
+    """Titulaire incertain dont l'absence supposée gonfle la projection de `slug` dans le match `m`, ou None.
+
+    Renvoie {"joueur", "nom", "statut", "l10", "l10_remplacant"} : le titulaire de plus forte L10 s'il y en a plusieurs.
+    """
+    l10, equipe = j.get("l10"), j.get("equipe")
+    if not projection or not l10 or not equipe:
+        return None
+    if projection < SAUT_RAPPORT * l10 or projection - l10 < SAUT_POINTS:
+        return None
+    trouve = None
+    for s, p in m["projections"].items():
+        t = STATUTS.get(s)
+        if s == slug or not t or t.get("equipe") != equipe or t.get("statut") not in INCERTAINS:
+            continue
+        lt = float(t.get("l10") or 0)
+        if lt < max(L10_TITULAIRE, l10) or (p or 0) >= PROJETE_ABSENT * lt:
+            continue
+        if trouve is None or lt > trouve["l10"]:
+            trouve = {"joueur": s, "nom": t.get("nom", s), "statut": t["statut"], "l10": lt, "l10_remplacant": float(l10)}
+    return trouve
+
+
+def premier_match_du_soir(matchs: Iterable[dict], soir: str, apres: str = "") -> str | None:
+    dates = [m["date"] for m in matchs if soir_de(m["date"]) == soir and m["date"] > apres]
+    return min(dates) if dates else None
+
+
+DERNIERE_CHANCE_MINUTES = 45  # à moins de 45 min du match, plus de passage avant que l'équipe se fige
+
+
+def tranche_a_temps(date_match: str, premier: str | None, maintenant: str = "") -> bool:
+    """Le statut du titulaire tombe ~30 min avant son match : connu à temps si ce match ouvre le soir (la veille
+    de 30 min relance le calcul), sauf si on est déjà à cette veille et qu'il est toujours incertain."""
+    def lire(x):
+        return datetime.fromisoformat(x.replace("Z", "+00:00"))
+    if maintenant and lire(date_match) - lire(maintenant) <= timedelta(minutes=DERNIERE_CHANCE_MINUTES):
+        return False
+    if not premier:
+        return True
+    return lire(date_match) - lire(premier) <= timedelta(minutes=VEILLE_MINUTES)
+
+
+def projection_conditionnelle(projection: float, dep: dict, p_absent: float | None = None) -> tuple[float, float]:
+    """(projection moyenne, écart-type ajouté) du remplaçant : mélange « titulaire absent » / « titulaire présent »."""
+    if p_absent is None:
+        p_absent = ABSENCE_TITULAIRE_INCERTAIN
+    si_present = dep["l10_remplacant"]
+    moyenne = p_absent * projection + (1 - p_absent) * si_present
+    return moyenne, math.sqrt(p_absent * (1 - p_absent)) * abs(projection - si_present)
+
+
+REGLAGES = ("DECALAGE", "SCORES_LONGS", "ECARTS_LONGS", "EQUIPES_PAR_SOIR", "DERIVE_AVANCE", "CORRECTIONS", "STATUTS",
+            "ABSENCE_TITULAIRE_INCERTAIN")
 
 
 def reglages() -> dict:
@@ -441,6 +513,7 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
     retenus, ecartes = [], []
     from datetime import date, timedelta
     veille = EQUIPES_PAR_SOIR.get((date.fromisoformat(soir) - timedelta(days=1)).isoformat(), set())
+    premier = premier_match_du_soir(matchs, soir, apres)
     for m in matchs:
         if soir_de(m["date"]) != soir or m["date"] <= apres:
             continue
@@ -450,7 +523,19 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
                 continue
             statut = (j.get("blessures") or [{}])[0].get("status")
             bonus = carte["bonus"]
+            # Titulaire incertain projeté absent : projection gonflée. Si son statut tombe avant que l'équipe ne se
+            # fige (match qui ouvre le soir, veille 30 min avant), on garde la projection pleine et la veille tranche ;
+            # sinon, mélange des deux cas (titulaire absent / présent).
+            dep = titulaire_incertain(slug, j, projection, m)
+            ajout_sigma = 0.0
+            if dep:
+                dep = {**dep, "projection_pleine": projection, "decote": not tranche_a_temps(m["date"], premier, apres)}
+                if dep["decote"]:
+                    projection, ajout_sigma = projection_conditionnelle(projection, dep)
             projection = projection_corrigee(slug, projection)
+            sigma = dispersion_carte(j.get("scores15", ()), projection, bonus, slug)
+            if ajout_sigma:
+                sigma = math.sqrt(sigma ** 2 + (ajout_sigma * bonus) ** 2)
             ligne = {
                 "joueur": slug, "nom": j["nom"], "edition": carte["edition"], "bonus": bonus, "photo": carte.get("photo"),
                 "etoiles": j["etoiles"], "demi": int(round(j["etoiles"] * 2)),
@@ -458,7 +543,8 @@ def candidats_du_soir(cartes: Iterable[dict], joueurs: dict[str, dict], matchs: 
                 "match": m["id"], "date": m["date"],
                 "affiche": "%s @ %s" % (m["exterieur"], m["domicile"]),
                 "mu": moyenne_carte(projection, bonus),
-                "sigma": dispersion_carte(j.get("scores15", ()), projection, bonus, slug),
+                "sigma": sigma,
+                "depend_de": dep,
                 # absence surprise en plus de la moyenne déjà dans la banque : deuxième soir d'un back-to-back
                 "absence": (B2B_SUPPLEMENT_STAR if (projection or 0) >= B2B_PROJECTION_STAR else B2B_SUPPLEMENT)
                            if j.get("equipe") and j["equipe"] in veille else 0.0,
