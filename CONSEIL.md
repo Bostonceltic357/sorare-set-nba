@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 22 novembre à 09:23** · 36 soirs de match avant la fin du set
+Mis à jour **dimanche 22 novembre à 09:38** · 36 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 11 soirs résolus, 303 passages annoncés pour 334 réels · correction appliquée (+0.07 écart-type)
+🎯 Fiabilité des chances : 12 soirs résolus, 331 passages annoncés pour 361 réels · correction appliquée (+0.07 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 70 % | 🟢 1 équipe · 11 % | 🔵 1 équipe · 8,4 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 70 % | 🟢 1 équipe · 11 % | 🔵 1 équipe · 17 % |
 | 👥 Squad | 198 pts | 201 pts | 198 pts |
-| 🎯 Défi +7 | Drummond · 61 % | Drummond · 61 % | Pritchard · 47 % |
+| 🎯 Défi +7 | Drummond · 62 % | Drummond · 62 % | Pritchard · 47 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 22 novembre à 09:23** · 36 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 4 libres | 47 | 9,3 € | 8,0 % |
-| Martin | P4 · 2 libres + 2 en jeu | 59 | 11,9 € | 11 % |
-| Marie | P5 · 4 libres | 36 | 28,5 € | 20 % |
+| William | P2 · 4 libres | 47 | 11,2 € | 9,2 % |
+| Martin | P4 · 2 libres + 2 en jeu | 59 | 12,5 € | 10 % |
+| Marie | P5 · 4 libres | 45 | 74,8 € | 39 % |
 
-Marie porte 57 % de l'espérance en euros des comptes.
+Marie porte 76 % de l'espérance en euros des comptes.
 
 ---
 
@@ -67,11 +67,11 @@ Marie porte 57 % de l'espérance en euros des comptes.
 | Bam Adebayo ✨ | lun. 00:00 | 4 | 44,1 |
 | Anthony Black ✨ | lun. 01:00 | 3 | 39,3 |
 | Andre Drummond | lun. 02:00 | 1 | 24,6 |
-| | | **16** | **197,9** |
+| | | **16** | **198,1** |
 
 ### 🎯 Défi +7 · Andre Drummond
 
-**61 %** de réussir · objectif **20 pts** (L10 13) · projeté 24,6 · lun. 02:00 vs Indiana Pacers
+**62 %** de réussir · objectif **20 pts** (L10 13) · projeté 24,6 · lun. 02:00 vs Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
@@ -83,7 +83,7 @@ Marie porte 57 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 25 505 essences, **9,3 €** espérés · palier 5 : 8,0 %
+📈 D'ici la fin du set : **47 💎**, 25 495 essences, **11,2 €** espérés · palier 5 : 9,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -112,7 +112,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**11 %** de passer le palier avec ce plan · plafond 22 % en jouant tout (2 équipes)
+**11 %** de passer le palier avec ce plan · plafond 23 % en jouant tout (2 équipes)
 
 Équipe 1 · 11 % · résultat cette nuit
 
@@ -147,11 +147,11 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Jalen Johnson ✨ | dim. 21:30 | 3,5 | 42,5 |
 | Payton Pritchard ✨ | lun. 02:30 | 2 | 32,9 |
 | Andre Drummond | lun. 02:00 | 1 | 24,6 |
-| | | **16** | **200,7** |
+| | | **16** | **200,8** |
 
 ### 🎯 Défi +7 · Andre Drummond
 
-**61 %** de réussir · objectif **20 pts** (L10 13) · projeté 24,6 · lun. 02:00 vs Indiana Pacers
+**62 %** de réussir · objectif **20 pts** (L10 13) · projeté 24,6 · lun. 02:00 vs Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
@@ -163,7 +163,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 23 833 essences, **11,9 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **59 💎**, 24 184 essences, **12,5 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -192,20 +192,20 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**8,4 %** de passer le palier avec ce plan · plafond 9,4 % en jouant tout (4 équipes)
+**17 %** de passer le palier avec ce plan · plafond 15 % en jouant tout (4 équipes)
 
-Équipe 1 · 3,3 % · résultat lundi 23
+Équipe 1 · 7,2 % · résultat lundi 23
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | lun. 01:00 | 4 | 48,4 |
+| Victor Wembanyama | mar. 04:00 | 5 | 66,3 |
 | Jalen Johnson ✨ | dim. 21:30 | 3,5 | 46,6 |
-| Alperen Şengün | mar. 02:30 | 4 | 44,6 |
+| James Harden ✨ | mar. 02:00 | 3 | 40,1 |
 | Joel Embiid ✨ | mar. 01:00 | 3 | 39,4 |
 | Kel'el Ware ✨ | mar. 01:30 | 1,5 | 30,5 |
-| | | **16** | **209,5** |
+| | | **16** | **222,9** |
 
-Ensuite, si rien n'est passé : mardi 24 → Antetokounmpo, Flagg, Şengün, Ware, White (2,8 %) ; vendredi 27 → Flagg, Johnson, Şengün, Embiid, Ware (4,4 %).
+Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Şengün, Ware, White (6,4 %) ; vendredi 27 → Wembanyama, Johnson, Embiid, Daniels, Ware (7,0 %).
 
 ⚡ Option rapide, tout résolu cette nuit : 1,7 % avec 2 équipes.
 
@@ -213,10 +213,10 @@ Ensuite, si rien n'est passé : mardi 24 → Antetokounmpo, Flagg, Şengün, War
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 3,1 % |
-| 2 | 🔵 1 équipe | 6,4 % |
-| 3 | 🔵 1 équipe | 6,4 % |
-| 4 | 🔵 1 équipe | 6,4 % |
+| 1 | 🔵 1 équipe | 6,7 % |
+| 2 | 🔵 1 équipe | 12 % |
+| 3 | 🔵 1 équipe | 12 % |
+| 4 | 🔵 1 équipe | 12 % |
 
 </details>
 
@@ -229,7 +229,7 @@ Ensuite, si rien n'est passé : mardi 24 → Antetokounmpo, Flagg, Şengün, War
 | Jalen Brunson | lun. 02:00 | 4 | 45,3 |
 | Paul Reed | dim. 21:30 | 2,5 | 32,9 |
 | Payton Pritchard | lun. 02:30 | 2 | 31,4 |
-| | | **16** | **198,0** |
+| | | **16** | **198,1** |
 
 ### 🎯 Défi +7 · Payton Pritchard
 
@@ -245,20 +245,20 @@ Ensuite, si rien n'est passé : mardi 24 → Antetokounmpo, Flagg, Şengün, War
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 16 248 essences, **28,5 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **45 💎**, 15 655 essences, **74,8 €** espérés · palier 5 : 39 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
 | Joueur | ★ | Proj. | Gain espéré |
 | :-- | --: | --: | --: |
-| Victor Wembanyama | 5 | 51,7 | +11,06 € |
 | Nikola Jokić | 5 | 54,9 | +5,01 € |
 | Luka Dončić | 5 | 43,8 | +1,50 € |
-| LaMelo Ball | 3 | 39,6 | +1,12 € |
 | Jeremiah Fears | 2,5 | 31,4 | +0,46 € |
 | Jamal Murray | 4 | 40,0 | +0,36 € |
 | Karl-Anthony Towns | 3,5 | 44,1 | +0,34 € |
 | Cade Cunningham | 4 | 43,2 | +0,24 € |
+| Onyeka Okongwu | 3 | 36,7 | +0,07 € |
+| Donovan Mitchell | 4 | 40,6 | +0,07 € |
 
 Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 gemmes) · 10 packs bronze ≈ 0,19 € (10 000 essences).
 
