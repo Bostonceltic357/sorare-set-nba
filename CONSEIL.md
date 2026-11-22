@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 22 novembre à 01:25** · 36 soirs de match avant la fin du set
+Mis à jour **dimanche 22 novembre à 02:29** · 36 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 11 soirs résolus, 303 passages annoncés pour 334 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **dimanche 22 novembre à 01:25** · 36 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 2 équipes · 98 % | 🟡 attendre | ⏳ garder · 79 % |
-| 👥 Squad | 189 pts | 189 pts | 190 pts |
+| 🔥 Hot Streak | 🟢 2 équipes · 50 % | 🟡 attendre | ⏳ garder · 79 % |
+| 👥 Squad | 150 pts | 129 pts | 123 pts |
 | 🎯 Défi +7 | Pritchard · 50 % | Pritchard · 50 % | Pritchard · 50 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **dimanche 22 novembre à 01:25** · 36 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 2 libres + 2 en jeu | 43 | 5,2 € | 4,2 % |
-| Martin | P4 · 2 libres + 2 en jeu | 57 | 11,9 € | 9,9 % |
-| Marie | P4 · 0 libre + 1 en jeu | 44 | 5,1 € | 4,8 % |
+| William | P1 · 2 libres + 2 en jeu | 42 | 4,5 € | 3,8 % |
+| Martin | P4 · 2 libres + 2 en jeu | 57 | 12,3 € | 9,3 % |
+| Marie | P4 · 0 libre + 1 en jeu | 43 | 5,6 € | 5,0 % |
 
-Martin porte 54 % de l'espérance en euros des comptes.
+Martin porte 55 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,29 +34,29 @@ Martin porte 54 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 2 équipes ce soir**
 
-**98 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (2 équipes)
+**50 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (2 équipes)
 
-Équipe 1 · 78 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Deni Avdija ✨ | dim. 01:30 | 4 | 42,1 |
-| Jaden McDaniels ✨ | dim. 02:00 | 3 | 35,9 |
-| Donovan Clingan ✨ | dim. 01:30 | 3,5 | 34,9 |
-| Ayo Dosunmu | dim. 02:00 | 3 | 33,5 |
-| Cam Spencer | dim. 02:00 | 2,5 | 30,0 |
-| | | **16** | **176,3** |
-
-Équipe 2 · 91 % · résultat cette nuit
+Équipe 1 · 49 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,6 |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,3 |
 | Paul George | dim. 04:00 | 3,5 | 39,5 |
-| Stephon Castle | dim. 02:00 | 3 | 39,1 |
 | Payton Pritchard | dim. 04:00 | 2 | 32,3 |
-| | | **16** | **194,8** |
+| Domantas Sabonis ✨ | dim. 04:00 | 3 | 30,8 |
+| Neemias Queta ✨ | dim. 04:00 | 2,5 | 28,8 |
+| Luka Garza | dim. 04:00 | 1,5 | 23,9 |
+| | | **12,5** | **155,3** |
+
+Équipe 2 · 3,6 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Neemias Queta | dim. 04:00 | 2,5 | 27,4 |
+| Sam Hauser | dim. 04:00 | 1,5 | 22,3 |
+| Keegan Murray ✨ | dim. 04:00 | 2 | 21,7 |
+| Baylor Scheierman | dim. 04:00 | 1,5 | 21,3 |
+| De'Andre Hunter | dim. 04:00 | 2 | 20,3 |
+| | | **9,5** | **113,0** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -64,23 +64,23 @@ Martin porte 54 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 91 % |
-| 2 | 🟢 2 équipes | 97 % |
-| 3 | 🟢 2 équipes | 100 % |
-| 4 | 🟢 3 équipes | 100 % |
+| 1 | 🟢 1 équipe | 49 % |
+| 2 | 🟢 1 équipe | 94 % |
+| 3 | 🟢 1 équipe | 99 % |
+| 4 | 🟢 2 équipes | 99 % |
 
 </details>
 
-### 👥 Squad · samedi 21 · 189 pts attendus
+### 👥 Squad · samedi 21 · 150 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Kyrie Irving ✨ | dim. 02:00 | 4 | 43,6 |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 40,3 |
 | Paul George | dim. 04:00 | 3,5 | 39,5 |
-| Stephon Castle | dim. 02:00 | 3 | 39,1 |
 | Payton Pritchard | dim. 04:00 | 2 | 32,3 |
-| | | **16** | **188,9** |
+| Domantas Sabonis ✨ | dim. 04:00 | 3 | 30,8 |
+| Neemias Queta ✨ | dim. 04:00 | 2,5 | 28,8 |
+| Luka Garza | dim. 04:00 | 1,5 | 23,9 |
+| | | **12,5** | **149,8** |
 
 ### 🎯 Défi +7 · Payton Pritchard
 
@@ -90,13 +90,13 @@ Martin porte 54 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Olivier-Maxence Prosper | 20 | 21,1 | 50 % |
 | Luka Garza | 23 | 23,9 | 49 % |
 | Jordan Walsh | 20 | 20,1 | 46 % |
+| Sam Hauser | 25 | 22,3 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 27 923 essences, **5,2 €** espérés · palier 5 : 4,2 %
+📈 D'ici la fin du set : **42 💎**, 27 262 essences, **4,5 €** espérés · palier 5 : 3,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -136,20 +136,20 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | 1 | 🔵 1 équipe | 11 % |
 | 2 | 🔵 1 équipe | 21 % |
 | 3 | 🔵 1 équipe | 29 % |
-| 4 | 🔵 1 équipe | 37 % |
+| 4 | 🔵 1 équipe | 36 % |
 
 </details>
 
-### 👥 Squad · samedi 21 · 189 pts attendus
+### 👥 Squad · samedi 21 · 129 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | dim. 02:00 | 3,5 | 42,2 |
-| Ty Jerome | dim. 02:00 | 3 | 40,6 |
-| Stephon Castle | dim. 02:00 | 3 | 39,1 |
-| Ayo Dosunmu ✨ | dim. 02:00 | 3 | 36,8 |
-| Cedric Coward | dim. 02:00 | 3,5 | 36,5 |
-| | | **16** | **188,9** |
+| Payton Pritchard ✨ | dim. 04:00 | 2 | 33,9 |
+| Neemias Queta ✨ | dim. 04:00 | 2,5 | 28,8 |
+| Zach LaVine | dim. 04:00 | 2,5 | 26,2 |
+| Luka Garza | dim. 04:00 | 1,5 | 23,9 |
+| Baylor Scheierman | dim. 04:00 | 1,5 | 21,3 |
+| | | **10** | **128,9** |
 
 ### 🎯 Défi +7 · Payton Pritchard
 
@@ -159,13 +159,13 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Olivier-Maxence Prosper | 20 | 21,1 | 50 % |
 | Luka Garza | 23 | 23,9 | 49 % |
 | Jordan Walsh | 20 | 20,1 | 46 % |
+| Baylor Scheierman | 25 | 21,3 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **57 💎**, 24 848 essences, **11,9 €** espérés · palier 5 : 9,9 %
+📈 D'ici la fin du set : **57 💎**, 23 765 essences, **12,3 €** espérés · palier 5 : 9,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -202,23 +202,23 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 7,9 % |
+| 1 | 🔵 1 équipe | 7,8 % |
 | 2 | 🟡 attendre | 19 % |
 | 3 | 🟡 attendre | 27 % |
 | 4 | 🟡 attendre | 32 % |
 
 </details>
 
-### 👥 Squad · samedi 21 · 190 pts attendus
+### 👥 Squad · samedi 21 · 123 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | dim. 02:00 | 4 | 49,4 |
-| Jalen Brunson | dim. 01:30 | 4 | 42,7 |
-| Damian Lillard ✨ | dim. 01:30 | 3 | 36,0 |
-| Jaden McDaniels ✨ | dim. 02:00 | 3 | 35,9 |
 | Payton Pritchard | dim. 04:00 | 2 | 32,3 |
-| | | **16** | **189,9** |
+| Neemias Queta | dim. 04:00 | 2,5 | 27,4 |
+| Luka Garza | dim. 04:00 | 1,5 | 23,9 |
+| Sam Hauser | dim. 04:00 | 1,5 | 22,3 |
+| Keegan Murray ✨ | dim. 04:00 | 2 | 21,7 |
+| | | **9,5** | **122,8** |
 
 ### 🎯 Défi +7 · Payton Pritchard
 
@@ -228,13 +228,13 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Olivier-Maxence Prosper | 20 | 21,1 | 50 % |
 | Luka Garza | 23 | 23,9 | 49 % |
 | Jordan Walsh | 20 | 20,1 | 46 % |
+| Sam Hauser | 25 | 22,3 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 23 784 essences, **5,1 €** espérés · palier 5 : 4,8 %
+📈 D'ici la fin du set : **43 💎**, 22 659 essences, **5,6 €** espérés · palier 5 : 5,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
