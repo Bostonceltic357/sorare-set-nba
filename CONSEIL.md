@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 22 novembre à 18:31** · 35 soirs de match avant la fin du set
+Mis à jour **dimanche 22 novembre à 19:51** · 35 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 12 soirs résolus, 331 passages annoncés pour 361 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 22 novembre à 18:31** · 35 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 69 % | 🟡 attendre | 🔵 1 équipe · 24 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 69 % | 🟡 attendre | ⏳ garder · 24 % |
 | 👥 Squad | 197 pts | 195 pts | 196 pts |
 | 🎯 Défi +7 | Jones · 46 % | Jones · 46 % | Jones · 46 % |
 
@@ -20,9 +20,9 @@ Mis à jour **dimanche 22 novembre à 18:31** · 35 soirs de match avant la fin 
 | :-- | :-- | --: | --: | --: |
 | William | P2 · 1 libre + 3 en jeu | 47 | 10,4 € | 8,7 % |
 | Martin | P4 · 1 libre + 3 en jeu | 59 | 14,8 € | 12 % |
-| Marie | P5 · 4 libres | 46 | 76,7 € | 41 % |
+| Marie | P5 · 3 libres + 1 en jeu | 30 | 9,1 € | 8,1 % |
 
-Marie porte 75 % de l'espérance en euros des comptes.
+Martin porte 43 % de l'espérance en euros des comptes.
 
 ---
 
@@ -179,35 +179,24 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ### 🔥 Hot Streak · palier 5 (270 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
+**⏳ Le plan : rien de plus ce soir**
 
 **24 %** de passer le palier avec ce plan · plafond 24 % en jouant tout (4 équipes)
 
-Équipe 1 · 7,2 % · résultat lundi 23
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Victor Wembanyama | mar. 04:00 | 5 | 66,3 |
-| Jalen Johnson ✨ | dim. 21:30 | 3,5 | 46,6 |
-| James Harden ✨ | mar. 02:00 | 3 | 40,1 |
-| Joel Embiid ✨ | mar. 01:00 | 3 | 39,4 |
-| Kel'el Ware ✨ | mar. 01:30 | 1,5 | 30,5 |
-| | | **16** | **222,9** |
+⏳ 1 équipe déjà en jeu gardée : 6,2 % à elles seules, comprises dans le plan.
 
 Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Embiid, Sharpe, Ware (7,0 %) ; vendredi 27 → Wembanyama, Johnson, Embiid, Daniels, Ware (7,6 %) ; samedi 28 → Wembanyama, Johnson, Harden, Embiid, Ware (8,1 %).
-
-⚡ Option rapide, tout résolu cette nuit : 1,5 % avec 2 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 6,7 % |
-| 2 | 🔵 1 équipe | 13 % |
-| 3 | 🔵 1 équipe | 19 % |
-| 4 | 🔵 1 équipe | 24 % |
+| 1 | 🟡 attendre | 1,6 % |
+| 2 | 🟡 attendre | 3,1 % |
+| 3 | 🟡 attendre | 3,1 % |
+| 4 | 🟡 attendre | 3,1 % |
 
 </details>
 
@@ -220,7 +209,7 @@ Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Embiid, Sharpe, 
 | Dyson Daniels ✨ | dim. 21:30 | 3 | 38,8 |
 | Desmond Bane ✨ | lun. 01:00 | 3 | 38,2 |
 | AJ Dybantsa | lun. 01:00 | 2,5 | 29,8 |
-| | | **16** | **195,6** |
+| | | **16** | **195,7** |
 
 ### 🎯 Défi +7 · Tre Jones
 
@@ -236,7 +225,7 @@ Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Embiid, Sharpe, 
 
 </details>
 
-📈 D'ici la fin du set : **46 💎**, 15 682 essences, **76,7 €** espérés · palier 5 : 41 %
+📈 D'ici la fin du set : **30 💎**, 17 940 essences, **9,1 €** espérés · palier 5 : 8,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
