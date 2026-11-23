@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 23 novembre à 18:50** · 34 soirs de match avant la fin du set
+Mis à jour **mardi 24 novembre à 00:25** · 34 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 13 soirs résolus, 371 passages annoncés pour 389 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **lundi 23 novembre à 18:50** · 34 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 36 % | ⚪ tout est en jeu | ⏳ garder · 7,9 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 35 % | ⚪ tout est en jeu | ⏳ garder · 7,9 % |
 | 👥 Squad | 190 pts | 203 pts | 189 pts |
 | 🎯 Défi +7 | Hield · 52 % | Hield · 52 % | Hield · 52 % |
 
@@ -18,11 +18,11 @@ Mis à jour **lundi 23 novembre à 18:50** · 34 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 46 | 10,1 € | 7,4 % |
+| William | P3 · 3 libres + 1 en jeu | 47 | 9,4 € | 7,7 % |
 | Martin | P4 · 0 libre + 3 en jeu | 61 | 13,1 € | 11 % |
 | Marie | P5 · 3 libres + 1 en jeu | 34 | 8,0 € | 8,0 % |
 
-Martin porte 42 % de l'espérance en euros des comptes.
+Martin porte 43 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,29 +34,29 @@ Martin porte 42 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**36 %** de passer le palier avec ce plan · plafond 71 % en jouant tout (4 équipes)
+**35 %** de passer le palier avec ce plan · plafond 72 % en jouant tout (4 équipes)
 
 ⏳ 1 équipe déjà en jeu gardée : 24 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 15 % · résultat cette nuit
+Équipe 1 · 14 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Donovan Mitchell | mar. 02:00 | 4 | 42,9 |
-| LaMelo Ball ✨ | mar. 01:30 | 3,5 | 40,0 |
-| Jalen Smith ✨ | mar. 02:00 | 3 | 36,3 |
-| Jaden McDaniels ✨ | mar. 01:30 | 3 | 35,6 |
+| LaMelo Ball ✨ | mar. 01:30 | 3,5 | 39,9 |
+| Kevin Durant ✨ | mar. 02:30 | 3 | 35,6 |
+| Jaden McDaniels ✨ | mar. 01:30 | 3 | 35,5 |
 | Tyler Herro | mar. 01:30 | 2,5 | 32,0 |
-| | | **16** | **186,7** |
+| | | **16** | **185,9** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 16 % |
-| 2 | 🔵 1 équipe | 41 % |
-| 3 | 🔵 1 équipe | 59 % |
-| 4 | 🔵 1 équipe | 65 % |
+| 1 | 🟢 1 équipe | 14 % |
+| 2 | 🔵 1 équipe | 42 % |
+| 3 | 🔵 1 équipe | 60 % |
+| 4 | 🔵 1 équipe | 67 % |
 
 </details>
 
@@ -64,12 +64,12 @@ Martin porte 42 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | mar. 01:00 | 4 | 43,9 |
-| Naz Reid ✨ | mar. 01:00 | 3 | 39,6 |
+| Deni Avdija ✨ | mar. 01:00 | 4 | 44,0 |
+| Naz Reid ✨ | mar. 01:00 | 3 | 39,5 |
 | James Harden | mar. 02:00 | 3 | 39,0 |
-| Stephon Castle | mar. 04:00 | 3 | 37,6 |
-| Jalen Smith ✨ | mar. 02:00 | 3 | 36,3 |
-| | | **16** | **190,1** |
+| Stephon Castle | mar. 04:00 | 3 | 37,7 |
+| Kevin Durant ✨ | mar. 02:30 | 3 | 35,6 |
+| | | **16** | **189,8** |
 
 ### 🎯 Défi +7 · Buddy Hield
 
@@ -80,12 +80,12 @@ Martin porte 42 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Allen Graves | 20 | 21,4 | 50 % |
-| Tre Jones | 28 | 28,7 | 48 % |
-| Olivier-Maxence Prosper | 20 | 20,5 | 47 % |
+| Tre Jones | 28 | 28,6 | 48 % |
+| Olivier-Maxence Prosper | 20 | 20,4 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **46 💎**, 21 919 essences, **10,1 €** espérés · palier 5 : 7,4 %
+📈 D'ici la fin du set : **47 💎**, 21 153 essences, **9,4 €** espérés · palier 5 : 7,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
