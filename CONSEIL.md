@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 23 novembre à 02:55** · 35 soirs de match avant la fin du set
+Mis à jour **lundi 23 novembre à 09:56** · 35 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 12 soirs résolus, 334 passages annoncés pour 364 réels · correction appliquée (+0.07 écart-type)
+🎯 Fiabilité des chances : 12 soirs résolus, 344 passages annoncés pour 369 réels · correction appliquée (+0.07 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 64 % | ⚪ tout est en jeu | ⏳ garder · 17 % |
-| 👥 Squad | 190 pts | 202 pts | 207 pts |
-| 🎯 Défi +7 | Graves · 50 % | Graves · 50 % | Graves · 50 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 25 % | ⚪ tout est en jeu | ⏳ garder · 13 % |
+| 👥 Squad | 191 pts | 204 pts | 192 pts |
+| 🎯 Défi +7 | Hield · 53 % | Hield · 53 % | Hield · 53 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,74 +18,72 @@ Mis à jour **lundi 23 novembre à 02:55** · 35 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 1 libre + 2 en jeu | 46 | 9,3 € | 7,6 % |
-| Martin | P4 · 0 libre + 3 en jeu | 59 | 12,1 € | 10 % |
-| Marie | P5 · 3 libres + 1 en jeu | 35 | 10,2 € | 9,2 % |
+| William | P3 · 4 libres | 50 | 12,6 € | 9,1 % |
+| Martin | P4 · 0 libre + 3 en jeu | 62 | 14,2 € | 12 % |
+| Marie | P5 · 3 libres + 1 en jeu | 35 | 9,9 € | 8,6 % |
 
-Martin porte 38 % de l'espérance en euros des comptes.
+Martin porte 39 % de l'espérance en euros des comptes.
 
 ---
 
 ## 👤 William
 
-### 🔥 Hot Streak · palier 2 (180 pts)
+### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 4 vies libres
 
-**🟢 Le plan : 1 équipe ce soir**
+**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
 
-**64 %** de passer le palier avec ce plan · plafond 64 % en jouant tout (1 équipe)
+**25 %** de passer le palier avec ce plan · plafond 74 % en jouant tout (4 équipes)
 
-Équipe 1 · 64 % · résultat cette nuit
+Équipe 1 · 25 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | mar. 01:00 | 4 | 43,7 |
-| Naz Reid ✨ | mar. 01:00 | 3 | 40,6 |
-| James Harden | mar. 02:00 | 3 | 37,9 |
-| Stephon Castle | mar. 04:00 | 3 | 37,5 |
-| Kevin Durant ✨ | mar. 02:30 | 3 | 35,7 |
-| | | **16** | **195,5** |
-
-> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+| Deni Avdija ✨ | mar. 01:00 | 4 | 43,9 |
+| Naz Reid ✨ | mar. 01:00 | 3 | 39,7 |
+| James Harden | mar. 02:00 | 3 | 39,0 |
+| Stephon Castle | mar. 04:00 | 3 | 37,6 |
+| Joel Embiid | mar. 01:00 | 3 | 35,8 |
+| | | **16** | **196,0** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 64 % |
-| 2 | 🟢 2 équipes | 82 % |
-| 3 | 🔵 3 équipes | 92 % |
-| 4 | 🔵 4 équipes | 95 % |
+| 1 | 🟢 1 équipe | 25 % |
+| 2 | 🟢 1 équipe | 48 % |
+| 3 | 🔵 2 équipes | 59 % |
+| 4 | 🟢 2 équipes | 69 % |
 
 </details>
 
-### 👥 Squad · lundi 23 · 190 pts attendus
+### 👥 Squad · lundi 23 · 191 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | mar. 01:00 | 4 | 43,7 |
-| Naz Reid ✨ | mar. 01:00 | 3 | 40,6 |
-| James Harden | mar. 02:00 | 3 | 37,9 |
-| Stephon Castle | mar. 04:00 | 3 | 37,5 |
-| Kevin Durant ✨ | mar. 02:30 | 3 | 35,7 |
-| | | **16** | **190,0** |
+| Deni Avdija ✨ | mar. 01:00 | 4 | 43,9 |
+| Naz Reid ✨ | mar. 01:00 | 3 | 39,7 |
+| James Harden | mar. 02:00 | 3 | 39,0 |
+| Stephon Castle | mar. 04:00 | 3 | 37,6 |
+| Jalen Smith ✨ | mar. 02:00 | 3 | 36,3 |
+| | | **16** | **190,9** |
 
-### 🎯 Défi +7 · Allen Graves
+### 🎯 Défi +7 · Buddy Hield
 
-**50 %** de réussir · objectif **20 pts** (L10 10) · projeté 21,5 · mar. 01:30 vs Milwaukee Bucks
+**53 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,2 · mar. 02:00 vs Cleveland Cavaliers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tre Jones | 28 | 28,9 | 49 % |
-| Olivier-Maxence Prosper | 20 | 20,7 | 49 % |
-| Coby White | 25 | 25,8 | 48 % |
+| Allen Graves | 20 | 21,5 | 51 % |
+| Tre Jones | 28 | 28,7 | 48 % |
+| Olivier-Maxence Prosper | 20 | 20,5 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **46 💎**, 24 606 essences, **9,3 €** espérés · palier 5 : 7,6 %
+📈 D'ici la fin du set : **50 💎**, 20 701 essences, **12,6 €** espérés · palier 5 : 9,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -114,32 +112,32 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · lundi 23 · 202 pts attendus
+### 👥 Squad · lundi 23 · 204 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | mar. 02:00 | 4 | 49,9 |
-| Scottie Barnes ✨ | mar. 01:30 | 4 | 48,6 |
-| Ty Jerome | mar. 01:00 | 3 | 39,7 |
-| James Harden | mar. 02:00 | 3 | 37,9 |
-| Tre Jones ✨ | mar. 02:00 | 2 | 31,8 |
-| | | **16** | **202,0** |
+| Donovan Mitchell ✨ | mar. 02:00 | 4 | 51,4 |
+| Scottie Barnes ✨ | mar. 01:30 | 4 | 48,7 |
+| James Harden | mar. 02:00 | 3 | 39,0 |
+| Ty Jerome | mar. 01:00 | 3 | 38,9 |
+| Tre Jones ✨ | mar. 02:00 | 2 | 31,5 |
+| | | **16** | **203,8** |
 
-### 🎯 Défi +7 · Allen Graves
+### 🎯 Défi +7 · Buddy Hield
 
-**50 %** de réussir · objectif **20 pts** (L10 10) · projeté 21,5 · mar. 01:30 vs Milwaukee Bucks
+**53 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,2 · mar. 02:00 vs Cleveland Cavaliers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tre Jones | 28 | 28,9 | 49 % |
-| Olivier-Maxence Prosper | 20 | 20,7 | 49 % |
-| Coby White | 25 | 25,8 | 48 % |
+| Allen Graves | 20 | 21,5 | 51 % |
+| Tre Jones | 28 | 28,7 | 48 % |
+| Olivier-Maxence Prosper | 20 | 20,5 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 26 027 essences, **12,1 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **62 💎**, 26 277 essences, **14,2 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -168,49 +166,49 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**17 %** de passer le palier avec ce plan · plafond 17 % en jouant tout (4 équipes)
+**13 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 0,8 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 0,9 % à elles seules, comprises dans le plan.
 
-Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Embiid, Sharpe, Ware (6,7 %) ; vendredi 27 → Wembanyama, Johnson, Embiid, Daniels, Ware (7,7 %) ; samedi 28 → Wembanyama, Johnson, Daniels, Harden, Ware (7,7 %).
+Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Embiid, Sharpe, Ware (4,6 %) ; vendredi 27 → Wembanyama, Johnson, Embiid, Daniels, Ware (5,5 %) ; samedi 28 → Wembanyama, Johnson, Daniels, Harden, Ware (5,3 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 1,7 % |
-| 2 | 🟡 attendre | 1,7 % |
-| 3 | 🟡 attendre | 1,7 % |
-| 4 | 🟡 attendre | 1,7 % |
+| 1 | 🟡 attendre | 1,5 % |
+| 2 | 🟡 attendre | 2,8 % |
+| 3 | 🟡 attendre | 2,8 % |
+| 4 | 🟡 attendre | 2,8 % |
 
 </details>
 
-### 👥 Squad · lundi 23 · 207 pts attendus
+### 👥 Squad · lundi 23 · 192 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | mar. 04:00 | 5 | 65,9 |
+| Alperen Şengün | mar. 02:30 | 4 | 44,5 |
+| James Harden ✨ | mar. 02:00 | 3 | 40,9 |
 | Immanuel Quickley ✨ | mar. 01:30 | 3,5 | 40,5 |
-| James Harden ✨ | mar. 02:00 | 3 | 39,8 |
-| Joel Embiid ✨ | mar. 01:00 | 3 | 39,2 |
-| Coby White ✨ | mar. 01:00 | 1,5 | 28,3 |
-| | | **16** | **207,1** |
+| Joel Embiid ✨ | mar. 01:00 | 3 | 39,4 |
+| Matas Buzelis ✨ | mar. 02:00 | 2,5 | 32,4 |
+| | | **16** | **191,7** |
 
-### 🎯 Défi +7 · Allen Graves
+### 🎯 Défi +7 · Buddy Hield
 
-**50 %** de réussir · objectif **20 pts** (L10 10) · projeté 21,5 · mar. 01:30 vs Milwaukee Bucks
+**53 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,2 · mar. 02:00 vs Cleveland Cavaliers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tre Jones | 28 | 28,9 | 49 % |
-| Olivier-Maxence Prosper | 20 | 20,7 | 49 % |
-| Coby White | 25 | 25,8 | 48 % |
+| Allen Graves | 20 | 21,5 | 51 % |
+| Tre Jones | 28 | 28,7 | 48 % |
+| Olivier-Maxence Prosper | 20 | 20,5 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 19 881 essences, **10,2 €** espérés · palier 5 : 9,2 %
+📈 D'ici la fin du set : **35 💎**, 20 003 essences, **9,9 €** espérés · palier 5 : 8,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -231,4 +229,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 2311 cas (163 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 2384 cas (168 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
