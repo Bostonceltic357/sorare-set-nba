@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 24 novembre à 06:28** · 34 soirs de match avant la fin du set
+Mis à jour **mardi 24 novembre à 11:15** · 34 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 14 soirs résolus, 396 passages annoncés pour 420 réels · correction appliquée (+0.07 écart-type)
+🎯 Fiabilité des chances : 14 soirs résolus, 403 passages annoncés pour 428 réels · correction appliquée (+0.07 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 16 % | ⚪ tout est en jeu | 🟡 attendre |
-| 👥 Squad | 180 pts | 188 pts | 181 pts |
+| 🔥 Hot Streak | 🔵 1 équipe · 56 % | 🟢 1 équipe · 90 % | 🟡 attendre |
+| 👥 Squad | 180 pts | 188 pts | 182 pts |
 | 🎯 Défi +7 | Garza · 40 % | Garza · 40 % | Garza · 40 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mardi 24 novembre à 06:28** · 34 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 45 | 7,7 € | 5,7 % |
-| Martin | P4 · 0 libre + 2 en jeu | 56 | 12,2 € | 9,9 % |
-| Marie | P5 · 3 libres | 31 | 54,6 € | 29 % |
+| William | P3 · 3 libres | 49 | 7,9 € | 7,2 % |
+| Martin | P1 · 1 libre + 3 en jeu | 59 | 12,8 € | 10 % |
+| Marie | P5 · 3 libres | 31 | 47,5 € | 28 % |
 
-Marie porte 73 % de l'espérance en euros des comptes.
+Marie porte 70 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,33 +30,35 @@ Marie porte 73 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 3 vies libres
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**16 %** de passer le palier avec ce plan · plafond 64 % en jouant tout (3 équipes)
+**56 %** de passer le palier avec ce plan · plafond 70 % en jouant tout (3 équipes)
 
-Équipe 1 · 16 % · résultat cette nuit
+Équipe 1 · 35 % · résultat mercredi 25
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mer. 02:00 | 4,5 | 48,6 |
-| Kyrie Irving ✨ | mer. 04:00 | 4 | 44,0 |
-| Paul George | mer. 02:00 | 3,5 | 38,1 |
-| Cameron Johnson ✨ | mer. 04:00 | 2 | 29,0 |
-| Aaron Gordon ✨ | mer. 04:00 | 2 | 26,3 |
-| | | **16** | **186,1** |
+| Ty Jerome ✨ | jeu. 02:00 | 3 | 43,2 |
+| Stephon Castle | jeu. 04:00 | 3 | 40,3 |
+| Brandon Miller ✨ | jeu. 01:00 | 3 | 39,0 |
+| Brandin Podziemski ✨ | jeu. 04:00 | 2,5 | 35,3 |
+| | | **16** | **206,5** |
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+Ensuite, si rien n'est passé : vendredi 27 → Johnson, Avdija, Jerome, Castle, Podziemski (39 %).
+
+⚡ Option rapide, tout résolu cette nuit : 24 % avec 3 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 28 % |
-| 2 | 🔵 1 équipe | 41 % |
-| 3 | 🔵 1 équipe | 59 % |
-| 4 | 🔵 1 équipe | 71 % |
+| 1 | 🔵 1 équipe | 34 % |
+| 2 | 🔵 2 équipes | 48 % |
+| 3 | 🔵 2 équipes | 65 % |
+| 4 | 🔵 2 équipes | 78 % |
 
 </details>
 
@@ -65,11 +67,11 @@ Marie porte 73 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mer. 02:00 | 4,5 | 48,6 |
-| Kyrie Irving ✨ | mer. 04:00 | 4 | 44,0 |
+| Kyrie Irving ✨ | mer. 04:00 | 4 | 44,1 |
 | Paul George | mer. 02:00 | 3,5 | 38,1 |
 | Cameron Johnson ✨ | mer. 04:00 | 2 | 29,0 |
 | Aaron Gordon ✨ | mer. 04:00 | 2 | 26,3 |
-| | | **16** | **180,1** |
+| | | **16** | **180,4** |
 
 ### 🎯 Défi +7 · Luka Garza
 
@@ -79,13 +81,13 @@ Marie porte 73 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Marvin Bagley III | 20 | 16,6 | 34 % |
-| Neemias Queta | 32 | 28,8 | 34 % |
+| Neemias Queta | 32 | 28,8 | 35 % |
+| Marvin Bagley III | 20 | 16,6 | 35 % |
 | Aaron Gordon | 29 | 25,1 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 20 962 essences, **7,7 €** espérés · palier 5 : 5,7 %
+📈 D'ici la fin du set : **49 💎**, 20 213 essences, **7,9 €** espérés · palier 5 : 7,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -108,11 +110,37 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ## 👤 Martin
 
-### 🔥 Hot Streak · palier 4 (240 pts)
+### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**🟢 Le plan : 1 équipe ce soir**
+
+**90 %** de passer le palier avec ce plan · plafond 94 % en jouant tout (1 équipe)
+
+Équipe 1 · 91 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Nikola Jokić | mer. 04:00 | 5 | 56,7 |
+| Jayson Tatum ✨ | mer. 02:00 | 4,5 | 50,0 |
+| Neemias Queta ✨ | mer. 02:00 | 2,5 | 30,3 |
+| Aaron Gordon ✨ | mer. 04:00 | 2 | 30,1 |
+| Cameron Johnson ✨ | mer. 04:00 | 2 | 26,5 |
+| | | **16** | **193,6** |
+
+> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🟢 1 équipe | 90 % |
+| 2 | 🟢 2 équipes | 98 % |
+| 3 | 🟢 3 équipes | 99 % |
+| 4 | 🟢 3 équipes | 100 % |
+
+</details>
 
 ### 👥 Squad · mardi 24 · 188 pts attendus
 
@@ -120,10 +148,10 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | :-- | :-- | --: | --: |
 | Nikola Jokić | mer. 04:00 | 5 | 56,7 |
 | Jayson Tatum ✨ | mer. 02:00 | 4,5 | 50,0 |
-| Neemias Queta ✨ | mer. 02:00 | 2,5 | 30,2 |
+| Neemias Queta ✨ | mer. 02:00 | 2,5 | 30,3 |
 | Aaron Gordon ✨ | mer. 04:00 | 2 | 30,1 |
 | Cameron Johnson ✨ | mer. 04:00 | 2 | 26,5 |
-| | | **16** | **187,8** |
+| | | **16** | **188,0** |
 
 ### 🎯 Défi +7 · Luka Garza
 
@@ -133,13 +161,13 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Marvin Bagley III | 20 | 16,6 | 34 % |
-| Neemias Queta | 32 | 28,8 | 34 % |
+| Neemias Queta | 32 | 28,8 | 35 % |
+| Marvin Bagley III | 20 | 16,6 | 35 % |
 | Aaron Gordon | 29 | 25,1 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **56 💎**, 23 934 essences, **12,2 €** espérés · palier 5 : 9,9 %
+📈 D'ici la fin du set : **59 💎**, 27 250 essences, **12,8 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -168,7 +196,7 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 3 vies gardées
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 4,8 % en jouant tout (3 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 4,9 % en jouant tout (3 équipes)
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -181,16 +209,16 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 </details>
 
-### 👥 Squad · mardi 24 · 181 pts attendus
+### 👥 Squad · mardi 24 · 182 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | mer. 04:00 | 4 | 46,9 |
+| Cooper Flagg ✨ | mer. 04:00 | 4 | 47,0 |
 | Jayson Tatum | mer. 02:00 | 4,5 | 45,5 |
-| Desmond Bane ✨ | mer. 01:00 | 3 | 35,9 |
+| Desmond Bane ✨ | mer. 01:00 | 3 | 35,8 |
 | Aaron Gordon ✨ | mer. 04:00 | 2 | 30,1 |
 | Neemias Queta | mer. 02:00 | 2,5 | 28,8 |
-| | | **16** | **181,3** |
+| | | **16** | **181,6** |
 
 ### 🎯 Défi +7 · Luka Garza
 
@@ -200,13 +228,13 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Marvin Bagley III | 20 | 16,6 | 34 % |
-| Neemias Queta | 32 | 28,8 | 34 % |
+| Neemias Queta | 32 | 28,8 | 35 % |
+| Marvin Bagley III | 20 | 16,6 | 35 % |
 | Aaron Gordon | 29 | 25,1 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 11 955 essences, **54,6 €** espérés · palier 5 : 29 %
+📈 D'ici la fin du set : **31 💎**, 11 837 essences, **47,5 €** espérés · palier 5 : 28 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -227,4 +255,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 2515 cas (174 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 2530 cas (175 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
