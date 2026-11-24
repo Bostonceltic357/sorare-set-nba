@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 24 novembre à 00:25** · 34 soirs de match avant la fin du set
+Mis à jour **mardi 24 novembre à 00:55** · 34 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 13 soirs résolus, 371 passages annoncés pour 389 réels · correction appliquée (+0.06 écart-type)
 
