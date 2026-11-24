@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 24 novembre à 00:55** · 34 soirs de match avant la fin du set
+Mis à jour **mardi 24 novembre à 05:02** · 34 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 13 soirs résolus, 371 passages annoncés pour 389 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mardi 24 novembre à 00:55** · 34 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 35 % | ⚪ tout est en jeu | ⏳ garder · 7,9 % |
-| 👥 Squad | 190 pts | 203 pts | 189 pts |
-| 🎯 Défi +7 | Hield · 52 % | Hield · 52 % | Hield · 52 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 16 % | ⚪ tout est en jeu | ⏳ garder · < 0,1 % |
+| 👥 Squad | 179 pts | 187 pts | 181 pts |
+| 🎯 Défi +7 | Garza · 40 % | Garza · 40 % | Garza · 40 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 24 novembre à 00:55** · 34 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 47 | 9,4 € | 7,7 % |
-| Martin | P4 · 0 libre + 3 en jeu | 61 | 13,1 € | 11 % |
-| Marie | P5 · 3 libres + 1 en jeu | 34 | 8,0 € | 8,0 % |
+| William | P3 · 3 libres + 1 en jeu | 41 | 6,1 € | 5,4 % |
+| Martin | P4 · 0 libre + 2 en jeu | 55 | 9,8 € | 8,5 % |
+| Marie | P5 · 3 libres + 1 en jeu | 30 | 5,8 € | 5,2 % |
 
-Martin porte 43 % de l'espérance en euros des comptes.
+Martin porte 45 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,58 +34,58 @@ Martin porte 43 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**35 %** de passer le palier avec ce plan · plafond 72 % en jouant tout (4 équipes)
+**16 %** de passer le palier avec ce plan · plafond 62 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 24 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : < 0,1 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 14 % · résultat cette nuit
+Équipe 1 · 16 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell | mar. 02:00 | 4 | 42,9 |
-| LaMelo Ball ✨ | mar. 01:30 | 3,5 | 39,9 |
-| Kevin Durant ✨ | mar. 02:30 | 3 | 35,6 |
-| Jaden McDaniels ✨ | mar. 01:30 | 3 | 35,5 |
-| Tyler Herro | mar. 01:30 | 2,5 | 32,0 |
-| | | **16** | **185,9** |
+| Anthony Davis ✨ | mer. 02:00 | 4,5 | 48,6 |
+| Kyrie Irving ✨ | mer. 04:00 | 4 | 44,0 |
+| Paul George | mer. 02:00 | 3,5 | 38,1 |
+| Cameron Johnson ✨ | mer. 04:00 | 2 | 29,0 |
+| Aaron Gordon ✨ | mer. 04:00 | 2 | 26,3 |
+| | | **16** | **186,0** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 14 % |
-| 2 | 🔵 1 équipe | 42 % |
-| 3 | 🔵 1 équipe | 60 % |
-| 4 | 🔵 1 équipe | 67 % |
+| 1 | 🟢 1 équipe | 16 % |
+| 2 | 🔵 1 équipe | 40 % |
+| 3 | 🔵 1 équipe | 59 % |
+| 4 | 🔵 1 équipe | 66 % |
 
 </details>
 
-### 👥 Squad · lundi 23 · 190 pts attendus
+### 👥 Squad · mardi 24 · 179 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | mar. 01:00 | 4 | 44,0 |
-| Naz Reid ✨ | mar. 01:00 | 3 | 39,5 |
-| James Harden | mar. 02:00 | 3 | 39,0 |
-| Stephon Castle | mar. 04:00 | 3 | 37,7 |
-| Kevin Durant ✨ | mar. 02:30 | 3 | 35,6 |
-| | | **16** | **189,8** |
+| Anthony Davis ✨ | mer. 02:00 | 4,5 | 48,6 |
+| Kyrie Irving ✨ | mer. 04:00 | 4 | 44,0 |
+| Paul George | mer. 02:00 | 3,5 | 38,1 |
+| Cameron Johnson ✨ | mer. 04:00 | 2 | 29,0 |
+| Aaron Gordon ✨ | mer. 04:00 | 2 | 26,3 |
+| | | **16** | **179,5** |
 
-### 🎯 Défi +7 · Buddy Hield
+### 🎯 Défi +7 · Luka Garza
 
-**52 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,2 · mar. 02:00 vs Cleveland Cavaliers
+**40 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,5 · mer. 02:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Allen Graves | 20 | 21,4 | 50 % |
-| Tre Jones | 28 | 28,6 | 48 % |
-| Olivier-Maxence Prosper | 20 | 20,4 | 47 % |
+| Neemias Queta | 32 | 28,8 | 34 % |
+| Marvin Bagley III | 20 | 16,6 | 34 % |
+| Aaron Gordon | 29 | 25,1 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 21 153 essences, **9,4 €** espérés · palier 5 : 7,7 %
+📈 D'ici la fin du set : **41 💎**, 19 767 essences, **6,1 €** espérés · palier 5 : 5,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -110,36 +110,36 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 0 vie libre · ⏳ 3 équipes déjà en jeu
+❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · lundi 23 · 203 pts attendus
+### 👥 Squad · mardi 24 · 187 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | mar. 02:00 | 4 | 51,4 |
-| Scottie Barnes ✨ | mar. 01:30 | 4 | 48,6 |
-| James Harden | mar. 02:00 | 3 | 39,0 |
-| Ty Jerome | mar. 01:00 | 3 | 38,8 |
-| Tre Jones ✨ | mar. 02:00 | 2 | 31,5 |
-| | | **16** | **202,9** |
+| Nikola Jokić | mer. 04:00 | 5 | 56,6 |
+| Jayson Tatum ✨ | mer. 02:00 | 4,5 | 50,0 |
+| Neemias Queta ✨ | mer. 02:00 | 2,5 | 30,2 |
+| Aaron Gordon ✨ | mer. 04:00 | 2 | 30,1 |
+| Cameron Johnson ✨ | mer. 04:00 | 2 | 26,5 |
+| | | **16** | **187,1** |
 
-### 🎯 Défi +7 · Buddy Hield
+### 🎯 Défi +7 · Luka Garza
 
-**52 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,2 · mar. 02:00 vs Cleveland Cavaliers
+**40 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,5 · mer. 02:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Allen Graves | 20 | 21,4 | 50 % |
-| Tre Jones | 28 | 28,7 | 48 % |
-| Olivier-Maxence Prosper | 20 | 20,5 | 47 % |
+| Neemias Queta | 32 | 28,8 | 34 % |
+| Marvin Bagley III | 20 | 16,6 | 34 % |
+| Aaron Gordon | 29 | 25,1 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **61 💎**, 26 487 essences, **13,1 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **55 💎**, 23 966 essences, **9,8 €** espérés · palier 5 : 8,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -166,51 +166,49 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
+**⏳ Le plan : rien de plus ce soir** · 3 vies gardées
 
-**7,9 %** de passer le palier avec ce plan · plafond 9,0 % en jouant tout (4 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 4,2 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 1,0 % à elles seules, comprises dans le plan.
-
-Ensuite, si rien n'est passé : mardi 24 → Wembanyama, Flagg, Johnson, White, Gordon (4,0 %) ; samedi 28 → Wembanyama, Johnson, Daniels, Harden, White (4,2 %).
+⏳ 1 équipe déjà en jeu gardée : < 0,1 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 1,4 % |
-| 2 | 🟡 attendre | 2,8 % |
-| 3 | 🟡 attendre | 2,8 % |
-| 4 | 🟡 attendre | 2,8 % |
+| 1 | 🔵 1 équipe | 1,2 % |
+| 2 | 🔵 1 équipe | 2,7 % |
+| 3 | 🔵 1 équipe | 2,7 % |
+| 4 | 🔵 1 équipe | 2,7 % |
 
 </details>
 
-### 👥 Squad · lundi 23 · 189 pts attendus
+### 👥 Squad · mardi 24 · 181 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Alperen Şengün | mar. 02:30 | 4 | 44,5 |
-| James Harden ✨ | mar. 02:00 | 3 | 40,9 |
-| Immanuel Quickley ✨ | mar. 01:30 | 3,5 | 40,4 |
-| Damian Lillard ✨ | mar. 01:00 | 3 | 36,9 |
-| Matas Buzelis ✨ | mar. 02:00 | 2,5 | 32,4 |
-| | | **16** | **188,6** |
+| Cooper Flagg ✨ | mer. 04:00 | 4 | 47,0 |
+| Jayson Tatum | mer. 02:00 | 4,5 | 45,5 |
+| Desmond Bane ✨ | mer. 01:00 | 3 | 35,9 |
+| Aaron Gordon ✨ | mer. 04:00 | 2 | 30,1 |
+| Neemias Queta | mer. 02:00 | 2,5 | 28,8 |
+| | | **16** | **180,8** |
 
-### 🎯 Défi +7 · Buddy Hield
+### 🎯 Défi +7 · Luka Garza
 
-**52 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,2 · mar. 02:00 vs Cleveland Cavaliers
+**40 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,5 · mer. 02:00 @ Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Allen Graves | 20 | 21,4 | 50 % |
-| Tre Jones | 28 | 28,7 | 48 % |
-| Olivier-Maxence Prosper | 20 | 20,5 | 47 % |
+| Neemias Queta | 32 | 28,8 | 34 % |
+| Marvin Bagley III | 20 | 16,6 | 34 % |
+| Aaron Gordon | 29 | 25,1 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 20 252 essences, **8,0 €** espérés · palier 5 : 8,0 %
+📈 D'ici la fin du set : **30 💎**, 21 395 essences, **5,8 €** espérés · palier 5 : 5,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -231,4 +229,4 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 2384 cas (168 absences au match suivant, hors 2.5 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 2503 cas (172 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
