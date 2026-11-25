@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 25 novembre à 21:42** · 32 soirs de match avant la fin du set
+Mis à jour **mercredi 25 novembre à 22:25** · 32 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 15 soirs résolus, 435 passages annoncés pour 465 réels · correction appliquée (+0.08 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **mercredi 25 novembre à 21:42** · 32 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 35 % | 🟢 2 équipes · 88 % | 🟡 attendre |
-| 👥 Squad | 198 pts | 198 pts | 192 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 35 % | 🟢 2 équipes · 91 % | 🟡 attendre |
+| 👥 Squad | 198 pts | 203 pts | 202 pts |
 | 🎯 Défi +7 | McLaughlin · 63 % | McLaughlin · 63 % | McLaughlin · 63 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mercredi 25 novembre à 21:42** · 32 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres + 1 en jeu | 51 | 11,4 € | 8,8 % |
-| Martin | P2 · 4 libres | 62 | 15,1 € | 10 % |
-| Marie | P5 · 3 libres | 32 | 49,9 € | 29 % |
+| William | P3 · 2 libres + 1 en jeu | 51 | 10,6 € | 8,6 % |
+| Martin | P2 · 4 libres | 63 | 11,5 € | 9,4 % |
+| Marie | P5 · 3 libres | 33 | 49,5 € | 30 % |
 
-Marie porte 65 % de l'espérance en euros des comptes.
+Marie porte 69 % de l'espérance en euros des comptes.
 
 ---
 
@@ -54,7 +54,7 @@ Marie porte 65 % de l'espérance en euros des comptes.
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 35 % |
-| 2 | 🔵 2 équipes | 52 % |
+| 2 | 🔵 2 équipes | 51 % |
 | 3 | 🔵 2 équipes | 70 % |
 | 4 | 🔵 2 équipes | 78 % |
 
@@ -68,12 +68,12 @@ Marie porte 65 % de l'espérance en euros des comptes.
 | Ty Jerome ✨ | jeu. 02:00 | 3 | 43,2 |
 | Naz Reid ✨ | jeu. 01:00 | 3 | 41,4 |
 | Brandon Miller ✨ | jeu. 01:00 | 3 | 38,4 |
-| Isaiah Hartenstein ✨ | jeu. 01:30 | 2,5 | 34,6 |
+| Isaiah Hartenstein ✨ | jeu. 01:30 | 2,5 | 34,5 |
 | | | **16** | **198,2** |
 
 ### 🎯 Défi +7 · Jordan McLaughlin
 
-**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 22,6 · jeu. 04:00 @ Portland Trail Blazers
+**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 22,7 · jeu. 04:00 @ Portland Trail Blazers
 
 <details><summary>Autres candidats</summary>
 
@@ -85,7 +85,7 @@ Marie porte 65 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **51 💎**, 20 050 essences, **11,4 €** espérés · palier 5 : 8,8 %
+📈 D'ici la fin du set : **51 💎**, 20 083 essences, **10,6 €** espérés · palier 5 : 8,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -114,55 +114,55 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **🟢 Le plan : 2 équipes ce soir · 2 vies gardées**
 
-**88 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**91 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 55 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 01:30 | 5 | 47,7 |
-| LaMelo Ball ✨ | jeu. 01:30 | 3,5 | 40,1 |
-| Miles Bridges ✨ | jeu. 02:30 | 3 | 38,1 |
-| Brandon Miller ✨ | jeu. 01:00 | 3 | 36,6 |
-| Coby White | jeu. 01:00 | 1,5 | 26,8 |
-| | | **16** | **189,3** |
-
-Équipe 2 · 73 % · résultat cette nuit
+Équipe 1 · 78 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | jeu. 01:30 | 4 | 46,4 |
-| Davion Mitchell ✨ | mer. 23:00 | 3,5 | 41,2 |
+| Giannis Antetokounmpo | mer. 23:00 | 5 | 57,5 |
+| Donovan Mitchell ✨ | jeu. 01:30 | 4 | 46,3 |
 | Ty Jerome | jeu. 02:00 | 3 | 41,1 |
-| Jaden McDaniels ✨ | jeu. 01:30 | 3 | 37,3 |
 | Amen Thompson ✨ | jeu. 02:30 | 2,5 | 36,3 |
-| | | **16** | **202,3** |
+| Coby White | jeu. 01:00 | 1,5 | 26,8 |
+| | | **16** | **208,0** |
+
+Équipe 2 · 60 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Davion Mitchell ✨ | mer. 23:00 | 3,5 | 41,2 |
+| LaMelo Ball ✨ | jeu. 01:30 | 3,5 | 40,0 |
+| Miles Bridges ✨ | jeu. 02:30 | 3 | 38,1 |
+| Jaden McDaniels ✨ | jeu. 01:30 | 3 | 37,2 |
+| Brandon Miller ✨ | jeu. 01:00 | 3 | 36,6 |
+| | | **16** | **193,1** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 73 % |
-| 2 | 🟢 2 équipes | 86 % |
-| 3 | 🟢 2 équipes | 96 % |
-| 4 | 🟢 3 équipes | 98 % |
+| 1 | 🟢 1 équipe | 78 % |
+| 2 | 🟢 2 équipes | 91 % |
+| 3 | 🟢 2 équipes | 98 % |
+| 4 | 🟢 3 équipes | 99 % |
 
 </details>
 
-### 👥 Squad · mercredi 25 · 198 pts attendus
+### 👥 Squad · mercredi 25 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | jeu. 01:30 | 4 | 46,4 |
-| Davion Mitchell ✨ | mer. 23:00 | 3,5 | 41,2 |
+| Giannis Antetokounmpo | mer. 23:00 | 5 | 57,5 |
+| Donovan Mitchell ✨ | jeu. 01:30 | 4 | 46,3 |
 | Ty Jerome | jeu. 02:00 | 3 | 41,1 |
-| Miles Bridges ✨ | jeu. 02:30 | 3 | 38,1 |
 | Amen Thompson ✨ | jeu. 02:30 | 2,5 | 36,3 |
-| | | **16** | **198,2** |
+| Coby White | jeu. 01:00 | 1,5 | 26,8 |
+| | | **16** | **202,9** |
 
 ### 🎯 Défi +7 · Jordan McLaughlin
 
-**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 22,6 · jeu. 04:00 @ Portland Trail Blazers
+**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 22,7 · jeu. 04:00 @ Portland Trail Blazers
 
 <details><summary>Autres candidats</summary>
 
@@ -174,7 +174,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **62 💎**, 26 213 essences, **15,1 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **63 💎**, 26 182 essences, **11,5 €** espérés · palier 5 : 9,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -202,35 +202,35 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir**
 
-**11 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (3 équipes)
+**12 %** de passer le palier avec ce plan · plafond 12 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : vendredi 27 → Wembanyama, Johnson, Jerome, McDaniels, White (4,3 %) ; dimanche 29 → Wembanyama, Johnson, Jerome, Lillard, Hendricks (4,2 %) ; lundi 30 → Wembanyama, Johnson, Daniels, Mitchell, White (5,1 %).
+Ensuite, si rien n'est passé : vendredi 27 → Wembanyama, Johnson, Jerome, McDaniels, Hendricks (3,9 %) ; samedi 28 → Wembanyama, Johnson, Jerome, Lillard, White (4,5 %) ; lundi 30 → Wembanyama, Antetokounmpo, Johnson, White, McLaughlin (6,3 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 3,1 % |
-| 2 | 🟡 attendre | 8,2 % |
-| 3 | 🟡 attendre | 11 % |
-| 4 | 🟡 attendre | 8,2 % |
+| 1 | 🟡 attendre | 3,4 % |
+| 2 | 🟡 attendre | 9,2 % |
+| 3 | 🟡 attendre | 12 % |
+| 4 | 🟡 attendre | 9,2 % |
 
 </details>
 
-### 👥 Squad · mercredi 25 · 192 pts attendus
+### 👥 Squad · mercredi 25 · 202 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 01:30 | 5 | 47,7 |
+| Giannis Antetokounmpo | mer. 23:00 | 5 | 57,5 |
 | Ty Jerome ✨ | jeu. 02:00 | 3 | 43,2 |
 | Davion Mitchell ✨ | mer. 23:00 | 3,5 | 39,3 |
 | Naz Reid | jeu. 01:00 | 3 | 37,6 |
-| Coby White ✨ | jeu. 01:00 | 1,5 | 29,5 |
-| | | **16** | **192,4** |
+| Coby White ✨ | jeu. 01:00 | 1,5 | 29,4 |
+| | | **16** | **202,1** |
 
 ### 🎯 Défi +7 · Jordan McLaughlin
 
-**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 22,6 · jeu. 04:00 @ Portland Trail Blazers
+**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 22,7 · jeu. 04:00 @ Portland Trail Blazers
 
 <details><summary>Autres candidats</summary>
 
@@ -242,7 +242,7 @@ Ensuite, si rien n'est passé : vendredi 27 → Wembanyama, Johnson, Jerome, McD
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 12 095 essences, **49,9 €** espérés · palier 5 : 29 %
+📈 D'ici la fin du set : **33 💎**, 12 367 essences, **49,5 €** espérés · palier 5 : 30 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
