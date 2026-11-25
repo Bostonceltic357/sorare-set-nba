@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 24 novembre à 21:33** · 33 soirs de match avant la fin du set
+Mis à jour **mercredi 25 novembre à 01:25** · 33 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 14 soirs résolus, 408 passages annoncés pour 431 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **mardi 24 novembre à 21:33** · 33 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 17 % | 🟢 1 équipe · 91 % | 🟡 attendre |
-| 👥 Squad | 180 pts | 188 pts | 182 pts |
+| 🔥 Hot Streak | 🔵 1 équipe · 55 % | 🟢 1 équipe · 91 % | 🟡 attendre |
+| 👥 Squad | 181 pts | 188 pts | 177 pts |
 | 🎯 Défi +7 | Garza · 40 % | Garza · 40 % | Garza · 40 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mardi 24 novembre à 21:33** · 33 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres | 48 | 9,3 € | 7,0 % |
-| Martin | P1 · 1 libre + 3 en jeu | 58 | 11,7 € | 9,4 % |
-| Marie | P5 · 3 libres | 31 | 53,1 € | 29 % |
+| William | P3 · 2 libres + 1 en jeu | 48 | 10,2 € | 7,5 % |
+| Martin | P1 · 1 libre + 3 en jeu | 58 | 11,3 € | 10 % |
+| Marie | P5 · 3 libres | 31 | 48,1 € | 28 % |
 
-Marie porte 72 % de l'espérance en euros des comptes.
+Marie porte 69 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,35 +30,41 @@ Marie porte 72 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres
+❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🔵 Le plan : 1 équipe ce soir**
 
-**17 %** de passer le palier avec ce plan · plafond 73 % en jouant tout (3 équipes)
+**55 %** de passer le palier avec ce plan · plafond 59 % en jouant tout (2 équipes)
 
-Équipe 1 · 17 % · résultat cette nuit
+Équipe 1 · 35 % · résultat mercredi 25
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mer. 02:00 | 4,5 | 48,7 |
-| Kyrie Irving ✨ | mer. 04:00 | 4 | 44,2 |
-| Paul George | mer. 02:00 | 3,5 | 38,2 |
-| Cameron Johnson ✨ | mer. 04:00 | 2 | 29,1 |
-| Aaron Gordon ✨ | mer. 04:00 | 2 | 26,4 |
-| | | **16** | **186,6** |
+| Ty Jerome ✨ | jeu. 02:00 | 3 | 43,4 |
+| Stephon Castle | jeu. 04:00 | 3 | 40,3 |
+| Brandon Miller ✨ | jeu. 01:00 | 3 | 39,0 |
+| Brandin Podziemski ✨ | jeu. 04:00 | 2,5 | 35,3 |
+| | | **16** | **206,8** |
+
+Ensuite, si rien n'est passé : vendredi 27 → Johnson, Avdija, Jerome, Castle, Podziemski (38 %).
+
+⚡ Option rapide, tout résolu cette nuit : 17 % avec 2 équipes.
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 33 % |
-| 2 | 🔵 2 équipes | 47 % |
+| 1 | 🔵 1 équipe | 34 % |
+| 2 | 🔵 2 équipes | 48 % |
 | 3 | 🔵 2 équipes | 65 % |
-| 4 | 🔵 2 équipes | 77 % |
+| 4 | 🔵 2 équipes | 78 % |
 
 </details>
 
-### 👥 Squad · mardi 24 · 180 pts attendus
+### 👥 Squad · mardi 24 · 181 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -78,12 +84,12 @@ Marie porte 72 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Neemias Queta | 32 | 28,8 | 35 % |
-| Marvin Bagley III | 20 | 16,7 | 34 % |
+| Marvin Bagley III | 20 | 16,6 | 34 % |
 | Aaron Gordon | 29 | 25,2 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 20 736 essences, **9,3 €** espérés · palier 5 : 7,0 %
+📈 D'ici la fin du set : **48 💎**, 21 023 essences, **10,2 €** espérés · palier 5 : 7,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -132,7 +138,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 91 % |
-| 2 | 🟢 2 équipes | 98 % |
+| 2 | 🟢 2 équipes | 96 % |
 | 3 | 🟢 2 équipes | 100 % |
 | 4 | 🟢 3 équipes | 100 % |
 
@@ -158,12 +164,12 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Neemias Queta | 32 | 28,8 | 35 % |
-| Marvin Bagley III | 20 | 16,7 | 34 % |
+| Marvin Bagley III | 20 | 16,6 | 34 % |
 | Aaron Gordon | 29 | 25,2 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **58 💎**, 27 417 essences, **11,7 €** espérés · palier 5 : 9,4 %
+📈 D'ici la fin du set : **58 💎**, 27 482 essences, **11,3 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -190,11 +196,11 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ❤️ 3 vies libres
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
+**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**5,0 %** de passer le palier avec ce plan · plafond 6,4 % en jouant tout (3 équipes)
+**2,3 %** de passer le palier avec ce plan · plafond 6,0 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : mercredi 25 → Antetokounmpo, Johnson, Jerome, Lendeborg, White (2,8 %) ; dimanche 29 → Antetokounmpo, Johnson, Jerome, Lendeborg, White (2,9 %).
+Ensuite, si rien n'est passé : mercredi 25 → Antetokounmpo, Johnson, Jerome, Castle, White (2,7 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -207,16 +213,16 @@ Ensuite, si rien n'est passé : mercredi 25 → Antetokounmpo, Johnson, Jerome, 
 
 </details>
 
-### 👥 Squad · mardi 24 · 182 pts attendus
+### 👥 Squad · mardi 24 · 177 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Cooper Flagg ✨ | mer. 04:00 | 4 | 47,1 |
 | Jayson Tatum | mer. 02:00 | 4,5 | 45,6 |
-| Desmond Bane ✨ | mer. 01:00 | 3 | 35,8 |
+| Trae Young | mer. 02:00 | 3 | 31,4 |
 | Aaron Gordon ✨ | mer. 04:00 | 2 | 30,2 |
 | Neemias Queta | mer. 02:00 | 2,5 | 28,8 |
-| | | **16** | **181,6** |
+| | | **16** | **177,2** |
 
 ### 🎯 Défi +7 · Luka Garza
 
@@ -227,12 +233,12 @@ Ensuite, si rien n'est passé : mercredi 25 → Antetokounmpo, Johnson, Jerome, 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Neemias Queta | 32 | 28,8 | 35 % |
-| Marvin Bagley III | 20 | 16,7 | 34 % |
+| Marvin Bagley III | 20 | 16,6 | 34 % |
 | Aaron Gordon | 29 | 25,2 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 11 920 essences, **53,1 €** espérés · palier 5 : 29 %
+📈 D'ici la fin du set : **31 💎**, 11 811 essences, **48,1 €** espérés · palier 5 : 28 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
