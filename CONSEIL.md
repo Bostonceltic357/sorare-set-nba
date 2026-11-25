@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 25 novembre à 19:21** · 32 soirs de match avant la fin du set
+Mis à jour **mercredi 25 novembre à 21:42** · 32 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 15 soirs résolus, 435 passages annoncés pour 465 réels · correction appliquée (+0.08 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **mercredi 25 novembre à 19:21** · 32 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 30 % | 🟢 2 équipes · 88 % | 🟡 attendre |
-| 👥 Squad | 194 pts | 198 pts | 192 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 35 % | 🟢 2 équipes · 88 % | 🟡 attendre |
+| 👥 Squad | 198 pts | 198 pts | 192 pts |
 | 🎯 Défi +7 | McLaughlin · 63 % | McLaughlin · 63 % | McLaughlin · 63 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mercredi 25 novembre à 19:21** · 32 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres + 1 en jeu | 50 | 10,5 € | 8,8 % |
-| Martin | P2 · 4 libres | 62 | 12,1 € | 10 % |
-| Marie | P5 · 3 libres | 32 | 53,3 € | 29 % |
+| William | P3 · 2 libres + 1 en jeu | 51 | 11,4 € | 8,8 % |
+| Martin | P2 · 4 libres | 62 | 15,1 € | 10 % |
+| Marie | P5 · 3 libres | 32 | 49,9 € | 29 % |
 
-Marie porte 70 % de l'espérance en euros des comptes.
+Marie porte 65 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,18 +34,18 @@ Marie porte 70 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**30 %** de passer le palier avec ce plan · plafond 63 % en jouant tout (2 équipes)
+**35 %** de passer le palier avec ce plan · plafond 64 % en jouant tout (2 équipes)
 
-Équipe 1 · 30 % · résultat cette nuit
+Équipe 1 · 35 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Bam Adebayo ✨ | mer. 23:00 | 4,5 | 46,0 |
-| Ty Jerome ✨ | jeu. 02:00 | 3 | 43,3 |
-| Brandon Miller ✨ | jeu. 01:00 | 3 | 38,2 |
-| Jaden McDaniels ✨ | jeu. 01:30 | 3 | 37,3 |
+| Ty Jerome ✨ | jeu. 02:00 | 3 | 43,2 |
+| Naz Reid ✨ | jeu. 01:00 | 3 | 41,4 |
+| Brandon Miller ✨ | jeu. 01:00 | 3 | 38,4 |
 | Brandin Podziemski ✨ | jeu. 04:00 | 2,5 | 34,5 |
-| | | **16** | **199,2** |
+| | | **16** | **203,5** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -53,23 +53,23 @@ Marie porte 70 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 30 % |
-| 2 | 🔵 2 équipes | 53 % |
-| 3 | 🔵 2 équipes | 71 % |
-| 4 | 🔵 2 équipes | 77 % |
+| 1 | 🟢 1 équipe | 35 % |
+| 2 | 🔵 2 équipes | 52 % |
+| 3 | 🔵 2 équipes | 70 % |
+| 4 | 🔵 2 équipes | 78 % |
 
 </details>
 
-### 👥 Squad · mercredi 25 · 194 pts attendus
+### 👥 Squad · mercredi 25 · 198 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Bam Adebayo ✨ | mer. 23:00 | 4,5 | 46,0 |
-| Ty Jerome ✨ | jeu. 02:00 | 3 | 43,3 |
-| Brandon Miller ✨ | jeu. 01:00 | 3 | 38,2 |
-| Jaden McDaniels ✨ | jeu. 01:30 | 3 | 37,3 |
+| Ty Jerome ✨ | jeu. 02:00 | 3 | 43,2 |
+| Naz Reid ✨ | jeu. 01:00 | 3 | 41,4 |
+| Brandon Miller ✨ | jeu. 01:00 | 3 | 38,4 |
 | Isaiah Hartenstein ✨ | jeu. 01:30 | 2,5 | 34,6 |
-| | | **16** | **194,1** |
+| | | **16** | **198,2** |
 
 ### 🎯 Défi +7 · Jordan McLaughlin
 
@@ -79,13 +79,13 @@ Marie porte 70 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Olivier-Maxence Prosper | 20 | 21,9 | 54 % |
-| Coby White | 26 | 26,6 | 48 % |
-| Ty Jerome | 41 | 41,2 | 47 % |
+| Olivier-Maxence Prosper | 20 | 21,8 | 54 % |
+| Coby White | 26 | 26,8 | 49 % |
+| Ty Jerome | 41 | 41,1 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 20 429 essences, **10,5 €** espérés · palier 5 : 8,8 %
+📈 D'ici la fin du set : **51 💎**, 20 050 essences, **11,4 €** espérés · palier 5 : 8,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -123,26 +123,26 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Shai Gilgeous-Alexander | jeu. 01:30 | 5 | 47,7 |
 | LaMelo Ball ✨ | jeu. 01:30 | 3,5 | 40,1 |
 | Miles Bridges ✨ | jeu. 02:30 | 3 | 38,1 |
-| Brandon Miller ✨ | jeu. 01:00 | 3 | 36,4 |
-| Coby White | jeu. 01:00 | 1,5 | 26,6 |
-| | | **16** | **189,0** |
+| Brandon Miller ✨ | jeu. 01:00 | 3 | 36,6 |
+| Coby White | jeu. 01:00 | 1,5 | 26,8 |
+| | | **16** | **189,3** |
 
-Équipe 2 · 74 % · résultat cette nuit
+Équipe 2 · 73 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | jeu. 01:30 | 4 | 46,6 |
-| Ty Jerome | jeu. 02:00 | 3 | 41,2 |
+| Donovan Mitchell ✨ | jeu. 01:30 | 4 | 46,4 |
 | Davion Mitchell ✨ | mer. 23:00 | 3,5 | 41,2 |
+| Ty Jerome | jeu. 02:00 | 3 | 41,1 |
 | Jaden McDaniels ✨ | jeu. 01:30 | 3 | 37,3 |
 | Amen Thompson ✨ | jeu. 02:30 | 2,5 | 36,3 |
-| | | **16** | **202,6** |
+| | | **16** | **202,3** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 74 % |
+| 1 | 🟢 1 équipe | 73 % |
 | 2 | 🟢 2 équipes | 86 % |
 | 3 | 🟢 2 équipes | 96 % |
 | 4 | 🟢 3 équipes | 98 % |
@@ -153,12 +153,12 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | jeu. 01:30 | 4 | 46,6 |
-| Ty Jerome | jeu. 02:00 | 3 | 41,2 |
+| Donovan Mitchell ✨ | jeu. 01:30 | 4 | 46,4 |
 | Davion Mitchell ✨ | mer. 23:00 | 3,5 | 41,2 |
+| Ty Jerome | jeu. 02:00 | 3 | 41,1 |
 | Miles Bridges ✨ | jeu. 02:30 | 3 | 38,1 |
 | Amen Thompson ✨ | jeu. 02:30 | 2,5 | 36,3 |
-| | | **16** | **198,4** |
+| | | **16** | **198,2** |
 
 ### 🎯 Défi +7 · Jordan McLaughlin
 
@@ -168,13 +168,13 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Olivier-Maxence Prosper | 20 | 21,9 | 54 % |
-| Coby White | 26 | 26,6 | 48 % |
-| Ty Jerome | 41 | 41,2 | 47 % |
+| Olivier-Maxence Prosper | 20 | 21,8 | 54 % |
+| Coby White | 26 | 26,8 | 49 % |
+| Ty Jerome | 41 | 41,1 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **62 💎**, 26 283 essences, **12,1 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **62 💎**, 26 213 essences, **15,1 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -211,9 +211,9 @@ Ensuite, si rien n'est passé : vendredi 27 → Wembanyama, Johnson, Jerome, McD
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 3,1 % |
-| 2 | 🟡 attendre | 8,1 % |
+| 2 | 🟡 attendre | 8,2 % |
 | 3 | 🟡 attendre | 11 % |
-| 4 | 🟡 attendre | 8,1 % |
+| 4 | 🟡 attendre | 8,2 % |
 
 </details>
 
@@ -222,11 +222,11 @@ Ensuite, si rien n'est passé : vendredi 27 → Wembanyama, Johnson, Jerome, McD
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | jeu. 01:30 | 5 | 47,7 |
-| Ty Jerome ✨ | jeu. 02:00 | 3 | 43,3 |
+| Ty Jerome ✨ | jeu. 02:00 | 3 | 43,2 |
 | Davion Mitchell ✨ | mer. 23:00 | 3,5 | 39,3 |
-| Jaden McDaniels ✨ | jeu. 01:30 | 3 | 37,3 |
-| Coby White ✨ | jeu. 01:00 | 1,5 | 29,3 |
-| | | **16** | **192,0** |
+| Naz Reid | jeu. 01:00 | 3 | 37,6 |
+| Coby White ✨ | jeu. 01:00 | 1,5 | 29,5 |
+| | | **16** | **192,4** |
 
 ### 🎯 Défi +7 · Jordan McLaughlin
 
@@ -236,13 +236,13 @@ Ensuite, si rien n'est passé : vendredi 27 → Wembanyama, Johnson, Jerome, McD
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Olivier-Maxence Prosper | 20 | 21,9 | 54 % |
-| Coby White | 26 | 26,6 | 48 % |
-| Ty Jerome | 41 | 41,2 | 47 % |
+| Olivier-Maxence Prosper | 20 | 21,8 | 54 % |
+| Coby White | 26 | 26,8 | 49 % |
+| Ty Jerome | 41 | 41,1 | 47 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 12 252 essences, **53,3 €** espérés · palier 5 : 29 %
+📈 D'ici la fin du set : **32 💎**, 12 095 essences, **49,9 €** espérés · palier 5 : 29 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
