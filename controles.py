@@ -9,7 +9,6 @@ from __future__ import annotations
 
 import modele
 
-ETOILES_MAX = 16.0
 EQUIPE_FAIBLE = 0.10           # une équipe sous 10 %…
 FAIBLE_RELATIVE = 0.4          # …et sous 40 % de la meilleure du plan est suspecte (paliers 5-6 : tout est faible)
 
@@ -38,10 +37,11 @@ def verifier(sortie: dict) -> list[str]:
         # 2. Équipe proposée un soir où aucun de ses joueurs ne joue (elle s'engage le soir de son premier match)
         if soirs and soirs[0] != e["debut"]:
             anomalies.append("équipe %s proposée le %s alors que son premier match est le %s" % (noms, e["debut"], soirs[0]))
-        # 3. Plus de 16 étoiles
+        # 3. Plus d'étoiles que le budget du soir d'engagement (16, ou 17 la semaine de Thanksgiving 2026)
         etoiles = sum(c.get("etoiles") or 0 for c in e["cartes"])
-        if etoiles > ETOILES_MAX + 1e-9:
-            anomalies.append("équipe %s à %.1f étoiles (16 au plus)" % (noms, etoiles))
+        budget = modele.etoiles_max(e.get("debut"))
+        if etoiles > budget + 1e-9:
+            anomalies.append("équipe %s à %.1f étoiles (%g au plus)" % (noms, etoiles, budget))
         # 4. Joueur déclaré forfait
         for c in e["cartes"]:
             if c.get("statut") == "OUT":

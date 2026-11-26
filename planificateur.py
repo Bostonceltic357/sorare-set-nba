@@ -103,7 +103,8 @@ def construire(cartes: list[dict], occupations: dict[int, list[tuple[int, int]]]
     par_cle: dict[tuple[str, str], list[int]] = {}
     for c in libres:
         par_cle.setdefault((c["joueur"], c["edition"]), []).append(c["_i"])
-    trouvees = modele.meilleures_lineups(cands, cible, residus, nombre=nombre)
+    # budget d'étoiles du soir d'engagement (17 la semaine de Thanksgiving 2026)
+    trouvees = modele.meilleures_lineups(cands, cible, residus, nombre=nombre, etoiles=modele.etoiles_max(soirs[debut]))
     # Une équipe dont aucun joueur ne joue le soir de départ s'engage le soir de son premier match : même équipe,
     # projections et blessures plus fraîches, et la veille de dernière minute à la bonne heure. On la laisse
     # au soir de départ suivant, où elle se retrouve.

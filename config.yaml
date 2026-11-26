@@ -17,5 +17,11 @@ valeur_essence: 0.0
 # Un nombre (par exemple 0.02) l'impose à la place.
 absence_par_jour: mesure
 
+# Budgets d'étoiles exceptionnels, par soir NBA d'engagement de l'équipe (du, au : inclus).
+# Semaine de Thanksgiving 2026 : 17 étoiles au lieu de 16 (notification Sorare reçue le 26/11/2026, « pour une
+# semaine » : fin à confirmer, supposée le soir du mercredi 2 décembre).
+etoiles_speciales:
+  - {du: "2026-11-26", au: "2026-12-02", etoiles: 17}
+
 # Jours de matchs lus à l'avance (Sorare projette chaque match jusqu'à 8 jours) : le plan des vies les voit tous.
 horizon_jours: 8

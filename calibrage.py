@@ -152,7 +152,7 @@ def partie_retrospective(chemin_galerie: str) -> None:
         residus = modele.banque_residus([l for l in h["lignes"] if modele.soir_de(l["date"]) != soir], h["scores15"])
         cands, _ = modele.candidats_du_soir(g["cartes"], joueurs, matchs, soir)
         for palier, cible in CIBLES.items():
-            for rang, lineup in enumerate(modele.meilleures_lineups(cands, cible, residus), 1):
+            for rang, lineup in enumerate(modele.meilleures_lineups(cands, cible, residus, etoiles=modele.etoiles_max(soir)), 1):
                 score = sum(par_match[c["match"]][c["joueur"]]["score"] * c["bonus"] for c in lineup["cartes"])
                 q_reel.append(lineup["q"])
                 q_normale.append(lineup["q_normale"])

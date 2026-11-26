@@ -330,17 +330,19 @@ def offres_du_soir(cartes: list[dict], joueurs: dict, matchs: list[dict], soirs:
     """Offre du soir soirs[i] : lineups de la nuit et équipes sur 2 à 4 soirs (selon les soirs connus)."""
     from faisabilite import CIBLES
     cands, _ = modele.candidats_du_soir(cartes, joueurs, matchs, soirs[i], apres=apres)
-    nuit = {p: modele.meilleures_lineups(cands, cible, residus) for p, cible in CIBLES.items()}
+    etoiles = modele.etoiles_max(soirs[i])         # budget du soir d'engagement (offres_passees : 16, le cas courant)
+    nuit = {p: modele.meilleures_lineups(cands, cible, residus, etoiles=etoiles) for p, cible in CIBLES.items()}
     mixtes, mixtes1 = {}, {}
     for fenetre in FENETRES:
         if i + fenetre > len(soirs):
             break
         fen, _ = modele.candidats_fenetre(cartes, joueurs, matchs, soirs[i:i + fenetre], apres=apres, par_jour=par_jour)
-        mixtes[fenetre] = {p: modele.meilleures_lineups(fen, cible, residus, nombre=1) for p, cible in CIBLES.items()}
+        mixtes[fenetre] = {p: modele.meilleures_lineups(fen, cible, residus, nombre=1, etoiles=etoiles) for p, cible in CIBLES.items()}
         mixtes1[fenetre] = {}
         for p, cible in CIBLES.items():
             pris = {c["joueur"] for c in nuit[p][0]["cartes"]} if nuit[p] else set()
-            mixtes1[fenetre][p] = modele.meilleures_lineups([c for c in fen if c["joueur"] not in pris], cible, residus, nombre=1)
+            mixtes1[fenetre][p] = modele.meilleures_lineups([c for c in fen if c["joueur"] not in pris], cible, residus, nombre=1,
+                                                            etoiles=etoiles)
     o = offre(nuit, mixtes, mixtes1)
     return (o, nuit, mixtes, cands) if avec_lineups else o
 

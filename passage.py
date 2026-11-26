@@ -79,7 +79,9 @@ def carte_pour_la_page(c: dict, joueurs: dict, matchs_par_id: dict) -> dict:
 
 
 def lineup_pour_la_page(l: dict, joueurs: dict, matchs_par_id: dict) -> dict:
+    soirs = [modele.soir_de(c["date"]) for c in l["cartes"] if c.get("date")]
     return {"q": l["q"], "total": round(l["total"], 1), "etoiles": l["etoiles"],
+            "etoiles_max": modele.etoiles_max(min(soirs) if soirs else None),
             "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
 
 
@@ -265,6 +267,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
         "pack_or": {"conseil": bool(((budgets.charger().get("comptes") or {}).get(alias) or {}).get("pack_or", {}).get("conseil"))},
         "nb_cartes": len(cartes),
         "ce_soir": ce_soir,
+        "etoiles_max": modele.etoiles_max(ce_soir),          # budget d'une équipe engagée ce soir (composition à la main)
         "nb_matchs": len({c["match"] for c in cands}), "nb_jouables": len(cands),
         "etats": etats,
         "soirs": [{"soir": s, "nb_matchs": len({m["id"] for m in matchs if modele.soir_de(m["date"]) == s and m["date"] > lu_le}),
@@ -299,6 +302,8 @@ def main() -> int:
         return 2
     cfg = lire_config()
     faisabilite.HORIZON_JOURS = int(cfg["horizon_jours"])      # l'horizon du fichier de configuration fait foi
+    # Budgets d'étoiles exceptionnels (semaine de Thanksgiving 2026 : 17 étoiles)
+    modele.ETOILES_SPECIALES = [(str(x["du"]), str(x["au"]), float(x["etoiles"])) for x in cfg.get("etoiles_speciales") or []]
     alias = list(cfg["comptes"]) + ["Compte %d" % (i + 1) for i in range(len(cfg["comptes"]), len(slugs))]
 
     debut = time.time()
@@ -434,6 +439,7 @@ def main() -> int:
             "valeur_gemme": cfg["valeur_gemme"], "cibles": CIBLES,
             "absence_par_jour": cfg["absence_par_jour"], "absence_origine": origine,
             "calibrage": cal,
+            "etoiles_speciales": [{"du": du, "au": au, "etoiles": n} for du, au, n in modele.ETOILES_SPECIALES],
             "avance": {str(j): v for j, v in derive.items()},
             "recompenses": {str(p): {"euros": e, "gemmes": g, "essences": s} for p, (e, g, s) in strategie.RECOMPENSES.items()},
             "comptes": comptes,

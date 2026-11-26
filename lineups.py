@@ -133,7 +133,8 @@ def main() -> int:
                                                   apres=d["lu_le"], inclure_douteux=args.douteux)
         nb_matchs = len({c["match"] for c in cands})
         resultats[soir] = (cands, ecartes, nb_matchs,
-                           {p: modele.meilleures_lineups(cands, cible, residus) for p, cible in CIBLES.items()})
+                           {p: modele.meilleures_lineups(cands, cible, residus, etoiles=modele.etoiles_max(soir))
+                            for p, cible in CIBLES.items()})
     duree = time.time() - debut
 
     ce_soir = soirs[0]

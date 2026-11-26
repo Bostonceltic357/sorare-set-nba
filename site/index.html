@@ -482,6 +482,10 @@ function vueConseil(c, z, mesEquipes) {
     z.appendChild(a);
     memo(cleVues, opp.map(x => x.joueur));
   }
+  // Budget d'étoiles exceptionnel en cours (semaine de Thanksgiving 2026 : 17 étoiles)
+  const special = (D.etoiles_speciales || []).find(x => x.du <= c.ce_soir && c.ce_soir <= x.au);
+  if (special) z.appendChild(el("div", "note", "🦃 " + special.etoiles + " étoiles par équipe jusqu'au soir du " +
+    fmt({ weekday: "long", day: "numeric", month: "long" }).format(new Date(special.au + "T12:00:00Z")) + " : le plan en profite, puis revient à 16."));
   const { p, manuel, palier, vies } = planAffiche(c);
   const b = el("div", "conseil " + couleurPlan(p));
   b.appendChild(el("div", "sur", manuel ? "Le plan · état choisi à la main" : "Le plan · état Sorare de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le))));
@@ -636,7 +640,7 @@ function panneauEquipe(c, l, i, n, palier, o) {
   const q = el("div", "panneau");
   q.appendChild(el("div", "titre-centre", (n > 1 ? "Équipe " + (i + 1) + " · " : "Équipe · ") + pct(l.q) + " · " + (l.fin === l.debut ? "résultat cette nuit" : "résultat " + soirLong(l.fin))));
   q.appendChild(rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }));
-  q.appendChild(barreTotal(l.total, D.cibles[palier], nb(l.total, 0) + " pts", etoiles(l.etoiles) + " / 16 · cible " + D.cibles[palier]));
+  q.appendChild(barreTotal(l.total, D.cibles[palier], nb(l.total, 0) + " pts", etoiles(l.etoiles) + " / " + (l.etoiles_max || 16) + " · cible " + D.cibles[palier]));
   // Joueur déjà dans une équipe en jeu : c'est une autre carte de lui (le compte en a plusieurs)
   const enJeu = new Set((c.equipes || []).filter(e => e.etat !== "terminee" && e.id !== o.remplace).flatMap(e => e.cartes.map(x => x.joueur)));
   const doubles = l.cartes.filter(x => enJeu.has(x.joueur)).map(x => x.nom.split(" ").slice(-1)[0]);
@@ -818,13 +822,13 @@ function ouvrirSelection(c, fait, remplace) {
   annuler.onclick = () => { v.remove(); document.body.style.overflow = ""; };
   valider.onclick = async () => { v.remove(); document.body.style.overflow = ""; await ajouterEquipe(c, prises, dateEngagement(), fait, remplace); };
   function dessiner() {
-    const somme = prises.reduce((s, x) => s + x.etoiles, 0);
-    compteur.textContent = prises.length + " / 5 · " + nb(somme, somme % 1 ? 1 : 0) + " ★ sur 16";
+    const somme = prises.reduce((s, x) => s + x.etoiles, 0), max = c.etoiles_max || 16;   // 17 la semaine de Thanksgiving 2026
+    compteur.textContent = prises.length + " / 5 · " + nb(somme, somme % 1 ? 1 : 0) + " ★ sur " + max;
     // Les étoiles sont recalculées en cours de set : une équipe engagée il y a quelques jours peut dépasser 16 ★
     // aujourd'hui. Le plafond n'est donc imposé qu'aux équipes engagées maintenant.
-    const trop = somme > 16 && engagee === null;
+    const trop = somme > max && engagee === null;
     compteur.style.color = trop ? "var(--rouge)" : "";
-    compteur.textContent += somme > 16 && engagee !== null ? " (étoiles recalculées depuis : accepté)" : "";
+    compteur.textContent += somme > max && engagee !== null ? " (étoiles recalculées depuis : accepté)" : "";
     valider.disabled = prises.length !== 5 || trop;
     choisies.replaceChildren();
     for (let i = 0; i < 5; i++) {

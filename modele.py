@@ -158,7 +158,7 @@ def projection_conditionnelle(projection: float, dep: dict, p_absent: float | No
 
 
 REGLAGES = ("DECALAGE", "SCORES_LONGS", "ECARTS_LONGS", "EQUIPES_PAR_SOIR", "DERIVE_AVANCE", "CORRECTIONS", "STATUTS",
-            "ABSENCE_TITULAIRE_INCERTAIN")
+            "ABSENCE_TITULAIRE_INCERTAIN", "ETOILES_SPECIALES")
 
 
 def reglages() -> dict:
@@ -329,6 +329,18 @@ def proba_lineup(cartes: Iterable[dict], cible: float, residus: np.ndarray | Non
 # --------------------------------------------------------------------------
 
 ETOILES_MAX = 16
+# Budgets d'étoiles exceptionnels (semaine de Thanksgiving 2026 : 17 au lieu de 16), lus dans config.yaml par le
+# passage : [(premier soir, dernier soir, étoiles)]. Le budget est celui du soir où l'équipe est engagée.
+ETOILES_SPECIALES: list[tuple[str, str, float]] = []
+
+
+def etoiles_max(soir: str | None) -> float:
+    """Budget d'étoiles d'une équipe Hot Streak engagée le soir `soir` (format AAAA-MM-JJ, soir NBA)."""
+    if soir:
+        for du, au, n in ETOILES_SPECIALES:
+            if du <= soir <= au:
+                return float(n)
+    return float(ETOILES_MAX)
 TAILLE_LINEUP = 5
 LAMBDAS = np.linspace(-0.10, 0.20, 61)   # grille du sac à dos : valeur d'un joueur = mu + lambda * variance
 DEPARTS = 8                               # lineups issues du sac à dos, affinées ensuite par échanges
@@ -446,13 +458,15 @@ def recherche_lineup(mu: Sequence[float], var: Sequence[float], demi: Sequence[i
 
 
 def meilleures_lineups(candidats: Sequence[dict], cible: float, residus: np.ndarray | None = None,
-                       nombre: int = 4) -> list[dict]:
+                       nombre: int = 4, etoiles: float | None = None) -> list[dict]:
     """Les `nombre` meilleures lineups d'un soir, sans joueur commun : la meilleure, puis la meilleure du reste.
 
     `candidats` : un joueur par entrée, avec mu, sigma et demi (voir candidats_du_soir).
     La recherche utilise la formule normale corrigée du biais et de la dispersion réels ;
     le q annoncé est recalculé avec la distribution réelle des écarts.
+    `etoiles` : budget d'étoiles (16 par défaut, voir etoiles_max).
     """
+    budget = int(round(2 * (etoiles or ETOILES_MAX)))
     decalage, echelle = moments_residus(residus)
     mu = np.array([c["mu"] for c in candidats], float)
     sigma = np.array([c["sigma"] for c in candidats], float)
@@ -465,7 +479,7 @@ def meilleures_lineups(candidats: Sequence[dict], cible: float, residus: np.ndar
     libres = np.arange(len(candidats))
     lineups = []
     while len(lineups) < nombre and len(libres) >= TAILLE_LINEUP:
-        choix, _ = recherche_lineup(mu_r[libres], var_r[libres], demi[libres], cible)
+        choix, _ = recherche_lineup(mu_r[libres], var_r[libres], demi[libres], cible, budget)
         if choix is None:
             break
         indices = libres[list(choix)]
