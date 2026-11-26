@@ -1,8 +1,8 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 26 novembre à 02:55** · 32 soirs de match avant la fin du set
+Mis à jour **jeudi 26 novembre à 03:25** · 32 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 15 soirs résolus, 435 passages annoncés pour 465 réels · correction appliquée (+0.09 écart-type)
+🎯 Fiabilité des chances : 15 soirs résolus, 435 passages annoncés pour 465 réels · correction appliquée (+0.08 écart-type)
 
 ## Ce soir en un coup d'œil
 
@@ -19,10 +19,10 @@ Mis à jour **jeudi 26 novembre à 02:55** · 32 soirs de match avant la fin du 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 1 libre + 2 en jeu | 45 | 7,1 € | 6,8 % |
-| Martin | P2 · 1 libre + 3 en jeu | 58 | 12,2 € | 9,9 % |
+| Martin | P2 · 1 libre + 3 en jeu | 58 | 10,1 € | 9,1 % |
 | Marie | P5 · 3 libres | 30 | 48,9 € | 28 % |
 
-Marie porte 72 % de l'espérance en euros des comptes.
+Marie porte 74 % de l'espérance en euros des comptes.
 
 ---
 
@@ -140,7 +140,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Stephon Castle | jeu. 04:00 | 3 | 34,1 |
 | Donovan Clingan | jeu. 04:00 | 3,5 | 34,1 |
 | Jrue Holiday | jeu. 04:00 | 2,5 | 26,5 |
-| | | **16** | **166,9** |
+| | | **16** | **166,8** |
 
 ### 🎯 Défi +7 · Jordan McLaughlin
 
@@ -156,7 +156,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **58 💎**, 25 767 essences, **12,2 €** espérés · palier 5 : 9,9 %
+📈 D'ici la fin du set : **58 💎**, 26 196 essences, **10,1 €** espérés · palier 5 : 9,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
