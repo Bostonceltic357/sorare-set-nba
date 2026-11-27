@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 27 novembre à 22:41** · 31 soirs de match avant la fin du set
+Mis à jour **samedi 28 novembre à 00:25** · 31 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 16 soirs résolus, 481 passages annoncés pour 529 réels · correction appliquée (+0.11 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 27 novembre à 22:41** · 31 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 62 % | 🟢 2 équipes · 84 % | 🟡 attendre |
+| 🔥 Hot Streak | 🔵 1 équipe · 62 % | 🟢 1 équipe · 71 % | 🟡 attendre |
 | 👥 Squad | 216 pts | 227 pts | 223 pts |
 | 🎯 Défi +7 | Joe · 71 % | Joe · 71 % | Joe · 71 % |
 
@@ -19,10 +19,10 @@ Mis à jour **vendredi 27 novembre à 22:41** · 31 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 4 libres | 55 | 24,2 € | 18 % |
-| Martin | P3 · 4 libres | 71 | 29,8 € | 21 % |
+| Martin | P3 · 1 libre + 3 en jeu | 70 | 32,4 € | 21 % |
 | Marie | P5 · 2 libres + 1 en jeu | 55 | 92,1 € | 43 % |
 
-Marie porte 63 % de l'espérance en euros des comptes.
+Marie porte 62 % de l'espérance en euros des comptes.
 
 ---
 
@@ -112,24 +112,13 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 2 équipes ce soir · 2 vies gardées**
+**🟢 Le plan : 1 équipe ce soir**
 
-**84 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (4 équipes)
+**71 %** de passer le palier avec ce plan · plafond 71 % en jouant tout (1 équipe)
 
-Équipe 1 · 43 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Nikola Jokić | sam. 03:30 | 5 | 55,9 |
-| Jalen Brunson ✨ | sam. 01:00 | 4 | 47,2 |
-| Daniss Jenkins | sam. 01:30 | 3 | 37,6 |
-| Jeremiah Fears | sam. 03:30 | 3 | 36,6 |
-| Collin Murray-Boyles ✨ | sam. 01:30 | 2 | 31,0 |
-| | | **17** | **208,3** |
-
-Équipe 2 · 71 % · résultat cette nuit
+Équipe 1 · 71 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -138,16 +127,18 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Scottie Barnes ✨ | sam. 01:30 | 4 | 49,5 |
 | Jaden McDaniels ✨ | sam. 02:30 | 3 | 42,3 |
 | Isaiah Joe ✨ | sam. 01:30 | 1,5 | 32,1 |
-| | | **17** | **230,7** |
+| | | **17** | **230,8** |
+
+> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 71 % |
-| 2 | 🟢 2 équipes | 82 % |
+| 2 | 🟢 2 équipes | 83 % |
 | 3 | 🟢 2 équipes | 93 % |
-| 4 | 🟢 3 équipes | 95 % |
+| 4 | 🔵 3 équipes | 96 % |
 
 </details>
 
@@ -170,13 +161,13 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Allen Graves | 21 | 23,4 | 56 % |
+| Allen Graves | 21 | 23,4 | 55 % |
 | Deni Avdija | 47 | 48,9 | 54 % |
 | Kel'el Ware | 25 | 26,0 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **71 💎**, 18 015 essences, **29,8 €** espérés · palier 5 : 21 %
+📈 D'ici la fin du set : **70 💎**, 18 890 essences, **32,4 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
