@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 27 novembre à 02:53** · 31 soirs de match avant la fin du set
+Mis à jour **vendredi 27 novembre à 04:44** · 31 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 16 soirs résolus, 481 passages annoncés pour 529 réels · correction appliquée (+0.11 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 27 novembre à 02:53** · 31 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 4 libres | 52 | 27,7 € | 18 % |
-| Martin | P3 · 2 libres + 2 en jeu | 72 | 27,2 € | 18 % |
-| Marie | P5 · 2 libres + 1 en jeu | 54 | 90,3 € | 42 % |
+| William | P4 · 4 libres | 52 | 27,0 € | 18 % |
+| Martin | P3 · 2 libres + 2 en jeu | 72 | 23,8 € | 18 % |
+| Marie | P5 · 2 libres + 1 en jeu | 54 | 92,1 € | 43 % |
 
-Marie porte 62 % de l'espérance en euros des comptes.
+Marie porte 64 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,14 +34,14 @@ Marie porte 62 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**62 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (4 équipes)
+**62 %** de passer le palier avec ce plan · plafond 57 % en jouant tout (4 équipes)
 
 Équipe 1 · 20 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Deni Avdija ✨ | sam. 03:30 | 4 | 46,3 |
-| Jalen Johnson ✨ | sam. 02:00 | 3,5 | 44,3 |
+| Jalen Johnson ✨ | sam. 02:00 | 3,5 | 44,2 |
 | Ausar Thompson ✨ | sam. 01:30 | 3,5 | 43,0 |
 | Ty Jerome ✨ | sam. 02:30 | 3 | 42,2 |
 | Jaden McDaniels ✨ | sam. 02:30 | 3 | 41,1 |
@@ -64,12 +64,12 @@ Ensuite, si rien n'est passé : samedi 28 → Davis, Johnson, Jerome, McDaniels,
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | sam. 02:00 | 3,5 | 44,3 |
+| Jalen Johnson ✨ | sam. 02:00 | 3,5 | 44,2 |
 | Ausar Thompson ✨ | sam. 01:30 | 3,5 | 43,0 |
 | Ty Jerome ✨ | sam. 02:30 | 3 | 42,2 |
 | Jaden McDaniels ✨ | sam. 02:30 | 3 | 41,1 |
 | Daniss Jenkins ✨ | sam. 01:30 | 3 | 38,6 |
-| | | **16** | **205,6** |
+| | | **16** | **205,7** |
 
 ### 🎯 Défi +7 · Olivier-Maxence Prosper
 
@@ -79,13 +79,13 @@ Ensuite, si rien n'est passé : samedi 28 → Davis, Johnson, Jerome, McDaniels,
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Daniss Jenkins | 37 | 36,7 | 47 % |
+| Daniss Jenkins | 37 | 36,8 | 47 % |
 | Ty Jerome | 41 | 40,2 | 45 % |
-| Isaiah Joe | 22 | 20,7 | 44 % |
+| Isaiah Joe | 22 | 20,8 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 14 215 essences, **27,7 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **52 💎**, 14 229 essences, **27,0 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -120,12 +120,12 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 53,3 |
+| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 53,2 |
 | Jalen Brunson ✨ | sam. 01:00 | 4 | 47,1 |
 | Ausar Thompson ✨ | sam. 01:30 | 3,5 | 43,0 |
 | Ty Jerome | sam. 02:30 | 3 | 40,2 |
 | Collin Murray-Boyles ✨ | sam. 01:30 | 2 | 31,0 |
-| | | **17** | **214,5** |
+| | | **17** | **214,4** |
 
 Équipe 2 · 44 % · résultat cette nuit
 
@@ -136,7 +136,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 | Jaden McDaniels ✨ | sam. 02:30 | 3 | 39,3 |
 | Miles Bridges ✨ | sam. 03:00 | 3 | 38,2 |
 | Ja'Kobe Walter ✨ | sam. 01:30 | 2 | 29,9 |
-| | | **17** | **208,4** |
+| | | **17** | **208,5** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -155,7 +155,7 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 53,3 |
+| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 53,2 |
 | Ausar Thompson ✨ | sam. 01:30 | 3,5 | 43,0 |
 | Ty Jerome | sam. 02:30 | 3 | 40,2 |
 | Jaden McDaniels ✨ | sam. 02:30 | 3 | 39,3 |
@@ -170,13 +170,13 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Daniss Jenkins | 37 | 36,7 | 47 % |
+| Daniss Jenkins | 37 | 36,8 | 47 % |
 | Ty Jerome | 41 | 40,2 | 45 % |
-| Isaiah Joe | 22 | 20,7 | 44 % |
+| Isaiah Joe | 22 | 20,8 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **72 💎**, 20 834 essences, **27,2 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **72 💎**, 20 920 essences, **23,8 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -214,7 +214,7 @@ Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Johnson, Flagg, Bridges
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 9,2 % |
+| 1 | 🔵 1 équipe | 9,1 % |
 | 2 | 🔵 1 équipe | 20 % |
 | 3 | 🔵 1 équipe | 26 % |
 | 4 | 🔵 1 équipe | 33 % |
@@ -225,8 +225,8 @@ Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Johnson, Flagg, Bridges
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | sam. 03:30 | 5 | 61,1 |
-| Ausar Thompson ✨ | sam. 01:30 | 3,5 | 45,0 |
+| Victor Wembanyama | sam. 03:30 | 5 | 61,0 |
+| Ausar Thompson ✨ | sam. 01:30 | 3,5 | 45,1 |
 | Ty Jerome ✨ | sam. 02:30 | 3 | 42,2 |
 | Jaden McDaniels ✨ | sam. 02:30 | 3 | 39,3 |
 | Taylor Hendricks ✨ | sam. 02:30 | 1,5 | 26,0 |
@@ -240,13 +240,13 @@ Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Johnson, Flagg, Bridges
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Daniss Jenkins | 37 | 36,7 | 47 % |
+| Daniss Jenkins | 37 | 36,8 | 47 % |
 | Ty Jerome | 41 | 40,2 | 45 % |
-| Isaiah Joe | 22 | 20,7 | 44 % |
+| Isaiah Joe | 22 | 20,8 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **54 💎**, 16 063 essences, **90,3 €** espérés · palier 5 : 42 %
+📈 D'ici la fin du set : **54 💎**, 16 037 essences, **92,1 €** espérés · palier 5 : 43 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
