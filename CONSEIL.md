@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 27 novembre à 19:26** · 31 soirs de match avant la fin du set
+Mis à jour **vendredi 27 novembre à 22:41** · 31 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 16 soirs résolus, 481 passages annoncés pour 529 réels · correction appliquée (+0.11 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **vendredi 27 novembre à 19:26** · 31 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 61 % | 🟢 2 équipes · 81 % | 🟢 1 équipe · 27 % |
-| 👥 Squad | 210 pts | 222 pts | 222 pts |
+| 🔥 Hot Streak | 🔵 1 équipe · 62 % | 🟢 2 équipes · 84 % | 🟡 attendre |
+| 👥 Squad | 216 pts | 227 pts | 223 pts |
 | 🎯 Défi +7 | Joe · 71 % | Joe · 71 % | Joe · 71 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **vendredi 27 novembre à 19:26** · 31 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 4 libres | 55 | 24,8 € | 17 % |
-| Martin | P3 · 4 libres | 70 | 27,7 € | 20 % |
-| Marie | P5 · 3 libres | 52 | 100,5 € | 43 % |
+| William | P4 · 4 libres | 55 | 24,2 € | 18 % |
+| Martin | P3 · 4 libres | 71 | 29,8 € | 21 % |
+| Marie | P5 · 2 libres + 1 en jeu | 55 | 92,1 € | 43 % |
 
-Marie porte 66 % de l'espérance en euros des comptes.
+Marie porte 63 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,60 +32,62 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 ❤️ 4 vies libres
 
-**🟢 Le plan : 1 équipe ce soir**
+**🔵 Le plan : 1 équipe ce soir**
 
-**61 %** de passer le palier avec ce plan · plafond 61 % en jouant tout (4 équipes)
+**62 %** de passer le palier avec ce plan · plafond 62 % en jouant tout (4 équipes)
 
-Équipe 1 · 17 % · résultat cette nuit
+Équipe 1 · 25 % · résultat samedi 28
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | sam. 03:30 | 4 | 46,4 |
-| Jaden McDaniels ✨ | sam. 02:30 | 3 | 43,5 |
-| Jalen Johnson ✨ | sam. 02:00 | 3,5 | 42,9 |
-| Ausar Thompson ✨ | sam. 01:30 | 3,5 | 40,9 |
-| Daniss Jenkins ✨ | sam. 01:30 | 3 | 39,5 |
-| | | **17** | **213,3** |
+| Anthony Davis ✨ | sam. 23:00 | 4,5 | 52,4 |
+| Deni Avdija ✨ | sam. 03:30 | 4 | 51,3 |
+| Jaden McDaniels ✨ | sam. 02:30 | 3 | 44,3 |
+| Jalen Johnson ✨ | sam. 02:00 | 3,5 | 43,0 |
+| Isaiah Joe | sam. 01:30 | 1,5 | 30,5 |
+| | | **16,5** | **221,6** |
 
-Ensuite, si rien n'est passé : samedi 28 → Davis, Johnson, McDaniels, Herro, Miller (24 %) ; lundi 30 → Davis, Johnson, McDaniels, Sabonis, Miller (24 %) ; mercredi 2 → Davis, Johnson, McDaniels, Sabonis, Jerome (23 %).
+Ensuite, si rien n'est passé : dimanche 29 → Avdija, Johnson, McDaniels, Thompson, Jenkins (20 %) ; lundi 30 → Davis, Johnson, McDaniels, Sabonis, Miller (24 %) ; mercredi 2 → Davis, Johnson, McDaniels, Sabonis, Jerome (23 %).
+
+⚡ Option rapide, tout résolu cette nuit : 32 % avec 4 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 17 % |
-| 2 | 🔵 1 équipe | 34 % |
-| 3 | 🔵 1 équipe | 49 % |
-| 4 | 🔵 1 équipe | 60 % |
+| 1 | 🟢 1 équipe | 22 % |
+| 2 | 🔵 1 équipe | 38 % |
+| 3 | 🟢 1 équipe | 53 % |
+| 4 | 🟢 2 équipes | 57 % |
 
 </details>
 
-### 👥 Squad · vendredi 27 · 210 pts attendus
+### 👥 Squad · vendredi 27 · 216 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | sam. 03:30 | 4 | 46,4 |
-| Jaden McDaniels ✨ | sam. 02:30 | 3 | 43,5 |
-| Jalen Johnson ✨ | sam. 02:00 | 3,5 | 42,9 |
-| Ausar Thompson ✨ | sam. 01:30 | 3,5 | 40,9 |
+| Deni Avdija ✨ | sam. 03:30 | 4 | 51,3 |
+| Jaden McDaniels ✨ | sam. 02:30 | 3 | 44,3 |
+| Jalen Johnson ✨ | sam. 02:00 | 3,5 | 43,0 |
+| Paul George | sam. 02:00 | 3,5 | 41,0 |
 | Daniss Jenkins ✨ | sam. 01:30 | 3 | 39,5 |
-| | | **17** | **209,9** |
+| | | **17** | **215,7** |
 
 ### 🎯 Défi +7 · Isaiah Joe
 
-**71 %** de réussir · objectif **22 pts** (L10 15) · projeté 30,6 · sam. 01:30 vs Milwaukee Bucks
+**71 %** de réussir · objectif **22 pts** (L10 15) · projeté 30,5 · sam. 01:30 vs Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Allen Graves | 21 | 23,4 | 56 % |
-| Josh Hart | 28 | 28,7 | 50 % |
-| Kel'el Ware | 25 | 25,8 | 50 % |
+| Deni Avdija | 47 | 48,9 | 54 % |
+| Kel'el Ware | 25 | 26,0 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **55 💎**, 16 769 essences, **24,8 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **55 💎**, 15 931 essences, **24,2 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -114,67 +116,67 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 **🟢 Le plan : 2 équipes ce soir · 2 vies gardées**
 
-**81 %** de passer le palier avec ce plan · plafond 96 % en jouant tout (4 équipes)
+**84 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (4 équipes)
 
-Équipe 1 · 45 % · résultat cette nuit
+Équipe 1 · 43 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | sam. 03:30 | 5 | 55,7 |
-| Deni Avdija ✨ | sam. 03:30 | 4 | 46,4 |
-| Damian Lillard ✨ | sam. 03:30 | 3 | 38,4 |
-| Daniss Jenkins | sam. 01:30 | 3 | 37,7 |
+| Nikola Jokić | sam. 03:30 | 5 | 55,9 |
+| Jalen Brunson ✨ | sam. 01:00 | 4 | 47,2 |
+| Daniss Jenkins | sam. 01:30 | 3 | 37,6 |
+| Jeremiah Fears | sam. 03:30 | 3 | 36,6 |
 | Collin Murray-Boyles ✨ | sam. 01:30 | 2 | 31,0 |
-| | | **17** | **209,2** |
+| | | **17** | **208,3** |
 
-Équipe 2 · 65 % · résultat cette nuit
+Équipe 2 · 71 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 55,1 |
-| Scottie Barnes ✨ | sam. 01:30 | 4 | 49,6 |
-| Jalen Brunson ✨ | sam. 01:00 | 4 | 47,0 |
-| Jaden McDaniels ✨ | sam. 02:30 | 3 | 41,5 |
+| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 55,5 |
+| Deni Avdija ✨ | sam. 03:30 | 4 | 51,3 |
+| Scottie Barnes ✨ | sam. 01:30 | 4 | 49,5 |
+| Jaden McDaniels ✨ | sam. 02:30 | 3 | 42,3 |
 | Isaiah Joe ✨ | sam. 01:30 | 1,5 | 32,1 |
-| | | **17** | **225,4** |
+| | | **17** | **230,7** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 65 % |
-| 2 | 🟢 2 équipes | 79 % |
-| 3 | 🔵 3 équipes | 89 % |
-| 4 | 🔵 4 équipes | 91 % |
+| 1 | 🟢 1 équipe | 71 % |
+| 2 | 🟢 2 équipes | 82 % |
+| 3 | 🟢 2 équipes | 93 % |
+| 4 | 🟢 3 équipes | 95 % |
 
 </details>
 
-### 👥 Squad · vendredi 27 · 222 pts attendus
+### 👥 Squad · vendredi 27 · 227 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 55,1 |
-| Scottie Barnes ✨ | sam. 01:30 | 4 | 49,6 |
-| Jalen Brunson ✨ | sam. 01:00 | 4 | 47,0 |
-| Jaden McDaniels ✨ | sam. 02:30 | 3 | 41,5 |
+| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 55,5 |
+| Deni Avdija ✨ | sam. 03:30 | 4 | 51,3 |
+| Scottie Barnes ✨ | sam. 01:30 | 4 | 49,5 |
+| Jaden McDaniels ✨ | sam. 02:30 | 3 | 42,3 |
 | Isaiah Joe ✨ | sam. 01:30 | 1,5 | 32,1 |
-| | | **17** | **222,0** |
+| | | **17** | **227,3** |
 
 ### 🎯 Défi +7 · Isaiah Joe
 
-**71 %** de réussir · objectif **22 pts** (L10 15) · projeté 30,6 · sam. 01:30 vs Milwaukee Bucks
+**71 %** de réussir · objectif **22 pts** (L10 15) · projeté 30,5 · sam. 01:30 vs Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Allen Graves | 21 | 23,4 | 56 % |
-| Josh Hart | 28 | 28,7 | 50 % |
-| Kel'el Ware | 25 | 25,8 | 50 % |
+| Deni Avdija | 47 | 48,9 | 54 % |
+| Kel'el Ware | 25 | 26,0 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **70 💎**, 18 002 essences, **27,7 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **71 💎**, 18 015 essences, **29,8 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
 
@@ -198,62 +200,53 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 ### 🔥 Hot Streak · palier 5 (270 pts)
 
-❤️ 3 vies libres
+❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**🟡 Le plan : rien de plus ce soir**
 
-**27 %** de passer le palier avec ce plan · plafond 27 % en jouant tout (3 équipes)
-
-Équipe 1 · 8,6 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Victor Wembanyama | sam. 03:30 | 5 | 63,6 |
-| Cooper Flagg ✨ | sam. 03:00 | 4 | 44,7 |
-| Jalen Johnson ✨ | sam. 02:00 | 3,5 | 42,9 |
-| Jaden McDaniels ✨ | sam. 02:30 | 3 | 41,5 |
-| Kel'el Ware ✨ | sam. 01:30 | 1,5 | 29,6 |
-| | | **17** | **222,4** |
+**20 %** de passer le palier avec ce plan · plafond 20 % en jouant tout (2 équipes)
 
 Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Johnson, Flagg, Bridges, White (13 %) ; mercredi 2 → Wembanyama, Johnson, Flagg, McDaniels, White (11 %).
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 8,5 % |
-| 2 | 🟢 1 équipe | 18 % |
+| 1 | 🟢 1 équipe | 8,9 % |
+| 2 | 🟢 1 équipe | 19 % |
 | 3 | 🟢 1 équipe | 27 % |
 | 4 | 🟢 1 équipe | 32 % |
 
 </details>
 
-### 👥 Squad · vendredi 27 · 222 pts attendus
+### 👥 Squad · vendredi 27 · 223 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | sam. 03:30 | 5 | 63,6 |
-| Jayson Tatum | sam. 02:00 | 4,5 | 50,1 |
-| Jaden McDaniels ✨ | sam. 02:30 | 3 | 41,5 |
+| Victor Wembanyama | sam. 03:30 | 5 | 63,5 |
+| Jayson Tatum | sam. 02:00 | 4,5 | 50,5 |
+| Jaden McDaniels ✨ | sam. 02:30 | 3 | 42,3 |
 | Daniss Jenkins ✨ | sam. 01:30 | 3 | 39,5 |
-| Isaiah Joe | sam. 01:30 | 1,5 | 30,6 |
-| | | **17** | **221,6** |
+| Isaiah Joe | sam. 01:30 | 1,5 | 30,5 |
+| | | **17** | **222,7** |
 
 ### 🎯 Défi +7 · Isaiah Joe
 
-**71 %** de réussir · objectif **22 pts** (L10 15) · projeté 30,6 · sam. 01:30 vs Milwaukee Bucks
+**71 %** de réussir · objectif **22 pts** (L10 15) · projeté 30,5 · sam. 01:30 vs Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Allen Graves | 21 | 23,4 | 56 % |
+| Kel'el Ware | 25 | 26,0 | 50 % |
 | Josh Hart | 28 | 28,7 | 50 % |
-| Kel'el Ware | 25 | 25,8 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 15 595 essences, **100,5 €** espérés · palier 5 : 43 %
+📈 D'ici la fin du set : **55 💎**, 16 658 essences, **92,1 €** espérés · palier 5 : 43 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
