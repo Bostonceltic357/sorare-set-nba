@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 28 novembre à 00:25** · 31 soirs de match avant la fin du set
+Mis à jour **samedi 28 novembre à 00:32** · 31 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 16 soirs résolus, 481 passages annoncés pour 529 réels · correction appliquée (+0.11 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 28 novembre à 00:25** · 31 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 4 libres | 55 | 24,2 € | 18 % |
+| William | P4 · 4 libres | 54 | 23,7 € | 18 % |
 | Martin | P3 · 1 libre + 3 en jeu | 70 | 32,4 € | 21 % |
-| Marie | P5 · 2 libres + 1 en jeu | 55 | 92,1 € | 43 % |
+| Marie | P5 · 2 libres + 1 en jeu | 58 | 89,2 € | 42 % |
 
-Marie porte 62 % de l'espérance en euros des comptes.
+Marie porte 61 % de l'espérance en euros des comptes.
 
 ---
 
@@ -71,7 +71,7 @@ Ensuite, si rien n'est passé : dimanche 29 → Avdija, Johnson, McDaniels, Thom
 | Jalen Johnson ✨ | sam. 02:00 | 3,5 | 43,0 |
 | Paul George | sam. 02:00 | 3,5 | 41,0 |
 | Daniss Jenkins ✨ | sam. 01:30 | 3 | 39,5 |
-| | | **17** | **215,7** |
+| | | **17** | **215,8** |
 
 ### 🎯 Défi +7 · Isaiah Joe
 
@@ -81,13 +81,13 @@ Ensuite, si rien n'est passé : dimanche 29 → Avdija, Johnson, McDaniels, Thom
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Allen Graves | 21 | 23,4 | 56 % |
+| Allen Graves | 21 | 23,4 | 55 % |
 | Deni Avdija | 47 | 48,9 | 54 % |
 | Kel'el Ware | 25 | 26,0 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **55 💎**, 15 931 essences, **24,2 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **54 💎**, 16 121 essences, **23,7 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
@@ -208,7 +208,7 @@ Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Johnson, Flagg, Bridges
 | 1 | 🟢 1 équipe | 8,9 % |
 | 2 | 🟢 1 équipe | 19 % |
 | 3 | 🟢 1 équipe | 27 % |
-| 4 | 🟢 1 équipe | 32 % |
+| 4 | 🟢 1 équipe | 34 % |
 
 </details>
 
@@ -216,12 +216,12 @@ Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Johnson, Flagg, Bridges
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | sam. 03:30 | 5 | 63,5 |
+| Victor Wembanyama | sam. 03:30 | 5 | 63,6 |
 | Jayson Tatum | sam. 02:00 | 4,5 | 50,5 |
 | Jaden McDaniels ✨ | sam. 02:30 | 3 | 42,3 |
 | Daniss Jenkins ✨ | sam. 01:30 | 3 | 39,5 |
 | Isaiah Joe | sam. 01:30 | 1,5 | 30,5 |
-| | | **17** | **222,7** |
+| | | **17** | **222,8** |
 
 ### 🎯 Défi +7 · Isaiah Joe
 
@@ -231,13 +231,13 @@ Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Johnson, Flagg, Bridges
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Allen Graves | 21 | 23,4 | 56 % |
+| Allen Graves | 21 | 23,4 | 55 % |
 | Kel'el Ware | 25 | 26,0 | 50 % |
 | Josh Hart | 28 | 28,7 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **55 💎**, 16 658 essences, **92,1 €** espérés · palier 5 : 43 %
+📈 D'ici la fin du set : **58 💎**, 17 404 essences, **89,2 €** espérés · palier 5 : 42 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
