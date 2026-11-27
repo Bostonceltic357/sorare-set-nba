@@ -17,7 +17,8 @@ valeur_essence: 0.0
 # Un nombre (par exemple 0.02) l'impose à la place.
 absence_par_jour: mesure
 
-# Budgets d'étoiles exceptionnels, par soir NBA d'engagement de l'équipe (du, au : inclus).
+# Budgets d'étoiles exceptionnels, par soir NBA d'engagement de l'équipe (du, au : inclus), Hot Streak et Squad
+# (17 étoiles vérifiées en Squad le 27/11/2026).
 # Semaine de Thanksgiving 2026 : 17 étoiles au lieu de 16 (notification Sorare reçue le 26/11/2026, « pour une
 # semaine » : fin à confirmer, supposée le soir du mercredi 2 décembre).
 etoiles_speciales:

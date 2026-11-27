@@ -868,7 +868,7 @@ function vueSquad(c, z) {
   const p = el("div", "panneau");
   const h = el("div", "entete"); h.appendChild(el("h2", "", "👥 Squad")); h.appendChild(el("span", "info", soirLong(s.journee))); p.appendChild(h);
   p.appendChild(rangeeCartes(s.cartes.map(x => ({ ...x, joue: false })), { projete: true }));
-  p.appendChild(barreTotal(s.total, 250, nb(s.total, 0) + " pts attendus", etoiles(s.etoiles) + " / 16"));
+  p.appendChild(barreTotal(s.total, 250, nb(s.total, 0) + " pts attendus", etoiles(s.etoiles) + " / " + (s.etoiles_max || 16)));
   p.appendChild(el("div", "note", "Meilleur total attendu de la journée (8 h → 8 h). Indépendant du Hot Streak : mêmes cartes possibles."));
   z.appendChild(p);
 }

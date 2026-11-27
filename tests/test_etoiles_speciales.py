@@ -63,3 +63,9 @@ def test_controle_dix_sept_etoiles():
         return {"plan": {"soirs": [debut], "equipes": [{"q": 0.5, "debut": debut, "fin": debut, "cartes": cartes}]}, "galerie": [], "equipes": []}
     assert not any("étoiles" in a for a in controles.verifier(sortie("2026-11-27")))
     assert any("16 au plus" in a for a in controles.verifier(sortie("2026-12-04")))
+
+
+def test_squad_dix_sept_etoiles():
+    l16 = modele.meilleure_moyenne(candidats())
+    l17 = modele.meilleure_moyenne(candidats(), budget=int(2 * modele.etoiles_max("2026-11-27")))
+    assert l16["etoiles"] <= 16 and l17["etoiles"] == 17 and l17["total"] > l16["total"]

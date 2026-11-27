@@ -227,9 +227,12 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
     jour = modele.journee_squad(matchs, lu_le)
     if jour:
         cands_squad, _ = modele.candidats_du_soir(toutes_cartes, joueurs, matchs, jour, apres=lu_le)
-        l = modele.meilleure_moyenne(cands_squad, residus)
+        # budget de la journée (17 étoiles la semaine de Thanksgiving 2026, Squad comprise : vérifié le 27/11)
+        etoiles_squad = modele.etoiles_max(jour)
+        l = modele.meilleure_moyenne(cands_squad, residus, budget=int(round(2 * etoiles_squad)))
         if l:
             squad = {"journee": jour, "total": l["total"], "ecart_type": l["ecart_type"], "etoiles": l["etoiles"],
+                     "etoiles_max": etoiles_squad,
                      "cartes": [carte_pour_la_page(c, joueurs, matchs_par_id) for c in l["cartes"]]}
 
     # Défi « +7 » de la journée : le joueur le plus susceptible de faire L10 + 7 et au moins 20 points
