@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 28 novembre à 22:18** · 35 soirs de match avant la fin du set
+Mis à jour **samedi 28 novembre à 22:31** · 35 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 17 soirs résolus, 545 passages annoncés pour 585 réels · correction appliquée (+0.10 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 28 novembre à 22:18** · 35 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres + 1 en jeu | 64 | 16,9 € | 13 % |
+| William | P4 · 3 libres | 61 | 14,3 € | 12 % |
 | Martin | P4 · 2 libres + 2 en jeu | 75 | 30,2 € | 21 % |
 | Marie | P5 · 2 libres + 1 en jeu | 49 | 16,6 € | 14 % |
 
-Martin porte 47 % de l'espérance en euros des comptes.
+Martin porte 49 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,13 +32,11 @@ Martin porte 47 % de l'espérance en euros des comptes.
 
 ❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
+**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**17 %** de passer le palier avec ce plan · plafond 31 % en jouant tout (2 équipes)
+**17 %** de passer le palier avec ce plan · plafond 42 % en jouant tout (3 équipes)
 
 Ensuite, si rien n'est passé : dimanche 29 → Avdija, Johnson, Adebayo, Jenkins, Podziemski (19 %).
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -76,7 +74,7 @@ Ensuite, si rien n'est passé : dimanche 29 → Avdija, Johnson, Adebayo, Jenkin
 
 </details>
 
-📈 D'ici la fin du set : **64 💎**, 24 610 essences, **16,9 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **61 💎**, 21 349 essences, **14,3 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
