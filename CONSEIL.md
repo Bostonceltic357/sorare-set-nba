@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 28 novembre à 19:56** · 35 soirs de match avant la fin du set
+Mis à jour **samedi 28 novembre à 20:31** · 35 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 17 soirs résolus, 545 passages annoncés pour 585 réels · correction appliquée (+0.10 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 28 novembre à 19:56** · 35 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 46 % | 🔵 1 équipe · 33 % | 🟡 attendre |
+| 🔥 Hot Streak | 🔵 1 équipe · 40 % | 🔵 1 équipe · 33 % | 🟡 attendre |
 | 👥 Squad | 197 pts | 201 pts | 199 pts |
-| 🎯 Défi +7 | Barlow · 63 % | Barlow · 63 % | Barlow · 63 % |
+| 🎯 Défi +7 | Jr. · 43 % | Jr. · 43 % | Jr. · 43 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 28 novembre à 19:56** · 35 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 3 libres + 1 en jeu | 61 | 20,3 € | 15 % |
-| Martin | P4 · 2 libres + 2 en jeu | 76 | 29,7 € | 20 % |
-| Marie | P5 · 2 libres + 1 en jeu | 52 | 15,2 € | 12 % |
+| William | P4 · 3 libres | 61 | 18,5 € | 14 % |
+| Martin | P4 · 2 libres + 2 en jeu | 76 | 30,2 € | 21 % |
+| Marie | P5 · 2 libres + 1 en jeu | 52 | 14,6 € | 12 % |
 
-Martin porte 46 % de l'espérance en euros des comptes.
+Martin porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,35 +30,33 @@ Martin porte 46 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 3 vies libres
 
 **🔵 Le plan : 1 équipe ce soir**
 
-**46 %** de passer le palier avec ce plan · plafond 40 % en jouant tout (3 équipes)
+**40 %** de passer le palier avec ce plan · plafond 39 % en jouant tout (3 équipes)
 
-Équipe 1 · 18 % · résultat dimanche 29
+Équipe 1 · 11 % · résultat dimanche 29
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | sam. 23:00 | 4,5 | 51,1 |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 48,3 |
-| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 47,5 |
-| Bam Adebayo ✨ | dim. 21:30 | 4 | 45,1 |
-| Dominick Barlow | dim. 02:30 | 1 | 24,3 |
-| | | **17** | **216,2** |
+| Tyrese Maxey | dim. 02:30 | 3,5 | 41,9 |
+| Donovan Clingan ✨ | lun. 00:00 | 3 | 38,3 |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 37,0 |
+| Brandon Miller ✨ | dim. 00:00 | 3 | 36,5 |
+| | | **17** | **204,9** |
 
-Ensuite, si rien n'est passé : lundi 30 → Davis, Johnson, Clingan, Miller, Peterson (22 %) ; mercredi 2 → Davis, Johnson, Clingan, Peterson, Miller (21 %).
+Ensuite, si rien n'est passé : dimanche 29 → Avdija, Johnson, Adebayo, Jenkins, Podziemski (19 %) ; lundi 30 → Davis, Johnson, Clingan, Miller, Peterson (22 %).
 
 ⚡ Option rapide, tout résolu cette nuit : 11 % avec 3 équipes.
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 17 % |
-| 2 | 🔵 1 équipe | 33 % |
+| 1 | 🔵 1 équipe | 16 % |
+| 2 | 🔵 1 équipe | 32 % |
 | 3 | 🔵 2 équipes | 39 % |
 | 4 | 🔵 2 équipes | 50 % |
 
@@ -75,21 +73,21 @@ Ensuite, si rien n'est passé : lundi 30 → Davis, Johnson, Clingan, Miller, Pe
 | Ajay Mitchell | dim. 02:00 | 2,5 | 31,8 |
 | | | **17** | **196,8** |
 
-### 🎯 Défi +7 · Dominick Barlow
+### 🎯 Défi +7 · Jaime Jaquez Jr.
 
-**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 24,3 · dim. 02:30 @ Houston Rockets
+**43 %** de réussir · objectif **29 pts** (L10 22) · projeté 27,9 · dim. 02:00 vs Oklahoma City Thunder
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jaime Jaquez Jr. | 29 | 27,9 | 43 % |
 | Coby White | 28 | 26,7 | 43 % |
 | Tyrese Maxey | 44 | 41,9 | 41 % |
+| Anfernee Simons | 24 | 22,2 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **61 💎**, 21 361 essences, **20,3 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **61 💎**, 21 510 essences, **18,5 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -133,7 +131,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Johnson, Bridges, Murray-Boyles (23 %).
 
-⚡ Option rapide, tout résolu cette nuit : 14 % avec 2 équipes.
+⚡ Option rapide, tout résolu cette nuit : 13 % avec 2 équipes.
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -155,25 +153,25 @@ Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Johnson
 | Anthony Davis ✨ | sam. 23:00 | 4,5 | 51,1 |
 | Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,8 |
 | Tyrese Maxey | dim. 02:30 | 3,5 | 41,9 |
-| VJ Edgecombe ✨ | dim. 02:30 | 3,5 | 36,9 |
-| Dominick Barlow | dim. 02:30 | 1 | 24,3 |
-| | | **17** | **201,0** |
+| Trae Young ✨ | sam. 23:00 | 3 | 35,9 |
+| Alex Caruso ✨ | dim. 02:00 | 1,5 | 25,1 |
+| | | **17** | **200,6** |
 
-### 🎯 Défi +7 · Dominick Barlow
+### 🎯 Défi +7 · Jaime Jaquez Jr.
 
-**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 24,3 · dim. 02:30 @ Houston Rockets
+**43 %** de réussir · objectif **29 pts** (L10 22) · projeté 27,9 · dim. 02:00 vs Oklahoma City Thunder
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jaime Jaquez Jr. | 29 | 27,9 | 43 % |
 | Coby White | 28 | 26,7 | 43 % |
 | Tyrese Maxey | 44 | 41,9 | 41 % |
+| Anfernee Simons | 24 | 22,2 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **76 💎**, 24 844 essences, **29,7 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **76 💎**, 24 562 essences, **30,2 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -202,16 +200,16 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 6,3 % en jouant tout (2 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 5,9 % en jouant tout (2 équipes)
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 3,0 % |
-| 2 | 🔵 1 équipe | 6,3 % |
-| 3 | 🔵 1 équipe | 9,0 % |
-| 4 | 🔵 1 équipe | 10 % |
+| 1 | 🔵 1 équipe | 2,9 % |
+| 2 | 🔵 1 équipe | 5,9 % |
+| 3 | 🔵 1 équipe | 7,3 % |
+| 4 | 🔵 1 équipe | 5,9 % |
 
 </details>
 
@@ -226,21 +224,21 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Ajay Mitchell ✨ | dim. 02:00 | 2,5 | 35,0 |
 | | | **17** | **199,1** |
 
-### 🎯 Défi +7 · Dominick Barlow
+### 🎯 Défi +7 · Jaime Jaquez Jr.
 
-**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 24,3 · dim. 02:30 @ Houston Rockets
+**43 %** de réussir · objectif **29 pts** (L10 22) · projeté 27,9 · dim. 02:00 vs Oklahoma City Thunder
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jaime Jaquez Jr. | 29 | 27,9 | 43 % |
 | Coby White | 28 | 26,7 | 43 % |
 | Tyrese Maxey | 44 | 41,9 | 41 % |
+| Anfernee Simons | 24 | 22,2 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 25 429 essences, **15,2 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **52 💎**, 25 545 essences, **14,6 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
