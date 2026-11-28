@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 28 novembre à 02:36** · 31 soirs de match avant la fin du set
+Mis à jour **samedi 28 novembre à 02:55** · 31 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 16 soirs résolus, 481 passages annoncés pour 529 réels · correction appliquée (+0.11 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 28 novembre à 02:36** · 31 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 36 % | 🟢 1 équipe · 49 % | 🟡 attendre |
+| 🔥 Hot Streak | 🔵 1 équipe · 47 % | 🟢 1 équipe · 49 % | 🟡 attendre |
 | 👥 Squad | 197 pts | 209 pts | 206 pts |
 | 🎯 Défi +7 | Filipowski · 42 % | Filipowski · 42 % | Filipowski · 42 % |
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 28 novembre à 02:36** · 31 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 3 libres + 1 en jeu | 47 | 17,7 € | 12 % |
+| William | P4 · 3 libres + 1 en jeu | 49 | 15,1 € | 12 % |
 | Martin | P3 · 1 libre + 3 en jeu | 64 | 30,2 € | 20 % |
 | Marie | P5 · 2 libres + 1 en jeu | 55 | 67,8 € | 37 % |
 
-Marie porte 59 % de l'espérance en euros des comptes.
+Marie porte 60 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,11 +32,11 @@ Marie porte 59 % de l'espérance en euros des comptes.
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🔵 Le plan : 1 équipe ce soir**
 
-**36 %** de passer le palier avec ce plan · plafond 48 % en jouant tout (3 équipes)
+**47 %** de passer le palier avec ce plan · plafond 43 % en jouant tout (3 équipes)
 
-Équipe 1 · 23 % · résultat dimanche 29
+Équipe 1 · 22 % · résultat dimanche 29
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -47,7 +47,7 @@ Marie porte 59 % de l'espérance en euros des comptes.
 | Isaiah Joe | lun. 00:00 | 1,5 | 30,3 |
 | | | **17** | **220,4** |
 
-Ensuite, si rien n'est passé : lundi 30 → Davis, Johnson, Adebayo, Clingan, White (21 %).
+Ensuite, si rien n'est passé : lundi 30 → Davis, Johnson, Adebayo, Clingan, White (21 %) ; mercredi 2 → Davis, Johnson, Clingan, Peterson, Miller (20 %).
 
 ⚡ Option rapide, tout résolu cette nuit : 7,4 % avec 2 équipes.
 
@@ -89,7 +89,7 @@ Ensuite, si rien n'est passé : lundi 30 → Davis, Johnson, Adebayo, Clingan, W
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 16 665 essences, **17,7 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **49 💎**, 17 622 essences, **15,1 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
