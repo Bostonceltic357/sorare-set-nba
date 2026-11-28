@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 28 novembre à 00:32** · 31 soirs de match avant la fin du set
+Mis à jour **samedi 28 novembre à 00:55** · 31 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 16 soirs résolus, 481 passages annoncés pour 529 réels · correction appliquée (+0.11 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 28 novembre à 00:32** · 31 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 62 % | 🟢 1 équipe · 71 % | 🟡 attendre |
+| 🔥 Hot Streak | 🟢 1 équipe · 53 % | 🟢 1 équipe · 71 % | 🟡 attendre |
 | 👥 Squad | 216 pts | 227 pts | 223 pts |
 | 🎯 Défi +7 | Joe · 71 % | Joe · 71 % | Joe · 71 % |
 
@@ -18,7 +18,7 @@ Mis à jour **samedi 28 novembre à 00:32** · 31 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 4 libres | 54 | 23,7 € | 18 % |
+| William | P4 · 3 libres + 1 en jeu | 54 | 24,2 € | 17 % |
 | Martin | P3 · 1 libre + 3 en jeu | 70 | 32,4 € | 21 % |
 | Marie | P5 · 2 libres + 1 en jeu | 58 | 89,2 € | 42 % |
 
@@ -30,26 +30,26 @@ Marie porte 61 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
+**🟢 Le plan : 1 équipe ce soir**
 
-**62 %** de passer le palier avec ce plan · plafond 62 % en jouant tout (4 équipes)
+**53 %** de passer le palier avec ce plan · plafond 54 % en jouant tout (3 équipes)
 
-Équipe 1 · 25 % · résultat samedi 28
+Équipe 1 · 22 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 23:00 | 4,5 | 52,4 |
 | Deni Avdija ✨ | sam. 03:30 | 4 | 51,3 |
 | Jaden McDaniels ✨ | sam. 02:30 | 3 | 44,3 |
 | Jalen Johnson ✨ | sam. 02:00 | 3,5 | 43,0 |
-| Isaiah Joe | sam. 01:30 | 1,5 | 30,5 |
-| | | **16,5** | **221,6** |
+| Paul George | sam. 02:00 | 3,5 | 41,0 |
+| Daniss Jenkins ✨ | sam. 01:30 | 3 | 39,5 |
+| | | **17** | **219,2** |
 
-Ensuite, si rien n'est passé : dimanche 29 → Avdija, Johnson, McDaniels, Thompson, Jenkins (20 %) ; lundi 30 → Davis, Johnson, McDaniels, Sabonis, Miller (24 %) ; mercredi 2 → Davis, Johnson, McDaniels, Sabonis, Jerome (23 %).
+Ensuite, si rien n'est passé : samedi 28 → Davis, Johnson, McDaniels, Herro, Miller (24 %) ; lundi 30 → Davis, Johnson, McDaniels, Sabonis, Miller (24 %).
 
-⚡ Option rapide, tout résolu cette nuit : 32 % avec 4 équipes.
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -87,7 +87,7 @@ Ensuite, si rien n'est passé : dimanche 29 → Avdija, Johnson, McDaniels, Thom
 
 </details>
 
-📈 D'ici la fin du set : **54 💎**, 16 121 essences, **23,7 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **54 💎**, 16 626 essences, **24,2 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
 
