@@ -1,160 +1,104 @@
 {
- "calcule_le": "2026-11-12T18:52:04Z",
+ "calcule_le": "2026-11-28T13:37:21Z",
  "comptes": {
   "Marie": {
    "etat": {
-    "palier": 3,
-    "vies": 4
+    "palier": 5,
+    "vies": 2
    },
-   "valeur_gemme": 0.023513066112919624,
-   "valeur_essence": 1.941267966584463e-05,
+   "valeur_gemme": 0.007377938250079669,
+   "valeur_essence": 6.41975876050926e-06,
    "achats": {
     "1 pack or": {
-     "valeur": 1.1756532318370227,
+     "valeur": 0.3688968690185452,
      "prix": 50,
      "monnaie": "gemmes"
     },
     "5 packs argent": {
-     "valeur": 1.0677426595288524,
+     "valeur": 0.35414740577966003,
      "prix": 50,
      "monnaie": "gemmes"
     },
     "10 packs bronze": {
-     "valeur": 0.19412679665844632,
+     "valeur": 0.0641975876050926,
      "prix": 10000,
      "monnaie": "essences"
     }
    },
    "cartes": [
     {
-     "joueur": "victor-wembanyama-20040104",
-     "nom": "Victor Wembanyama",
+     "joueur": "luka-doncic-19990228",
+     "nom": "Luka Dončić",
      "etoiles": 5.0,
-     "valeur": 11.060492682945586,
-     "projection": 51.7
+     "valeur": 8.238729889915014,
+     "projection": 50.2
+    },
+    {
+     "joueur": "donovan-clingan-20040223",
+     "nom": "Donovan Clingan",
+     "etoiles": 3.0,
+     "valeur": 0.8233265336579052,
+     "projection": 34.5
     },
     {
      "joueur": "nikola-jokic-19950219",
      "nom": "Nikola Jokić",
      "etoiles": 5.0,
-     "valeur": 5.00781499890998,
-     "projection": 54.9
-    },
-    {
-     "joueur": "luka-doncic-19990228",
-     "nom": "Luka Dončić",
-     "etoiles": 5.0,
-     "valeur": 1.5042345617195836,
-     "projection": 43.8
-    },
-    {
-     "joueur": "lamelo-ball-20010822",
-     "nom": "LaMelo Ball",
-     "etoiles": 3.0,
-     "valeur": 1.123288951286074,
-     "projection": 39.6
-    },
-    {
-     "joueur": "domantas-sabonis-19960503",
-     "nom": "Domantas Sabonis",
-     "etoiles": 4.0,
-     "valeur": 0.7522910623909955,
-     "projection": 44.1
-    },
-    {
-     "joueur": "jeremiah-fears-20061014",
-     "nom": "Jeremiah Fears",
-     "etoiles": 2.5,
-     "valeur": 0.4565709706953176,
-     "projection": 31.4
+     "valeur": 0.32133651494336846,
+     "projection": 55.2
     },
     {
      "joueur": "jamal-murray-19970223",
      "nom": "Jamal Murray",
      "etoiles": 4.0,
-     "valeur": 0.3619356265493061,
-     "projection": 40.0
+     "valeur": 0.142418927296454,
+     "projection": 41.4
     },
     {
-     "joueur": "cooper-flagg-20061221",
-     "nom": "Cooper Flagg",
+     "joueur": "deni-avdija-20010103",
+     "nom": "Deni Avdija",
      "etoiles": 4.0,
-     "valeur": 0.34312652423338275,
-     "projection": 41.2
+     "valeur": 0.11385307820621193,
+     "projection": 40.6
+    },
+    {
+     "joueur": "bam-adebayo-19970718",
+     "nom": "Bam Adebayo",
+     "etoiles": 4.0,
+     "valeur": 0.035284298967617644,
+     "projection": 41.6
     },
     {
      "joueur": "karl-anthony-towns-19951115",
      "nom": "Karl-Anthony Towns",
-     "etoiles": 3.5,
-     "valeur": 0.338065259316076,
-     "projection": 44.1
-    },
-    {
-     "joueur": "cade-cunningham-20010925",
-     "nom": "Cade Cunningham",
-     "etoiles": 4.0,
-     "valeur": 0.2387867383290807,
-     "projection": 43.2
-    },
-    {
-     "joueur": "kevin-durant-19880929",
-     "nom": "Kevin Durant",
-     "etoiles": 3.0,
-     "valeur": 0.1547223505490427,
-     "projection": 35.7
-    },
-    {
-     "joueur": "isaiah-collier-20041008",
-     "nom": "Isaiah Collier",
-     "etoiles": 1.0,
-     "valeur": 0.13957406490699986,
-     "projection": 18.5
-    },
-    {
-     "joueur": "tyrese-maxey-20001104",
-     "nom": "Tyrese Maxey",
-     "etoiles": 4.0,
-     "valeur": 0.11116789019992002,
-     "projection": 40.8
-    },
-    {
-     "joueur": "onyeka-okongwu-20001211",
-     "nom": "Onyeka Okongwu",
-     "etoiles": 3.0,
-     "valeur": 0.06897304024794204,
-     "projection": 36.7
-    },
-    {
-     "joueur": "donovan-mitchell-19960907",
-     "nom": "Donovan Mitchell",
-     "etoiles": 4.0,
-     "valeur": 0.0672697053929121,
-     "projection": 40.6
+     "etoiles": 5.0,
+     "valeur": 0.005682993567425854,
+     "projection": 44.9
     }
    ],
-   "evalues": 28,
-   "calcule_le": "2026-11-12T18:52:04Z"
+   "evalues": 8,
+   "calcule_le": "2026-11-28T13:37:21Z"
   },
   "William": {
    "etat": {
     "palier": 4,
-    "vies": 1
+    "vies": 3
    },
-   "valeur_gemme": 0.02358711315410322,
-   "valeur_essence": 1.543843310916363e-05,
+   "valeur_gemme": 0.02796116783931215,
+   "valeur_essence": 7.3843730900769025e-06,
    "achats": {
     "1 pack or": {
-     "valeur": 1.1793467669466642,
+     "valeur": 1.3980582785610858,
      "prix": 50,
      "monnaie": "gemmes"
     },
     "5 packs argent": {
-     "valeur": 0.9396976410064323,
+     "valeur": 1.0788648672148575,
      "prix": 50,
      "monnaie": "gemmes"
     },
     "10 packs bronze": {
-     "valeur": 0.1543843310916363,
+     "valeur": 0.07384373090076903,
      "prix": 10000,
      "monnaie": "essences"
     }
@@ -164,131 +108,103 @@
      "joueur": "victor-wembanyama-20040104",
      "nom": "Victor Wembanyama",
      "etoiles": 5.0,
-     "valeur": 7.939958841062244,
-     "projection": 51.7
-    },
-    {
-     "joueur": "nikola-jokic-19950219",
-     "nom": "Nikola Jokić",
-     "etoiles": 5.0,
-     "valeur": 5.575475692936412,
-     "projection": 54.9
-    },
-    {
-     "joueur": "shai-gilgeous-alexander-19980712",
-     "nom": "Shai Gilgeous-Alexander",
-     "etoiles": 4.5,
-     "valeur": 2.8011699292620467,
-     "projection": 49.7
+     "valeur": 27.783319047275455,
+     "projection": 57.7
     },
     {
      "joueur": "luka-doncic-19990228",
      "nom": "Luka Dončić",
      "etoiles": 5.0,
-     "valeur": 2.618078841943272,
-     "projection": 43.8
-    },
-    {
-     "joueur": "domantas-sabonis-19960503",
-     "nom": "Domantas Sabonis",
-     "etoiles": 4.0,
-     "valeur": 0.6691385261326053,
-     "projection": 44.1
-    },
-    {
-     "joueur": "franz-wagner-20010827",
-     "nom": "Franz Wagner",
-     "etoiles": 3.5,
-     "valeur": 0.6201612663510065,
-     "projection": 43.2
+     "valeur": 6.963879621832822,
+     "projection": 50.2
     },
     {
      "joueur": "giannis-antetokounmpo-19941206",
      "nom": "Giannis Antetokounmpo",
      "etoiles": 5.0,
-     "valeur": 0.5249011435470345,
-     "projection": 48.7
+     "valeur": 0.498286615630505,
+     "projection": 46.1
+    },
+    {
+     "joueur": "nikola-jokic-19950219",
+     "nom": "Nikola Jokić",
+     "etoiles": 5.0,
+     "valeur": 0.31558179778800977,
+     "projection": 55.2
+    },
+    {
+     "joueur": "jamal-murray-19970223",
+     "nom": "Jamal Murray",
+     "etoiles": 4.0,
+     "valeur": 0.20137306122967757,
+     "projection": 41.4
+    },
+    {
+     "joueur": "yaxel-lendeborg-20020930",
+     "nom": "Yaxel Lendeborg",
+     "etoiles": 3.0,
+     "valeur": 0.15114689465854525,
+     "projection": 35.6
+    },
+    {
+     "joueur": "alperen-sengun-20020725",
+     "nom": "Alperen Şengün",
+     "etoiles": 4.0,
+     "valeur": 0.09509336381662692,
+     "projection": 42.8
+    },
+    {
+     "joueur": "shai-gilgeous-alexander-19980712",
+     "nom": "Shai Gilgeous-Alexander",
+     "etoiles": 4.5,
+     "valeur": 0.08905597043141533,
+     "projection": 46.2
     },
     {
      "joueur": "cooper-flagg-20061221",
      "nom": "Cooper Flagg",
-     "etoiles": 4.0,
-     "valeur": 0.17842061091230033,
-     "projection": 41.2
+     "etoiles": 4.5,
+     "valeur": 0.0756852594021975,
+     "projection": 42.1
     },
     {
      "joueur": "cade-cunningham-20010925",
      "nom": "Cade Cunningham",
+     "etoiles": 4.5,
+     "valeur": 0.019540998394406373,
+     "projection": 41.2
+    },
+    {
+     "joueur": "jalen-brunson-19960831",
+     "nom": "Jalen Brunson",
      "etoiles": 4.0,
-     "valeur": 0.17656965740736474,
-     "projection": 43.2
-    },
-    {
-     "joueur": "onyeka-okongwu-20001211",
-     "nom": "Onyeka Okongwu",
-     "etoiles": 3.0,
-     "valeur": 0.16655884533704057,
-     "projection": 36.7
-    },
-    {
-     "joueur": "jeremiah-fears-20061014",
-     "nom": "Jeremiah Fears",
-     "etoiles": 2.5,
-     "valeur": 0.15275334326583856,
-     "projection": 31.4
-    },
-    {
-     "joueur": "kevin-durant-19880929",
-     "nom": "Kevin Durant",
-     "etoiles": 3.0,
-     "valeur": 0.09828081981216652,
-     "projection": 35.7
-    },
-    {
-     "joueur": "daniss-jenkins-20010817",
-     "nom": "Daniss Jenkins",
-     "etoiles": 2.0,
-     "valeur": 0.07845457555145341,
-     "projection": 26.4
-    },
-    {
-     "joueur": "damian-lillard-19900715",
-     "nom": "Damian Lillard",
-     "etoiles": 3.0,
-     "valeur": 0.04820144917556579,
-     "projection": 37.7
-    },
-    {
-     "joueur": "darius-garland-20000126",
-     "nom": "Darius Garland",
-     "etoiles": 2.5,
-     "valeur": 0.037778741964925366,
-     "projection": 36.5
+     "valeur": 0.007986173435790889,
+     "projection": 41.0
     }
    ],
-   "evalues": 21,
-   "calcule_le": "2026-11-12T18:52:04Z"
+   "evalues": 11,
+   "calcule_le": "2026-11-28T13:37:21Z"
   },
   "Martin": {
    "etat": {
-    "palier": 3,
-    "vies": 4
+    "palier": 4,
+    "vies": 2
    },
-   "valeur_gemme": 0.01494872945557503,
-   "valeur_essence": 1.0759408003078937e-05,
+   "valeur_gemme": 0.04033548246953269,
+   "valeur_essence": 1.0278779678711444e-05,
    "achats": {
     "1 pack or": {
-     "valeur": 0.7474364710114497,
+     "valeur": 2.0167741929022185,
      "prix": 50,
      "monnaie": "gemmes"
     },
     "5 packs argent": {
-     "valeur": 0.6324114746444613,
+     "valeur": 1.5565722464250862,
      "prix": 50,
      "monnaie": "gemmes"
     },
     "10 packs bronze": {
-     "valeur": 0.10759408003078937,
+     "valeur": 0.10278779678711444,
      "prix": 10000,
      "monnaie": "essences"
     }
@@ -298,110 +214,47 @@
      "joueur": "victor-wembanyama-20040104",
      "nom": "Victor Wembanyama",
      "etoiles": 5.0,
-     "valeur": 11.95246296509034,
-     "projection": 51.7
-    },
-    {
-     "joueur": "franz-wagner-20010827",
-     "nom": "Franz Wagner",
-     "etoiles": 3.5,
-     "valeur": 0.7481619808947855,
-     "projection": 43.2
-    },
-    {
-     "joueur": "scoot-henderson-20040203",
-     "nom": "Scoot Henderson",
-     "etoiles": 1.0,
-     "valeur": 0.7006980099113065,
-     "projection": 22.2
+     "valeur": 40.68361691522418,
+     "projection": 57.7
     },
     {
      "joueur": "luka-doncic-19990228",
      "nom": "Luka Dončić",
      "etoiles": 5.0,
-     "valeur": 0.4156166185286878,
-     "projection": 43.8
+     "valeur": 11.435369289312266,
+     "projection": 50.2
     },
     {
-     "joueur": "karl-anthony-towns-19951115",
-     "nom": "Karl-Anthony Towns",
-     "etoiles": 3.5,
-     "valeur": 0.2946175891703007,
-     "projection": 44.1
-    },
-    {
-     "joueur": "domantas-sabonis-19960503",
-     "nom": "Domantas Sabonis",
-     "etoiles": 4.0,
-     "valeur": 0.20411012661099903,
-     "projection": 44.1
-    },
-    {
-     "joueur": "jeremiah-fears-20061014",
-     "nom": "Jeremiah Fears",
-     "etoiles": 2.5,
-     "valeur": 0.16782011213411963,
-     "projection": 31.4
-    },
-    {
-     "joueur": "isaiah-collier-20041008",
-     "nom": "Isaiah Collier",
-     "etoiles": 1.0,
-     "valeur": 0.10644239707513492,
-     "projection": 18.5
-    },
-    {
-     "joueur": "damian-lillard-19900715",
-     "nom": "Damian Lillard",
+     "joueur": "yaxel-lendeborg-20020930",
+     "nom": "Yaxel Lendeborg",
      "etoiles": 3.0,
-     "valeur": 0.050345902205407356,
-     "projection": 37.7
+     "valeur": 0.24018242946187485,
+     "projection": 35.6
     },
     {
-     "joueur": "jakobe-walter-20040904",
-     "nom": "Ja'Kobe Walter",
-     "etoiles": 2.5,
-     "valeur": 0.04773967568251791,
-     "projection": 31.9
-    },
-    {
-     "joueur": "bam-adebayo-19970718",
-     "nom": "Bam Adebayo",
-     "etoiles": 3.5,
-     "valeur": 0.044340107774445414,
-     "projection": 40.1
-    },
-    {
-     "joueur": "devin-booker-19961030",
-     "nom": "Devin Booker",
-     "etoiles": 3.5,
-     "valeur": 0.02885881242925592,
-     "projection": 38.6
-    },
-    {
-     "joueur": "josh-giddey-20021010",
-     "nom": "Josh Giddey",
-     "etoiles": 2.5,
-     "valeur": 0.026905282222770666,
-     "projection": 34.7
+     "joueur": "alperen-sengun-20020725",
+     "nom": "Alperen Şengün",
+     "etoiles": 4.0,
+     "valeur": 0.1458842229820796,
+     "projection": 42.8
     },
     {
      "joueur": "cooper-flagg-20061221",
      "nom": "Cooper Flagg",
-     "etoiles": 4.0,
-     "valeur": 0.01824158949121113,
-     "projection": 41.2
+     "etoiles": 4.5,
+     "valeur": 0.027041752098043048,
+     "projection": 42.1
     },
     {
-     "joueur": "jase-richardson-20051015",
-     "nom": "Jase Richardson",
-     "etoiles": 1.0,
-     "valeur": 0.015537640978550371,
-     "projection": 18.7
+     "joueur": "bam-adebayo-19970718",
+     "nom": "Bam Adebayo",
+     "etoiles": 4.0,
+     "valeur": 0.008514223903144824,
+     "projection": 41.6
     }
    ],
-   "evalues": 25,
-   "calcule_le": "2026-11-12T18:52:04Z"
+   "evalues": 10,
+   "calcule_le": "2026-11-28T13:37:21Z"
   }
  }
 }
