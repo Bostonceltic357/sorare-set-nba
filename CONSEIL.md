@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 28 novembre à 14:23** · 35 soirs de match avant la fin du set
+Mis à jour **samedi 28 novembre à 16:45** · 35 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 17 soirs résolus, 545 passages annoncés pour 585 réels · correction appliquée (+0.10 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 28 novembre à 14:23** · 35 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 49 % | 🔵 2 équipes · 48 % | 🔵 1 équipe · 3,5 % |
-| 👥 Squad | 201 pts | 206 pts | 201 pts |
-| 🎯 Défi +7 | Barlow · 72 % | Barlow · 72 % | Barlow · 72 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 47 % | 🔵 1 équipe · 37 % | 🟡 attendre |
+| 👥 Squad | 197 pts | 205 pts | 200 pts |
+| 🎯 Défi +7 | Barlow · 63 % | Barlow · 63 % | Barlow · 63 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 28 novembre à 14:23** · 35 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 3 libres + 1 en jeu | 60 | 22,5 € | 17 % |
-| Martin | P4 · 4 libres | 76 | 40,8 € | 26 % |
-| Marie | P5 · 2 libres + 1 en jeu | 51 | 15,0 € | 13 % |
+| William | P4 · 3 libres + 1 en jeu | 61 | 20,9 € | 14 % |
+| Martin | P4 · 2 libres + 2 en jeu | 76 | 28,5 € | 21 % |
+| Marie | P5 · 2 libres + 1 en jeu | 51 | 16,8 € | 13 % |
 
-Martin porte 52 % de l'espérance en euros des comptes.
+Martin porte 43 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,9 +34,9 @@ Martin porte 52 % de l'espérance en euros des comptes.
 
 **🔵 Le plan : 1 équipe ce soir**
 
-**49 %** de passer le palier avec ce plan · plafond 43 % en jouant tout (3 équipes)
+**47 %** de passer le palier avec ce plan · plafond 41 % en jouant tout (3 équipes)
 
-Équipe 1 · 22 % · résultat dimanche 29
+Équipe 1 · 20 % · résultat dimanche 29
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -44,12 +44,12 @@ Martin porte 52 % de l'espérance en euros des comptes.
 | Deni Avdija ✨ | lun. 00:00 | 4 | 48,3 |
 | Jalen Johnson ✨ | lun. 00:00 | 3,5 | 47,5 |
 | Tyrese Maxey | dim. 02:30 | 3,5 | 41,9 |
-| Isaiah Joe | lun. 00:00 | 1,5 | 31,0 |
-| | | **17** | **220,0** |
+| Isaiah Joe | lun. 00:00 | 1,5 | 29,4 |
+| | | **17** | **218,4** |
 
-Ensuite, si rien n'est passé : lundi 30 → Davis, Johnson, Clingan, Miller, Peterson (23 %) ; mercredi 2 → Davis, Johnson, Clingan, Peterson, Miller (22 %).
+Ensuite, si rien n'est passé : lundi 30 → Davis, Johnson, Clingan, Miller, Peterson (22 %) ; mercredi 2 → Davis, Johnson, Clingan, Peterson, Miller (21 %).
 
-⚡ Option rapide, tout résolu cette nuit : 12 % avec 3 équipes.
+⚡ Option rapide, tout résolu cette nuit : 11 % avec 3 équipes.
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -57,54 +57,54 @@ Ensuite, si rien n'est passé : lundi 30 → Davis, Johnson, Clingan, Miller, Pe
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 21 % |
-| 2 | 🔵 1 équipe | 29 % |
-| 3 | 🔵 1 équipe | 43 % |
-| 4 | 🔵 2 équipes | 54 % |
+| 1 | 🔵 1 équipe | 19 % |
+| 2 | 🔵 1 équipe | 35 % |
+| 3 | 🔵 2 équipes | 40 % |
+| 4 | 🔵 2 équipes | 52 % |
 
 </details>
 
-### 👥 Squad · samedi 28 · 201 pts attendus
+### 👥 Squad · samedi 28 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | sam. 23:00 | 4,5 | 51,2 |
-| Franz Wagner | sam. 23:00 | 5 | 46,5 |
 | Tyrese Maxey | dim. 02:30 | 3,5 | 41,9 |
+| Tyler Herro ✨ | dim. 02:00 | 3,5 | 39,1 |
 | Brandon Miller ✨ | dim. 00:00 | 3 | 36,9 |
-| Dominick Barlow | dim. 02:30 | 1 | 27,6 |
-| | | **17** | **200,8** |
+| Ajay Mitchell | dim. 02:00 | 2,5 | 32,3 |
+| | | **17** | **197,0** |
 
 ### 🎯 Défi +7 · Dominick Barlow
 
-**72 %** de réussir · objectif **20 pts** (L10 11) · projeté 27,6 · dim. 02:30 @ Houston Rockets
+**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 24,3 · dim. 02:30 @ Houston Rockets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nic Claxton | 26 | 26,8 | 51 % |
-| Tre Jones | 29 | 28,5 | 46 % |
-| Coby White | 28 | 27,1 | 45 % |
+| Nic Claxton | 26 | 26,8 | 50 % |
+| Tre Jones | 29 | 28,5 | 45 % |
+| Coby White | 28 | 27,0 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **60 💎**, 19 097 essences, **22,5 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **61 💎**, 21 168 essences, **20,9 €** espérés · palier 5 : 14 %
 
-<details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
+<details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
 | Joueur | ★ | Proj. | Gain espéré |
 | :-- | --: | --: | --: |
-| Victor Wembanyama | 5 | 51,7 | +7,94 € |
-| Nikola Jokić | 5 | 54,9 | +5,58 € |
-| Shai Gilgeous-Alexander | 4,5 | 49,7 | +2,80 € |
-| Luka Dončić | 5 | 43,8 | +2,62 € |
-| Giannis Antetokounmpo | 5 | 48,7 | +0,52 € |
-| Cooper Flagg | 4 | 41,2 | +0,18 € |
-| Cade Cunningham | 4 | 43,2 | +0,18 € |
-| Jeremiah Fears | 2,5 | 31,4 | +0,15 € |
+| Victor Wembanyama | 5 | 57,7 | +27,78 € |
+| Luka Dončić | 5 | 50,2 | +6,96 € |
+| Giannis Antetokounmpo | 5 | 46,1 | +0,50 € |
+| Nikola Jokić | 5 | 55,2 | +0,32 € |
+| Jamal Murray | 4 | 41,4 | +0,20 € |
+| Yaxel Lendeborg | 3 | 35,6 | +0,15 € |
+| Alperen Şengün | 4 | 42,8 | +0,10 € |
+| Shai Gilgeous-Alexander | 4,5 | 46,2 | +0,09 € |
 
-Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 gemmes) · 10 packs bronze ≈ 0,15 € (10 000 essences).
+Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 gemmes) · 10 packs bronze ≈ 0,07 € (10 000 essences).
 
 </details>
 
@@ -114,50 +114,41 @@ Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 0,94 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🔵 Le plan : 2 équipes ce soir · 1 vie gardée**
+**🔵 Le plan : 1 équipe ce soir**
 
-**48 %** de passer le palier avec ce plan · plafond 66 % en jouant tout (4 équipes)
+**37 %** de passer le palier avec ce plan · plafond 42 % en jouant tout (2 équipes)
 
-Équipe 1 · 14 % · résultat dimanche 29
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Nikola Jokić | lun. 00:00 | 5 | 53,1 |
-| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 43,3 |
-| Tyrese Maxey | dim. 02:30 | 3,5 | 41,9 |
-| Josh Giddey | dim. 02:00 | 3 | 37,0 |
-| Collin Murray-Boyles ✨ | lun. 00:00 | 2 | 32,5 |
-| | | **17** | **207,8** |
-
-Équipe 2 · 19 % · résultat dimanche 29
+Équipe 1 · 18 % · résultat dimanche 29
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jayson Tatum ✨ | dim. 22:00 | 4,5 | 51,6 |
 | Anthony Davis ✨ | sam. 23:00 | 4,5 | 51,2 |
-| Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,6 |
+| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 43,3 |
 | Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 36,6 |
-| Dominick Barlow | dim. 02:30 | 1 | 27,6 |
-| | | **17** | **217,6** |
+| Collin Murray-Boyles ✨ | lun. 00:00 | 2 | 32,5 |
+| | | **17** | **215,2** |
 
-Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Avdija, Bridges, Joe (29 %).
+Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Avdija, Bridges, Joe (26 %).
 
-⚡ Option rapide, tout résolu cette nuit : 20 % avec 4 équipes.
+⚡ Option rapide, tout résolu cette nuit : 18 % avec 2 équipes.
+
+> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 27 % |
-| 2 | 🔵 1 équipe | 40 % |
-| 3 | 🔵 1 équipe | 54 % |
-| 4 | 🟢 1 équipe | 64 % |
+| 1 | 🟡 attendre | 24 % |
+| 2 | 🔵 1 équipe | 37 % |
+| 3 | 🔵 1 équipe | 51 % |
+| 4 | 🔵 1 équipe | 63 % |
 
 </details>
 
-### 👥 Squad · samedi 28 · 206 pts attendus
+### 👥 Squad · samedi 28 · 205 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -165,38 +156,37 @@ Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Avdija,
 | Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,6 |
 | Tyrese Maxey | dim. 02:30 | 3,5 | 41,9 |
 | Amen Thompson ✨ | dim. 02:30 | 3 | 38,0 |
-| Dominick Barlow | dim. 02:30 | 1 | 27,6 |
-| | | **16,5** | **206,1** |
+| Nic Claxton | dim. 02:00 | 1,5 | 26,8 |
+| | | **17** | **204,6** |
 
 ### 🎯 Défi +7 · Dominick Barlow
 
-**72 %** de réussir · objectif **20 pts** (L10 11) · projeté 27,6 · dim. 02:30 @ Houston Rockets
+**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 24,3 · dim. 02:30 @ Houston Rockets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nic Claxton | 26 | 26,8 | 51 % |
-| Tre Jones | 29 | 28,5 | 46 % |
-| Coby White | 28 | 27,1 | 45 % |
+| Nic Claxton | 26 | 26,8 | 50 % |
+| Tre Jones | 29 | 28,5 | 45 % |
+| Coby White | 28 | 27,0 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **76 💎**, 21 088 essences, **40,8 €** espérés · palier 5 : 26 %
+📈 D'ici la fin du set : **76 💎**, 23 591 essences, **28,5 €** espérés · palier 5 : 21 %
 
-<details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,015 €</summary>
+<details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
 | Joueur | ★ | Proj. | Gain espéré |
 | :-- | --: | --: | --: |
-| Victor Wembanyama | 5 | 51,7 | +11,95 € |
-| Franz Wagner | 3,5 | 43,2 | +0,75 € |
-| Luka Dončić | 5 | 43,8 | +0,42 € |
-| Domantas Sabonis | 4 | 44,1 | +0,20 € |
-| Bam Adebayo | 3,5 | 40,1 | +0,04 € |
-| Devin Booker | 3,5 | 38,6 | +0,03 € |
-| Cooper Flagg | 4 | 41,2 | +0,02 € |
+| Victor Wembanyama | 5 | 57,7 | +40,68 € |
+| Luka Dončić | 5 | 50,2 | +11,44 € |
+| Yaxel Lendeborg | 3 | 35,6 | +0,24 € |
+| Alperen Şengün | 4 | 42,8 | +0,15 € |
+| Cooper Flagg | 4,5 | 42,1 | +0,03 € |
+| Bam Adebayo | 4 | 41,6 | +0,01 € |
 
-Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 gemmes) · 10 packs bronze ≈ 0,11 € (10 000 essences).
+Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 gemmes) · 10 packs bronze ≈ 0,10 € (10 000 essences).
 
 </details>
 
@@ -210,48 +200,35 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 
 🔒 Écartés car déjà engagés : Victor Wembanyama, Cooper Flagg, Jalen Johnson, Jaden McDaniels, Coby White
 
-**🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**3,5 %** de passer le palier avec ce plan · plafond 6,6 % en jouant tout (2 équipes)
-
-Équipe 1 · 3,6 % · résultat dimanche 29
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | dim. 21:30 | 5 | 56,8 |
-| Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,6 |
-| Alperen Şengün | dim. 02:30 | 4 | 43,7 |
-| Miles Bridges ✨ | dim. 23:00 | 2,5 | 37,3 |
-| Dominick Barlow ✨ | dim. 02:30 | 1 | 28,9 |
-| | | **17** | **217,3** |
-
-⚡ Option rapide, tout résolu cette nuit : 2,2 % avec 2 équipes.
+**< 0,1 %** de passer le palier avec ce plan · plafond 6,6 % en jouant tout (2 équipes)
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 3,5 % |
-| 2 | 🔵 1 équipe | 6,4 % |
-| 3 | 🔵 1 équipe | 9,5 % |
+| 1 | 🔵 1 équipe | 3,2 % |
+| 2 | 🔵 1 équipe | 6,6 % |
+| 3 | 🔵 1 équipe | 9,3 % |
 | 4 | 🔵 2 équipes | 11 % |
 
 </details>
 
-### 👥 Squad · samedi 28 · 201 pts attendus
+### 👥 Squad · samedi 28 · 200 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,6 |
-| Franz Wagner | sam. 23:00 | 5 | 46,5 |
-| Alperen Şengün | dim. 02:30 | 4 | 43,7 |
+| Tyrese Maxey | dim. 02:30 | 3,5 | 41,9 |
+| Tyler Herro ✨ | dim. 02:00 | 3,5 | 39,1 |
+| Josh Giddey | dim. 02:00 | 3 | 36,9 |
 | Ajay Mitchell ✨ | dim. 02:00 | 2,5 | 35,5 |
-| Dominick Barlow ✨ | dim. 02:30 | 1 | 28,9 |
-| | | **17** | **201,3** |
+| | | **17** | **199,7** |
 
 ### 🎯 Défi +7 · Dominick Barlow
 
-**72 %** de réussir · objectif **20 pts** (L10 11) · projeté 27,6 · dim. 02:30 @ Houston Rockets
+**63 %** de réussir · objectif **20 pts** (L10 11) · projeté 24,3 · dim. 02:30 @ Houston Rockets
 
 <details><summary>Autres candidats</summary>
 
@@ -259,26 +236,25 @@ Packs : 1 pack or ≈ 0,75 € (50 gemmes) · 5 packs argent ≈ 0,63 € (50 ge
 | :-- | --: | --: | --: |
 | Nic Claxton | 26 | 26,8 | 50 % |
 | Tre Jones | 29 | 28,5 | 45 % |
-| Coby White | 28 | 27,1 | 44 % |
+| Coby White | 28 | 27,0 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **51 💎**, 24 371 essences, **15,0 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **51 💎**, 24 954 essences, **16,8 €** espérés · palier 5 : 13 %
 
-<details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,024 €</summary>
+<details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
 | Joueur | ★ | Proj. | Gain espéré |
 | :-- | --: | --: | --: |
-| Nikola Jokić | 5 | 54,9 | +5,01 € |
-| Luka Dončić | 5 | 43,8 | +1,50 € |
-| Jeremiah Fears | 2,5 | 31,4 | +0,46 € |
-| Jamal Murray | 4 | 40,0 | +0,36 € |
-| Karl-Anthony Towns | 3,5 | 44,1 | +0,34 € |
-| Cade Cunningham | 4 | 43,2 | +0,24 € |
-| Onyeka Okongwu | 3 | 36,7 | +0,07 € |
-| Donovan Mitchell | 4 | 40,6 | +0,07 € |
+| Luka Dončić | 5 | 50,2 | +8,24 € |
+| Donovan Clingan | 3 | 34,5 | +0,82 € |
+| Nikola Jokić | 5 | 55,2 | +0,32 € |
+| Jamal Murray | 4 | 41,4 | +0,14 € |
+| Deni Avdija | 4 | 40,6 | +0,11 € |
+| Bam Adebayo | 4 | 41,6 | +0,04 € |
+| Karl-Anthony Towns | 5 | 44,9 | +0,01 € |
 
-Packs : 1 pack or ≈ 1,18 € (50 gemmes) · 5 packs argent ≈ 1,07 € (50 gemmes) · 10 packs bronze ≈ 0,19 € (10 000 essences).
+Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 gemmes) · 10 packs bronze ≈ 0,06 € (10 000 essences).
 
 </details>
 
