@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 29 novembre à 10:42** · 35 soirs de match avant la fin du set
+Mis à jour **dimanche 29 novembre à 19:17** · 34 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 17 soirs résolus, 547 passages annoncés pour 585 réels · correction appliquée (+0.10 écart-type)
+🎯 Fiabilité des chances : 18 soirs résolus, 564 passages annoncés pour 592 réels · correction appliquée (+0.09 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 17 % | 🟢 1 équipe · 22 % | 🟡 attendre |
-| 👥 Squad | 210 pts | 217 pts | 215 pts |
-| 🎯 Défi +7 | Hyland · 55 % | Hyland · 55 % | Hyland · 55 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 20 % | 🟢 1 équipe · 28 % | 🟡 attendre |
+| 👥 Squad | 213 pts | 223 pts | 217 pts |
+| 🎯 Défi +7 | Hyland · 60 % | Hyland · 60 % | Hyland · 60 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 29 novembre à 10:42** · 35 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 3 libres | 61 | 13,4 € | 12 % |
-| Martin | P4 · 2 libres + 2 en jeu | 74 | 23,6 € | 19 % |
-| Marie | P6 · 4 libres | 28 | 26,4 € | 3,0 % |
+| William | P4 · 2 libres + 1 en jeu | 58 | 16,6 € | 13 % |
+| Martin | P4 · 2 libres + 2 en jeu | 74 | 24,0 € | 19 % |
+| Marie | P6 · 4 libres | 49 | 173,1 € | 25 % |
 
-Marie porte 42 % de l'espérance en euros des comptes.
+Marie porte 81 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,60 +30,62 @@ Marie porte 42 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 3 vies libres
+❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**17 %** de passer le palier avec ce plan · plafond 42 % en jouant tout (3 équipes)
+**20 %** de passer le palier avec ce plan · plafond 33 % en jouant tout (2 équipes)
 
-Équipe 1 · 17 % · résultat cette nuit
+Équipe 1 · 20 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 50,2 |
-| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,0 |
-| Bam Adebayo ✨ | dim. 21:30 | 4 | 45,1 |
-| Donovan Clingan ✨ | lun. 00:00 | 3 | 39,0 |
-| Brandin Podziemski ✨ | lun. 02:30 | 2,5 | 34,1 |
-| | | **17** | **214,4** |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 49,2 |
+| Bam Adebayo ✨ | dim. 21:30 | 4 | 47,1 |
+| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,2 |
+| Donovan Clingan ✨ | lun. 00:00 | 3 | 40,7 |
+| Ayo Dosunmu | lun. 03:00 | 2,5 | 35,6 |
+| | | **17** | **218,9** |
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 17 % |
-| 2 | 🟢 1 équipe | 31 % |
-| 3 | 🟢 1 équipe | 36 % |
-| 4 | 🟢 1 équipe | 46 % |
+| 1 | 🟢 1 équipe | 20 % |
+| 2 | 🟢 1 équipe | 32 % |
+| 3 | 🟢 1 équipe | 43 % |
+| 4 | 🟢 1 équipe | 47 % |
 
 </details>
 
-### 👥 Squad · dimanche 29 · 210 pts attendus
+### 👥 Squad · dimanche 29 · 213 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 50,2 |
-| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,0 |
-| Bam Adebayo ✨ | dim. 21:30 | 4 | 45,1 |
-| Donovan Clingan ✨ | lun. 00:00 | 3 | 39,0 |
-| Brandin Podziemski ✨ | lun. 02:30 | 2,5 | 34,1 |
-| | | **17** | **210,0** |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 49,2 |
+| Bam Adebayo ✨ | dim. 21:30 | 4 | 47,1 |
+| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,2 |
+| Donovan Clingan ✨ | lun. 00:00 | 3 | 40,7 |
+| Ayo Dosunmu | lun. 03:00 | 2,5 | 35,6 |
+| | | **17** | **213,5** |
 
 ### 🎯 Défi +7 · Bones Hyland
 
-**55 %** de réussir · objectif **27 pts** (L10 20) · projeté 29,3 · lun. 03:00 @ Sacramento Kings
+**60 %** de réussir · objectif **27 pts** (L10 20) · projeté 30,8 · lun. 03:00 @ Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Olivier-Maxence Prosper | 20 | 20,7 | 50 % |
-| Isaiah Joe | 25 | 24,2 | 44 % |
-| Terrence Shannon Jr. | 27 | 25,9 | 43 % |
+| Jonathan Kuminga | 31 | 32,7 | 52 % |
+| Allen Graves | 22 | 23,8 | 52 % |
+| Isaiah Joe | 25 | 26,1 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **61 💎**, 22 544 essences, **13,4 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **58 💎**, 21 838 essences, **16,6 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -112,18 +114,18 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**22 %** de passer le palier avec ce plan · plafond 39 % en jouant tout (2 équipes)
+**28 %** de passer le palier avec ce plan · plafond 44 % en jouant tout (2 équipes)
 
-Équipe 1 · 22 % · résultat cette nuit
+Équipe 1 · 28 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | dim. 21:30 | 5 | 57,0 |
-| Donovan Mitchell ✨ | dim. 21:30 | 4 | 51,3 |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 50,2 |
-| Miles Bridges ✨ | dim. 23:00 | 2,5 | 36,8 |
-| Isaiah Joe ✨ | lun. 00:00 | 1,5 | 25,4 |
-| | | **17** | **220,7** |
+| Donovan Mitchell ✨ | dim. 21:30 | 4 | 53,2 |
+| Jayson Tatum ✨ | dim. 22:00 | 4,5 | 52,0 |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 49,2 |
+| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 39,2 |
+| Jonathan Kuminga ✨ | lun. 03:00 | 2 | 34,3 |
+| | | **17** | **228,0** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -131,39 +133,39 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 22 % |
-| 2 | 🟢 2 équipes | 30 % |
-| 3 | 🟢 1 équipe | 47 % |
-| 4 | 🟢 1 équipe | 59 % |
+| 1 | 🟢 1 équipe | 28 % |
+| 2 | 🟢 2 équipes | 36 % |
+| 3 | 🟢 1 équipe | 54 % |
+| 4 | 🟢 2 équipes | 60 % |
 
 </details>
 
-### 👥 Squad · dimanche 29 · 217 pts attendus
+### 👥 Squad · dimanche 29 · 223 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | dim. 21:30 | 5 | 57,0 |
-| Donovan Mitchell ✨ | dim. 21:30 | 4 | 51,3 |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 50,2 |
-| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 37,0 |
-| Isaiah Joe ✨ | lun. 00:00 | 1,5 | 25,4 |
-| | | **17** | **216,7** |
+| Donovan Mitchell ✨ | dim. 21:30 | 4 | 53,2 |
+| Jayson Tatum ✨ | dim. 22:00 | 4,5 | 52,0 |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 49,2 |
+| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 39,2 |
+| Jonathan Kuminga ✨ | lun. 03:00 | 2 | 34,3 |
+| | | **17** | **222,9** |
 
 ### 🎯 Défi +7 · Bones Hyland
 
-**55 %** de réussir · objectif **27 pts** (L10 20) · projeté 29,3 · lun. 03:00 @ Sacramento Kings
+**60 %** de réussir · objectif **27 pts** (L10 20) · projeté 30,8 · lun. 03:00 @ Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Olivier-Maxence Prosper | 20 | 20,7 | 50 % |
-| Isaiah Joe | 25 | 24,2 | 44 % |
-| Terrence Shannon Jr. | 27 | 25,9 | 43 % |
+| Jonathan Kuminga | 31 | 32,7 | 52 % |
+| Allen Graves | 22 | 23,8 | 52 % |
+| Isaiah Joe | 25 | 26,1 | 50 % |
 
 </details>
 
-📈 D'ici la fin du set : **74 💎**, 24 051 essences, **23,6 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **74 💎**, 23 371 essences, **24,0 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -188,49 +190,49 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 4 vies libres
 
-🔒 Écartés car déjà engagés : Victor Wembanyama, Cooper Flagg, Jalen Johnson, Jaden McDaniels, Coby White
+**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**🟡 Le plan : rien de plus ce soir** · 4 vies gardées
+**7,6 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (4 équipes)
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 1,6 % en jouant tout (3 équipes)
+Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Flagg, Johnson, Ware, White (5,3 %) ; mercredi 2 → Wembanyama, Johnson, Flagg, Ware, White (4,5 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 0,9 % |
-| 2 | 🔵 1 équipe | 1,5 % |
-| 3 | 🔵 1 équipe | 1,5 % |
-| 4 | 🔵 1 équipe | 1,5 % |
+| 1 | 🟡 attendre | 4,2 % |
+| 2 | 🟡 attendre | 7,6 % |
+| 3 | 🟢 1 équipe | 9,2 % |
+| 4 | 🟡 attendre | 7,6 % |
 
 </details>
 
-### 👥 Squad · dimanche 29 · 215 pts attendus
+### 👥 Squad · dimanche 29 · 217 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | dim. 22:00 | 5 | 59,5 |
-| Giannis Antetokounmpo | dim. 21:30 | 5 | 57,0 |
-| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,0 |
-| Miles Bridges ✨ | dim. 23:00 | 2,5 | 36,8 |
-| Olivier-Maxence Prosper | dim. 22:00 | 1 | 20,7 |
-| | | **17** | **215,4** |
+| Victor Wembanyama | dim. 22:00 | 5 | 61,9 |
+| Giannis Antetokounmpo | dim. 21:30 | 5 | 55,9 |
+| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,2 |
+| Bones Hyland ✨ | lun. 03:00 | 2 | 32,3 |
+| Isaiah Joe | lun. 00:00 | 1,5 | 26,1 |
+| | | **17** | **216,9** |
 
 ### 🎯 Défi +7 · Bones Hyland
 
-**55 %** de réussir · objectif **27 pts** (L10 20) · projeté 29,3 · lun. 03:00 @ Sacramento Kings
+**60 %** de réussir · objectif **27 pts** (L10 20) · projeté 30,8 · lun. 03:00 @ Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Olivier-Maxence Prosper | 20 | 20,7 | 50 % |
-| Isaiah Joe | 25 | 24,2 | 44 % |
-| Terrence Shannon Jr. | 27 | 25,9 | 43 % |
+| Allen Graves | 22 | 23,8 | 52 % |
+| Isaiah Joe | 25 | 26,1 | 50 % |
+| Kyle Filipowski | 20 | 20,8 | 49 % |
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 14 233 essences, **26,4 €** espérés · palier 5 : 3,0 %
+📈 D'ici la fin du set : **49 💎**, 15 471 essences, **173,1 €** espérés · palier 5 : 25 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
