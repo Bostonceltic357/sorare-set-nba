@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 29 novembre à 01:25** · 35 soirs de match avant la fin du set
+Mis à jour **dimanche 29 novembre à 03:31** · 35 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 17 soirs résolus, 545 passages annoncés pour 585 réels · correction appliquée (+0.10 écart-type)
+🎯 Fiabilité des chances : 17 soirs résolus, 547 passages annoncés pour 585 réels · correction appliquée (+0.10 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🔵 1 équipe · 33 % | 🟡 attendre |
-| 👥 Squad | 178 pts | 197 pts | 201 pts |
-| 🎯 Défi +7 | Simons · 54 % | Simons · 54 % | Simons · 54 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 19 % | 🟢 1 équipe · 24 % | 🟡 attendre |
+| 👥 Squad | 212 pts | 219 pts | 215 pts |
+| 🎯 Défi +7 | Hyland · 56 % | Hyland · 56 % | Hyland · 56 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 29 novembre à 01:25** · 35 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 3 libres | 62 | 19,7 € | 14 % |
-| Martin | P4 · 2 libres + 2 en jeu | 73 | 29,7 € | 21 % |
-| Marie | P5 · 2 libres + 1 en jeu | 48 | 19,4 € | 14 % |
+| William | P4 · 3 libres | 60 | 16,4 € | 12 % |
+| Martin | P4 · 2 libres + 2 en jeu | 74 | 26,7 € | 20 % |
+| Marie | P5 · 2 libres | 49 | 14,0 € | 11 % |
 
-Martin porte 43 % de l'espérance en euros des comptes.
+Martin porte 47 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,49 +32,58 @@ Martin porte 43 % de l'espérance en euros des comptes.
 
 ❤️ 3 vies libres
 
-**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**17 %** de passer le palier avec ce plan · plafond 42 % en jouant tout (3 équipes)
+**19 %** de passer le palier avec ce plan · plafond 43 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : dimanche 29 → Avdija, Johnson, Adebayo, Jenkins, Podziemski (19 %).
+Équipe 1 · 19 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 52,0 |
+| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 45,9 |
+| Bam Adebayo ✨ | dim. 21:30 | 4 | 45,1 |
+| Donovan Clingan ✨ | lun. 00:00 | 3 | 39,9 |
+| Ayo Dosunmu | lun. 03:00 | 2,5 | 33,9 |
+| | | **17** | **216,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 17 % |
-| 2 | 🟡 attendre | 31 % |
-| 3 | 🔵 1 équipe | 36 % |
-| 4 | 🔵 1 équipe | 46 % |
+| 1 | 🟢 1 équipe | 19 % |
+| 2 | 🟢 1 équipe | 32 % |
+| 3 | 🟢 1 équipe | 37 % |
+| 4 | 🟢 1 équipe | 47 % |
 
 </details>
 
-### 👥 Squad · samedi 28 · 178 pts attendus
+### 👥 Squad · dimanche 29 · 212 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Tyrese Maxey | dim. 02:30 | 3,5 | 41,3 |
-| Kevin Durant ✨ | dim. 02:30 | 3,5 | 36,8 |
-| VJ Edgecombe ✨ | dim. 02:30 | 3,5 | 36,7 |
-| Isaiah Hartenstein ✨ | dim. 02:00 | 3 | 35,4 |
-| Ajay Mitchell | dim. 02:00 | 2,5 | 31,7 |
-| | | **16** | **178,4** |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 52,0 |
+| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 45,9 |
+| Bam Adebayo ✨ | dim. 21:30 | 4 | 45,1 |
+| Donovan Clingan ✨ | lun. 00:00 | 3 | 39,9 |
+| Brandin Podziemski ✨ | lun. 02:30 | 2,5 | 33,8 |
+| | | **17** | **212,4** |
 
-### 🎯 Défi +7 · Anfernee Simons
+### 🎯 Défi +7 · Bones Hyland
 
-**54 %** de réussir · objectif **24 pts** (L10 17) · projeté 25,8 · dim. 02:30 @ Houston Rockets
+**56 %** de réussir · objectif **27 pts** (L10 20) · projeté 29,5 · lun. 03:00 @ Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nate Ament | 22 | 23,1 | 53 % |
-| Kel'el Ware | 30 | 31,3 | 51 % |
-| Jabari Walker | 26 | 26,5 | 49 % |
+| Olivier-Maxence Prosper | 20 | 20,7 | 50 % |
+| Isaiah Joe | 25 | 24,2 | 44 % |
+| Terrence Shannon Jr. | 27 | 26,1 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **62 💎**, 21 233 essences, **19,7 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **60 💎**, 22 369 essences, **16,4 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -101,24 +110,20 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**33 %** de passer le palier avec ce plan · plafond 40 % en jouant tout (2 équipes)
+**24 %** de passer le palier avec ce plan · plafond 41 % en jouant tout (2 équipes)
 
-Équipe 1 · 14 % · résultat dimanche 29
+Équipe 1 · 24 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,6 |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 48,3 |
-| Jalen Brunson ✨ | lun. 00:00 | 4 | 45,9 |
-| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 36,7 |
-| Kel'el Ware | dim. 02:00 | 2 | 31,3 |
-| | | **17** | **212,9** |
-
-Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Johnson, Bridges, Murray-Boyles (24 %).
-
-⚡ Option rapide, tout résolu cette nuit : 7,7 % avec 2 équipes.
+| Giannis Antetokounmpo | dim. 21:30 | 5 | 57,0 |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 52,0 |
+| Donovan Mitchell ✨ | dim. 21:30 | 4 | 51,3 |
+| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 37,2 |
+| Isaiah Joe ✨ | lun. 00:00 | 1,5 | 25,4 |
+| | | **17** | **222,9** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -126,39 +131,39 @@ Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Johnson
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 22 % |
-| 2 | 🔵 1 équipe | 33 % |
-| 3 | 🔵 1 équipe | 48 % |
-| 4 | 🔵 1 équipe | 59 % |
+| 1 | 🟢 1 équipe | 24 % |
+| 2 | 🟢 2 équipes | 33 % |
+| 3 | 🟢 1 équipe | 53 % |
+| 4 | 🟢 2 équipes | 58 % |
 
 </details>
 
-### 👥 Squad · samedi 28 · 197 pts attendus
+### 👥 Squad · dimanche 29 · 219 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,6 |
-| Tyrese Maxey | dim. 02:30 | 3,5 | 41,3 |
-| VJ Edgecombe ✨ | dim. 02:30 | 3,5 | 40,2 |
-| Jalen Smith ✨ | dim. 02:00 | 3 | 37,4 |
-| Ajay Mitchell | dim. 02:00 | 2,5 | 31,7 |
-| | | **17** | **197,4** |
+| Giannis Antetokounmpo | dim. 21:30 | 5 | 57,0 |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 52,0 |
+| Donovan Mitchell ✨ | dim. 21:30 | 4 | 51,3 |
+| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 37,2 |
+| Isaiah Joe ✨ | lun. 00:00 | 1,5 | 25,4 |
+| | | **17** | **218,8** |
 
-### 🎯 Défi +7 · Anfernee Simons
+### 🎯 Défi +7 · Bones Hyland
 
-**54 %** de réussir · objectif **24 pts** (L10 17) · projeté 25,8 · dim. 02:30 @ Houston Rockets
+**56 %** de réussir · objectif **27 pts** (L10 20) · projeté 29,5 · lun. 03:00 @ Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kel'el Ware | 30 | 31,3 | 51 % |
-| Jabari Walker | 26 | 26,5 | 49 % |
-| Justin Edwards | 20 | 19,6 | 44 % |
+| Olivier-Maxence Prosper | 20 | 20,7 | 50 % |
+| Isaiah Joe | 25 | 24,2 | 44 % |
+| Terrence Shannon Jr. | 27 | 26,1 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **73 💎**, 23 451 essences, **29,7 €** espérés · palier 5 : 21 %
+📈 D'ici la fin du set : **74 💎**, 23 601 essences, **26,7 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -181,51 +186,51 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 5 (270 pts)
 
-❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 2 vies libres
 
 🔒 Écartés car déjà engagés : Victor Wembanyama, Cooper Flagg, Jalen Johnson, Jaden McDaniels, Coby White
 
 **🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 7,0 % en jouant tout (2 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 5,5 % en jouant tout (2 équipes)
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 4,2 % |
-| 2 | 🔵 1 équipe | 6,9 % |
-| 3 | 🔵 2 équipes | 8,0 % |
-| 4 | 🔵 1 équipe | 7,0 % |
+| 1 | 🔵 1 équipe | 2,6 % |
+| 2 | 🔵 1 équipe | 5,5 % |
+| 3 | 🔵 1 équipe | 7,6 % |
+| 4 | 🔵 1 équipe | 7,6 % |
 
 </details>
 
-### 👥 Squad · samedi 28 · 201 pts attendus
+### 👥 Squad · dimanche 29 · 215 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,6 |
-| Alperen Şengün | dim. 02:30 | 4 | 42,1 |
-| Tyrese Maxey | dim. 02:30 | 3,5 | 41,3 |
-| Kel'el Ware ✨ | dim. 02:00 | 2 | 36,0 |
-| Ajay Mitchell ✨ | dim. 02:00 | 2,5 | 34,9 |
-| | | **16,5** | **200,7** |
+| Victor Wembanyama | dim. 22:00 | 5 | 59,5 |
+| Giannis Antetokounmpo | dim. 21:30 | 5 | 57,0 |
+| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 45,9 |
+| Miles Bridges ✨ | dim. 23:00 | 2,5 | 36,8 |
+| Olivier-Maxence Prosper | dim. 22:00 | 1 | 20,7 |
+| | | **17** | **215,3** |
 
-### 🎯 Défi +7 · Anfernee Simons
+### 🎯 Défi +7 · Bones Hyland
 
-**54 %** de réussir · objectif **24 pts** (L10 17) · projeté 25,8 · dim. 02:30 @ Houston Rockets
+**56 %** de réussir · objectif **27 pts** (L10 20) · projeté 29,5 · lun. 03:00 @ Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nate Ament | 22 | 23,1 | 53 % |
-| Kel'el Ware | 30 | 31,3 | 51 % |
-| Justin Edwards | 20 | 19,6 | 44 % |
+| Olivier-Maxence Prosper | 20 | 20,7 | 50 % |
+| Isaiah Joe | 25 | 24,2 | 44 % |
+| Terrence Shannon Jr. | 27 | 26,1 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 23 203 essences, **19,4 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **49 💎**, 24 333 essences, **14,0 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -245,4 +250,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,1 % par jour et par joueur (mesuré sur 2862 cas (191 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,1 % par jour et par joueur (mesuré sur 2875 cas (192 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
