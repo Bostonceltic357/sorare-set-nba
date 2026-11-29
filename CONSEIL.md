@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 29 novembre à 19:17** · 34 soirs de match avant la fin du set
+Mis à jour **dimanche 29 novembre à 20:55** · 34 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 18 soirs résolus, 564 passages annoncés pour 592 réels · correction appliquée (+0.09 écart-type)
 
@@ -9,7 +9,7 @@ Mis à jour **dimanche 29 novembre à 19:17** · 34 soirs de match avant la fin 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🟢 1 équipe · 20 % | 🟢 1 équipe · 28 % | 🟡 attendre |
-| 👥 Squad | 213 pts | 223 pts | 217 pts |
+| 👥 Squad | 214 pts | 223 pts | 217 pts |
 | 🎯 Défi +7 | Hyland · 60 % | Hyland · 60 % | Hyland · 60 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,9 +18,9 @@ Mis à jour **dimanche 29 novembre à 19:17** · 34 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres + 1 en jeu | 58 | 16,6 € | 13 % |
-| Martin | P4 · 2 libres + 2 en jeu | 74 | 24,0 € | 19 % |
-| Marie | P6 · 4 libres | 49 | 173,1 € | 25 % |
+| William | P4 · 2 libres + 1 en jeu | 59 | 13,3 € | 11 % |
+| Martin | P4 · 1 libre + 1 en jeu | 74 | 28,5 € | 20 % |
+| Marie | P6 · 4 libres | 49 | 173,2 € | 25 % |
 
 Marie porte 81 % de l'espérance en euros des comptes.
 
@@ -40,12 +40,12 @@ Marie porte 81 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 49,2 |
-| Bam Adebayo ✨ | dim. 21:30 | 4 | 47,1 |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 49,3 |
+| Bam Adebayo ✨ | dim. 21:30 | 4 | 47,3 |
 | Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,2 |
 | Donovan Clingan ✨ | lun. 00:00 | 3 | 40,7 |
 | Ayo Dosunmu | lun. 03:00 | 2,5 | 35,6 |
-| | | **17** | **218,9** |
+| | | **17** | **219,1** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -56,20 +56,20 @@ Marie porte 81 % de l'espérance en euros des comptes.
 | 1 | 🟢 1 équipe | 20 % |
 | 2 | 🟢 1 équipe | 32 % |
 | 3 | 🟢 1 équipe | 43 % |
-| 4 | 🟢 1 équipe | 47 % |
+| 4 | 🔵 2 équipes | 47 % |
 
 </details>
 
-### 👥 Squad · dimanche 29 · 213 pts attendus
+### 👥 Squad · dimanche 29 · 214 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 49,2 |
-| Bam Adebayo ✨ | dim. 21:30 | 4 | 47,1 |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 49,3 |
+| Bam Adebayo ✨ | dim. 21:30 | 4 | 47,3 |
 | Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,2 |
 | Donovan Clingan ✨ | lun. 00:00 | 3 | 40,7 |
 | Ayo Dosunmu | lun. 03:00 | 2,5 | 35,6 |
-| | | **17** | **213,5** |
+| | | **17** | **213,6** |
 
 ### 🎯 Défi +7 · Bones Hyland
 
@@ -85,7 +85,7 @@ Marie porte 81 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **58 💎**, 21 838 essences, **16,6 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **59 💎**, 21 684 essences, **13,3 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -110,24 +110,24 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
+❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟢 Le plan : 1 équipe ce soir**
 
-**28 %** de passer le palier avec ce plan · plafond 44 % en jouant tout (2 équipes)
+**28 %** de passer le palier avec ce plan · plafond 28 % en jouant tout (1 équipe)
 
-Équipe 1 · 28 % · résultat cette nuit
+Équipe 1 · 29 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | dim. 21:30 | 4 | 53,2 |
+| Donovan Mitchell ✨ | dim. 21:30 | 4 | 53,3 |
 | Jayson Tatum ✨ | dim. 22:00 | 4,5 | 52,0 |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 49,2 |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 49,3 |
 | Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 39,2 |
 | Jonathan Kuminga ✨ | lun. 03:00 | 2 | 34,3 |
-| | | **17** | **228,0** |
+| | | **17** | **228,1** |
 
-> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -144,12 +144,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | dim. 21:30 | 4 | 53,2 |
+| Donovan Mitchell ✨ | dim. 21:30 | 4 | 53,3 |
 | Jayson Tatum ✨ | dim. 22:00 | 4,5 | 52,0 |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 49,2 |
+| Deni Avdija ✨ | lun. 00:00 | 4 | 49,3 |
 | Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 39,2 |
 | Jonathan Kuminga ✨ | lun. 03:00 | 2 | 34,3 |
-| | | **17** | **222,9** |
+| | | **17** | **223,0** |
 
 ### 🎯 Défi +7 · Bones Hyland
 
@@ -165,7 +165,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **74 💎**, 23 371 essences, **24,0 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **74 💎**, 24 112 essences, **28,5 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -212,11 +212,11 @@ Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Flagg, Johnson, Ware, W
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | dim. 22:00 | 5 | 61,9 |
-| Giannis Antetokounmpo | dim. 21:30 | 5 | 55,9 |
+| Giannis Antetokounmpo | dim. 21:30 | 5 | 56,1 |
 | Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,2 |
 | Bones Hyland ✨ | lun. 03:00 | 2 | 32,3 |
 | Isaiah Joe | lun. 00:00 | 1,5 | 26,1 |
-| | | **17** | **216,9** |
+| | | **17** | **217,1** |
 
 ### 🎯 Défi +7 · Bones Hyland
 
@@ -232,7 +232,7 @@ Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Flagg, Johnson, Ware, W
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 15 471 essences, **173,1 €** espérés · palier 5 : 25 %
+📈 D'ici la fin du set : **49 💎**, 15 471 essences, **173,2 €** espérés · palier 5 : 25 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
