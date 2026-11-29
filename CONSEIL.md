@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 29 novembre à 00:54** · 35 soirs de match avant la fin du set
+Mis à jour **dimanche 29 novembre à 01:25** · 35 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 17 soirs résolus, 545 passages annoncés pour 585 réels · correction appliquée (+0.10 écart-type)
 
@@ -9,7 +9,7 @@ Mis à jour **dimanche 29 novembre à 00:54** · 35 soirs de match avant la fin 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🟡 attendre | 🔵 1 équipe · 33 % | 🟡 attendre |
-| 👥 Squad | 178 pts | 195 pts | 201 pts |
+| 👥 Squad | 178 pts | 197 pts | 201 pts |
 | 🎯 Défi +7 | Simons · 54 % | Simons · 54 % | Simons · 54 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -19,10 +19,10 @@ Mis à jour **dimanche 29 novembre à 00:54** · 35 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 3 libres | 62 | 19,7 € | 14 % |
-| Martin | P4 · 2 libres + 2 en jeu | 73 | 28,8 € | 21 % |
+| Martin | P4 · 2 libres + 2 en jeu | 73 | 29,7 € | 21 % |
 | Marie | P5 · 2 libres + 1 en jeu | 48 | 19,4 € | 14 % |
 
-Martin porte 42 % de l'espérance en euros des comptes.
+Martin porte 43 % de l'espérance en euros des comptes.
 
 ---
 
@@ -112,13 +112,13 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,6 |
 | Deni Avdija ✨ | lun. 00:00 | 4 | 48,3 |
 | Jalen Brunson ✨ | lun. 00:00 | 4 | 45,9 |
-| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 36,6 |
+| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 36,7 |
 | Kel'el Ware | dim. 02:00 | 2 | 31,3 |
 | | | **17** | **212,9** |
 
 Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Johnson, Bridges, Murray-Boyles (24 %).
 
-⚡ Option rapide, tout résolu cette nuit : 5,5 % avec 2 équipes.
+⚡ Option rapide, tout résolu cette nuit : 7,7 % avec 2 équipes.
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -129,20 +129,20 @@ Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Johnson
 | 1 | 🟡 attendre | 22 % |
 | 2 | 🔵 1 équipe | 33 % |
 | 3 | 🔵 1 équipe | 48 % |
-| 4 | 🔵 1 équipe | 60 % |
+| 4 | 🔵 1 équipe | 59 % |
 
 </details>
 
-### 👥 Squad · samedi 28 · 195 pts attendus
+### 👥 Squad · samedi 28 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | dim. 02:00 | 4,5 | 50,6 |
 | Tyrese Maxey | dim. 02:30 | 3,5 | 41,3 |
 | VJ Edgecombe ✨ | dim. 02:30 | 3,5 | 40,2 |
-| Kevin Durant | dim. 02:30 | 3,5 | 35,0 |
-| Kel'el Ware | dim. 02:00 | 2 | 31,3 |
-| | | **17** | **194,6** |
+| Jalen Smith ✨ | dim. 02:00 | 3 | 37,4 |
+| Ajay Mitchell | dim. 02:00 | 2,5 | 31,7 |
+| | | **17** | **197,4** |
 
 ### 🎯 Défi +7 · Anfernee Simons
 
@@ -158,7 +158,7 @@ Ensuite, si rien n'est passé : dimanche 29 → Antetokounmpo, Mitchell, Johnson
 
 </details>
 
-📈 D'ici la fin du set : **73 💎**, 23 628 essences, **28,8 €** espérés · palier 5 : 21 %
+📈 D'ici la fin du set : **73 💎**, 23 451 essences, **29,7 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -245,4 +245,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,1 % par jour et par joueur (mesuré sur 2850 cas (189 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,1 % par jour et par joueur (mesuré sur 2862 cas (191 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
