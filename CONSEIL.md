@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 30 novembre à 03:53** · 34 soirs de match avant la fin du set
+Mis à jour **lundi 30 novembre à 08:52** · 34 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 19 soirs résolus, 570 passages annoncés pour 598 réels · correction appliquée (+0.09 écart-type)
+🎯 Fiabilité des chances : 19 soirs résolus, 587 passages annoncés pour 608 réels · correction appliquée (+0.07 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 37 % | 🟡 attendre | 🔵 1 équipe · 9,0 % |
-| 👥 Squad | 201 pts | 203 pts | 219 pts |
-| 🎯 Défi +7 | White · 54 % | White · 54 % | White · 54 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 18 % | ⚪ tout est en jeu | 🔵 1 équipe · 8,4 % |
+| 👥 Squad | 196 pts | 198 pts | 217 pts |
+| 🎯 Défi +7 | White · 51 % | White · 51 % | White · 51 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,9 +18,9 @@ Mis à jour **lundi 30 novembre à 03:53** · 34 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres + 1 en jeu | 52 | 19,0 € | 15 % |
-| Martin | P4 · 1 libre + 1 en jeu | 64 | 31,7 € | 21 % |
-| Marie | P6 · 3 libres | 56 | 201,0 € | 34 % |
+| William | P4 · 1 libre + 1 en jeu | 51 | 18,5 € | 14 % |
+| Martin | P4 · 0 libre + 1 en jeu | 63 | 29,5 € | 21 % |
+| Marie | P6 · 3 libres | 54 | 191,6 € | 30 % |
 
 Marie porte 80 % de l'espérance en euros des comptes.
 
@@ -30,26 +30,24 @@ Marie porte 80 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
 **🔵 Le plan : 1 équipe ce soir**
 
-**37 %** de passer le palier avec ce plan · plafond 37 % en jouant tout (2 équipes)
+**18 %** de passer le palier avec ce plan · plafond 20 % en jouant tout (1 équipe)
 
-Équipe 1 · 22 % · résultat mardi 1
+Équipe 1 · 19 % · résultat mardi 1
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | mar. 01:00 | 4,5 | 51,1 |
-| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 50,4 |
-| Bam Adebayo ✨ | mer. 01:30 | 4 | 45,0 |
-| Donovan Clingan ✨ | mer. 05:00 | 3 | 41,4 |
-| Coby White ✨ | mar. 01:00 | 2 | 32,1 |
-| | | **17** | **219,9** |
+| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 50,8 |
+| Anthony Davis ✨ | mar. 01:00 | 4,5 | 49,9 |
+| Bam Adebayo ✨ | mer. 01:30 | 4 | 44,5 |
+| Donovan Clingan ✨ | mer. 05:00 | 3 | 41,1 |
+| Coby White ✨ | mar. 01:00 | 2 | 31,4 |
+| | | **17** | **217,7** |
 
-Ensuite, si rien n'est passé : mercredi 2 → Davis, Johnson, Irving, Clingan, Dosunmu (23 %).
-
-⚡ Option rapide, tout résolu cette nuit : 15 % avec 2 équipes.
+⚡ Option rapide, tout résolu cette nuit : 8,5 % avec 1 équipe.
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -57,39 +55,39 @@ Ensuite, si rien n'est passé : mercredi 2 → Davis, Johnson, Irving, Clingan, 
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 20 % |
-| 2 | 🔵 1 équipe | 37 % |
-| 3 | 🔵 2 équipes | 42 % |
-| 4 | 🔵 2 équipes | 49 % |
+| 1 | 🔵 1 équipe | 18 % |
+| 2 | 🔵 1 équipe | 35 % |
+| 3 | 🔵 2 équipes | 39 % |
+| 4 | 🔵 2 équipes | 46 % |
 
 </details>
 
-### 👥 Squad · lundi 30 · 201 pts attendus
+### 👥 Squad · lundi 30 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | mar. 01:00 | 4,5 | 51,1 |
-| Kyrie Irving ✨ | mar. 02:00 | 3,5 | 41,4 |
-| Naz Reid ✨ | mar. 01:00 | 3,5 | 41,3 |
-| Darius Acuff Jr. | mar. 04:00 | 3,5 | 40,7 |
-| Coby White ✨ | mar. 01:00 | 2 | 32,1 |
-| | | **17** | **201,0** |
+| Anthony Davis ✨ | mar. 01:00 | 4,5 | 49,9 |
+| Naz Reid ✨ | mar. 01:00 | 3,5 | 40,5 |
+| Kyrie Irving ✨ | mar. 02:00 | 3,5 | 40,4 |
+| Darius Acuff Jr. | mar. 04:00 | 3,5 | 40,3 |
+| Coby White ✨ | mar. 01:00 | 2 | 31,4 |
+| | | **17** | **196,4** |
 
 ### 🎯 Défi +7 · Coby White
 
-**54 %** de réussir · objectif **28 pts** (L10 21) · projeté 30,6 · mar. 01:00 vs Washington Wizards
+**51 %** de réussir · objectif **28 pts** (L10 21) · projeté 29,9 · mar. 01:00 vs Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kel'el Ware | 30 | 31,2 | 50 % |
-| Ousmane Dieng | 20 | 19,3 | 44 % |
-| Precious Achiuwa | 24 | 22,4 | 42 % |
+| Kel'el Ware | 30 | 30,5 | 47 % |
+| Ousmane Dieng | 20 | 19,0 | 43 % |
+| Precious Achiuwa | 24 | 22,5 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 17 352 essences, **19,0 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **51 💎**, 19 397 essences, **18,5 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,53 +112,36 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir**
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
-**20 %** de passer le palier avec ce plan · plafond 24 % en jouant tout (1 équipe)
-
-Ensuite, si rien n'est passé : mardi 1 → Antetokounmpo, Mitchell, Johnson, Bridges, Murray-Boyles (23 %).
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟡 attendre | 20 % |
-| 2 | 🟡 attendre | 40 % |
-| 3 | 🟢 1 équipe | 48 % |
-| 4 | 🟢 1 équipe | 53 % |
-
-</details>
-
-### 👥 Squad · lundi 30 · 203 pts attendus
+### 👥 Squad · lundi 30 · 198 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | mar. 02:00 | 4,5 | 51,2 |
-| Anthony Davis ✨ | mar. 01:00 | 4,5 | 51,1 |
-| Jamal Murray | mar. 01:00 | 4 | 44,7 |
-| Kel'el Ware | mar. 02:00 | 2 | 31,2 |
-| Coby White | mar. 01:00 | 2 | 30,6 |
-| | | **17** | **203,1** |
+| Anthony Davis ✨ | mar. 01:00 | 4,5 | 49,9 |
+| Jayson Tatum ✨ | mar. 02:00 | 4,5 | 49,9 |
+| Shai Gilgeous-Alexander | mar. 01:30 | 4,5 | 48,6 |
+| Kel'el Ware | mar. 02:00 | 2 | 30,5 |
+| Alex Caruso ✨ | mar. 01:30 | 1,5 | 24,8 |
+| | | **17** | **197,7** |
 
 ### 🎯 Défi +7 · Coby White
 
-**54 %** de réussir · objectif **28 pts** (L10 21) · projeté 30,6 · mar. 01:00 vs Washington Wizards
+**51 %** de réussir · objectif **28 pts** (L10 21) · projeté 29,9 · mar. 01:00 vs Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kel'el Ware | 30 | 31,2 | 50 % |
-| Ousmane Dieng | 20 | 19,3 | 44 % |
-| Precious Achiuwa | 24 | 22,4 | 42 % |
+| Kel'el Ware | 30 | 30,5 | 47 % |
+| Ousmane Dieng | 20 | 19,0 | 43 % |
+| Precious Achiuwa | 24 | 22,5 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **64 💎**, 21 028 essences, **31,7 €** espérés · palier 5 : 21 %
+📈 D'ici la fin du set : **63 💎**, 20 443 essences, **29,5 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -187,60 +168,60 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**9,0 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (3 équipes)
+**8,4 %** de passer le palier avec ce plan · plafond 10 % en jouant tout (3 équipes)
 
-Équipe 1 · 5,6 % · résultat mardi 1
+Équipe 1 · 5,2 % · résultat mardi 1
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | mar. 02:00 | 5 | 65,4 |
-| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 50,4 |
-| Cooper Flagg ✨ | mar. 02:00 | 4,5 | 49,6 |
-| Kel'el Ware ✨ | mar. 02:00 | 2 | 35,8 |
-| Coby White ✨ | mar. 01:00 | 2 | 33,7 |
-| | | **17** | **234,9** |
+| Victor Wembanyama | mar. 02:00 | 5 | 66,3 |
+| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 50,8 |
+| Dyson Daniels ✨ | mer. 01:30 | 3,5 | 46,5 |
+| Day'Ron Sharpe ✨ | mar. 01:30 | 3 | 38,8 |
+| Kel'el Ware ✨ | mar. 02:00 | 2 | 35,1 |
+| | | **17** | **237,5** |
 
-Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Flagg, Ware, White (4,8 %).
+Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Flagg, Ware, White (4,6 %).
 
-⚡ Option rapide, tout résolu cette nuit : 3,1 % avec 1 équipe.
+⚡ Option rapide, tout résolu cette nuit : 2,4 % avec 1 équipe.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 5,6 % |
-| 2 | 🔵 1 équipe | 9,0 % |
-| 3 | 🔵 1 équipe | 9,0 % |
-| 4 | 🔵 1 équipe | 9,0 % |
+| 1 | 🔵 1 équipe | 4,8 % |
+| 2 | 🔵 1 équipe | 8,4 % |
+| 3 | 🔵 1 équipe | 8,4 % |
+| 4 | 🔵 1 équipe | 8,4 % |
 
 </details>
 
-### 👥 Squad · lundi 30 · 219 pts attendus
+### 👥 Squad · lundi 30 · 217 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | mar. 02:00 | 5 | 65,4 |
-| Cooper Flagg ✨ | mar. 02:00 | 4,5 | 49,6 |
-| Day'Ron Sharpe ✨ | mar. 01:30 | 3 | 39,4 |
-| Kel'el Ware ✨ | mar. 02:00 | 2 | 35,8 |
+| Victor Wembanyama | mar. 02:00 | 5 | 66,3 |
+| Shai Gilgeous-Alexander | mar. 01:30 | 4,5 | 48,6 |
+| Day'Ron Sharpe ✨ | mar. 01:30 | 3 | 38,8 |
+| Kel'el Ware ✨ | mar. 02:00 | 2 | 35,1 |
 | Ajay Mitchell ✨ | mar. 01:30 | 2,5 | 34,5 |
-| | | **17** | **218,7** |
+| | | **17** | **216,7** |
 
 ### 🎯 Défi +7 · Coby White
 
-**54 %** de réussir · objectif **28 pts** (L10 21) · projeté 30,6 · mar. 01:00 vs Washington Wizards
+**51 %** de réussir · objectif **28 pts** (L10 21) · projeté 29,9 · mar. 01:00 vs Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kel'el Ware | 30 | 31,2 | 50 % |
-| Ousmane Dieng | 20 | 19,3 | 44 % |
-| Precious Achiuwa | 24 | 22,4 | 42 % |
+| Kel'el Ware | 30 | 30,5 | 47 % |
+| Ousmane Dieng | 20 | 19,0 | 43 % |
+| Precious Achiuwa | 24 | 22,5 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **56 💎**, 15 982 essences, **201,0 €** espérés · palier 5 : 34 %
+📈 D'ici la fin du set : **54 💎**, 15 716 essences, **191,6 €** espérés · palier 5 : 30 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -260,4 +241,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3035 cas (205 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3064 cas (206 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
