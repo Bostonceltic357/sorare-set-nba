@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 30 novembre à 21:29** · 33 soirs de match avant la fin du set
+Mis à jour **mardi 1 décembre à 00:25** · 33 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 19 soirs résolus, 635 passages annoncés pour 651 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **lundi 30 novembre à 21:29** · 33 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 18 % | ⚪ tout est en jeu | 🔵 1 équipe · 2,1 % |
-| 👥 Squad | 197 pts | 205 pts | 203 pts |
-| 🎯 Défi +7 | Joe · 59 % | Joe · 59 % | Joe · 59 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 20 % | ⚪ tout est en jeu | 🔵 1 équipe · 3,8 % |
+| 👥 Squad | 204 pts | 211 pts | 205 pts |
+| 🎯 Défi +7 | Joe · 59 % | Kornet · 66 % | Kornet · 66 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **lundi 30 novembre à 21:29** · 33 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 51 | 17,1 € | 13 % |
-| Martin | P4 · 0 libre + 1 en jeu | 63 | 24,7 € | 18 % |
-| Marie | P6 · 3 libres | 52 | 105,8 € | 23 % |
+| William | P4 · 1 libre + 1 en jeu | 51 | 24,5 € | 16 % |
+| Martin | P4 · 0 libre + 1 en jeu | 64 | 30,6 € | 21 % |
+| Marie | P6 · 2 libres + 1 en jeu | 52 | 92,1 € | 24 % |
 
-Marie porte 72 % de l'espérance en euros des comptes.
+Marie porte 63 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,20 +34,20 @@ Marie porte 72 % de l'espérance en euros des comptes.
 
 **🔵 Le plan : 1 équipe ce soir**
 
-**18 %** de passer le palier avec ce plan · plafond 19 % en jouant tout (1 équipe)
+**20 %** de passer le palier avec ce plan · plafond 21 % en jouant tout (1 équipe)
 
-Équipe 1 · 19 % · résultat mardi 1
+Équipe 1 · 22 % · résultat mardi 1
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 50,9 |
 | Anthony Davis ✨ | mar. 01:00 | 4,5 | 50,1 |
-| Bam Adebayo ✨ | mer. 01:30 | 4 | 44,5 |
+| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 48,9 |
+| Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
 | Donovan Clingan ✨ | mer. 05:00 | 3 | 41,1 |
-| Coby White ✨ | mar. 01:00 | 2 | 31,4 |
-| | | **17** | **217,9** |
+| Derik Queen ✨ | mar. 04:00 | 2 | 35,7 |
+| | | **17** | **222,2** |
 
-⚡ Option rapide, tout résolu cette nuit : 8,9 % avec 1 équipe.
+⚡ Option rapide, tout résolu cette nuit : 12 % avec 1 équipe.
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -55,39 +55,39 @@ Marie porte 72 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 18 % |
-| 2 | 🔵 1 équipe | 33 % |
-| 3 | 🔵 2 équipes | 37 % |
-| 4 | 🔵 1 équipe | 46 % |
+| 1 | 🔵 1 équipe | 20 % |
+| 2 | 🔵 1 équipe | 37 % |
+| 3 | 🔵 2 équipes | 42 % |
+| 4 | 🔵 2 équipes | 49 % |
 
 </details>
 
-### 👥 Squad · lundi 30 · 197 pts attendus
+### 👥 Squad · lundi 30 · 204 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mar. 01:00 | 4,5 | 50,1 |
+| Stephon Castle | mar. 02:00 | 3,5 | 42,2 |
 | Naz Reid ✨ | mar. 01:00 | 3,5 | 41,3 |
-| Kyrie Irving ✨ | mar. 02:00 | 3,5 | 40,9 |
-| Stephon Castle | mar. 02:00 | 3,5 | 39,6 |
-| Coby White ✨ | mar. 01:00 | 2 | 31,4 |
-| | | **17** | **196,7** |
+| Darius Acuff Jr. | mar. 04:00 | 3,5 | 40,8 |
+| Derik Queen ✨ | mar. 04:00 | 2 | 35,7 |
+| | | **17** | **203,7** |
 
 ### 🎯 Défi +7 · Isaiah Joe
 
-**59 %** de réussir · objectif **25 pts** (L10 18) · projeté 28,8 · mar. 01:00 vs Denver Nuggets
+**59 %** de réussir · objectif **25 pts** (L10 18) · projeté 28,9 · mar. 01:00 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Coby White | 28 | 29,9 | 51 % |
-| Kel'el Ware | 30 | 31,3 | 49 % |
-| Alex Caruso | 26 | 24,3 | 39 % |
+| Derik Queen | 30 | 34,0 | 58 % |
+| Marvin Bagley III | 20 | 22,8 | 57 % |
+| Trevon Brazile | 20 | 21,7 | 54 % |
 
 </details>
 
-📈 D'ici la fin du set : **51 💎**, 19 762 essences, **17,1 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **51 💎**, 19 068 essences, **24,5 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -116,32 +116,32 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · lundi 30 · 205 pts attendus
+### 👥 Squad · lundi 30 · 211 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | mar. 02:00 | 4,5 | 51,1 |
+| Nikola Jokić | mar. 01:00 | 5 | 54,8 |
+| Jayson Tatum ✨ | mar. 02:00 | 4,5 | 52,6 |
 | Anthony Davis ✨ | mar. 01:00 | 4,5 | 50,1 |
-| Shai Gilgeous-Alexander | mar. 01:30 | 4,5 | 48,6 |
-| Kel'el Ware | mar. 02:00 | 2 | 31,3 |
-| Isaiah Joe ✨ | mar. 01:00 | 1,5 | 30,3 |
-| | | **17** | **204,8** |
+| Derik Queen | mar. 04:00 | 2 | 34,0 |
+| Luke Kornet | mar. 02:00 | 1 | 25,6 |
+| | | **17** | **210,8** |
 
-### 🎯 Défi +7 · Isaiah Joe
+### 🎯 Défi +7 · Luke Kornet
 
-**59 %** de réussir · objectif **25 pts** (L10 18) · projeté 28,8 · mar. 01:00 vs Denver Nuggets
+**66 %** de réussir · objectif **21 pts** (L10 14) · projeté 25,6 · mar. 02:00 @ Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Coby White | 28 | 29,9 | 51 % |
-| Kel'el Ware | 30 | 31,3 | 49 % |
-| Alex Caruso | 26 | 24,3 | 39 % |
+| Isaiah Joe | 25 | 28,9 | 59 % |
+| Derik Queen | 30 | 34,0 | 58 % |
+| Marvin Bagley III | 20 | 22,8 | 57 % |
 
 </details>
 
-📈 D'ici la fin du set : **63 💎**, 21 010 essences, **24,7 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **64 💎**, 20 391 essences, **30,6 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -164,62 +164,66 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 6 (290 pts)
 
-❤️ 3 vies libres
+❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🔵 Le plan : 1 équipe ce soir**
 
-**2,1 %** de passer le palier avec ce plan · plafond 4,7 % en jouant tout (3 équipes)
+**3,8 %** de passer le palier avec ce plan · plafond 3,8 % en jouant tout (2 équipes)
 
-Équipe 1 · 2,1 % · résultat mardi 1
+Équipe 1 · 1,8 % · résultat mardi 1
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | mer. 01:30 | 5 | 56,4 |
-| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 50,9 |
+| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 48,9 |
 | Cooper Flagg ✨ | mar. 02:00 | 4,5 | 48,2 |
-| Kel'el Ware ✨ | mar. 02:00 | 2 | 35,9 |
-| Coby White ✨ | mar. 01:00 | 2 | 32,9 |
-| | | **17** | **224,3** |
+| Dyson Daniels ✨ | mer. 01:30 | 3,5 | 45,8 |
+| Joel Embiid ✨ | mer. 01:00 | 3,5 | 42,3 |
+| Kel'el Ware ✨ | mar. 02:00 | 2 | 37,2 |
+| | | **17** | **222,3** |
+
+Ensuite, si rien n'est passé : mercredi 2 → Johnson, Flagg, Daniels, Embiid, Ware (2,7 %).
 
 ⚡ Option rapide, tout résolu cette nuit : 0,7 % avec 1 équipe.
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 2,1 % |
-| 2 | 🔵 1 équipe | 3,7 % |
-| 3 | 🔵 1 équipe | 2,1 % |
-| 4 | 🔵 1 équipe | 2,1 % |
+| 1 | 🟡 attendre | 2,2 % |
+| 2 | 🔵 1 équipe | 3,8 % |
+| 3 | 🟡 attendre | 2,2 % |
+| 4 | 🟡 attendre | 2,2 % |
 
 </details>
 
-### 👥 Squad · lundi 30 · 203 pts attendus
+### 👥 Squad · lundi 30 · 205 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | mar. 01:30 | 4,5 | 48,6 |
-| Cooper Flagg ✨ | mar. 02:00 | 4,5 | 48,2 |
-| Ausar Thompson ✨ | mar. 01:00 | 3,5 | 41,2 |
-| Kel'el Ware ✨ | mar. 02:00 | 2 | 35,9 |
+| Shai Gilgeous-Alexander | mar. 01:30 | 4,5 | 48,5 |
+| Jayson Tatum | mar. 02:00 | 4,5 | 47,8 |
+| Stephon Castle | mar. 02:00 | 3,5 | 42,2 |
+| Kel'el Ware ✨ | mar. 02:00 | 2 | 37,2 |
 | Ajay Mitchell ✨ | mar. 01:30 | 2,5 | 35,3 |
-| | | **17** | **202,6** |
+| | | **17** | **205,0** |
 
-### 🎯 Défi +7 · Isaiah Joe
+### 🎯 Défi +7 · Luke Kornet
 
-**59 %** de réussir · objectif **25 pts** (L10 18) · projeté 28,8 · mar. 01:00 vs Denver Nuggets
+**66 %** de réussir · objectif **21 pts** (L10 14) · projeté 25,6 · mar. 02:00 @ Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Coby White | 28 | 29,9 | 51 % |
-| Kel'el Ware | 30 | 31,3 | 49 % |
-| Ronald Holland II | 21 | 19,4 | 39 % |
+| Isaiah Joe | 25 | 28,9 | 59 % |
+| Derik Queen | 30 | 34,0 | 58 % |
+| Marvin Bagley III | 20 | 22,8 | 57 % |
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 16 053 essences, **105,8 €** espérés · palier 5 : 23 %
+📈 D'ici la fin du set : **52 💎**, 15 917 essences, **92,1 €** espérés · palier 5 : 24 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
