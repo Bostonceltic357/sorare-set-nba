@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 29 novembre à 20:55** · 34 soirs de match avant la fin du set
+Mis à jour **lundi 30 novembre à 01:40** · 34 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 18 soirs résolus, 564 passages annoncés pour 592 réels · correction appliquée (+0.09 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **dimanche 29 novembre à 20:55** · 34 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 20 % | 🟢 1 équipe · 28 % | 🟡 attendre |
-| 👥 Squad | 214 pts | 223 pts | 217 pts |
+| 🔥 Hot Streak | 🟡 attendre | 🔵 1 équipe · 23 % | 🟡 attendre |
+| 👥 Squad | 184 pts | 173 pts | 176 pts |
 | 🎯 Défi +7 | Hyland · 60 % | Hyland · 60 % | Hyland · 60 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **dimanche 29 novembre à 20:55** · 34 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres + 1 en jeu | 59 | 13,3 € | 11 % |
-| Martin | P4 · 1 libre + 1 en jeu | 74 | 28,5 € | 20 % |
-| Marie | P6 · 4 libres | 49 | 173,2 € | 25 % |
+| William | P4 · 2 libres + 1 en jeu | 50 | 17,0 € | 12 % |
+| Martin | P4 · 1 libre + 1 en jeu | 63 | 25,5 € | 18 % |
+| Marie | P6 · 3 libres + 1 en jeu | 46 | 197,9 € | 24 % |
 
-Marie porte 81 % de l'espérance en euros des comptes.
+Marie porte 82 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,20 +32,11 @@ Marie porte 81 % de l'espérance en euros des comptes.
 
 ❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟡 Le plan : rien de plus ce soir**
 
-**20 %** de passer le palier avec ce plan · plafond 33 % en jouant tout (2 équipes)
+**36 %** de passer le palier avec ce plan · plafond 36 % en jouant tout (2 équipes)
 
-Équipe 1 · 20 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 49,3 |
-| Bam Adebayo ✨ | dim. 21:30 | 4 | 47,3 |
-| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,2 |
-| Donovan Clingan ✨ | lun. 00:00 | 3 | 40,7 |
-| Ayo Dosunmu | lun. 03:00 | 2,5 | 35,6 |
-| | | **17** | **219,1** |
+Ensuite, si rien n'est passé : lundi 30 → Davis, Johnson, Adebayo, Clingan, White (22 %) ; mercredi 2 → Davis, Johnson, Avdija, Clingan, White (23 %).
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -53,23 +44,23 @@ Marie porte 81 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 20 % |
-| 2 | 🟢 1 équipe | 32 % |
-| 3 | 🟢 1 équipe | 43 % |
-| 4 | 🔵 2 équipes | 47 % |
+| 1 | 🟡 attendre | 20 % |
+| 2 | 🟡 attendre | 36 % |
+| 3 | 🔵 1 équipe | 41 % |
+| 4 | 🔵 1 équipe | 49 % |
 
 </details>
 
-### 👥 Squad · dimanche 29 · 214 pts attendus
+### 👥 Squad · dimanche 29 · 184 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 49,3 |
-| Bam Adebayo ✨ | dim. 21:30 | 4 | 47,3 |
-| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,2 |
-| Donovan Clingan ✨ | lun. 00:00 | 3 | 40,7 |
-| Ayo Dosunmu | lun. 03:00 | 2,5 | 35,6 |
-| | | **17** | **213,6** |
+| Jaden McDaniels ✨ | lun. 03:00 | 4 | 43,0 |
+| Domantas Sabonis ✨ | lun. 03:00 | 3,5 | 38,1 |
+| Darius Acuff Jr. | lun. 03:00 | 3,5 | 36,8 |
+| Ayo Dosunmu | lun. 03:00 | 2,5 | 35,7 |
+| Brandin Podziemski ✨ | lun. 02:30 | 2,5 | 34,7 |
+| | | **16** | **183,5** |
 
 ### 🎯 Défi +7 · Bones Hyland
 
@@ -79,13 +70,13 @@ Marie porte 81 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jonathan Kuminga | 31 | 32,7 | 52 % |
-| Allen Graves | 22 | 23,8 | 52 % |
-| Isaiah Joe | 25 | 26,1 | 50 % |
+| Jonathan Kuminga | 31 | 32,7 | 53 % |
+| Ayo Dosunmu | 36 | 35,7 | 45 % |
+| Terrence Shannon Jr. | 27 | 26,5 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 21 684 essences, **13,3 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **50 💎**, 20 289 essences, **17,0 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -112,20 +103,22 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**🔵 Le plan : 1 équipe ce soir**
 
-**28 %** de passer le palier avec ce plan · plafond 28 % en jouant tout (1 équipe)
+**23 %** de passer le palier avec ce plan · plafond 24 % en jouant tout (1 équipe)
 
-Équipe 1 · 29 % · résultat cette nuit
+Équipe 1 · 24 % · résultat mardi 1
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | dim. 21:30 | 4 | 53,3 |
-| Jayson Tatum ✨ | dim. 22:00 | 4,5 | 52,0 |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 49,3 |
-| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 39,2 |
-| Jonathan Kuminga ✨ | lun. 03:00 | 2 | 34,3 |
-| | | **17** | **228,1** |
+| Giannis Antetokounmpo | mer. 01:30 | 5 | 56,5 |
+| Donovan Mitchell ✨ | mer. 01:00 | 4 | 51,2 |
+| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 45,5 |
+| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 39,3 |
+| Jonathan Kuminga ✨ | lun. 03:00 | 2 | 34,4 |
+| | | **17** | **226,8** |
+
+⚡ Option rapide, tout résolu cette nuit : 1,0 % avec 1 équipe.
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -133,23 +126,23 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 28 % |
-| 2 | 🟢 2 équipes | 36 % |
-| 3 | 🟢 1 équipe | 54 % |
-| 4 | 🟢 2 équipes | 60 % |
+| 1 | 🔵 1 équipe | 17 % |
+| 2 | 🔵 1 équipe | 42 % |
+| 3 | 🔵 1 équipe | 50 % |
+| 4 | 🔵 1 équipe | 57 % |
 
 </details>
 
-### 👥 Squad · dimanche 29 · 223 pts attendus
+### 👥 Squad · dimanche 29 · 173 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | dim. 21:30 | 4 | 53,3 |
-| Jayson Tatum ✨ | dim. 22:00 | 4,5 | 52,0 |
-| Deni Avdija ✨ | lun. 00:00 | 4 | 49,3 |
-| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 39,2 |
-| Jonathan Kuminga ✨ | lun. 03:00 | 2 | 34,3 |
-| | | **17** | **223,0** |
+| Jaden McDaniels ✨ | lun. 03:00 | 4 | 41,0 |
+| Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 39,3 |
+| Jonathan Kuminga ✨ | lun. 03:00 | 2 | 34,4 |
+| Brandin Podziemski | lun. 02:30 | 2,5 | 31,6 |
+| Darius Garland ✨ | lun. 02:30 | 3 | 31,3 |
+| | | **14** | **172,9** |
 
 ### 🎯 Défi +7 · Bones Hyland
 
@@ -159,13 +152,13 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jonathan Kuminga | 31 | 32,7 | 52 % |
-| Allen Graves | 22 | 23,8 | 52 % |
-| Isaiah Joe | 25 | 26,1 | 50 % |
+| Jonathan Kuminga | 31 | 32,7 | 53 % |
+| Ayo Dosunmu | 36 | 35,7 | 45 % |
+| Terrence Shannon Jr. | 27 | 26,5 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **74 💎**, 24 112 essences, **28,5 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **63 💎**, 20 643 essences, **25,5 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -188,35 +181,37 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 6 (290 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**7,6 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (4 équipes)
+**9,0 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Flagg, Johnson, Ware, White (5,3 %) ; mercredi 2 → Wembanyama, Johnson, Flagg, Ware, White (4,5 %).
+Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Flagg, Johnson, Ware, White (6,3 %) ; mercredi 2 → Wembanyama, Johnson, Flagg, Ware, White (4,8 %).
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 4,2 % |
-| 2 | 🟡 attendre | 7,6 % |
-| 3 | 🟢 1 équipe | 9,2 % |
-| 4 | 🟡 attendre | 7,6 % |
+| 1 | 🟡 attendre | 5,7 % |
+| 2 | 🟡 attendre | 9,0 % |
+| 3 | 🟡 attendre | 9,0 % |
+| 4 | 🟡 attendre | 9,0 % |
 
 </details>
 
-### 👥 Squad · dimanche 29 · 217 pts attendus
+### 👥 Squad · dimanche 29 · 176 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | dim. 22:00 | 5 | 61,9 |
-| Giannis Antetokounmpo | dim. 21:30 | 5 | 56,1 |
-| Jalen Johnson ✨ | lun. 00:00 | 3,5 | 46,2 |
-| Bones Hyland ✨ | lun. 03:00 | 2 | 32,3 |
-| Isaiah Joe | lun. 00:00 | 1,5 | 26,1 |
-| | | **17** | **217,1** |
+| Jaden McDaniels ✨ | lun. 03:00 | 4 | 41,0 |
+| Domantas Sabonis | lun. 03:00 | 3,5 | 36,2 |
+| Ayo Dosunmu | lun. 03:00 | 2,5 | 35,7 |
+| Yaxel Lendeborg | lun. 02:30 | 3 | 35,5 |
+| Bones Hyland ✨ | lun. 03:00 | 2 | 32,4 |
+| | | **15** | **175,9** |
 
 ### 🎯 Défi +7 · Bones Hyland
 
@@ -226,13 +221,13 @@ Ensuite, si rien n'est passé : lundi 30 → Wembanyama, Flagg, Johnson, Ware, W
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Allen Graves | 22 | 23,8 | 52 % |
-| Isaiah Joe | 25 | 26,1 | 50 % |
-| Kyle Filipowski | 20 | 20,8 | 49 % |
+| Ayo Dosunmu | 36 | 35,7 | 45 % |
+| Terrence Shannon Jr. | 27 | 26,5 | 45 % |
+| De'Anthony Melton | 28 | 26,1 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 15 471 essences, **173,2 €** espérés · palier 5 : 25 %
+📈 D'ici la fin du set : **46 💎**, 13 460 essences, **197,9 €** espérés · palier 5 : 24 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -252,4 +247,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 2918 cas (200 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 2977 cas (202 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
