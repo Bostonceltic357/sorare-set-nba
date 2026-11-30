@@ -1,8 +1,8 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 30 novembre à 01:40** · 34 soirs de match avant la fin du set
+Mis à jour **lundi 30 novembre à 02:25** · 34 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 18 soirs résolus, 564 passages annoncés pour 592 réels · correction appliquée (+0.09 écart-type)
+🎯 Fiabilité des chances : 18 soirs résolus, 570 passages annoncés pour 598 réels · correction appliquée (+0.09 écart-type)
 
 ## Ce soir en un coup d'œil
 
@@ -19,10 +19,10 @@ Mis à jour **lundi 30 novembre à 01:40** · 34 soirs de match avant la fin du 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 2 libres + 1 en jeu | 50 | 17,0 € | 12 % |
-| Martin | P4 · 1 libre + 1 en jeu | 63 | 25,5 € | 18 % |
+| Martin | P4 · 1 libre + 1 en jeu | 63 | 29,5 € | 19 % |
 | Marie | P6 · 3 libres + 1 en jeu | 46 | 197,9 € | 24 % |
 
-Marie porte 82 % de l'espérance en euros des comptes.
+Marie porte 81 % de l'espérance en euros des comptes.
 
 ---
 
@@ -107,18 +107,18 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **23 %** de passer le palier avec ce plan · plafond 24 % en jouant tout (1 équipe)
 
-Équipe 1 · 24 % · résultat mardi 1
+Équipe 1 · 25 % · résultat mardi 1
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | mer. 01:30 | 5 | 56,5 |
 | Donovan Mitchell ✨ | mer. 01:00 | 4 | 51,2 |
-| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 45,5 |
+| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 46,1 |
 | Ayo Dosunmu ✨ | lun. 03:00 | 2,5 | 39,3 |
 | Jonathan Kuminga ✨ | lun. 03:00 | 2 | 34,4 |
-| | | **17** | **226,8** |
+| | | **17** | **227,5** |
 
-⚡ Option rapide, tout résolu cette nuit : 1,0 % avec 1 équipe.
+⚡ Option rapide, tout résolu cette nuit : 0,9 % avec 1 équipe.
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -126,10 +126,10 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 17 % |
-| 2 | 🔵 1 équipe | 42 % |
+| 1 | 🔵 1 équipe | 23 % |
+| 2 | 🔵 1 équipe | 34 % |
 | 3 | 🔵 1 équipe | 50 % |
-| 4 | 🔵 1 équipe | 57 % |
+| 4 | 🔵 1 équipe | 56 % |
 
 </details>
 
@@ -158,7 +158,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **63 💎**, 20 643 essences, **25,5 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **63 💎**, 20 464 essences, **29,5 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -247,4 +247,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 2977 cas (202 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 2990 cas (203 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
