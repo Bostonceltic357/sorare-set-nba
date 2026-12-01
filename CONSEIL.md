@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 1 décembre à 11:08** · 33 soirs de match avant la fin du set
+Mis à jour **mardi 1 décembre à 13:41** · 32 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 20 soirs résolus, 660 passages annoncés pour 683 réels · correction appliquée (+0.07 écart-type)
 
@@ -9,7 +9,7 @@ Mis à jour **mardi 1 décembre à 11:08** · 33 soirs de match avant la fin du 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🔵 1 équipe · 14 % | ⚪ tout est en jeu | 🟡 attendre |
-| 👥 Squad | 199 pts | 210 pts | 202 pts |
+| 👥 Squad | 199 pts | 212 pts | 202 pts |
 | 🎯 Défi +7 | Murray · 41 % | Murray · 41 % | Murray · 41 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,9 +18,9 @@ Mis à jour **mardi 1 décembre à 11:08** · 33 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 49 | 12,7 € | 11 % |
-| Martin | P4 · 0 libre + 1 en jeu | 60 | 24,6 € | 18 % |
-| Marie | P6 · 2 libres + 1 en jeu | 42 | 73,6 € | 17 % |
+| William | P4 · 1 libre + 1 en jeu | 49 | 12,2 € | 8,8 % |
+| Martin | P4 · 0 libre + 1 en jeu | 60 | 26,8 € | 19 % |
+| Marie | P6 · 2 libres + 1 en jeu | 42 | 76,1 € | 16 % |
 
 Marie porte 66 % de l'espérance en euros des comptes.
 
@@ -40,7 +40,7 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
 | Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
 | Kyrie Irving ✨ | jeu. 02:00 | 3,5 | 41,4 |
 | Tyler Herro ✨ | jeu. 02:00 | 3 | 39,9 |
@@ -66,7 +66,7 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
 | Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
 | Donovan Clingan ✨ | mer. 05:00 | 3,5 | 40,8 |
 | Jaden McDaniels ✨ | mer. 05:00 | 3,5 | 40,5 |
@@ -87,7 +87,7 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 21 786 essences, **12,7 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **49 💎**, 22 002 essences, **12,2 €** espérés · palier 5 : 8,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -116,16 +116,16 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mardi 1 · 210 pts attendus
+### 👥 Squad · mardi 1 · 212 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | mer. 01:00 | 4 | 51,6 |
-| Jalen Brunson ✨ | mer. 02:00 | 4 | 45,9 |
+| Donovan Mitchell ✨ | mer. 01:00 | 4 | 51,7 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
 | Devin Booker ✨ | mer. 03:00 | 3,5 | 42,7 |
 | Onyeka Okongwu ✨ | mer. 01:30 | 3 | 41,1 |
 | Miles Bridges ✨ | mer. 03:00 | 2,5 | 34,3 |
-| | | **17** | **210,0** |
+| | | **17** | **212,5** |
 
 ### 🎯 Défi +7 · Kris Murray
 
@@ -141,7 +141,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **60 💎**, 21 522 essences, **24,6 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **60 💎**, 20 992 essences, **26,8 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -149,10 +149,8 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | --: | --: | --: |
 | Victor Wembanyama | 5 | 57,7 | +40,68 € |
 | Luka Dončić | 5 | 50,2 | +11,44 € |
-| Yaxel Lendeborg | 3 | 35,6 | +0,24 € |
 | Alperen Şengün | 4 | 42,8 | +0,15 € |
 | Cooper Flagg | 4,5 | 42,1 | +0,03 € |
-| Bam Adebayo | 4 | 41,6 | +0,01 € |
 
 Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 gemmes) · 10 packs bronze ≈ 0,10 € (10 000 essences).
 
@@ -168,7 +166,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**2,7 %** de passer le palier avec ce plan · plafond 3,9 % en jouant tout (2 équipes)
+**2,7 %** de passer le palier avec ce plan · plafond 4,3 % en jouant tout (2 équipes)
 
 Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro, Bridges (3,2 %).
 
@@ -179,7 +177,7 @@ Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro,
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 2,7 % |
-| 2 | 🟡 attendre | 2,7 % |
+| 2 | 🟡 attendre | 4,3 % |
 | 3 | 🟡 attendre | 2,7 % |
 | 4 | 🟡 attendre | 2,7 % |
 
@@ -189,7 +187,7 @@ Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro,
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
 | Dyson Daniels ✨ | mer. 01:30 | 4 | 45,5 |
 | Cedric Coward ✨ | mer. 01:00 | 3,5 | 42,5 |
 | Yaxel Lendeborg | mer. 04:00 | 3 | 36,7 |
@@ -206,11 +204,11 @@ Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro,
 | :-- | --: | --: | --: |
 | Bones Hyland | 29 | 27,2 | 40 % |
 | Kyle Filipowski | 20 | 17,6 | 40 % |
-| Isaiah Collier | 20 | 17,4 | 38 % |
+| Isaiah Collier | 20 | 17,3 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 14 412 essences, **73,6 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **42 💎**, 14 351 essences, **76,1 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
