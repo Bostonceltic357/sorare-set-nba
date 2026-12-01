@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 1 décembre à 00:25** · 33 soirs de match avant la fin du set
+Mis à jour **mardi 1 décembre à 01:25** · 33 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 19 soirs résolus, 635 passages annoncés pour 651 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mardi 1 décembre à 00:25** · 33 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 20 % | ⚪ tout est en jeu | 🔵 1 équipe · 3,8 % |
-| 👥 Squad | 204 pts | 211 pts | 205 pts |
-| 🎯 Défi +7 | Joe · 59 % | Kornet · 66 % | Kornet · 66 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 20 % | ⚪ tout est en jeu | 🟡 attendre |
+| 👥 Squad | 204 pts | 211 pts | 201 pts |
+| 🎯 Défi +7 | Joe · 59 % | Kornet · 66 % | Kornet · 69 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -20,9 +20,9 @@ Mis à jour **mardi 1 décembre à 00:25** · 33 soirs de match avant la fin du 
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 1 libre + 1 en jeu | 51 | 24,5 € | 16 % |
 | Martin | P4 · 0 libre + 1 en jeu | 64 | 30,6 € | 21 % |
-| Marie | P6 · 2 libres + 1 en jeu | 52 | 92,1 € | 24 % |
+| Marie | P6 · 2 libres + 1 en jeu | 50 | 60,5 € | 16 % |
 
-Marie porte 63 % de l'espérance en euros des comptes.
+Marie porte 52 % de l'espérance en euros des comptes.
 
 ---
 
@@ -166,24 +166,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
+**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**3,8 %** de passer le palier avec ce plan · plafond 3,8 % en jouant tout (2 équipes)
-
-Équipe 1 · 1,8 % · résultat mardi 1
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 3,5 | 48,9 |
-| Cooper Flagg ✨ | mar. 02:00 | 4,5 | 48,2 |
-| Dyson Daniels ✨ | mer. 01:30 | 3,5 | 45,8 |
-| Joel Embiid ✨ | mer. 01:00 | 3,5 | 42,3 |
-| Kel'el Ware ✨ | mar. 02:00 | 2 | 37,2 |
-| | | **17** | **222,3** |
-
-Ensuite, si rien n'est passé : mercredi 2 → Johnson, Flagg, Daniels, Embiid, Ware (2,7 %).
-
-⚡ Option rapide, tout résolu cette nuit : 0,7 % avec 1 équipe.
+**< 0,1 %** de passer le palier avec ce plan · plafond 1,8 % en jouant tout (2 équipes)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -191,39 +176,39 @@ Ensuite, si rien n'est passé : mercredi 2 → Johnson, Flagg, Daniels, Embiid, 
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 2,2 % |
-| 2 | 🔵 1 équipe | 3,8 % |
-| 3 | 🟡 attendre | 2,2 % |
-| 4 | 🟡 attendre | 2,2 % |
+| 1 | 🟡 attendre | 1,2 % |
+| 2 | 🟡 attendre | — |
+| 3 | 🟡 attendre | — |
+| 4 | 🟡 attendre | — |
 
 </details>
 
-### 👥 Squad · lundi 30 · 205 pts attendus
+### 👥 Squad · lundi 30 · 201 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | mar. 01:30 | 4,5 | 48,5 |
+| Cooper Flagg ✨ | mar. 02:00 | 4,5 | 48,2 |
 | Jayson Tatum | mar. 02:00 | 4,5 | 47,8 |
-| Stephon Castle | mar. 02:00 | 3,5 | 42,2 |
-| Kel'el Ware ✨ | mar. 02:00 | 2 | 37,2 |
-| Ajay Mitchell ✨ | mar. 01:30 | 2,5 | 35,3 |
-| | | **17** | **205,0** |
+| Kel'el Ware ✨ | mar. 02:00 | 2,5 | 37,2 |
+| Luke Kornet | mar. 02:00 | 1 | 25,6 |
+| | | **17** | **201,0** |
 
 ### 🎯 Défi +7 · Luke Kornet
 
-**66 %** de réussir · objectif **21 pts** (L10 14) · projeté 25,6 · mar. 02:00 @ Milwaukee Bucks
+**69 %** de réussir · objectif **20 pts** (L10 13) · projeté 25,6 · mar. 02:00 @ Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Isaiah Joe | 25 | 28,9 | 59 % |
-| Derik Queen | 30 | 34,0 | 58 % |
-| Marvin Bagley III | 20 | 22,8 | 57 % |
+| Derik Queen | 33 | 34,0 | 49 % |
+| Trendon Watford | 20 | 19,4 | 43 % |
+| Ousmane Dieng | 20 | 19,0 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 15 917 essences, **92,1 €** espérés · palier 5 : 24 %
+📈 D'ici la fin du set : **50 💎**, 17 755 essences, **60,5 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
