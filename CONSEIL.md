@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 1 décembre à 13:41** · 32 soirs de match avant la fin du set
+Mis à jour **mardi 1 décembre à 19:42** · 32 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 20 soirs résolus, 660 passages annoncés pour 683 réels · correction appliquée (+0.07 écart-type)
 
@@ -9,8 +9,8 @@ Mis à jour **mardi 1 décembre à 13:41** · 32 soirs de match avant la fin du 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🔵 1 équipe · 14 % | ⚪ tout est en jeu | 🟡 attendre |
-| 👥 Squad | 199 pts | 212 pts | 202 pts |
-| 🎯 Défi +7 | Murray · 41 % | Murray · 41 % | Murray · 41 % |
+| 👥 Squad | 199 pts | 215 pts | 202 pts |
+| 🎯 Défi +7 | Filipowski · 48 % | Filipowski · 48 % | Filipowski · 48 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,9 +18,9 @@ Mis à jour **mardi 1 décembre à 13:41** · 32 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 49 | 12,2 € | 8,8 % |
-| Martin | P4 · 0 libre + 1 en jeu | 60 | 26,8 € | 19 % |
-| Marie | P6 · 2 libres + 1 en jeu | 42 | 76,1 € | 16 % |
+| William | P4 · 1 libre + 1 en jeu | 49 | 11,0 € | 9,0 % |
+| Martin | P4 · 0 libre + 1 en jeu | 60 | 28,6 € | 20 % |
+| Marie | P6 · 2 libres + 1 en jeu | 42 | 75,3 € | 17 % |
 
 Marie porte 66 % de l'espérance en euros des comptes.
 
@@ -40,12 +40,12 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
-| Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
+| Bam Adebayo ✨ | mer. 01:30 | 4 | 46,2 |
 | Kyrie Irving ✨ | jeu. 02:00 | 3,5 | 41,4 |
 | Tyler Herro ✨ | jeu. 02:00 | 3 | 39,9 |
 | Kel'el Ware | jeu. 02:00 | 2,5 | 35,2 |
-| | | **17** | **211,5** |
+| | | **17** | **211,2** |
 
 ⚡ Option rapide, tout résolu cette nuit : 9,9 % avec 1 équipe.
 
@@ -57,7 +57,7 @@ Marie porte 66 % de l'espérance en euros des comptes.
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 9,9 % |
 | 2 | 🟢 1 équipe | 25 % |
-| 3 | 🟢 1 équipe | 32 % |
+| 3 | 🟢 1 équipe | 31 % |
 | 4 | 🟢 1 équipe | 39 % |
 
 </details>
@@ -66,28 +66,28 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
-| Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
-| Donovan Clingan ✨ | mer. 05:00 | 3,5 | 40,8 |
-| Jaden McDaniels ✨ | mer. 05:00 | 3,5 | 40,5 |
-| Jonathan Kuminga | mer. 05:00 | 2 | 28,3 |
-| | | **17** | **198,5** |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
+| Bam Adebayo ✨ | mer. 01:30 | 4 | 46,2 |
+| Donovan Mitchell | mer. 01:00 | 4 | 44,6 |
+| Ace Bailey ✨ | mer. 04:00 | 2,5 | 33,2 |
+| Andrew Nembhard ✨ | mer. 01:00 | 2,5 | 32,5 |
+| | | **17** | **199,2** |
 
-### 🎯 Défi +7 · Kris Murray
+### 🎯 Défi +7 · Kyle Filipowski
 
-**41 %** de réussir · objectif **22 pts** (L10 15) · projeté 20,8 · mer. 01:00 @ Philadelphia 76ers
+**48 %** de réussir · objectif **20 pts** (L10 13) · projeté 20,8 · mer. 04:00 @ Golden State Warriors
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Bones Hyland | 29 | 27,2 | 40 % |
-| Jonathan Kuminga | 30 | 28,3 | 40 % |
-| Kyle Filipowski | 20 | 17,6 | 40 % |
+| Kris Murray | 22 | 21,8 | 45 % |
+| Jarrett Allen | 33 | 31,7 | 42 % |
+| Jonathan Kuminga | 30 | 28,8 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 22 002 essences, **12,2 €** espérés · palier 5 : 8,8 %
+📈 D'ici la fin du set : **49 💎**, 22 025 essences, **11,0 €** espérés · palier 5 : 9,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -116,32 +116,32 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mardi 1 · 212 pts attendus
+### 👥 Squad · mardi 1 · 215 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | mer. 01:00 | 4 | 51,7 |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
+| Donovan Mitchell ✨ | mer. 01:00 | 4 | 53,5 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
 | Devin Booker ✨ | mer. 03:00 | 3,5 | 42,7 |
-| Onyeka Okongwu ✨ | mer. 01:30 | 3 | 41,1 |
-| Miles Bridges ✨ | mer. 03:00 | 2,5 | 34,3 |
-| | | **17** | **212,5** |
+| Onyeka Okongwu ✨ | mer. 01:30 | 3 | 41,0 |
+| Jarrett Allen ✨ | mer. 01:00 | 2,5 | 34,9 |
+| | | **17** | **214,7** |
 
-### 🎯 Défi +7 · Kris Murray
+### 🎯 Défi +7 · Kyle Filipowski
 
-**41 %** de réussir · objectif **22 pts** (L10 15) · projeté 20,8 · mer. 01:00 @ Philadelphia 76ers
+**48 %** de réussir · objectif **20 pts** (L10 13) · projeté 20,8 · mer. 04:00 @ Golden State Warriors
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Bones Hyland | 29 | 27,2 | 40 % |
-| Jonathan Kuminga | 30 | 28,3 | 40 % |
-| Kyle Filipowski | 20 | 17,6 | 40 % |
+| Kris Murray | 22 | 21,8 | 45 % |
+| Jarrett Allen | 33 | 31,7 | 42 % |
+| Jonathan Kuminga | 30 | 28,8 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **60 💎**, 20 992 essences, **26,8 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **60 💎**, 20 244 essences, **28,6 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -187,28 +187,28 @@ Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro,
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
-| Dyson Daniels ✨ | mer. 01:30 | 4 | 45,5 |
-| Cedric Coward ✨ | mer. 01:00 | 3,5 | 42,5 |
-| Yaxel Lendeborg | mer. 04:00 | 3 | 36,7 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
+| Dyson Daniels ✨ | mer. 01:30 | 4 | 45,4 |
+| Joel Embiid ✨ | mer. 01:00 | 3,5 | 43,5 |
+| Ty Jerome ✨ | mer. 01:00 | 3 | 36,8 |
 | Miles Bridges ✨ | mer. 03:00 | 2,5 | 34,3 |
-| | | **17** | **201,8** |
+| | | **17** | **202,4** |
 
-### 🎯 Défi +7 · Kris Murray
+### 🎯 Défi +7 · Kyle Filipowski
 
-**41 %** de réussir · objectif **22 pts** (L10 15) · projeté 20,8 · mer. 01:00 @ Philadelphia 76ers
+**48 %** de réussir · objectif **20 pts** (L10 13) · projeté 20,8 · mer. 04:00 @ Golden State Warriors
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Bones Hyland | 29 | 27,2 | 40 % |
-| Kyle Filipowski | 20 | 17,6 | 40 % |
-| Isaiah Collier | 20 | 17,3 | 38 % |
+| Kris Murray | 22 | 21,8 | 45 % |
+| Kingston Flemings | 23 | 21,1 | 39 % |
+| Marcus Smart | 20 | 17,9 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 14 351 essences, **76,1 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **42 💎**, 14 432 essences, **75,3 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
