@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 1 décembre à 19:42** · 32 soirs de match avant la fin du set
+Mis à jour **mardi 1 décembre à 22:01** · 32 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 20 soirs résolus, 660 passages annoncés pour 683 réels · correction appliquée (+0.07 écart-type)
 
@@ -9,7 +9,7 @@ Mis à jour **mardi 1 décembre à 19:42** · 32 soirs de match avant la fin du 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🔵 1 équipe · 14 % | ⚪ tout est en jeu | 🟡 attendre |
-| 👥 Squad | 199 pts | 215 pts | 202 pts |
+| 👥 Squad | 199 pts | 215 pts | 203 pts |
 | 🎯 Défi +7 | Filipowski · 48 % | Filipowski · 48 % | Filipowski · 48 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mardi 1 décembre à 19:42** · 32 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 49 | 11,0 € | 9,0 % |
-| Martin | P4 · 0 libre + 1 en jeu | 60 | 28,6 € | 20 % |
-| Marie | P6 · 2 libres + 1 en jeu | 42 | 75,3 € | 17 % |
+| William | P4 · 1 libre + 1 en jeu | 49 | 11,2 € | 8,9 % |
+| Martin | P4 · 0 libre + 1 en jeu | 60 | 28,1 € | 20 % |
+| Marie | P6 · 2 libres + 1 en jeu | 42 | 78,7 € | 17 % |
 
-Marie porte 66 % de l'espérance en euros des comptes.
+Marie porte 67 % de l'espérance en euros des comptes.
 
 ---
 
@@ -40,14 +40,14 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
-| Bam Adebayo ✨ | mer. 01:30 | 4 | 46,2 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,5 |
+| Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
 | Kyrie Irving ✨ | jeu. 02:00 | 3,5 | 41,4 |
 | Tyler Herro ✨ | jeu. 02:00 | 3 | 39,9 |
 | Kel'el Ware | jeu. 02:00 | 2,5 | 35,2 |
-| | | **17** | **211,2** |
+| | | **17** | **211,3** |
 
-⚡ Option rapide, tout résolu cette nuit : 9,9 % avec 1 équipe.
+⚡ Option rapide, tout résolu cette nuit : 10,0 % avec 1 équipe.
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -55,7 +55,7 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 9,9 % |
+| 1 | 🟢 1 équipe | 10,0 % |
 | 2 | 🟢 1 équipe | 25 % |
 | 3 | 🟢 1 équipe | 31 % |
 | 4 | 🟢 1 équipe | 39 % |
@@ -66,12 +66,12 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
-| Bam Adebayo ✨ | mer. 01:30 | 4 | 46,2 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,5 |
+| Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
 | Donovan Mitchell | mer. 01:00 | 4 | 44,6 |
 | Ace Bailey ✨ | mer. 04:00 | 2,5 | 33,2 |
 | Andrew Nembhard ✨ | mer. 01:00 | 2,5 | 32,5 |
-| | | **17** | **199,2** |
+| | | **17** | **199,3** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -87,7 +87,7 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 22 025 essences, **11,0 €** espérés · palier 5 : 9,0 %
+📈 D'ici la fin du set : **49 💎**, 22 325 essences, **11,2 €** espérés · palier 5 : 8,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -121,7 +121,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Donovan Mitchell ✨ | mer. 01:00 | 4 | 53,5 |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,5 |
 | Devin Booker ✨ | mer. 03:00 | 3,5 | 42,7 |
 | Onyeka Okongwu ✨ | mer. 01:30 | 3 | 41,0 |
 | Jarrett Allen ✨ | mer. 01:00 | 2,5 | 34,9 |
@@ -141,7 +141,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **60 💎**, 20 244 essences, **28,6 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **60 💎**, 20 188 essences, **28,1 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -183,16 +183,16 @@ Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro,
 
 </details>
 
-### 👥 Squad · mardi 1 · 202 pts attendus
+### 👥 Squad · mardi 1 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,5 |
 | Dyson Daniels ✨ | mer. 01:30 | 4 | 45,4 |
 | Joel Embiid ✨ | mer. 01:00 | 3,5 | 43,5 |
-| Ty Jerome ✨ | mer. 01:00 | 3 | 36,8 |
-| Miles Bridges ✨ | mer. 03:00 | 2,5 | 34,3 |
-| | | **17** | **202,4** |
+| OG Anunoby ✨ | mer. 02:00 | 3 | 37,5 |
+| Miles Bridges ✨ | mer. 03:00 | 2,5 | 34,4 |
+| | | **17** | **203,1** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -203,12 +203,12 @@ Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro,
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Kris Murray | 22 | 21,8 | 45 % |
-| Kingston Flemings | 23 | 21,1 | 39 % |
-| Marcus Smart | 20 | 17,9 | 39 % |
+| Kingston Flemings | 23 | 21,0 | 39 % |
+| Marcus Smart | 20 | 18,0 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 14 432 essences, **75,3 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **42 💎**, 14 282 essences, **78,7 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
