@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 1 décembre à 09:41** · 33 soirs de match avant la fin du set
+Mis à jour **mardi 1 décembre à 11:08** · 33 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 19 soirs résolus, 635 passages annoncés pour 651 réels · correction appliquée (+0.07 écart-type)
+🎯 Fiabilité des chances : 20 soirs résolus, 660 passages annoncés pour 683 réels · correction appliquée (+0.07 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🔵 1 équipe · 14 % | ⚪ tout est en jeu | 🟡 attendre |
-| 👥 Squad | 198 pts | 209 pts | 201 pts |
+| 👥 Squad | 199 pts | 210 pts | 202 pts |
 | 🎯 Défi +7 | Murray · 41 % | Murray · 41 % | Murray · 41 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mardi 1 décembre à 09:41** · 33 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 48 | 11,0 € | 9,0 % |
-| Martin | P4 · 0 libre + 1 en jeu | 59 | 18,2 € | 14 % |
-| Marie | P6 · 2 libres + 1 en jeu | 42 | 70,2 € | 16 % |
+| William | P4 · 1 libre + 1 en jeu | 49 | 12,7 € | 11 % |
+| Martin | P4 · 0 libre + 1 en jeu | 60 | 24,6 € | 18 % |
+| Marie | P6 · 2 libres + 1 en jeu | 42 | 73,6 € | 17 % |
 
-Marie porte 71 % de l'espérance en euros des comptes.
+Marie porte 66 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,20 +34,20 @@ Marie porte 71 % de l'espérance en euros des comptes.
 
 **🔵 Le plan : 1 équipe ce soir**
 
-**14 %** de passer le palier avec ce plan · plafond 16 % en jouant tout (1 équipe)
+**14 %** de passer le palier avec ce plan · plafond 17 % en jouant tout (1 équipe)
 
 Équipe 1 · 15 % · résultat mercredi 2
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
 | Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
 | Kyrie Irving ✨ | jeu. 02:00 | 3,5 | 41,4 |
 | Tyler Herro ✨ | jeu. 02:00 | 3 | 39,9 |
 | Kel'el Ware | jeu. 02:00 | 2,5 | 35,2 |
 | | | **17** | **211,5** |
 
-⚡ Option rapide, tout résolu cette nuit : 9,7 % avec 1 équipe.
+⚡ Option rapide, tout résolu cette nuit : 9,9 % avec 1 équipe.
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -55,23 +55,23 @@ Marie porte 71 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 14 % |
-| 2 | 🟢 1 équipe | 24 % |
-| 3 | 🟢 1 équipe | 31 % |
-| 4 | 🟢 1 équipe | 38 % |
+| 1 | 🟢 1 équipe | 9,9 % |
+| 2 | 🟢 1 équipe | 25 % |
+| 3 | 🟢 1 équipe | 32 % |
+| 4 | 🟢 1 équipe | 39 % |
 
 </details>
 
-### 👥 Squad · mardi 1 · 198 pts attendus
+### 👥 Squad · mardi 1 · 199 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
 | Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
 | Donovan Clingan ✨ | mer. 05:00 | 3,5 | 40,8 |
 | Jaden McDaniels ✨ | mer. 05:00 | 3,5 | 40,5 |
 | Jonathan Kuminga | mer. 05:00 | 2 | 28,3 |
-| | | **17** | **198,0** |
+| | | **17** | **198,5** |
 
 ### 🎯 Défi +7 · Kris Murray
 
@@ -83,11 +83,11 @@ Marie porte 71 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Bones Hyland | 29 | 27,2 | 40 % |
 | Jonathan Kuminga | 30 | 28,3 | 40 % |
-| Kyle Filipowski | 20 | 17,6 | 39 % |
+| Kyle Filipowski | 20 | 17,6 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 22 104 essences, **11,0 €** espérés · palier 5 : 9,0 %
+📈 D'ici la fin du set : **49 💎**, 21 786 essences, **12,7 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -116,7 +116,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mardi 1 · 209 pts attendus
+### 👥 Squad · mardi 1 · 210 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -125,7 +125,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Devin Booker ✨ | mer. 03:00 | 3,5 | 42,7 |
 | Onyeka Okongwu ✨ | mer. 01:30 | 3 | 41,1 |
 | Miles Bridges ✨ | mer. 03:00 | 2,5 | 34,3 |
-| | | **17** | **209,4** |
+| | | **17** | **210,0** |
 
 ### 🎯 Défi +7 · Kris Murray
 
@@ -137,11 +137,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | --: | --: | --: |
 | Bones Hyland | 29 | 27,2 | 40 % |
 | Jonathan Kuminga | 30 | 28,3 | 40 % |
-| Kyle Filipowski | 20 | 17,6 | 39 % |
+| Kyle Filipowski | 20 | 17,6 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **59 💎**, 21 715 essences, **18,2 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **60 💎**, 21 522 essences, **24,6 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -168,9 +168,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**2,6 %** de passer le palier avec ce plan · plafond 3,7 % en jouant tout (2 équipes)
+**2,7 %** de passer le palier avec ce plan · plafond 3,9 % en jouant tout (2 équipes)
 
-Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro, Bridges (3,1 %).
+Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro, Bridges (3,2 %).
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -178,23 +178,23 @@ Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro,
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 2,6 % |
-| 2 | 🟡 attendre | 2,6 % |
-| 3 | 🟡 attendre | 2,6 % |
-| 4 | 🟡 attendre | 2,6 % |
+| 1 | 🟡 attendre | 2,7 % |
+| 2 | 🟡 attendre | 2,7 % |
+| 3 | 🟡 attendre | 2,7 % |
+| 4 | 🟡 attendre | 2,7 % |
 
 </details>
 
-### 👥 Squad · mardi 1 · 201 pts attendus
+### 👥 Squad · mardi 1 · 202 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,7 |
+| Jalen Johnson ✨ | mer. 01:30 | 4 | 48,6 |
 | Dyson Daniels ✨ | mer. 01:30 | 4 | 45,5 |
 | Cedric Coward ✨ | mer. 01:00 | 3,5 | 42,5 |
 | Yaxel Lendeborg | mer. 04:00 | 3 | 36,7 |
 | Miles Bridges ✨ | mer. 03:00 | 2,5 | 34,3 |
-| | | **17** | **201,3** |
+| | | **17** | **201,8** |
 
 ### 🎯 Défi +7 · Kris Murray
 
@@ -205,12 +205,12 @@ Ensuite, si rien n'est passé : mercredi 2 → Wembanyama, Johnson, Ware, Herro,
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Bones Hyland | 29 | 27,2 | 40 % |
-| Kyle Filipowski | 20 | 17,6 | 39 % |
+| Kyle Filipowski | 20 | 17,6 | 40 % |
 | Isaiah Collier | 20 | 17,4 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 14 331 essences, **70,2 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **42 💎**, 14 412 essences, **73,6 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
