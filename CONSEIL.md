@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 1 décembre à 22:01** · 32 soirs de match avant la fin du set
+Mis à jour **mercredi 2 décembre à 00:55** · 32 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 20 soirs résolus, 660 passages annoncés pour 683 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **mardi 1 décembre à 22:01** · 32 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 14 % | ⚪ tout est en jeu | 🟡 attendre |
-| 👥 Squad | 199 pts | 215 pts | 203 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 11 % | ⚪ tout est en jeu | 🟡 attendre |
+| 👥 Squad | 200 pts | 215 pts | 203 pts |
 | 🎯 Défi +7 | Filipowski · 48 % | Filipowski · 48 % | Filipowski · 48 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mardi 1 décembre à 22:01** · 32 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 49 | 11,2 € | 8,9 % |
+| William | P4 · 1 libre + 1 en jeu | 50 | 12,6 € | 10 % |
 | Martin | P4 · 0 libre + 1 en jeu | 60 | 28,1 € | 20 % |
 | Marie | P6 · 2 libres + 1 en jeu | 42 | 78,7 € | 17 % |
 
-Marie porte 67 % de l'espérance en euros des comptes.
+Marie porte 66 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,22 +32,20 @@ Marie porte 67 % de l'espérance en euros des comptes.
 
 ❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
+**🟢 Le plan : 1 équipe ce soir**
 
-**14 %** de passer le palier avec ce plan · plafond 17 % en jouant tout (1 équipe)
+**11 %** de passer le palier avec ce plan · plafond 17 % en jouant tout (1 équipe)
 
-Équipe 1 · 15 % · résultat mercredi 2
+Équipe 1 · 11 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jalen Johnson ✨ | mer. 01:30 | 4 | 48,5 |
 | Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
-| Kyrie Irving ✨ | jeu. 02:00 | 3,5 | 41,4 |
-| Tyler Herro ✨ | jeu. 02:00 | 3 | 39,9 |
-| Kel'el Ware | jeu. 02:00 | 2,5 | 35,2 |
-| | | **17** | **211,3** |
-
-⚡ Option rapide, tout résolu cette nuit : 10,0 % avec 1 équipe.
+| Donovan Clingan ✨ | mer. 05:00 | 3,5 | 41,5 |
+| Ty Jerome ✨ | mer. 01:00 | 3 | 36,8 |
+| Ace Bailey ✨ | mer. 04:00 | 2,5 | 33,3 |
+| | | **17** | **206,4** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -55,23 +53,23 @@ Marie porte 67 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 10,0 % |
-| 2 | 🟢 1 équipe | 25 % |
-| 3 | 🟢 1 équipe | 31 % |
-| 4 | 🟢 1 équipe | 39 % |
+| 1 | 🟢 1 équipe | 11 % |
+| 2 | 🟢 1 équipe | 26 % |
+| 3 | 🟢 1 équipe | 32 % |
+| 4 | 🟢 1 équipe | 40 % |
 
 </details>
 
-### 👥 Squad · mardi 1 · 199 pts attendus
+### 👥 Squad · mardi 1 · 200 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jalen Johnson ✨ | mer. 01:30 | 4 | 48,5 |
 | Bam Adebayo ✨ | mer. 01:30 | 4 | 46,4 |
-| Donovan Mitchell | mer. 01:00 | 4 | 44,6 |
-| Ace Bailey ✨ | mer. 04:00 | 2,5 | 33,2 |
-| Andrew Nembhard ✨ | mer. 01:00 | 2,5 | 32,5 |
-| | | **17** | **199,3** |
+| Donovan Clingan ✨ | mer. 05:00 | 3,5 | 41,5 |
+| Ty Jerome ✨ | mer. 01:00 | 3 | 36,8 |
+| Ace Bailey ✨ | mer. 04:00 | 2,5 | 33,3 |
+| | | **17** | **200,2** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -82,12 +80,12 @@ Marie porte 67 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Kris Murray | 22 | 21,8 | 45 % |
+| Micah Potter | 20 | 19,4 | 44 % |
 | Jarrett Allen | 33 | 31,7 | 42 % |
-| Jonathan Kuminga | 30 | 28,8 | 42 % |
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 22 325 essences, **11,2 €** espérés · palier 5 : 8,9 %
+📈 D'ici la fin du set : **50 💎**, 23 396 essences, **12,6 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
