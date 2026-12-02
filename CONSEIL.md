@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 2 décembre à 11:00** · 32 soirs de match avant la fin du set
+Mis à jour **mercredi 2 décembre à 16:16** · 32 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 21 soirs résolus, 692 passages annoncés pour 716 réels · correction appliquée (+0.07 écart-type)
+🎯 Fiabilité des chances : 21 soirs résolus, 714 passages annoncés pour 731 réels · correction appliquée (+0.06 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 18 % | 🔵 2 équipes · 8,1 % | 🟢 1 équipe · 5,9 % |
-| 👥 Squad | 199 pts | 211 pts | 222 pts |
-| 🎯 Défi +7 | Kuminga · 44 % | Kuminga · 44 % | Ware · 44 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 2 équipes · 7,6 % | 🟢 1 équipe · 5,5 % |
+| 👥 Squad | 199 pts | 210 pts | 221 pts |
+| 🎯 Défi +7 | Ware · 44 % | Ware · 44 % | Ware · 44 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 2 décembre à 11:00** · 32 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre | 45 | 10,1 € | 8,4 % |
-| Martin | P5 · 4 libres | 31 | 43,3 € | 29 % |
-| Marie | P6 · 2 libres | 47 | 107,1 € | 22 % |
+| William | P4 · 0 libre + 1 en jeu | 46 | 11,7 € | 9,6 % |
+| Martin | P5 · 4 libres | 36 | 33,5 € | 24 % |
+| Marie | P6 · 2 libres | 47 | 109,4 € | 23 % |
 
-Marie porte 67 % de l'espérance en euros des comptes.
+Marie porte 71 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,62 +30,36 @@ Marie porte 67 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 1 vie libre
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
-
-**18 %** de passer le palier avec ce plan · plafond 18 % en jouant tout (1 équipe)
-
-Équipe 1 · 18 % · résultat jeudi 3
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Anthony Davis ✨ | ven. 01:30 | 4,5 | 53,5 |
-| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,1 |
-| Tyler Herro ✨ | jeu. 02:00 | 3 | 38,7 |
-| Trae Young ✨ | ven. 01:30 | 3 | 38,3 |
-| Kel'el Ware | jeu. 02:00 | 2,5 | 34,2 |
-| | | **17** | **215,9** |
-
-⚡ Option rapide, tout résolu cette nuit : 11 % avec 1 équipe.
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 18 % |
-| 2 | 🔵 2 équipes | 24 % |
-| 3 | 🔵 2 équipes | 32 % |
-| 4 | 🔵 2 équipes | 36 % |
-
-</details>
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 ### 👥 Squad · mercredi 2 · 199 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,1 |
+| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,0 |
 | Kyrie Irving ✨ | jeu. 02:00 | 3,5 | 40,1 |
-| Jaden McDaniels ✨ | jeu. 04:30 | 3,5 | 40,1 |
+| Jaden McDaniels ✨ | jeu. 04:30 | 3,5 | 40,0 |
 | Tyler Herro ✨ | jeu. 02:00 | 3 | 38,7 |
 | Austin Reaves | jeu. 02:00 | 3 | 36,0 |
-| | | **17** | **199,4** |
+| | | **17** | **198,6** |
 
-### 🎯 Défi +7 · Jonathan Kuminga
+### 🎯 Défi +7 · Kel'el Ware
 
-**44 %** de réussir · objectif **30 pts** (L10 23) · projeté 29,5 · jeu. 04:30 @ LA Clippers
+**44 %** de réussir · objectif **35 pts** (L10 28) · projeté 34,2 · jeu. 02:00 vs New York Knicks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kel'el Ware | 35 | 34,2 | 44 % |
-| Ousmane Dieng | 20 | 18,8 | 43 % |
+| Ousmane Dieng | 20 | 18,8 | 42 % |
 | Olivier-Maxence Prosper | 20 | 18,5 | 40 % |
+| Quenton Jackson | 25 | 23,1 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 19 400 essences, **10,1 €** espérés · palier 5 : 8,4 %
+📈 D'ici la fin du set : **46 💎**, 20 513 essences, **11,7 €** espérés · palier 5 : 9,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,69 +88,69 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🔵 Le plan : 2 équipes ce soir · 2 vies gardées**
 
-**8,1 %** de passer le palier avec ce plan · plafond 12 % en jouant tout (4 équipes)
+**7,6 %** de passer le palier avec ce plan · plafond 12 % en jouant tout (4 équipes)
 
-Équipe 1 · 2,7 % · résultat jeudi 3
+Équipe 1 · 2,6 % · résultat jeudi 3
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | ven. 01:30 | 5 | 56,6 |
-| Devin Booker ✨ | jeu. 03:00 | 3,5 | 43,4 |
-| Onyeka Okongwu ✨ | jeu. 02:00 | 3 | 40,8 |
+| Devin Booker ✨ | jeu. 03:00 | 3,5 | 43,3 |
+| Onyeka Okongwu ✨ | jeu. 02:00 | 3 | 40,7 |
 | Trae Young ✨ | ven. 01:30 | 3 | 40,1 |
 | Kel'el Ware | jeu. 02:00 | 2,5 | 34,2 |
-| | | **17** | **215,1** |
+| | | **17** | **214,9** |
 
-Équipe 2 · 6,2 % · résultat jeudi 3
+Équipe 2 · 5,5 % · résultat jeudi 3
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Donovan Mitchell ✨ | ven. 02:00 | 4 | 54,0 |
 | Anthony Davis ✨ | ven. 01:30 | 4,5 | 53,5 |
-| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,1 |
-| Jarrett Allen ✨ | ven. 02:00 | 2,5 | 36,6 |
-| Jonathan Kuminga ✨ | jeu. 04:30 | 2 | 30,9 |
-| | | **17** | **226,3** |
+| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,0 |
+| Miles Bridges ✨ | jeu. 03:00 | 2,5 | 35,5 |
+| Aaron Gordon ✨ | jeu. 01:00 | 2 | 29,4 |
+| | | **17** | **223,4** |
 
-⚡ Option rapide, tout résolu cette nuit : 5,8 % avec 4 équipes.
+⚡ Option rapide, tout résolu cette nuit : 5,3 % avec 4 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 5,7 % |
-| 2 | 🔵 2 équipes | 7,9 % |
+| 1 | 🔵 1 équipe | 5,4 % |
+| 2 | 🔵 2 équipes | 7,3 % |
 | 3 | 🔵 2 équipes | 10 % |
-| 4 | 🔵 1 équipe | 8,3 % |
+| 4 | 🔵 1 équipe | 8,2 % |
 
 </details>
 
-### 👥 Squad · mercredi 2 · 211 pts attendus
+### 👥 Squad · mercredi 2 · 210 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,1 |
+| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,0 |
 | Jalen Brunson ✨ | jeu. 02:00 | 4 | 46,0 |
-| Devin Booker ✨ | jeu. 03:00 | 3,5 | 43,4 |
-| Onyeka Okongwu ✨ | jeu. 02:00 | 3 | 40,8 |
+| Devin Booker ✨ | jeu. 03:00 | 3,5 | 43,3 |
+| Onyeka Okongwu ✨ | jeu. 02:00 | 3 | 40,7 |
 | Miles Bridges ✨ | jeu. 03:00 | 2,5 | 35,5 |
-| | | **17** | **211,0** |
+| | | **17** | **209,9** |
 
-### 🎯 Défi +7 · Jonathan Kuminga
+### 🎯 Défi +7 · Kel'el Ware
 
-**44 %** de réussir · objectif **30 pts** (L10 23) · projeté 29,5 · jeu. 04:30 @ LA Clippers
+**44 %** de réussir · objectif **35 pts** (L10 28) · projeté 34,2 · jeu. 02:00 vs New York Knicks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kel'el Ware | 35 | 34,2 | 44 % |
-| Ousmane Dieng | 20 | 18,8 | 43 % |
+| Ousmane Dieng | 20 | 18,8 | 42 % |
 | Olivier-Maxence Prosper | 20 | 18,5 | 40 % |
+| Quenton Jackson | 25 | 23,1 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 11 764 essences, **43,3 €** espérés · palier 5 : 29 %
+📈 D'ici la fin du set : **36 💎**, 13 633 essences, **33,5 €** espérés · palier 5 : 24 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -201,42 +175,42 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**5,9 %** de passer le palier avec ce plan · plafond 5,9 % en jouant tout (2 équipes)
+**5,5 %** de passer le palier avec ce plan · plafond 5,5 % en jouant tout (2 équipes)
 
-Équipe 1 · 3,8 % · résultat cette nuit
+Équipe 1 · 3,6 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | jeu. 02:00 | 5 | 64,5 |
-| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,1 |
-| Kel'el Ware ✨ | jeu. 02:00 | 2,5 | 39,3 |
+| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,0 |
+| Kel'el Ware ✨ | jeu. 02:00 | 2,5 | 39,4 |
 | Tyler Herro ✨ | jeu. 02:00 | 3 | 38,7 |
 | Miles Bridges ✨ | jeu. 03:00 | 2,5 | 35,5 |
-| | | **17** | **229,2** |
+| | | **17** | **229,0** |
 
-Ensuite, si rien n'est passé : vendredi 4 → Wembanyama, Johnson, Ware, Bridges, Hyland (2,8 %).
+Ensuite, si rien n'est passé : vendredi 4 → Wembanyama, Johnson, Ware, Bridges, Gordon (2,6 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 3,8 % |
-| 2 | 🟢 1 équipe | 5,9 % |
-| 3 | 🟢 1 équipe | 5,9 % |
-| 4 | 🟢 1 équipe | 5,9 % |
+| 1 | 🟢 1 équipe | 3,6 % |
+| 2 | 🟢 1 équipe | 5,5 % |
+| 3 | 🟢 1 équipe | 3,6 % |
+| 4 | 🟢 1 équipe | 3,6 % |
 
 </details>
 
-### 👥 Squad · mercredi 2 · 222 pts attendus
+### 👥 Squad · mercredi 2 · 221 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | jeu. 02:00 | 5 | 64,5 |
-| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,1 |
-| Kel'el Ware ✨ | jeu. 02:00 | 2,5 | 39,3 |
+| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,0 |
+| Kel'el Ware ✨ | jeu. 02:00 | 2,5 | 39,4 |
 | Tyler Herro ✨ | jeu. 02:00 | 3 | 38,7 |
 | Miles Bridges ✨ | jeu. 03:00 | 2,5 | 35,5 |
-| | | **17** | **221,8** |
+| | | **17** | **221,0** |
 
 ### 🎯 Défi +7 · Kel'el Ware
 
@@ -246,13 +220,13 @@ Ensuite, si rien n'est passé : vendredi 4 → Wembanyama, Johnson, Ware, Bridge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ousmane Dieng | 20 | 18,8 | 43 % |
+| Ousmane Dieng | 20 | 18,8 | 42 % |
 | Olivier-Maxence Prosper | 20 | 18,5 | 40 % |
-| Quenton Jackson | 25 | 23,2 | 40 % |
+| Quenton Jackson | 25 | 23,1 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 15 183 essences, **107,1 €** espérés · palier 5 : 22 %
+📈 D'ici la fin du set : **47 💎**, 15 907 essences, **109,4 €** espérés · palier 5 : 23 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
