@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 3 décembre à 19:10** · 31 soirs de match avant la fin du set
+Mis à jour **jeudi 3 décembre à 20:53** · 31 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 21 soirs résolus, 714 passages annoncés pour 731 réels · correction appliquée (+0.06 écart-type)
+🎯 Fiabilité des chances : 22 soirs résolus, 747 passages annoncés pour 768 réels · correction appliquée (+0.07 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 1 équipe · 3,9 % | 🟡 attendre |
-| 👥 Squad | 200 pts | 205 pts | 187 pts |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 1 équipe · 6,2 % | 🟡 attendre |
+| 👥 Squad | 206 pts | 215 pts | 195 pts |
 | 🎯 Défi +7 | Filipowski · 48 % | Filipowski · 48 % | Filipowski · 48 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **jeudi 3 décembre à 19:10** · 31 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 1 en jeu | 49 | 11,4 € | 8,7 % |
-| Martin | P5 · 2 libres + 2 en jeu | 48 | 25,8 € | 20 % |
-| Marie | P6 · 1 libre | 50 | 62,9 € | 23 % |
+| William | P4 · 0 libre + 1 en jeu | 48 | 12,5 € | 9,1 % |
+| Martin | P5 · 2 libres + 2 en jeu | 53 | 33,6 € | 23 % |
+| Marie | P6 · 1 libre | 51 | 100,9 € | 25 % |
 
-Marie porte 63 % de l'espérance en euros des comptes.
+Marie porte 69 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,16 +34,16 @@ Marie porte 63 % de l'espérance en euros des comptes.
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · jeudi 3 · 200 pts attendus
+### 👥 Squad · jeudi 3 · 206 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | ven. 01:30 | 4,5 | 53,5 |
-| Deni Avdija ✨ | ven. 04:00 | 4 | 47,4 |
 | Donovan Clingan ✨ | ven. 04:00 | 3,5 | 43,5 |
+| Davion Mitchell ✨ | ven. 01:30 | 3,5 | 41,2 |
 | Jalen Smith ✨ | ven. 02:00 | 3 | 40,3 |
-| Kyle Filipowski ✨ | ven. 04:00 | 1 | 22,0 |
-| | | **16** | **199,7** |
+| Ace Bailey ✨ | ven. 04:00 | 2,5 | 33,8 |
+| | | **17** | **206,1** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -55,11 +55,11 @@ Marie porte 63 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Jarrett Allen | 33 | 32,5 | 44 % |
 | Deni Avdija | 48 | 45,2 | 38 % |
-| Brice Sensabaugh | 31 | 27,0 | 35 % |
+| Jalen Smith | 40 | 36,7 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 22 718 essences, **11,4 €** espérés · palier 5 : 8,7 %
+📈 D'ici la fin du set : **48 💎**, 19 996 essences, **12,5 €** espérés · palier 5 : 9,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -88,20 +88,20 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**3,9 %** de passer le palier avec ce plan · plafond 6,6 % en jouant tout (2 équipes)
+**6,2 %** de passer le palier avec ce plan · plafond 9,0 % en jouant tout (2 équipes)
 
-Équipe 1 · 4,4 % · résultat dimanche 6
+Équipe 1 · 6,8 % · résultat dimanche 6
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | ven. 02:00 | 4 | 52,5 |
-| Jalen Johnson ✨ | sam. 01:00 | 4 | 50,1 |
-| Jalen Smith ✨ | ven. 02:00 | 3 | 42,1 |
+| Anthony Davis ✨ | ven. 01:30 | 4,5 | 53,5 |
+| Donovan Mitchell ✨ | ven. 02:00 | 4 | 52,6 |
+| Jalen Smith ✨ | ven. 02:00 | 3 | 42,2 |
+| Tyler Herro ✨ | dim. 23:00 | 3 | 40,3 |
 | Miles Bridges ✨ | dim. 21:30 | 2,5 | 39,2 |
-| Kel'el Ware | dim. 23:00 | 2,5 | 37,0 |
-| | | **16** | **220,9** |
+| | | **17** | **227,7** |
 
-⚡ Option rapide, tout résolu cette nuit : 3,1 % avec 2 équipes.
+⚡ Option rapide, tout résolu cette nuit : 5,9 % avec 2 équipes.
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -109,23 +109,23 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 2,9 % |
-| 2 | 🔵 2 équipes | 5,6 % |
-| 3 | 🔵 1 équipe | 6,6 % |
-| 4 | 🔵 1 équipe | 6,6 % |
+| 1 | 🔵 1 équipe | 6,2 % |
+| 2 | 🔵 2 équipes | 9,0 % |
+| 3 | 🔵 3 équipes | 11 % |
+| 4 | 🔵 2 équipes | 9,0 % |
 
 </details>
 
-### 👥 Squad · jeudi 3 · 205 pts attendus
+### 👥 Squad · jeudi 3 · 215 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | ven. 02:00 | 4 | 52,5 |
-| Deni Avdija ✨ | ven. 04:00 | 4 | 47,4 |
-| Jalen Smith ✨ | ven. 02:00 | 3 | 42,1 |
+| Anthony Davis ✨ | ven. 01:30 | 4,5 | 53,5 |
+| Donovan Mitchell ✨ | ven. 02:00 | 4 | 52,6 |
+| Jalen Smith ✨ | ven. 02:00 | 3 | 42,2 |
+| Trae Young ✨ | ven. 01:30 | 3 | 37,6 |
 | Jarrett Allen ✨ | ven. 02:00 | 2,5 | 35,7 |
-| Matas Buzelis ✨ | ven. 02:00 | 2,5 | 33,9 |
-| | | **16** | **205,2** |
+| | | **17** | **215,1** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -137,11 +137,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | --: | --: | --: |
 | Jarrett Allen | 33 | 32,5 | 44 % |
 | Deni Avdija | 48 | 45,2 | 38 % |
-| Brice Sensabaugh | 31 | 27,0 | 35 % |
+| Jalen Smith | 40 | 36,7 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 18 609 essences, **25,8 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **53 💎**, 19 739 essences, **33,6 €** espérés · palier 5 : 23 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -166,31 +166,31 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir**
 
-**2,3 %** de passer le palier avec ce plan · plafond 2,3 % en jouant tout (1 équipe)
+**2,5 %** de passer le palier avec ce plan · plafond 2,5 % en jouant tout (1 équipe)
 
-Ensuite, si rien n'est passé : vendredi 4 → Wembanyama, Johnson, Ware, Bridges, Sensabaugh (3,1 %).
+Ensuite, si rien n'est passé : vendredi 4 → Wembanyama, Johnson, Ware, Bridges, Sensabaugh (3,2 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 2,3 % |
-| 2 | 🟡 attendre | 2,3 % |
-| 3 | 🟡 attendre | 2,3 % |
-| 4 | 🟡 attendre | 2,3 % |
+| 1 | 🟡 attendre | 2,5 % |
+| 2 | 🟡 attendre | — |
+| 3 | 🟡 attendre | — |
+| 4 | 🟡 attendre | — |
 
 </details>
 
-### 👥 Squad · jeudi 3 · 187 pts attendus
+### 👥 Squad · jeudi 3 · 195 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | ven. 01:30 | 5 | 55,1 |
 | Davion Mitchell ✨ | ven. 01:30 | 3,5 | 39,3 |
-| Jalen Smith | ven. 02:00 | 3 | 36,6 |
-| Matas Buzelis ✨ | ven. 02:00 | 2,5 | 33,9 |
-| Brice Sensabaugh ✨ | ven. 04:00 | 2 | 28,3 |
-| | | **16** | **187,2** |
+| Jalen Smith | ven. 02:00 | 3 | 36,7 |
+| Josh Giddey ✨ | ven. 02:00 | 3 | 36,5 |
+| Matas Buzelis ✨ | ven. 02:00 | 2,5 | 34,0 |
+| | | **17** | **195,4** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -200,13 +200,13 @@ Ensuite, si rien n'est passé : vendredi 4 → Wembanyama, Johnson, Ware, Bridge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
+| Jalen Smith | 40 | 36,7 | 35 % |
 | Brice Sensabaugh | 31 | 27,0 | 35 % |
-| Jalen Smith | 40 | 36,6 | 35 % |
 | Matas Buzelis | 36 | 32,3 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 16 576 essences, **62,9 €** espérés · palier 5 : 23 %
+📈 D'ici la fin du set : **51 💎**, 16 270 essences, **100,9 €** espérés · palier 5 : 25 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
