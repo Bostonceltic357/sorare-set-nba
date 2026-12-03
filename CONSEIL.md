@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 3 décembre à 21:28** · 31 soirs de match avant la fin du set
+Mis à jour **jeudi 3 décembre à 22:08** · 31 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 22 soirs résolus, 747 passages annoncés pour 768 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **jeudi 3 décembre à 21:28** · 31 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 1 équipe · 6,3 % | 🟡 attendre |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 1 équipe · 6,3 % | ⚪ tout est en jeu |
 | 👥 Squad | 206 pts | 215 pts | 195 pts |
 | 🎯 Défi +7 | Filipowski · 48 % | Filipowski · 48 % | Filipowski · 48 % |
 
@@ -20,7 +20,7 @@ Mis à jour **jeudi 3 décembre à 21:28** · 31 soirs de match avant la fin du 
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 0 libre + 1 en jeu | 47 | 12,6 € | 9,6 % |
 | Martin | P5 · 2 libres + 2 en jeu | 54 | 29,9 € | 22 % |
-| Marie | P6 · 1 libre | 51 | 104,3 € | 27 % |
+| Marie | P6 · 0 libre + 1 en jeu | 51 | 104,3 € | 27 % |
 
 Marie porte 71 % de l'espérance en euros des comptes.
 
@@ -162,24 +162,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 6 (290 pts)
 
-❤️ 1 vie libre
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir**
-
-**2,5 %** de passer le palier avec ce plan · plafond 2,5 % en jouant tout (1 équipe)
-
-Ensuite, si rien n'est passé : vendredi 4 → Wembanyama, Johnson, Ware, Bridges, Sensabaugh (3,3 %).
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟡 attendre | 2,5 % |
-| 2 | 🟡 attendre | — |
-| 3 | 🟡 attendre | — |
-| 4 | 🟡 attendre | — |
-
-</details>
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 ### 👥 Squad · jeudi 3 · 195 pts attendus
 
