@@ -296,6 +296,21 @@ def _calculer_compte(args: tuple) -> tuple[dict, dict]:
     return sortie, {"soirs": p["soirs"], "lineups": p["lineups"], "mixtes": p["mixtes"]}
 
 
+def etoiles_speciales(cfg: dict, maintenant: datetime) -> list[tuple[str, str, float]]:
+    """Budgets d'étoiles exceptionnels de config.yaml. Avec « jusqu_a » (date, heure et fuseau), le budget s'arrête
+    à cette heure-là : passé ce moment, plus aucune nouvelle équipe n'en profite, même pour le soir NBA en cours."""
+    sortie = []
+    for x in cfg.get("etoiles_speciales") or []:
+        du, au = str(x["du"]), str(x["au"])
+        fin = datetime.fromisoformat(str(x["jusqu_a"])) if x.get("jusqu_a") else None
+        if fin and maintenant >= fin:     # le soir NBA de l'heure de fin n'a plus le budget spécial, ni les suivants
+            veille = datetime.strptime(modele.soir_de(iso(fin.astimezone(timezone.utc))), "%Y-%m-%d") - timedelta(days=1)
+            au = min(au, veille.strftime("%Y-%m-%d"))
+        if du <= au:
+            sortie.append((du, au, float(x["etoiles"])))
+    return sortie
+
+
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -305,14 +320,14 @@ def main() -> int:
         return 2
     cfg = lire_config()
     faisabilite.HORIZON_JOURS = int(cfg["horizon_jours"])      # l'horizon du fichier de configuration fait foi
-    # Budgets d'étoiles exceptionnels (semaine de Thanksgiving 2026 : 17 étoiles)
-    modele.ETOILES_SPECIALES = [(str(x["du"]), str(x["au"]), float(x["etoiles"])) for x in cfg.get("etoiles_speciales") or []]
     alias = list(cfg["comptes"]) + ["Compte %d" % (i + 1) for i in range(len(cfg["comptes"]), len(slugs))]
 
     debut = time.time()
     c = Client()
     maintenant = datetime.now(timezone.utc)
     lu_le = iso(maintenant)
+    # Budgets d'étoiles exceptionnels (semaine de Thanksgiving 2026 : 17 étoiles)
+    modele.ETOILES_SPECIALES = etoiles_speciales(cfg, maintenant)
 
     h = historique.mettre_a_jour(c, maintenant=maintenant)
     # Écart-type des joueurs : 15 derniers scores (sans présaison) mélangés aux 82 derniers matchs officiels
@@ -442,7 +457,10 @@ def main() -> int:
             "valeur_gemme": cfg["valeur_gemme"], "cibles": CIBLES,
             "absence_par_jour": cfg["absence_par_jour"], "absence_origine": origine,
             "calibrage": cal,
-            "etoiles_speciales": [{"du": du, "au": au, "etoiles": n} for du, au, n in modele.ETOILES_SPECIALES],
+            "etoiles_speciales": [{"du": du, "au": au, "etoiles": n,
+                                   "jusqu_a": next((str(x["jusqu_a"]) for x in cfg.get("etoiles_speciales") or []
+                                                    if str(x["du"]) == du and x.get("jusqu_a")), None)}
+                                  for du, au, n in modele.ETOILES_SPECIALES],
             "avance": {str(j): v for j, v in derive.items()},
             "recompenses": {str(p): {"euros": e, "gemmes": g, "essences": s} for p, (e, g, s) in strategie.RECOMPENSES.items()},
             "comptes": comptes,

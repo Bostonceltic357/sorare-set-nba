@@ -483,8 +483,13 @@ function vueConseil(c, z, mesEquipes) {
     memo(cleVues, opp.map(x => x.joueur));
   }
   // Budget d'étoiles exceptionnel en cours (semaine de Thanksgiving 2026 : 17 étoiles)
-  const special = (D.etoiles_speciales || []).find(x => x.du <= c.ce_soir && c.ce_soir <= x.au);
-  if (special) z.appendChild(el("div", "note", "🦃 " + special.etoiles + " étoiles par équipe jusqu'au soir du " +
+  // « jusqu_a » : fin à l'heure près ; passée cette heure, la note disparaît même sans nouveau passage
+  const special = (D.etoiles_speciales || []).find(x => x.du <= c.ce_soir && c.ce_soir <= x.au &&
+    !(x.jusqu_a && Date.now() >= new Date(x.jusqu_a).getTime()));
+  if (special && special.jusqu_a) z.appendChild(el("div", "note", "🦃 " + special.etoiles + " étoiles par équipe jusqu'au " +
+    fmt({ weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }).format(new Date(special.jusqu_a)) +
+    " : équipes à valider avant, puis retour à 16."));
+  else if (special) z.appendChild(el("div", "note", "🦃 " + special.etoiles + " étoiles par équipe jusqu'au soir du " +
     fmt({ weekday: "long", day: "numeric", month: "long" }).format(new Date(special.au + "T12:00:00Z")) + " : le plan en profite, puis revient à 16."));
   const { p, manuel, palier, vies } = planAffiche(c);
   const b = el("div", "conseil " + couleurPlan(p));
