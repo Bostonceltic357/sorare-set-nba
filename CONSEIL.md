@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 3 décembre à 00:25** · 32 soirs de match avant la fin du set
+Mis à jour **jeudi 3 décembre à 01:25** · 32 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 21 soirs résolus, 714 passages annoncés pour 731 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **jeudi 3 décembre à 00:25** · 32 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 2 équipes · 9,2 % | ⏳ garder · 5,7 % |
-| 👥 Squad | 200 pts | 211 pts | 221 pts |
-| 🎯 Défi +7 | Joe · 51 % | Joe · 52 % | Joe · 51 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 2 équipes · 9,2 % | ⏳ garder · 5,8 % |
+| 👥 Squad | 200 pts | 211 pts | 222 pts |
+| 🎯 Défi +7 | Joe · 51 % | Joe · 52 % | Ware · 46 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -20,9 +20,9 @@ Mis à jour **jeudi 3 décembre à 00:25** · 32 soirs de match avant la fin du 
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 0 libre + 1 en jeu | 47 | 11,9 € | 9,5 % |
 | Martin | P5 · 2 libres + 2 en jeu | 54 | 37,8 € | 24 % |
-| Marie | P6 · 1 libre + 1 en jeu | 43 | 10,3 € | 5,0 % |
+| Marie | P6 · 1 libre + 1 en jeu | 44 | 9,3 € | 4,7 % |
 
-Martin porte 63 % de l'espérance en euros des comptes.
+Martin porte 64 % de l'espérance en euros des comptes.
 
 ---
 
@@ -177,49 +177,49 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**5,7 %** de passer le palier avec ce plan · plafond 5,7 % en jouant tout (2 équipes)
+**5,8 %** de passer le palier avec ce plan · plafond 5,8 % en jouant tout (2 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 3,7 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 3,8 % à elles seules, comprises dans le plan.
 
-Ensuite, si rien n'est passé : vendredi 4 → Wembanyama, Johnson, Ware, Herro, Claxton (2,6 %).
+Ensuite, si rien n'est passé : jeudi 3 → Wembanyama, Johnson, Ware, Herro, Filipowski (2,4 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 0,5 % |
-| 2 | 🔵 1 équipe | 0,5 % |
-| 3 | 🔵 1 équipe | 0,5 % |
-| 4 | 🔵 1 équipe | 0,5 % |
+| 1 | 🔵 1 équipe | 0,4 % |
+| 2 | 🟡 attendre | — |
+| 3 | 🟡 attendre | — |
+| 4 | 🟡 attendre | — |
 
 </details>
 
-### 👥 Squad · mercredi 2 · 221 pts attendus
+### 👥 Squad · mercredi 2 · 222 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | jeu. 02:00 | 5 | 64,5 |
-| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,0 |
-| Kel'el Ware ✨ | jeu. 02:00 | 2,5 | 39,4 |
-| Tyler Herro ✨ | jeu. 02:00 | 3 | 38,8 |
-| Miles Bridges ✨ | jeu. 03:00 | 2,5 | 35,4 |
-| | | **17** | **221,1** |
+| Jalen Johnson ✨ | jeu. 02:00 | 4 | 51,1 |
+| Kel'el Ware ✨ | jeu. 02:00 | 2,5 | 40,5 |
+| Tyler Herro ✨ | jeu. 02:00 | 3 | 37,3 |
+| Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 36,3 |
+| | | **17** | **222,1** |
 
-### 🎯 Défi +7 · Isaiah Joe
+### 🎯 Défi +7 · Kel'el Ware
 
-**51 %** de réussir · objectif **29 pts** (L10 22) · projeté 30,8 · jeu. 01:00 vs Memphis Grizzlies
+**46 %** de réussir · objectif **35 pts** (L10 28) · projeté 35,2 · jeu. 02:00 vs New York Knicks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Quenton Jackson | 25 | 25,3 | 47 % |
-| Kel'el Ware | 35 | 34,3 | 44 % |
-| Ousmane Dieng | 20 | 18,8 | 42 % |
+| Ousmane Dieng | 20 | 19,6 | 45 % |
+| Santi Aldama | 20 | 18,7 | 41 % |
+| Trayce Jackson-Davis | 20 | 18,9 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 23 599 essences, **10,3 €** espérés · palier 5 : 5,0 %
+📈 D'ici la fin du set : **44 💎**, 23 670 essences, **9,3 €** espérés · palier 5 : 4,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 

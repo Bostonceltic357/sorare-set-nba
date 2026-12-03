@@ -1,6 +1,5 @@
 soir;match;date;remplacant;nom_remplacant;equipe;l10_remplacant;projection;titulaire;nom_titulaire;statut;l10_titulaire;projection_titulaire;lu_le;titulaire_a_joue;score_remplacant
-2026-12-02;Game:6b47472d-20d6-4bfc-96e6-65e9307c0246;2026-12-03T01:00:00Z;santi-aldama-20010110;Santi Aldama;dallas-mavericks;10.0;18.22;caleb-martin-19950928;Caleb Martin;GTD;24.0;0.0;2026-12-02T23:25:49Z;;
-2026-12-02;Game:a496195a-06ed-478d-9480-43413c3a38f1;2026-12-03T01:00:00Z;ousmane-dieng-20030521;Ousmane Dieng;milwaukee-bucks;11.0;20.26;cormac-ryan-19981026;Cormac Ryan;GTD;24.0;0.0;2026-12-02T23:25:49Z;;
-2026-12-03;Game:ef69f9eb-2c3d-460a-9cbe-3f4e3d56b659;2026-12-04T03:00:00Z;micah-potter-19980406;Micah Potter;portland-trail-blazers;8.0;16.12;damian-lillard-19900715;Damian Lillard;GTD;33.0;0.0;2026-12-02T23:25:49Z;;
-2026-12-06;Game:b4f310b2-2ba3-46ad-b041-8eca421d61e3;2026-12-06T23:00:00Z;jaylon-tyson-20021202;Jaylon Tyson;cleveland-cavaliers;17.0;25.77;james-harden-19890826;James Harden;GTD;37.0;0.0;2026-12-02T23:25:49Z;;
-2026-12-06;Game:b4f310b2-2ba3-46ad-b041-8eca421d61e3;2026-12-06T23:00:00Z;sam-merrill-19960515;Sam Merrill;cleveland-cavaliers;17.0;23.1;james-harden-19890826;James Harden;GTD;37.0;0.0;2026-12-02T23:25:49Z;;
+2026-12-02;Game:a496195a-06ed-478d-9480-43413c3a38f1;2026-12-03T01:00:00Z;ousmane-dieng-20030521;Ousmane Dieng;milwaukee-bucks;11.0;20.26;cormac-ryan-19981026;Cormac Ryan;GTD;24.0;0.0;2026-12-03T00:25:49Z;;
+2026-12-03;Game:ef69f9eb-2c3d-460a-9cbe-3f4e3d56b659;2026-12-04T03:00:00Z;micah-potter-19980406;Micah Potter;portland-trail-blazers;8.0;16.12;damian-lillard-19900715;Damian Lillard;GTD;33.0;0.0;2026-12-03T00:25:49Z;;
+2026-12-06;Game:b4f310b2-2ba3-46ad-b041-8eca421d61e3;2026-12-06T23:00:00Z;jaylon-tyson-20021202;Jaylon Tyson;cleveland-cavaliers;17.0;25.77;james-harden-19890826;James Harden;GTD;37.0;0.0;2026-12-03T00:25:49Z;;
+2026-12-06;Game:b4f310b2-2ba3-46ad-b041-8eca421d61e3;2026-12-06T23:00:00Z;sam-merrill-19960515;Sam Merrill;cleveland-cavaliers;17.0;23.1;james-harden-19890826;James Harden;GTD;37.0;0.0;2026-12-03T00:25:49Z;;
