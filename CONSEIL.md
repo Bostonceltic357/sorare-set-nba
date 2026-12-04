@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 4 décembre à 11:46** · 31 soirs de match avant la fin du set
+Mis à jour **vendredi 4 décembre à 19:05** · 30 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 23 soirs résolus, 794 passages annoncés pour 812 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **vendredi 4 décembre à 11:46** · 31 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 4 équipes · 99 % | 🟡 attendre | ⚪ tout est en jeu |
-| 👥 Squad | 193 pts | 199 pts | 212 pts |
-| 🎯 Défi +7 | Barlow · 42 % | Barlow · 42 % | Barlow · 42 % |
+| 🔥 Hot Streak | 🟢 4 équipes · 99 % | 🔵 1 équipe · 7,3 % | ⚪ tout est en jeu |
+| 👥 Squad | 187 pts | 189 pts | 202 pts |
+| 🎯 Défi +7 | Barlow · 40 % | Barlow · 40 % | Barlow · 40 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 4 décembre à 11:46** · 31 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 4 libres | 50 | 15,7 € | 12 % |
-| Martin | P5 · 1 libre + 1 en jeu | 56 | 33,8 € | 25 % |
-| Marie | P6 · 0 libre + 1 en jeu | 51 | 97,5 € | 27 % |
+| William | P1 · 4 libres | 49 | 12,1 € | 10 % |
+| Martin | P5 · 2 libres | 46 | 34,4 € | 23 % |
+| Marie | P6 · 0 libre + 1 en jeu | 51 | 69,4 € | 24 % |
 
-Marie porte 66 % de l'espérance en euros des comptes.
+Marie porte 60 % de l'espérance en euros des comptes.
 
 ---
 
@@ -36,87 +36,87 @@ Marie porte 66 % de l'espérance en euros des comptes.
 
 **99 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 92 % · résultat cette nuit
+Équipe 1 · 80 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Tyrese Maxey | sam. 01:00 | 3,5 | 39,8 |
+| Stephon Castle | sam. 03:30 | 3,5 | 39,2 |
+| LeBron James ✨ | sam. 01:00 | 3,5 | 38,2 |
+| Onyeka Okongwu | sam. 01:00 | 3 | 31,6 |
+| Devin Vassell | sam. 03:30 | 2,5 | 29,0 |
+| | | **16** | **177,8** |
+
+Équipe 2 · 89 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
 | Kyrie Irving ✨ | sam. 03:30 | 3,5 | 40,7 |
-| Joel Embiid | sam. 01:00 | 3,5 | 39,8 |
-| Stephon Castle | sam. 03:30 | 3,5 | 39,2 |
-| Devin Vassell | sam. 03:30 | 2,5 | 29,0 |
-| | | **17** | **198,5** |
+| Joel Embiid | sam. 01:00 | 3,5 | 39,9 |
+| VJ Edgecombe ✨ | sam. 01:00 | 3 | 36,9 |
+| De'Aaron Fox ✨ | sam. 03:30 | 2 | 25,6 |
+| | | **16** | **192,8** |
 
-Équipe 2 · 86 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Tyrese Maxey | sam. 01:00 | 3,5 | 39,7 |
-| Dyson Daniels | sam. 01:00 | 4 | 38,8 |
-| LeBron James ✨ | sam. 01:00 | 3,5 | 38,2 |
-| VJ Edgecombe ✨ | sam. 01:00 | 3 | 36,8 |
-| Onyeka Okongwu | sam. 01:00 | 3 | 31,6 |
-| | | **17** | **185,2** |
-
-Équipe 3 · 34 % · résultat cette nuit
+Équipe 3 · 54 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
+| Dyson Daniels | sam. 01:00 | 4 | 38,9 |
 | VJ Edgecombe ✨ | sam. 01:00 | 3 | 35,2 |
 | Dylan Harper | sam. 03:30 | 3 | 31,0 |
 | P.J. Washington ✨ | sam. 03:30 | 2,5 | 28,3 |
-| De'Aaron Fox ✨ | sam. 03:30 | 2 | 25,7 |
-| Julian Champagnie | sam. 03:30 | 2,5 | 24,0 |
-| | | **13** | **144,2** |
+| De'Aaron Fox | sam. 03:30 | 2 | 24,4 |
+| | | **14,5** | **157,8** |
 
-Équipe 4 · 8,7 % · résultat cette nuit
+Équipe 4 · 7,2 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | P.J. Washington | sam. 03:30 | 2,5 | 27,0 |
-| De'Aaron Fox | sam. 03:30 | 2 | 24,4 |
 | Julian Champagnie | sam. 03:30 | 2,5 | 24,0 |
-| Aaron Wiggins | sam. 01:00 | 2 | 23,0 |
+| Aaron Wiggins | sam. 01:00 | 2 | 23,1 |
 | Daniel Gafford | sam. 03:30 | 2 | 22,9 |
-| | | **11** | **121,4** |
+| Zaccharie Risacher ✨ | sam. 03:30 | 2 | 22,0 |
+| | | **11** | **119,0** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 93 % |
-| 2 | 🟢 2 équipes | 99 % |
-| 3 | 🟢 3 équipes | 99 % |
-| 4 | 🟢 3 équipes | 100 % |
+| 1 | 🟢 1 équipe | 89 % |
+| 2 | 🟢 2 équipes | 97 % |
+| 3 | 🟢 3 équipes | 98 % |
+| 4 | 🔵 4 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · vendredi 4 · 193 pts attendus
+### 👥 Squad · vendredi 4 · 187 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
 | Kyrie Irving ✨ | sam. 03:30 | 3,5 | 40,7 |
-| Joel Embiid | sam. 01:00 | 3,5 | 39,8 |
-| Tyrese Maxey | sam. 01:00 | 3,5 | 39,7 |
-| Devin Vassell | sam. 03:30 | 2,5 | 29,0 |
-| | | **17** | **192,8** |
+| Joel Embiid | sam. 01:00 | 3,5 | 39,9 |
+| VJ Edgecombe ✨ | sam. 01:00 | 3 | 36,9 |
+| De'Aaron Fox ✨ | sam. 03:30 | 2 | 25,6 |
+| | | **16** | **186,5** |
 
 ### 🎯 Défi +7 · Dominick Barlow
 
-**42 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,9 · sam. 01:00 @ Atlanta Hawks
+**40 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,5 · sam. 01:00 @ Atlanta Hawks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tyrese Maxey | 42 | 39,7 | 39 % |
+| Tyrese Maxey | 42 | 39,8 | 39 % |
 | De'Aaron Fox | 27 | 24,4 | 37 % |
 | Jalen Johnson | 47 | 43,2 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 21 323 essences, **15,7 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **49 💎**, 22 461 essences, **12,1 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -141,53 +141,64 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 5 (270 pts)
 
-❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
+❤️ 2 vies libres
 
-**🟡 Le plan : rien de plus ce soir**
+**🔵 Le plan : 1 équipe ce soir**
 
-**6,6 %** de passer le palier avec ce plan · plafond 6,6 % en jouant tout (1 équipe)
+**7,3 %** de passer le palier avec ce plan · plafond 7,3 % en jouant tout (2 équipes)
 
-Ensuite, si rien n'est passé : jeudi 10 → Davis, Mitchell, Booker, Bridges, Ware (7,5 %).
+Équipe 1 · 4,0 % · résultat dimanche 6
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Donovan Mitchell ✨ | lun. 00:00 | 4 | 51,6 |
+| Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
+| Tyler Herro ✨ | dim. 23:00 | 3 | 40,2 |
+| Miles Bridges ✨ | dim. 21:30 | 2,5 | 39,1 |
+| Kel'el Ware | dim. 23:00 | 2,5 | 36,9 |
+| | | **16** | **217,5** |
+
+Ensuite, si rien n'est passé : jeudi 10 → Davis, Mitchell, Bridges, Ware, Allen (4,9 %).
+
+⚡ Option rapide, tout résolu cette nuit : 0,4 % avec 1 équipe.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 5,1 % |
-| 2 | 🟡 attendre | 11 % |
-| 3 | 🟡 attendre | 11 % |
-| 4 | 🟡 attendre | 11 % |
+| 1 | 🔵 1 équipe | 3,4 % |
+| 2 | 🔵 1 équipe | 7,3 % |
+| 3 | 🔵 1 équipe | 7,3 % |
+| 4 | 🔵 1 équipe | 7,3 % |
 
 </details>
 
-### 👥 Squad · vendredi 4 · 199 pts attendus
+### 👥 Squad · vendredi 4 · 189 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
-| Joel Embiid | sam. 01:00 | 3,5 | 39,8 |
-| Tyrese Maxey | sam. 01:00 | 3,5 | 39,7 |
+| Joel Embiid | sam. 01:00 | 3,5 | 39,9 |
 | VJ Edgecombe ✨ | sam. 01:00 | 3 | 38,5 |
 | Onyeka Okongwu ✨ | sam. 01:00 | 3 | 37,9 |
-| | | **17** | **199,2** |
+| Devin Vassell | sam. 03:30 | 2,5 | 29,0 |
+| | | **16** | **188,9** |
 
 ### 🎯 Défi +7 · Dominick Barlow
 
-**42 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,9 · sam. 01:00 @ Atlanta Hawks
+**40 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,5 · sam. 01:00 @ Atlanta Hawks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tyrese Maxey | 42 | 39,7 | 39 % |
+| Tyrese Maxey | 42 | 39,8 | 39 % |
 | De'Aaron Fox | 27 | 24,4 | 37 % |
 | Jalen Johnson | 47 | 43,2 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **56 💎**, 19 161 essences, **33,8 €** espérés · palier 5 : 25 %
+📈 D'ici la fin du set : **46 💎**, 16 770 essences, **34,4 €** espérés · palier 5 : 23 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -212,32 +223,32 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · vendredi 4 · 212 pts attendus
+### 👥 Squad · vendredi 4 · 202 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | sam. 03:30 | 5 | 65,2 |
 | Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
 | Joel Embiid ✨ | sam. 01:00 | 3,5 | 43,8 |
-| Tyrese Maxey | sam. 01:00 | 3,5 | 39,7 |
-| Dominick Barlow ✨ | sam. 01:00 | 1 | 19,9 |
-| | | **17** | **211,5** |
+| Devin Vassell ✨ | sam. 03:30 | 2,5 | 30,5 |
+| Dominick Barlow ✨ | sam. 01:00 | 1 | 19,4 |
+| | | **16** | **202,1** |
 
 ### 🎯 Défi +7 · Dominick Barlow
 
-**42 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,9 · sam. 01:00 @ Atlanta Hawks
+**40 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,5 · sam. 01:00 @ Atlanta Hawks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tyrese Maxey | 42 | 39,7 | 39 % |
+| Tyrese Maxey | 42 | 39,8 | 39 % |
 | De'Aaron Fox | 27 | 24,4 | 37 % |
 | Jalen Johnson | 47 | 43,2 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **51 💎**, 16 774 essences, **97,5 €** espérés · palier 5 : 27 %
+📈 D'ici la fin du set : **51 💎**, 16 863 essences, **69,4 €** espérés · palier 5 : 24 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
