@@ -139,6 +139,30 @@ def suivre(equipes: list[dict], historique_lignes: list[dict], matchs: list[dict
     return resultat
 
 
+def donnees_immediates(slugs, joueurs: dict, matchs: list[dict], historique_lignes: list[dict], lu_le: str,
+                       jours: int = 5) -> dict:
+    """Pour la page : de quoi suivre tout de suite une équipe ajoutée à la main, sans attendre le recalcul.
+
+    Par joueur : « j », ses matchs relevés des `jours` derniers jours [date, score] ; « v », ses 2 prochains matchs
+    pas encore relevés [date, projection corrigée, écart-type], bonus non compris (même règle que suivre).
+    """
+    depuis = modele.iso_moins(lu_le, timedelta(days=jours))
+    slugs = set(slugs)
+    sortie = {s: {"j": [], "v": []} for s in slugs}
+    for l in historique_lignes:
+        if l["joueur"] in slugs and l["date"] > depuis:
+            sortie[l["joueur"]]["j"].append([l["date"], round(float(l["score"]), 1)])
+    for m in sorted(matchs, key=lambda m: m["date"]):
+        for s, brute in m["projections"].items():
+            if s in slugs and len(sortie[s]["v"]) < 2:
+                projection = modele.projection_corrigee(s, brute) or 0.0
+                sigma = modele.dispersion_carte(joueurs.get(s, {}).get("scores15", ()), projection, 1.0, s) if projection else 0.0
+                sortie[s]["v"].append([m["date"], round(projection, 1), round(sigma, 1)])
+    for v in sortie.values():
+        v["j"].sort()
+    return {s: v for s, v in sortie.items() if v["j"] or v["v"]}
+
+
 def du_palier_en_cours(saisies: list[dict], palier: int | None) -> list[dict]:
     """Sans les équipes d'un palier déjà passé : elles n'existent plus dans Sorare une fois le palier franchi."""
     if palier is None:

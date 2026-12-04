@@ -257,6 +257,8 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
         "plan": plan,
         "plans": plans,
         "galerie": sorted(galerie.values(), key=lambda g: (-g["etoiles"], g["nom"], -g["bonus"])),
+        # Équipe ajoutée à la main : la page la suit tout de suite avec ces données, en attendant le recalcul
+        "suivi": equipes.donnees_immediates({g["joueur"] for g in galerie.values()}, joueurs, matchs, h["lignes"], lu_le),
         "equipes": suivies,
         "tableau": [{"palier": s["level"] + 1, "cible": s["target"], "etat": s["state"],
                      "restantes": s.get("remainingLineupsCount", 0), "en_jeu": s.get("pendingLineupsCount", 0),

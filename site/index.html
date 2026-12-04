@@ -363,7 +363,7 @@ async function lireDonnees() {
 }
 function listeSaisie(c) {
   if (SAISIES) return SAISIES[c.alias] || [];
-  return (c.equipes || []).map(e => ({ id: e.id, le: e.le, palier: e.palier, cible: e.cible,
+  return (c.equipes || []).map(e => ({ id: e.id, le: e.le, saisie: e.saisie, palier: e.palier, cible: e.cible,
     cartes: e.cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }));
 }
 const nouvelId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
@@ -372,7 +372,8 @@ const nouvelId = () => Date.now().toString(36) + Math.random().toString(36).slic
 async function ajouterEquipe(c, cartes, le, fait, remplace) {
   const st = etat(c), id = nouvelId();
   const ancienne = remplace ? listeSaisie(c).find(e => e.id === remplace) || null : null;
-  const liste = listeSaisie(c).filter(e => e.id !== remplace).concat([{ id, le: le || new Date().toISOString().replace(/\.\d+Z$/, "Z"), palier: st.palier,
+  const maintenant = new Date().toISOString().replace(/\.\d+Z$/, "Z");
+  const liste = listeSaisie(c).filter(e => e.id !== remplace).concat([{ id, le: le || maintenant, saisie: maintenant, palier: st.palier,
     cible: D.cibles[st.palier], cartes: cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }]);
   try { avertissementRecalcul = ""; await enregistrer(c, liste); flash = avertissementRecalcul || (ancienne ? "✓ Équipe remplacée." : "✓ Équipe en cours."); if (fait) fait(id, ancienne); }
   catch (e) { flash = "⚠️ Enregistrement impossible (" + e.message + ")."; }
@@ -697,11 +698,14 @@ function heureVeille(cartes) {
   const t = new Date(Date.parse(d) - 30 * 60000);
   return t > new Date() ? fmt({ hour: "2-digit", minute: "2-digit" }).format(t) : null;
 }
+// Saisie depuis le dernier calcul (heure de saisie, sinon date d'engagement) : le calcul ne l'a pas encore vue.
+// Une équipe engagée hier et saisie aujourd'hui compte ainsi comme nouvelle (bug du 04/12/2026 : elle disparaissait).
+const recente = s => (s.saisie || s.le) > D.calcule_le;
 function equipesVisibles(c) {
   const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
   const palierCourant = etat(c).palier;
   // Palier en cours seulement : une équipe d'un autre palier (franchi, ou quitté après 4 échecs) n'existe plus
-  return listeSaisie(c).filter(s => (!s.palier || s.palier === palierCourant) && (suivies[s.id] || s.le > D.calcule_le));
+  return listeSaisie(c).filter(s => (!s.palier || s.palier === palierCourant) && (suivies[s.id] || recente(s)));
 }
 // Équipes dont les cartes sont vraiment bloquées : visibles, et en jeu (ou enregistrées depuis le dernier calcul)
 function equipesBloquantes(c) {
@@ -713,7 +717,46 @@ function sansVieillesEquipes(c, liste) {
   const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
   const palierLu = (c.etat_lu || {}).palier;
   // une équipe enregistrée depuis le dernier calcul est toujours gardée (le calcul ne l'a pas encore vue)
-  return liste.filter(s => s.le > D.calcule_le || ((!s.palier || !palierLu || s.palier === palierLu) && suivies[s.id]));
+  return liste.filter(s => recente(s) || ((!s.palier || !palierLu || s.palier === palierLu) && suivies[s.id]));
+}
+// Équipe saisie depuis le dernier calcul : son état tout de suite, avec les données de la page (même règle que le
+// calcul : chaque carte compte sur le premier match de son joueur après l'engagement). Le recalcul le remplace.
+const soirDe = iso => new Date(Date.parse(iso) - 11 * 3600e3).toISOString().slice(0, 10);
+function chanceImmediate(restants, reste) {
+  if (reste <= 0) return 1;
+  if (!restants.length) return 0;
+  let ok = 0; const N = 5000;
+  for (let n = 0; n < N; n++) {
+    let somme = 0;
+    for (const r of restants) {
+      if (Math.random() < r.absent) continue;
+      const z = Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(2 * Math.PI * Math.random());
+      somme += Math.max(0, r.mu + r.sigma * z);
+    }
+    if (somme >= reste) ok++;
+  }
+  return ok / N;
+}
+function etatImmediat(c, s) {
+  const suivi = c.suivi || {}, maintenant = new Date().toISOString(), galerie = {};
+  (c.galerie || []).forEach(g => galerie[g.joueur + "|" + g.edition] = g);
+  const parJour = c.absence_par_jour || D.absence_par_jour || 0;
+  let total = 0; const restants = [];
+  const cartes = s.cartes.map(x => {
+    const g = galerie[x.joueur + "|" + x.edition] || {}, b = x.bonus || 1;
+    const apres = [s.le, x.apres || ""].sort().pop(), info = suivi[x.joueur] || { j: [], v: [] };
+    const joue = info.j.find(m => m[0] > apres);
+    if (joue) { total += joue[1] * b; return { ...g, ...x, joue: true, points: joue[1] * b, date: joue[0] }; }
+    const prevu = info.v.find(m => m[0] > apres);
+    if (!prevu) return { ...g, ...x, joue: false, points: null, date: null };
+    const commence = prevu[0] <= maintenant;
+    const jours = Math.max(0, (Date.parse(soirDe(prevu[0])) - Date.parse(soirDe(maintenant))) / 864e5);
+    restants.push({ mu: prevu[1] * b, sigma: prevu[2] * b, absent: commence ? 0 : 1 - Math.pow(1 - parJour, jours) });
+    return { ...g, ...x, joue: false, en_match: commence, points: prevu[1] * b, date: prevu[0] };
+  });
+  const cible = s.cible || D.cibles[s.palier] || 0, reste = Math.max(0, cible - total);
+  const termine = cartes.every(x => x.joue);
+  return { cartes, total, cible, reste, termine, reussie: termine && total >= cible, q: termine ? (total >= cible ? 1 : 0) : chanceImmediate(restants, reste) };
 }
 function vueEquipes(c, z) {
   const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
@@ -735,11 +778,13 @@ function vueEquipes(c, z) {
     : SERVICE === "refuse" ? "Mot de passe refusé par le service : recharge la page." : "La saisie des équipes n'est disponible que sur la page en ligne."));
   const ordre = { en_cours: 0, en_attente: 1, nouvelle: 2, terminee: 3 };
   liste.slice().sort((a, b) => ordre[(suivies[a.id] || { etat: "nouvelle" }).etat] - ordre[(suivies[b.id] || { etat: "nouvelle" }).etat]).forEach(s => {
-    const e = suivies[s.id], et = e ? e.etat : "nouvelle";
+    // (données de suivi absentes : page publiée par un passage plus ancien que cette fonction)
+    const e = suivies[s.id], im = e || !c.suivi ? null : etatImmediat(c, s);
+    const et = e ? e.etat : im && im.termine ? "terminee" : "nouvelle", reussie = e ? e.reussie : !!(im && im.reussie);
     const bloc = el("div", "panneau"); bloc.style.background = "var(--panneau-2)"; bloc.style.marginTop = "10px";
-    const lib = { en_cours: "En cours", en_attente: "En attente", terminee: e && e.reussie ? "Réussie 🎉" : "Échouée", nouvelle: "En cours" }[et];
-    bloc.appendChild(el("div", "titre-centre", "")).appendChild(el("span", "etiquette-etat " + (et === "terminee" && !(e && e.reussie) ? "echouee" : et === "nouvelle" ? "en_cours" : et), lib));
-    const cartes = e ? e.cartes : s.cartes.map(x => ({ ...(galerie[x.joueur + "|" + x.edition] || {}), ...x, joue: false, date: null }));
+    const lib = { en_cours: "En cours", en_attente: "En attente", terminee: reussie ? "Réussie 🎉" : "Échouée", nouvelle: "En cours" }[et];
+    bloc.appendChild(el("div", "titre-centre", "")).appendChild(el("span", "etiquette-etat " + (et === "terminee" && !reussie ? "echouee" : et === "nouvelle" ? "en_cours" : et), lib));
+    const cartes = e ? e.cartes : im ? im.cartes : s.cartes.map(x => ({ ...(galerie[x.joueur + "|" + x.edition] || {}), ...x, joue: false, date: null }));
     bloc.appendChild(rangeeCartes(cartes, {}));
     if (e) {
       bloc.appendChild(barreTotal(e.total, e.cible, nb(e.total, 1) + " pts",
@@ -748,7 +793,17 @@ function vueEquipes(c, z) {
       if (e.etat !== "terminee") { const g = el("span"); g.appendChild(document.createTextNode("Chance de passer ")); g.appendChild(el("b", "", pct(e.q))); sl.appendChild(g); }
       sl.appendChild(el("span", "", "palier " + (s.palier || "?") + " · engagée " + quand(s.le)));
       bloc.appendChild(sl);
-    } else bloc.appendChild(el("div", "note", "Suivie dès le prochain passage : scores, chance de passer, joueurs écartés des conseils."));
+    } else if (!im) bloc.appendChild(el("div", "note", "Suivie dès le prochain passage : scores, chance de passer, joueurs écartés des conseils."));
+    else {
+      bloc.appendChild(barreTotal(im.total, im.cible, nb(im.total, 1) + " pts",
+        im.termine ? (im.reussie ? "cible atteinte" : "cible manquée") : "cible à " + nb(im.reste, 0) + " pts"));
+      const sl = el("div", "sous-ligne");
+      if (!im.termine) { const g = el("span"); g.appendChild(document.createTextNode("Chance de passer ≈ ")); g.appendChild(el("b", "", pct(im.q))); sl.appendChild(g); }
+      sl.appendChild(el("span", "", "palier " + (s.palier || "?") + " · engagée " + quand(s.le)));
+      bloc.appendChild(sl);
+      bloc.appendChild(el("div", "note", "Calculé à l'instant avec les données de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le)) +
+        " : un match fini depuis reste « en jeu » jusqu'au recalcul, qui donne le calcul complet."));
+    }
     // Blessure ou absence annoncée d'un joueur pas encore joué : à voir avant que l'équipe ne se fige
     const touches = e && et !== "terminee" ? e.cartes.filter(x => !x.joue && (x.statut || x.depend_de)) : [];
     if (touches.length) {
