@@ -489,6 +489,8 @@ function vueConseil(c, z, mesEquipes) {
   if (special && special.jusqu_a) z.appendChild(el("div", "note", "🦃 " + special.etoiles + " étoiles par équipe jusqu'au " +
     fmt({ weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }).format(new Date(special.jusqu_a)) +
     " : équipes à valider avant, puis retour à 16."));
+  else if (special && D.fin_edition && new Date(special.au + "T23:59:59Z") >= new Date(D.fin_edition) - 2 * 86400000)
+    z.appendChild(el("div", "note", "🦃 " + special.etoiles + " étoiles par équipe jusqu'à nouvel ordre : le plan en profite."));
   else if (special) z.appendChild(el("div", "note", "🦃 " + special.etoiles + " étoiles par équipe jusqu'au soir du " +
     fmt({ weekday: "long", day: "numeric", month: "long" }).format(new Date(special.au + "T12:00:00Z")) + " : le plan en profite, puis revient à 16."));
   const { p, manuel, palier, vies } = planAffiche(c);

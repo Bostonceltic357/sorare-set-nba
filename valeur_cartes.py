@@ -204,6 +204,8 @@ def main() -> int:
         print("Identifiants manquants : arguments ou variable SORARE_SLUGS.", file=sys.stderr)
         return 2
     cfg = passage.lire_config()
+    import modele
+    modele.ETOILES_SPECIALES = passage.etoiles_speciales(cfg, datetime.now(timezone.utc))   # 17 étoiles, config.yaml
     alias = list(cfg["comptes"]) + ["Compte %d" % (i + 1) for i in range(len(cfg["comptes"]), len(slugs))]
 
     debut = time.time()

@@ -186,6 +186,7 @@ def main() -> int:
         return 2
     cfg = passage.lire_config()
     faisabilite.HORIZON_JOURS = int(cfg["horizon_jours"])
+    modele.ETOILES_SPECIALES = passage.etoiles_speciales(cfg, datetime.now(timezone.utc))   # 17 étoiles, config.yaml
     alias = list(cfg["comptes"]) + ["Compte %d" % (i + 1) for i in range(len(cfg["comptes"]), len(slugs))]
     c = Client()
     maintenant = datetime.now(timezone.utc)
