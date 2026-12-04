@@ -1,8 +1,8 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 4 décembre à 09:14** · 31 soirs de match avant la fin du set
+Mis à jour **vendredi 4 décembre à 11:46** · 31 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 22 soirs résolus, 747 passages annoncés pour 768 réels · correction appliquée (+0.07 écart-type)
+🎯 Fiabilité des chances : 23 soirs résolus, 794 passages annoncés pour 812 réels · correction appliquée (+0.06 écart-type)
 
 ## Ce soir en un coup d'œil
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 4 décembre à 09:14** · 31 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 4 libres | 50 | 12,2 € | 9,9 % |
-| Martin | P5 · 1 libre + 1 en jeu | 57 | 36,2 € | 24 % |
-| Marie | P6 · 0 libre + 1 en jeu | 52 | 102,2 € | 26 % |
+| William | P1 · 4 libres | 50 | 15,7 € | 12 % |
+| Martin | P5 · 1 libre + 1 en jeu | 56 | 33,8 € | 25 % |
+| Marie | P6 · 0 libre + 1 en jeu | 51 | 97,5 € | 27 % |
 
-Marie porte 68 % de l'espérance en euros des comptes.
+Marie porte 66 % de l'espérance en euros des comptes.
 
 ---
 
@@ -43,11 +43,11 @@ Marie porte 68 % de l'espérance en euros des comptes.
 | Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
 | Kyrie Irving ✨ | sam. 03:30 | 3,5 | 40,7 |
 | Joel Embiid | sam. 01:00 | 3,5 | 39,8 |
-| Stephon Castle | sam. 03:30 | 3,5 | 39,1 |
+| Stephon Castle | sam. 03:30 | 3,5 | 39,2 |
 | Devin Vassell | sam. 03:30 | 2,5 | 29,0 |
-| | | **17** | **198,3** |
+| | | **17** | **198,5** |
 
-Équipe 2 · 87 % · résultat cette nuit
+Équipe 2 · 86 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -58,27 +58,27 @@ Marie porte 68 % de l'espérance en euros des comptes.
 | Onyeka Okongwu | sam. 01:00 | 3 | 31,6 |
 | | | **17** | **185,2** |
 
-Équipe 3 · 33 % · résultat cette nuit
+Équipe 3 · 34 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | VJ Edgecombe ✨ | sam. 01:00 | 3 | 35,2 |
 | Dylan Harper | sam. 03:30 | 3 | 31,0 |
 | P.J. Washington ✨ | sam. 03:30 | 2,5 | 28,3 |
-| De'Aaron Fox ✨ | sam. 03:30 | 2 | 25,6 |
+| De'Aaron Fox ✨ | sam. 03:30 | 2 | 25,7 |
 | Julian Champagnie | sam. 03:30 | 2,5 | 24,0 |
-| | | **13** | **144,0** |
+| | | **13** | **144,2** |
 
 Équipe 4 · 8,7 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| P.J. Washington | sam. 03:30 | 2,5 | 26,9 |
+| P.J. Washington | sam. 03:30 | 2,5 | 27,0 |
 | De'Aaron Fox | sam. 03:30 | 2 | 24,4 |
 | Julian Champagnie | sam. 03:30 | 2,5 | 24,0 |
 | Aaron Wiggins | sam. 01:00 | 2 | 23,0 |
 | Daniel Gafford | sam. 03:30 | 2 | 22,9 |
-| | | **11** | **121,2** |
+| | | **11** | **121,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -100,7 +100,7 @@ Marie porte 68 % de l'espérance en euros des comptes.
 | Joel Embiid | sam. 01:00 | 3,5 | 39,8 |
 | Tyrese Maxey | sam. 01:00 | 3,5 | 39,7 |
 | Devin Vassell | sam. 03:30 | 2,5 | 29,0 |
-| | | **17** | **192,9** |
+| | | **17** | **192,8** |
 
 ### 🎯 Défi +7 · Dominick Barlow
 
@@ -116,7 +116,7 @@ Marie porte 68 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 22 559 essences, **12,2 €** espérés · palier 5 : 9,9 %
+📈 D'ici la fin du set : **50 💎**, 21 323 essences, **15,7 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -145,9 +145,9 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir**
 
-**5,5 %** de passer le palier avec ce plan · plafond 6,2 % en jouant tout (1 équipe)
+**6,6 %** de passer le palier avec ce plan · plafond 6,6 % en jouant tout (1 équipe)
 
-Ensuite, si rien n'est passé : dimanche 6 → Davis, Mitchell, Herro, Young, Bridges (6,6 %).
+Ensuite, si rien n'est passé : jeudi 10 → Davis, Mitchell, Booker, Bridges, Ware (7,5 %).
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -155,10 +155,10 @@ Ensuite, si rien n'est passé : dimanche 6 → Davis, Mitchell, Herro, Young, Br
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 5,5 % |
+| 1 | 🟡 attendre | 5,1 % |
 | 2 | 🟡 attendre | 11 % |
-| 3 | 🔵 1 équipe | 14 % |
-| 4 | 🔵 1 équipe | 14 % |
+| 3 | 🟡 attendre | 11 % |
+| 4 | 🟡 attendre | 11 % |
 
 </details>
 
@@ -171,7 +171,7 @@ Ensuite, si rien n'est passé : dimanche 6 → Davis, Mitchell, Herro, Young, Br
 | Tyrese Maxey | sam. 01:00 | 3,5 | 39,7 |
 | VJ Edgecombe ✨ | sam. 01:00 | 3 | 38,5 |
 | Onyeka Okongwu ✨ | sam. 01:00 | 3 | 37,9 |
-| | | **17** | **199,5** |
+| | | **17** | **199,2** |
 
 ### 🎯 Défi +7 · Dominick Barlow
 
@@ -187,7 +187,7 @@ Ensuite, si rien n'est passé : dimanche 6 → Davis, Mitchell, Herro, Young, Br
 
 </details>
 
-📈 D'ici la fin du set : **57 💎**, 19 412 essences, **36,2 €** espérés · palier 5 : 24 %
+📈 D'ici la fin du set : **56 💎**, 19 161 essences, **33,8 €** espérés · palier 5 : 25 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -216,12 +216,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | sam. 03:30 | 5 | 65,1 |
+| Victor Wembanyama | sam. 03:30 | 5 | 65,2 |
 | Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
 | Joel Embiid ✨ | sam. 01:00 | 3,5 | 43,8 |
 | Tyrese Maxey | sam. 01:00 | 3,5 | 39,7 |
 | Dominick Barlow ✨ | sam. 01:00 | 1 | 19,9 |
-| | | **17** | **211,7** |
+| | | **17** | **211,5** |
 
 ### 🎯 Défi +7 · Dominick Barlow
 
@@ -237,7 +237,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 16 679 essences, **102,2 €** espérés · palier 5 : 26 %
+📈 D'ici la fin du set : **51 💎**, 16 774 essences, **97,5 €** espérés · palier 5 : 27 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
