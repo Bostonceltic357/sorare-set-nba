@@ -20,10 +20,10 @@ absence_par_jour: mesure
 # Budgets d'étoiles exceptionnels, par soir NBA d'engagement de l'équipe (du, au : inclus), Hot Streak et Squad
 # (17 étoiles vérifiées en Squad le 27/11/2026).
 # Semaine de Thanksgiving 2026 : 17 étoiles au lieu de 16 (notification Sorare reçue le 26/11/2026, « pour une
-# semaine »). Toujours 17 le 4/12 sans annonce de Sorare : considéré comme définitif jusqu'à nouvel ordre, vérifié
-# chaque jour par le joueur. S'il repasse à 16, ajouter « jusqu_a » (date, heure, fuseau) ou avancer « au ».
+# semaine »). Resté à 17 jusqu'au soir du jeudi 3/12 ; retour à 16 constaté par le joueur le vendredi 4/12,
+# annoncé jusqu'à la fin du set.
 etoiles_speciales:
-  - {du: "2026-11-26", au: "2027-01-06", etoiles: 17}
+  - {du: "2026-11-26", au: "2026-12-03", etoiles: 17}
 
 # Jours de matchs lus à l'avance (Sorare projette chaque match jusqu'à 8 jours) : le plan des vies les voit tous.
 horizon_jours: 8
