@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 5 décembre à 02:15** · 30 soirs de match avant la fin du set
+Mis à jour **samedi 5 décembre à 02:55** · 30 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 23 soirs résolus, 794 passages annoncés pour 812 réels · correction appliquée (+0.06 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 5 décembre à 02:15** · 30 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 47 | 10,8 € | 9,1 % |
+| William | P1 · 1 libre + 3 en jeu | 48 | 10,0 € | 8,6 % |
 | Martin | P5 · 1 libre + 1 en jeu | 51 | 28,3 € | 19 % |
 | Marie | P6 · 0 libre + 1 en jeu | 50 | 56,7 € | 21 % |
 
-Marie porte 59 % de l'espérance en euros des comptes.
+Marie porte 60 % de l'espérance en euros des comptes.
 
 ---
 
@@ -85,7 +85,7 @@ Marie porte 59 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 23 174 essences, **10,8 €** espérés · palier 5 : 9,1 %
+📈 D'ici la fin du set : **48 💎**, 23 319 essences, **10,0 €** espérés · palier 5 : 8,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
