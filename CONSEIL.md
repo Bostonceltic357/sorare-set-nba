@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 5 décembre à 00:25** · 30 soirs de match avant la fin du set
+Mis à jour **samedi 5 décembre à 02:15** · 30 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 23 soirs résolus, 794 passages annoncés pour 812 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 5 décembre à 00:25** · 30 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 89 % | 🟡 attendre | ⚪ tout est en jeu |
-| 👥 Squad | 186 pts | 189 pts | 202 pts |
-| 🎯 Défi +7 | Barlow · 40 % | Barlow · 40 % | Barlow · 40 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 68 % | 🟡 attendre | ⚪ tout est en jeu |
+| 👥 Squad | 163 pts | 148 pts | 186 pts |
+| 🎯 Défi +7 | Fox · 34 % | Fox · 34 % | Flagg · 35 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 5 décembre à 00:25** · 30 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 50 | 13,7 € | 11 % |
-| Martin | P5 · 1 libre + 1 en jeu | 53 | 30,3 € | 20 % |
-| Marie | P6 · 0 libre + 1 en jeu | 51 | 71,0 € | 24 % |
+| William | P1 · 1 libre + 3 en jeu | 47 | 10,8 € | 9,1 % |
+| Martin | P5 · 1 libre + 1 en jeu | 51 | 28,3 € | 19 % |
+| Marie | P6 · 0 libre + 1 en jeu | 50 | 56,7 € | 21 % |
 
-Marie porte 62 % de l'espérance en euros des comptes.
+Marie porte 59 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,18 +34,18 @@ Marie porte 62 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**89 %** de passer le palier avec ce plan · plafond 90 % en jouant tout (1 équipe)
+**68 %** de passer le palier avec ce plan · plafond 91 % en jouant tout (1 équipe)
 
-Équipe 1 · 89 % · résultat cette nuit
+Équipe 1 · 68 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
 | Kyrie Irving ✨ | sam. 03:30 | 3,5 | 40,7 |
-| Stephon Castle | sam. 03:30 | 3,5 | 39,2 |
-| VJ Edgecombe ✨ | sam. 01:00 | 3 | 36,8 |
-| De'Aaron Fox ✨ | sam. 03:30 | 2 | 25,6 |
-| | | **16** | **192,1** |
+| Stephon Castle | sam. 03:30 | 4 | 39,2 |
+| Dylan Harper | sam. 03:30 | 3 | 31,0 |
+| Devin Vassell | sam. 03:30 | 3 | 29,0 |
+| P.J. Washington ✨ | sam. 03:30 | 2,5 | 28,4 |
+| | | **16** | **168,4** |
 
 > ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -53,39 +53,39 @@ Marie porte 62 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 89 % |
-| 2 | 🟢 2 équipes | 97 % |
-| 3 | 🟢 3 équipes | 98 % |
-| 4 | 🔵 4 équipes | 100 % |
+| 1 | 🟢 1 équipe | 68 % |
+| 2 | 🔵 2 équipes | 91 % |
+| 3 | 🔵 2 équipes | 96 % |
+| 4 | 🔵 2 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · vendredi 4 · 186 pts attendus
+### 👥 Squad · vendredi 4 · 163 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
 | Kyrie Irving ✨ | sam. 03:30 | 3,5 | 40,7 |
-| Joel Embiid | sam. 01:00 | 3,5 | 39,8 |
-| VJ Edgecombe ✨ | sam. 01:00 | 3 | 36,8 |
-| De'Aaron Fox ✨ | sam. 03:30 | 2 | 25,6 |
-| | | **16** | **186,4** |
+| Stephon Castle | sam. 03:30 | 4 | 39,2 |
+| Dylan Harper | sam. 03:30 | 3 | 31,0 |
+| Devin Vassell | sam. 03:30 | 3 | 29,0 |
+| P.J. Washington ✨ | sam. 03:30 | 2,5 | 28,4 |
+| | | **16** | **162,7** |
 
-### 🎯 Défi +7 · Dominick Barlow
+### 🎯 Défi +7 · De'Aaron Fox
 
-**40 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,5 · sam. 01:00 @ Atlanta Hawks
+**34 %** de réussir · objectif **28 pts** (L10 21) · projeté 24,4 · sam. 03:30 @ Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tyrese Maxey | 42 | 39,7 | 39 % |
-| De'Aaron Fox | 27 | 24,4 | 37 % |
-| Jalen Johnson | 47 | 43,2 | 35 % |
+| Daniel Gafford | 27 | 22,9 | 30 % |
+| P.J. Washington | 32 | 27,0 | 30 % |
+| Kyrie Irving | 43 | 37,0 | 28 % |
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 22 278 essences, **13,7 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **47 💎**, 23 174 essences, **10,8 €** espérés · palier 5 : 9,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,7 +114,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 4,4 % en jouant tout (1 équipe)
+**< 0,1 %** de passer le palier avec ce plan · plafond 2,8 % en jouant tout (1 équipe)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -122,39 +122,39 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 3,4 % |
-| 2 | 🔵 1 équipe | 7,6 % |
-| 3 | 🔵 1 équipe | 7,6 % |
-| 4 | 🔵 1 équipe | 7,6 % |
+| 1 | 🟡 attendre | 2,6 % |
+| 2 | 🟡 attendre | — |
+| 3 | 🟡 attendre | — |
+| 4 | 🟡 attendre | — |
 
 </details>
 
-### 👥 Squad · vendredi 4 · 189 pts attendus
+### 👥 Squad · vendredi 4 · 148 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
-| Joel Embiid | sam. 01:00 | 3,5 | 39,8 |
-| VJ Edgecombe ✨ | sam. 01:00 | 3 | 38,5 |
-| Onyeka Okongwu ✨ | sam. 01:00 | 3 | 37,9 |
-| Devin Vassell | sam. 03:30 | 2,5 | 29,0 |
-| | | **16** | **188,7** |
+| Stephon Castle | sam. 03:30 | 4 | 39,2 |
+| Dylan Harper ✨ | sam. 03:30 | 3 | 34,1 |
+| Devin Vassell | sam. 03:30 | 3 | 29,0 |
+| P.J. Washington | sam. 03:30 | 2,5 | 27,0 |
+| De'Aaron Fox | sam. 03:30 | 2 | 24,4 |
+| | | **14,5** | **148,3** |
 
-### 🎯 Défi +7 · Dominick Barlow
+### 🎯 Défi +7 · De'Aaron Fox
 
-**40 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,5 · sam. 01:00 @ Atlanta Hawks
+**34 %** de réussir · objectif **28 pts** (L10 21) · projeté 24,4 · sam. 03:30 @ Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tyrese Maxey | 42 | 39,7 | 39 % |
-| De'Aaron Fox | 27 | 24,4 | 37 % |
-| Jalen Johnson | 47 | 43,2 | 35 % |
+| Daniel Gafford | 27 | 22,9 | 30 % |
+| P.J. Washington | 32 | 27,0 | 30 % |
+| Morez Johnson Jr. | 21 | 16,0 | 27 % |
 
 </details>
 
-📈 D'ici la fin du set : **53 💎**, 18 602 essences, **30,3 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **51 💎**, 18 170 essences, **28,3 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -179,32 +179,32 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · vendredi 4 · 202 pts attendus
+### 👥 Squad · vendredi 4 · 186 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | sam. 03:30 | 5 | 65,2 |
-| Jalen Johnson ✨ | sam. 01:00 | 4 | 49,7 |
-| Joel Embiid ✨ | sam. 01:00 | 3,5 | 43,8 |
-| Devin Vassell ✨ | sam. 03:30 | 2,5 | 30,5 |
-| Dominick Barlow ✨ | sam. 01:00 | 1 | 19,4 |
-| | | **16** | **202,0** |
+| Cooper Flagg ✨ | sam. 03:30 | 4,5 | 51,7 |
+| De'Aaron Fox ✨ | sam. 03:30 | 2 | 25,6 |
+| Julian Champagnie ✨ | sam. 03:30 | 2,5 | 25,3 |
+| Zaccharie Risacher ✨ | sam. 03:30 | 2 | 24,1 |
+| | | **16** | **185,5** |
 
-### 🎯 Défi +7 · Dominick Barlow
+### 🎯 Défi +7 · Cooper Flagg
 
-**40 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,5 · sam. 01:00 @ Atlanta Hawks
+**35 %** de réussir · objectif **54 pts** (L10 47) · projeté 49,3 · sam. 03:30 vs San Antonio Spurs
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tyrese Maxey | 42 | 39,7 | 39 % |
-| De'Aaron Fox | 27 | 24,4 | 37 % |
-| Jalen Johnson | 47 | 43,2 | 35 % |
+| De'Aaron Fox | 28 | 24,4 | 34 % |
+| Daniel Gafford | 27 | 22,9 | 30 % |
+| Victor Wembanyama | 74 | 65,2 | 28 % |
 
 </details>
 
-📈 D'ici la fin du set : **51 💎**, 17 073 essences, **71,0 €** espérés · palier 5 : 24 %
+📈 D'ici la fin du set : **50 💎**, 17 406 essences, **56,7 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 

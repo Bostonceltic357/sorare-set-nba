@@ -1,10 +1,6 @@
 soir;match;date;remplacant;nom_remplacant;equipe;l10_remplacant;projection;titulaire;nom_titulaire;statut;l10_titulaire;projection_titulaire;lu_le;titulaire_a_joue;score_remplacant
 2026-12-02;Game:a496195a-06ed-478d-9480-43413c3a38f1;2026-12-03T01:00:00Z;ousmane-dieng-20030521;Ousmane Dieng;milwaukee-bucks;11.0;20.26;cormac-ryan-19981026;Cormac Ryan;GTD;24.0;0.0;2026-12-03T00:25:49Z;0;15.6
-2026-12-06;Game:53698f11-c605-46d2-94a5-c6f790b35f0b;2026-12-06T20:30:00Z;khaman-maluach-20060914;Khaman Maluach;phoenix-suns;15.0;21.23;dejounte-murray-19960919;Dejounte Murray;GTD;28.0;0.0;2026-12-04T23:25:50Z;;
-2026-12-06;Game:c19ed4d7-d84e-4bb6-84b4-59ed5a6c4007;2026-12-07T00:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;22.0;30.63;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-04T23:25:50Z;;
-2026-12-06;Game:c19ed4d7-d84e-4bb6-84b4-59ed5a6c4007;2026-12-07T00:00:00Z;jonathan-kuminga-20021006;Jonathan Kuminga;minnesota-timberwolves;23.0;31.2;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-04T23:25:50Z;;
-2026-12-06;Game:c19ed4d7-d84e-4bb6-84b4-59ed5a6c4007;2026-12-07T00:00:00Z;zyon-pullin-20010303;Zyon Pullin;minnesota-timberwolves;6.0;12.38;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-04T23:25:50Z;;
-2026-12-10;Game:32a3408f-9ad1-4bc9-ba5b-ffe13e0efe22;2026-12-11T02:00:00Z;khaman-maluach-20060914;Khaman Maluach;phoenix-suns;15.0;22.43;dejounte-murray-19960919;Dejounte Murray;GTD;28.0;0.0;2026-12-04T23:25:50Z;;
-2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;22.0;34.35;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-04T23:25:50Z;;
-2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;1.0;10.05;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-04T23:25:50Z;;
-2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;jonathan-kuminga-20021006;Jonathan Kuminga;minnesota-timberwolves;23.0;30.45;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-04T23:25:50Z;;
+2026-12-06;Game:53698f11-c605-46d2-94a5-c6f790b35f0b;2026-12-06T20:30:00Z;khaman-maluach-20060914;Khaman Maluach;phoenix-suns;16.0;21.23;dejounte-murray-19960919;Dejounte Murray;GTD;28.0;0.0;2026-12-05T01:15:51Z;;
+2026-12-10;Game:32a3408f-9ad1-4bc9-ba5b-ffe13e0efe22;2026-12-11T02:00:00Z;khaman-maluach-20060914;Khaman Maluach;phoenix-suns;16.0;22.43;dejounte-murray-19960919;Dejounte Murray;GTD;28.0;0.0;2026-12-05T01:15:51Z;;
+2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;24.0;34.35;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-05T01:15:51Z;;
+2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;2.0;10.05;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-05T01:15:51Z;;
