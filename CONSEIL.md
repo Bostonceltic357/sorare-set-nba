@@ -1,14 +1,14 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 5 décembre à 19:45** · 29 soirs de match avant la fin du set
+Mis à jour **samedi 5 décembre à 21:37** · 29 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 23 soirs résolus, 801 passages annoncés pour 819 réels · correction appliquée (+0.06 écart-type)
+🎯 Fiabilité des chances : 24 soirs résolus, 821 passages annoncés pour 841 réels · correction appliquée (+0.07 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 49 % | 🟡 attendre | 🟢 4 équipes · 91 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 49 % | 🟡 attendre | 🟠 changer les équipes en jeu · 76 % |
 | 👥 Squad | 179 pts | 180 pts | 169 pts |
 | 🎯 Défi +7 | Jerome · 33 % | Jerome · 33 % | Jerome · 33 % |
 
@@ -20,9 +20,9 @@ Mis à jour **samedi 5 décembre à 19:45** · 29 soirs de match avant la fin du
 | :-- | :-- | --: | --: | --: |
 | William | P2 · 4 libres | 46 | 10,3 € | 8,3 % |
 | Martin | P5 · 1 libre + 1 en jeu | 52 | 25,8 € | 19 % |
-| Marie | P1 · 4 libres | 53 | 32,0 € | 20 % |
+| Marie | P1 · 0 libre + 4 en jeu | 52 | 34,2 € | 20 % |
 
-Marie porte 47 % de l'espérance en euros des comptes.
+Marie porte 49 % de l'espérance en euros des comptes.
 
 ---
 
@@ -173,24 +173,17 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 4 vies libres
+❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
 
-**🟢 Le plan : 4 équipes ce soir**
+**🟠 Change tes équipes en jeu** : 55 % → **76 %** de passer le palier
 
-**91 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+- Refais l'équipe en attente Thompson, George, Spencer, Morant, Jenkins (sans coût) avec les équipes ci-dessous.
 
-Équipe 1 · 54 % · résultat cette nuit
+**🟢 Le plan : 1 équipe ce soir**
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Ausar Thompson ✨ | dim. 01:30 | 3,5 | 37,0 |
-| Paul George | dim. 01:30 | 3 | 33,0 |
-| Cam Spencer ✨ | dim. 04:00 | 3 | 31,2 |
-| Ja Morant | dim. 04:00 | 3 | 30,8 |
-| Daniss Jenkins ✨ | dim. 01:30 | 2,5 | 27,1 |
-| | | **15** | **159,0** |
+**76 %** de passer le palier avec ce plan · plafond 94 % en jouant tout (1 équipe)
 
-Équipe 2 · 75 % · résultat cette nuit
+Équipe 1 · 76 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -199,38 +192,18 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
 | Isaiah Joe | dim. 01:30 | 2,5 | 30,2 |
 | Paul Reed | dim. 01:30 | 2,5 | 28,8 |
-| | | **16** | **174,1** |
+| | | **16** | **174,2** |
 
-Équipe 3 · 9,2 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Toumani Camara | dim. 04:00 | 2,5 | 25,4 |
-| John Collins | dim. 01:30 | 2 | 24,7 |
-| Neemias Queta ✨ | dim. 01:30 | 2,5 | 24,1 |
-| Payton Pritchard | dim. 01:30 | 2 | 23,0 |
-| Taylor Hendricks ✨ | dim. 04:00 | 1,5 | 22,6 |
-| | | **10,5** | **119,8** |
-
-Équipe 4 · 36 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Ausar Thompson ✨ | dim. 01:30 | 3,5 | 35,3 |
-| Cam Spencer ✨ | dim. 04:00 | 3 | 29,7 |
-| Paul Reed | dim. 01:30 | 2,5 | 28,8 |
-| Derrick White ✨ | dim. 01:30 | 2,5 | 26,3 |
-| Duncan Robinson | dim. 01:30 | 2,5 | 26,0 |
-| | | **14** | **146,2** |
+> ⚠️ 4 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 75 % |
+| 1 | 🟢 1 équipe | 76 % |
 | 2 | 🟢 1 équipe | 98 % |
 | 3 | 🟢 2 équipes | 99 % |
-| 4 | 🟢 3 équipes | 99 % |
+| 4 | 🟢 2 équipes | 100 % |
 
 </details>
 
@@ -243,7 +216,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Cedric Coward ✨ | dim. 04:00 | 3,5 | 36,7 |
 | Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
 | Taylor Hendricks ✨ | dim. 04:00 | 1,5 | 22,6 |
-| | | **16** | **168,8** |
+| | | **16** | **169,1** |
 
 ### 🎯 Défi +7 · Ty Jerome
 
@@ -253,13 +226,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kris Murray | 24 | 20,2 | 32 % |
+| Kris Murray | 24 | 20,3 | 33 % |
 | Isaiah Joe | 35 | 30,2 | 31 % |
 | John Collins | 30 | 24,7 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **53 💎**, 19 465 essences, **32,0 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **52 💎**, 19 216 essences, **34,2 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
