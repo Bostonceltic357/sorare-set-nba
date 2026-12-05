@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 5 décembre à 04:00** · 30 soirs de match avant la fin du set
+Mis à jour **samedi 5 décembre à 19:45** · 29 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 23 soirs résolus, 794 passages annoncés pour 812 réels · correction appliquée (+0.06 écart-type)
+🎯 Fiabilité des chances : 23 soirs résolus, 801 passages annoncés pour 819 réels · correction appliquée (+0.06 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 84 % | 🟡 attendre | ⚪ tout est en jeu |
-| 👥 Squad | 180 pts | 181 pts | 169 pts |
-| 🎯 Défi +7 | Murray · 35 % | Murray · 35 % | Murray · 35 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 49 % | 🟡 attendre | 🟢 4 équipes · 91 % |
+| 👥 Squad | 179 pts | 180 pts | 169 pts |
+| 🎯 Défi +7 | Jerome · 33 % | Jerome · 33 % | Jerome · 33 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,74 +18,72 @@ Mis à jour **samedi 5 décembre à 04:00** · 30 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 45 | 9,6 € | 8,6 % |
-| Martin | P5 · 1 libre + 1 en jeu | 51 | 25,9 € | 19 % |
-| Marie | P6 · 0 libre + 1 en jeu | 40 | 46,2 € | 15 % |
+| William | P2 · 4 libres | 46 | 10,3 € | 8,3 % |
+| Martin | P5 · 1 libre + 1 en jeu | 52 | 25,8 € | 19 % |
+| Marie | P1 · 4 libres | 53 | 32,0 € | 20 % |
 
-Marie porte 57 % de l'espérance en euros des comptes.
+Marie porte 47 % de l'espérance en euros des comptes.
 
 ---
 
 ## 👤 William
 
-### 🔥 Hot Streak · palier 1 (150 pts)
+### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
+❤️ 4 vies libres
 
-**🟢 Le plan : 1 équipe ce soir**
+**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
 
-**84 %** de passer le palier avec ce plan · plafond 91 % en jouant tout (1 équipe)
+**49 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (4 équipes)
 
-Équipe 1 · 84 % · résultat cette nuit
+Équipe 1 · 48 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | dim. 04:00 | 4 | 44,2 |
-| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 41,4 |
+| Deni Avdija ✨ | dim. 04:00 | 4 | 43,9 |
+| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 41,2 |
 | Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
 | Paul George ✨ | dim. 01:30 | 3 | 34,6 |
-| Isaiah Joe | dim. 01:30 | 2,5 | 30,3 |
-| | | **16** | **185,8** |
-
-> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+| Isaiah Joe | dim. 01:30 | 2,5 | 30,2 |
+| | | **16** | **185,2** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 84 % |
-| 2 | 🟢 2 équipes | 88 % |
-| 3 | 🟢 2 équipes | 99 % |
-| 4 | 🟢 3 équipes | 99 % |
+| 1 | 🟢 1 équipe | 49 % |
+| 2 | 🟢 1 équipe | 82 % |
+| 3 | 🟢 1 équipe | 90 % |
+| 4 | 🟢 1 équipe | 97 % |
 
 </details>
 
-### 👥 Squad · samedi 5 · 180 pts attendus
+### 👥 Squad · samedi 5 · 179 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | dim. 04:00 | 4 | 44,2 |
-| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 41,4 |
+| Deni Avdija ✨ | dim. 04:00 | 4 | 43,9 |
+| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 41,2 |
 | Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
 | Paul George ✨ | dim. 01:30 | 3 | 34,6 |
-| Isaiah Joe | dim. 01:30 | 2,5 | 30,3 |
-| | | **16** | **179,6** |
+| Isaiah Joe | dim. 01:30 | 2,5 | 30,2 |
+| | | **16** | **178,8** |
 
-### 🎯 Défi +7 · Kris Murray
+### 🎯 Défi +7 · Ty Jerome
 
-**35 %** de réussir · objectif **24 pts** (L10 17) · projeté 20,9 · dim. 04:00 @ Portland Trail Blazers
+**33 %** de réussir · objectif **38 pts** (L10 31) · projeté 33,6 · dim. 04:00 @ Portland Trail Blazers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ty Jerome | 38 | 33,6 | 33 % |
-| Isaiah Joe | 35 | 30,3 | 32 % |
-| John Collins | 30 | 25,3 | 31 % |
+| Kris Murray | 24 | 20,2 | 32 % |
+| Isaiah Joe | 35 | 30,2 | 31 % |
+| John Collins | 30 | 24,7 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 21 768 essences, **9,6 €** espérés · palier 5 : 8,6 %
+📈 D'ici la fin du set : **46 💎**, 21 853 essences, **10,3 €** espérés · palier 5 : 8,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,7 +112,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 3,0 % en jouant tout (1 équipe)
+**< 0,1 %** de passer le palier avec ce plan · plafond 2,9 % en jouant tout (1 équipe)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -122,39 +120,39 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 2,6 % |
+| 1 | 🟡 attendre | 2,2 % |
 | 2 | 🟡 attendre | — |
 | 3 | 🟡 attendre | — |
-| 4 | 🟡 attendre | 3,0 % |
+| 4 | 🟡 attendre | — |
 
 </details>
 
-### 👥 Squad · samedi 5 · 181 pts attendus
+### 👥 Squad · samedi 5 · 180 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | dim. 01:30 | 4,5 | 47,4 |
-| Donovan Clingan | dim. 04:00 | 3,5 | 39,5 |
-| Ja Morant ✨ | dim. 04:00 | 3 | 37,9 |
-| Isaiah Joe ✨ | dim. 01:30 | 2,5 | 31,8 |
-| Paul Reed ✨ | dim. 01:30 | 2,5 | 30,8 |
-| | | **16** | **181,3** |
+| Jayson Tatum ✨ | dim. 01:30 | 4,5 | 47,5 |
+| Donovan Clingan | dim. 04:00 | 3,5 | 39,2 |
+| Ja Morant ✨ | dim. 04:00 | 3 | 36,9 |
+| Isaiah Joe ✨ | dim. 01:30 | 2,5 | 31,7 |
+| Paul Reed ✨ | dim. 01:30 | 2,5 | 30,3 |
+| | | **16** | **179,6** |
 
-### 🎯 Défi +7 · Kris Murray
+### 🎯 Défi +7 · Ty Jerome
 
-**35 %** de réussir · objectif **24 pts** (L10 17) · projeté 20,9 · dim. 04:00 @ Portland Trail Blazers
+**33 %** de réussir · objectif **38 pts** (L10 31) · projeté 33,6 · dim. 04:00 @ Portland Trail Blazers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ty Jerome | 38 | 33,6 | 33 % |
-| Isaiah Joe | 35 | 30,3 | 32 % |
-| John Collins | 30 | 25,3 | 31 % |
+| Kris Murray | 24 | 20,2 | 32 % |
+| Isaiah Joe | 35 | 30,2 | 31 % |
+| John Collins | 30 | 24,7 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **51 💎**, 18 440 essences, **25,9 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **52 💎**, 18 560 essences, **25,8 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -173,38 +171,95 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ## 👤 Marie
 
-### 🔥 Hot Streak · palier 6 (290 pts)
+### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
+❤️ 4 vies libres
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**🟢 Le plan : 4 équipes ce soir**
+
+**91 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+
+Équipe 1 · 54 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Ausar Thompson ✨ | dim. 01:30 | 3,5 | 37,0 |
+| Paul George | dim. 01:30 | 3 | 33,0 |
+| Cam Spencer ✨ | dim. 04:00 | 3 | 31,2 |
+| Ja Morant | dim. 04:00 | 3 | 30,8 |
+| Daniss Jenkins ✨ | dim. 01:30 | 2,5 | 27,1 |
+| | | **15** | **159,0** |
+
+Équipe 2 · 75 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Jayson Tatum | dim. 01:30 | 4,5 | 43,2 |
+| Cedric Coward ✨ | dim. 04:00 | 3,5 | 36,7 |
+| Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
+| Isaiah Joe | dim. 01:30 | 2,5 | 30,2 |
+| Paul Reed | dim. 01:30 | 2,5 | 28,8 |
+| | | **16** | **174,1** |
+
+Équipe 3 · 9,2 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Toumani Camara | dim. 04:00 | 2,5 | 25,4 |
+| John Collins | dim. 01:30 | 2 | 24,7 |
+| Neemias Queta ✨ | dim. 01:30 | 2,5 | 24,1 |
+| Payton Pritchard | dim. 01:30 | 2 | 23,0 |
+| Taylor Hendricks ✨ | dim. 04:00 | 1,5 | 22,6 |
+| | | **10,5** | **119,8** |
+
+Équipe 4 · 36 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Ausar Thompson ✨ | dim. 01:30 | 3,5 | 35,3 |
+| Cam Spencer ✨ | dim. 04:00 | 3 | 29,7 |
+| Paul Reed | dim. 01:30 | 2,5 | 28,8 |
+| Derrick White ✨ | dim. 01:30 | 2,5 | 26,3 |
+| Duncan Robinson | dim. 01:30 | 2,5 | 26,0 |
+| | | **14** | **146,2** |
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🟢 1 équipe | 75 % |
+| 2 | 🟢 1 équipe | 98 % |
+| 3 | 🟢 2 équipes | 99 % |
+| 4 | 🟢 3 équipes | 99 % |
+
+</details>
 
 ### 👥 Squad · samedi 5 · 169 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum | dim. 01:30 | 4,5 | 43,1 |
+| Jayson Tatum | dim. 01:30 | 4,5 | 43,2 |
 | Ausar Thompson ✨ | dim. 01:30 | 3,5 | 37,0 |
-| Cedric Coward ✨ | dim. 04:00 | 3,5 | 36,8 |
+| Cedric Coward ✨ | dim. 04:00 | 3,5 | 36,7 |
 | Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
-| Taylor Hendricks ✨ | dim. 04:00 | 1,5 | 23,1 |
-| | | **16** | **169,5** |
+| Taylor Hendricks ✨ | dim. 04:00 | 1,5 | 22,6 |
+| | | **16** | **168,8** |
 
-### 🎯 Défi +7 · Kris Murray
+### 🎯 Défi +7 · Ty Jerome
 
-**35 %** de réussir · objectif **24 pts** (L10 17) · projeté 20,9 · dim. 04:00 @ Portland Trail Blazers
+**33 %** de réussir · objectif **38 pts** (L10 31) · projeté 33,6 · dim. 04:00 @ Portland Trail Blazers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ty Jerome | 38 | 33,6 | 33 % |
-| Isaiah Joe | 35 | 30,3 | 32 % |
-| John Collins | 30 | 25,3 | 31 % |
+| Kris Murray | 24 | 20,2 | 32 % |
+| Isaiah Joe | 35 | 30,2 | 31 % |
+| John Collins | 30 | 24,7 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 15 043 essences, **46,2 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **53 💎**, 19 465 essences, **32,0 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -224,4 +279,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 3485 cas (240 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 3500 cas (240 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
