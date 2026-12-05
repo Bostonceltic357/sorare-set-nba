@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 5 décembre à 21:37** · 29 soirs de match avant la fin du set
+Mis à jour **samedi 5 décembre à 21:43** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 24 soirs résolus, 821 passages annoncés pour 841 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 5 décembre à 21:37** · 29 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 49 % | 🟡 attendre | 🟠 changer les équipes en jeu · 76 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 49 % | 🟡 attendre | ⏳ garder · 94 % |
 | 👥 Squad | 179 pts | 180 pts | 169 pts |
 | 🎯 Défi +7 | Jerome · 33 % | Jerome · 33 % | Jerome · 33 % |
 
@@ -20,9 +20,9 @@ Mis à jour **samedi 5 décembre à 21:37** · 29 soirs de match avant la fin du
 | :-- | :-- | --: | --: | --: |
 | William | P2 · 4 libres | 46 | 10,3 € | 8,3 % |
 | Martin | P5 · 1 libre + 1 en jeu | 52 | 25,8 € | 19 % |
-| Marie | P1 · 0 libre + 4 en jeu | 52 | 34,2 € | 20 % |
+| Marie | P1 · 0 libre + 4 en jeu | 50 | 29,6 € | 20 % |
 
-Marie porte 49 % de l'espérance en euros des comptes.
+Marie porte 45 % de l'espérance en euros des comptes.
 
 ---
 
@@ -175,35 +175,20 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
 
-**🟠 Change tes équipes en jeu** : 55 % → **76 %** de passer le palier
+**⏳ Le plan : rien de plus ce soir**
 
-- Refais l'équipe en attente Thompson, George, Spencer, Morant, Jenkins (sans coût) avec les équipes ci-dessous.
+**94 %** de passer le palier avec ce plan · plafond 94 % en jouant tout (4 équipes)
 
-**🟢 Le plan : 1 équipe ce soir**
-
-**76 %** de passer le palier avec ce plan · plafond 94 % en jouant tout (1 équipe)
-
-Équipe 1 · 76 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jayson Tatum | dim. 01:30 | 4,5 | 43,2 |
-| Cedric Coward ✨ | dim. 04:00 | 3,5 | 36,7 |
-| Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
-| Isaiah Joe | dim. 01:30 | 2,5 | 30,2 |
-| Paul Reed | dim. 01:30 | 2,5 | 28,8 |
-| | | **16** | **174,2** |
-
-> ⚠️ 4 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+⏳ 4 équipes déjà en jeu gardées : 94 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 76 % |
-| 2 | 🟢 1 équipe | 98 % |
-| 3 | 🟢 2 équipes | 99 % |
-| 4 | 🟢 2 équipes | 100 % |
+| 1 | 🟢 1 équipe | 16 % |
+| 2 | 🟢 1 équipe | 93 % |
+| 3 | 🟢 1 équipe | 99 % |
+| 4 | 🟢 1 équipe | 100 % |
 
 </details>
 
@@ -232,7 +217,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 19 216 essences, **34,2 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **50 💎**, 17 997 essences, **29,6 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
