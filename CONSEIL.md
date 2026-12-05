@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 5 décembre à 02:55** · 30 soirs de match avant la fin du set
+Mis à jour **samedi 5 décembre à 04:00** · 30 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 23 soirs résolus, 794 passages annoncés pour 812 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 5 décembre à 02:55** · 30 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 68 % | 🟡 attendre | ⚪ tout est en jeu |
-| 👥 Squad | 163 pts | 148 pts | 186 pts |
-| 🎯 Défi +7 | Fox · 34 % | Fox · 34 % | Flagg · 35 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 84 % | 🟡 attendre | ⚪ tout est en jeu |
+| 👥 Squad | 180 pts | 181 pts | 169 pts |
+| 🎯 Défi +7 | Murray · 35 % | Murray · 35 % | Murray · 35 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 5 décembre à 02:55** · 30 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 48 | 10,0 € | 8,6 % |
-| Martin | P5 · 1 libre + 1 en jeu | 51 | 28,3 € | 19 % |
-| Marie | P6 · 0 libre + 1 en jeu | 50 | 56,7 € | 21 % |
+| William | P1 · 1 libre + 3 en jeu | 45 | 9,6 € | 8,6 % |
+| Martin | P5 · 1 libre + 1 en jeu | 51 | 25,9 € | 19 % |
+| Marie | P6 · 0 libre + 1 en jeu | 40 | 46,2 € | 15 % |
 
-Marie porte 60 % de l'espérance en euros des comptes.
+Marie porte 57 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,18 +34,18 @@ Marie porte 60 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**68 %** de passer le palier avec ce plan · plafond 91 % en jouant tout (1 équipe)
+**84 %** de passer le palier avec ce plan · plafond 91 % en jouant tout (1 équipe)
 
-Équipe 1 · 68 % · résultat cette nuit
+Équipe 1 · 84 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Kyrie Irving ✨ | sam. 03:30 | 3,5 | 40,7 |
-| Stephon Castle | sam. 03:30 | 4 | 39,2 |
-| Dylan Harper | sam. 03:30 | 3 | 31,0 |
-| Devin Vassell | sam. 03:30 | 3 | 29,0 |
-| P.J. Washington ✨ | sam. 03:30 | 2,5 | 28,4 |
-| | | **16** | **168,4** |
+| Deni Avdija ✨ | dim. 04:00 | 4 | 44,2 |
+| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 41,4 |
+| Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
+| Paul George ✨ | dim. 01:30 | 3 | 34,6 |
+| Isaiah Joe | dim. 01:30 | 2,5 | 30,3 |
+| | | **16** | **185,8** |
 
 > ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -53,39 +53,39 @@ Marie porte 60 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 68 % |
-| 2 | 🔵 2 équipes | 91 % |
-| 3 | 🔵 2 équipes | 96 % |
-| 4 | 🔵 2 équipes | 100 % |
+| 1 | 🟢 1 équipe | 84 % |
+| 2 | 🟢 2 équipes | 88 % |
+| 3 | 🟢 2 équipes | 99 % |
+| 4 | 🟢 3 équipes | 99 % |
 
 </details>
 
-### 👥 Squad · vendredi 4 · 163 pts attendus
+### 👥 Squad · samedi 5 · 180 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Kyrie Irving ✨ | sam. 03:30 | 3,5 | 40,7 |
-| Stephon Castle | sam. 03:30 | 4 | 39,2 |
-| Dylan Harper | sam. 03:30 | 3 | 31,0 |
-| Devin Vassell | sam. 03:30 | 3 | 29,0 |
-| P.J. Washington ✨ | sam. 03:30 | 2,5 | 28,4 |
-| | | **16** | **162,7** |
+| Deni Avdija ✨ | dim. 04:00 | 4 | 44,2 |
+| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 41,4 |
+| Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
+| Paul George ✨ | dim. 01:30 | 3 | 34,6 |
+| Isaiah Joe | dim. 01:30 | 2,5 | 30,3 |
+| | | **16** | **179,6** |
 
-### 🎯 Défi +7 · De'Aaron Fox
+### 🎯 Défi +7 · Kris Murray
 
-**34 %** de réussir · objectif **28 pts** (L10 21) · projeté 24,4 · sam. 03:30 @ Dallas Mavericks
+**35 %** de réussir · objectif **24 pts** (L10 17) · projeté 20,9 · dim. 04:00 @ Portland Trail Blazers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Daniel Gafford | 27 | 22,9 | 30 % |
-| P.J. Washington | 32 | 27,0 | 30 % |
-| Kyrie Irving | 43 | 37,0 | 28 % |
+| Ty Jerome | 38 | 33,6 | 33 % |
+| Isaiah Joe | 35 | 30,3 | 32 % |
+| John Collins | 30 | 25,3 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 23 319 essences, **10,0 €** espérés · palier 5 : 8,6 %
+📈 D'ici la fin du set : **45 💎**, 21 768 essences, **9,6 €** espérés · palier 5 : 8,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,7 +114,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 2,8 % en jouant tout (1 équipe)
+**< 0,1 %** de passer le palier avec ce plan · plafond 3,0 % en jouant tout (1 équipe)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -125,36 +125,36 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | 1 | 🟡 attendre | 2,6 % |
 | 2 | 🟡 attendre | — |
 | 3 | 🟡 attendre | — |
-| 4 | 🟡 attendre | — |
+| 4 | 🟡 attendre | 3,0 % |
 
 </details>
 
-### 👥 Squad · vendredi 4 · 148 pts attendus
+### 👥 Squad · samedi 5 · 181 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Stephon Castle | sam. 03:30 | 4 | 39,2 |
-| Dylan Harper ✨ | sam. 03:30 | 3 | 34,1 |
-| Devin Vassell | sam. 03:30 | 3 | 29,0 |
-| P.J. Washington | sam. 03:30 | 2,5 | 27,0 |
-| De'Aaron Fox | sam. 03:30 | 2 | 24,4 |
-| | | **14,5** | **148,3** |
+| Jayson Tatum ✨ | dim. 01:30 | 4,5 | 47,4 |
+| Donovan Clingan | dim. 04:00 | 3,5 | 39,5 |
+| Ja Morant ✨ | dim. 04:00 | 3 | 37,9 |
+| Isaiah Joe ✨ | dim. 01:30 | 2,5 | 31,8 |
+| Paul Reed ✨ | dim. 01:30 | 2,5 | 30,8 |
+| | | **16** | **181,3** |
 
-### 🎯 Défi +7 · De'Aaron Fox
+### 🎯 Défi +7 · Kris Murray
 
-**34 %** de réussir · objectif **28 pts** (L10 21) · projeté 24,4 · sam. 03:30 @ Dallas Mavericks
+**35 %** de réussir · objectif **24 pts** (L10 17) · projeté 20,9 · dim. 04:00 @ Portland Trail Blazers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Daniel Gafford | 27 | 22,9 | 30 % |
-| P.J. Washington | 32 | 27,0 | 30 % |
-| Morez Johnson Jr. | 21 | 16,0 | 27 % |
+| Ty Jerome | 38 | 33,6 | 33 % |
+| Isaiah Joe | 35 | 30,3 | 32 % |
+| John Collins | 30 | 25,3 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **51 💎**, 18 170 essences, **28,3 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **51 💎**, 18 440 essences, **25,9 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -179,32 +179,32 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · vendredi 4 · 186 pts attendus
+### 👥 Squad · samedi 5 · 169 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | sam. 03:30 | 5 | 65,2 |
-| Cooper Flagg ✨ | sam. 03:30 | 4,5 | 51,7 |
-| De'Aaron Fox ✨ | sam. 03:30 | 2 | 25,6 |
-| Julian Champagnie ✨ | sam. 03:30 | 2,5 | 25,3 |
-| Zaccharie Risacher ✨ | sam. 03:30 | 2 | 24,1 |
-| | | **16** | **185,5** |
+| Jayson Tatum | dim. 01:30 | 4,5 | 43,1 |
+| Ausar Thompson ✨ | dim. 01:30 | 3,5 | 37,0 |
+| Cedric Coward ✨ | dim. 04:00 | 3,5 | 36,8 |
+| Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
+| Taylor Hendricks ✨ | dim. 04:00 | 1,5 | 23,1 |
+| | | **16** | **169,5** |
 
-### 🎯 Défi +7 · Cooper Flagg
+### 🎯 Défi +7 · Kris Murray
 
-**35 %** de réussir · objectif **54 pts** (L10 47) · projeté 49,3 · sam. 03:30 vs San Antonio Spurs
+**35 %** de réussir · objectif **24 pts** (L10 17) · projeté 20,9 · dim. 04:00 @ Portland Trail Blazers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| De'Aaron Fox | 28 | 24,4 | 34 % |
-| Daniel Gafford | 27 | 22,9 | 30 % |
-| Victor Wembanyama | 74 | 65,2 | 28 % |
+| Ty Jerome | 38 | 33,6 | 33 % |
+| Isaiah Joe | 35 | 30,3 | 32 % |
+| John Collins | 30 | 25,3 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 17 406 essences, **56,7 €** espérés · palier 5 : 21 %
+📈 D'ici la fin du set : **40 💎**, 15 043 essences, **46,2 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -224,4 +224,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 3470 cas (238 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 3485 cas (240 absences au match suivant, hors 2.4 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
