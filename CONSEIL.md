@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 21:27** · 29 soirs de match avant la fin du set
+Mis à jour **dimanche 6 décembre à 21:33** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 25 soirs résolus, 829 passages annoncés pour 847 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **dimanche 6 décembre à 21:27** · 29 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 92 % | ⏳ garder · 0,7 % | 🟢 1 équipe · 86 % |
-| 👥 Squad | 196 pts | 199 pts | 193 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 92 % | ⏳ garder · 0,8 % | 🟢 1 équipe · 93 % |
+| 👥 Squad | 196 pts | 200 pts | 193 pts |
 | 🎯 Défi +7 | Filipowski · 46 % | Filipowski · 46 % | Filipowski · 46 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **dimanche 6 décembre à 21:27** · 29 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 1 libre + 2 en jeu | 39 | 6,5 € | 5,5 % |
-| Martin | P5 · 1 libre + 1 en jeu | 37 | 14,9 € | 11 % |
-| Marie | P2 · 2 libres + 2 en jeu | 53 | 29,3 € | 19 % |
+| William | P2 · 1 libre + 2 en jeu | 39 | 7,1 € | 6,1 % |
+| Martin | P5 · 1 libre + 1 en jeu | 46 | 12,8 € | 10 % |
+| Marie | P2 · 1 libre + 3 en jeu | 47 | 18,5 € | 15 % |
 
-Marie porte 58 % de l'espérance en euros des comptes.
+Marie porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -55,8 +55,8 @@ Marie porte 58 % de l'espérance en euros des comptes.
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 45 % |
 | 2 | 🔵 2 équipes | 75 % |
-| 3 | 🔵 3 équipes | 83 % |
-| 4 | 🔵 3 équipes | 93 % |
+| 3 | 🔵 2 équipes | 87 % |
+| 4 | 🔵 3 équipes | 92 % |
 
 </details>
 
@@ -85,7 +85,7 @@ Marie porte 58 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 22 480 essences, **6,5 €** espérés · palier 5 : 5,5 %
+📈 D'ici la fin du set : **39 💎**, 22 532 essences, **7,1 €** espérés · palier 5 : 6,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,31 +114,31 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**0,7 %** de passer le palier avec ce plan · plafond 4,2 % en jouant tout (2 équipes)
+**0,8 %** de passer le palier avec ce plan · plafond 4,3 % en jouant tout (2 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 0,7 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 0,8 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 1,5 % |
+| 1 | 🔵 1 équipe | 1,6 % |
 | 2 | 🟡 attendre | 2,6 % |
 | 3 | 🟡 attendre | 2,6 % |
 | 4 | 🟡 attendre | 2,6 % |
 
 </details>
 
-### 👥 Squad · dimanche 6 · 199 pts attendus
+### 👥 Squad · dimanche 6 · 200 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | lun. 00:00 | 4,5 | 51,8 |
+| Anthony Davis ✨ | lun. 00:00 | 4,5 | 52,6 |
 | Donovan Mitchell ✨ | lun. 00:00 | 4 | 50,1 |
 | Jalen Brunson ✨ | lun. 00:00 | 3,5 | 43,9 |
 | Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
 | Kyle Filipowski | dim. 23:00 | 1 | 21,3 |
-| | | **16** | **199,3** |
+| | | **16** | **200,1** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -149,12 +149,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Darryn Peterson | 37 | 35,3 | 40 % |
-| Nikola Jokić | 58 | 54,7 | 37 % |
+| Nikola Jokić | 58 | 54,8 | 37 % |
 | Bones Hyland | 31 | 28,1 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **37 💎**, 17 065 essences, **14,9 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **46 💎**, 21 439 essences, **12,8 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -175,33 +175,33 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟢 Le plan : 1 équipe ce soir**
 
-**86 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (3 équipes)
+**93 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 66 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 86 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 57 % · résultat cette nuit
+Équipe 1 · 49 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | lun. 01:00 | 5 | 48,3 |
-| Keyonte George | dim. 23:00 | 3 | 37,2 |
-| Darryn Peterson ✨ | dim. 23:00 | 3 | 37,0 |
-| Miles Bridges ✨ | dim. 21:30 | 2,5 | 34,3 |
-| Ajay Mitchell ✨ | lun. 01:00 | 2,5 | 34,1 |
-| | | **16** | **191,0** |
+| Franz Wagner | lun. 00:00 | 4,5 | 45,1 |
+| Tyler Herro ✨ | dim. 23:00 | 3,5 | 38,8 |
+| Walker Kessler | lun. 01:00 | 3 | 36,4 |
+| Ayo Dosunmu ✨ | lun. 01:00 | 3 | 35,3 |
+| Bones Hyland ✨ | lun. 01:00 | 2 | 29,5 |
+| | | **16** | **185,2** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 57 % |
-| 2 | 🔵 2 équipes | 88 % |
-| 3 | 🔵 3 équipes | 94 % |
-| 4 | 🔵 4 équipes | 96 % |
+| 1 | 🟢 1 équipe | 49 % |
+| 2 | 🔵 2 équipes | 84 % |
+| 3 | 🔵 2 équipes | 92 % |
+| 4 | 🔵 3 équipes | 94 % |
 
 </details>
 
@@ -230,7 +230,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **53 💎**, 18 719 essences, **29,3 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **47 💎**, 17 880 essences, **18,5 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
