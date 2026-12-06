@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 03:38** · 29 soirs de match avant la fin du set
+Mis à jour **dimanche 6 décembre à 15:15** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 24 soirs résolus, 821 passages annoncés pour 841 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 6 décembre à 03:38** · 29 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 48 % | 🟡 attendre | ⏳ garder · 94 % |
-| 👥 Squad | 179 pts | 181 pts | 156 pts |
-| 🎯 Défi +7 | Jerome · 33 % | Jerome · 33 % | Jerome · 33 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 48 % | ⏳ garder · 2,5 % | ⏳ garder · 94 % |
+| 👥 Squad | 179 pts | 203 pts | 156 pts |
+| 🎯 Défi +7 | Jerome · 33 % | Filipowski · 46 % | Jerome · 33 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -19,10 +19,10 @@ Mis à jour **dimanche 6 décembre à 03:38** · 29 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P2 · 3 libres + 1 en jeu | 46 | 11,9 € | 8,9 % |
-| Martin | P5 · 1 libre + 1 en jeu | 52 | 30,0 € | 20 % |
+| Martin | P5 · 1 libre + 1 en jeu | 38 | 14,1 € | 11 % |
 | Marie | P1 · 0 libre + 4 en jeu | 50 | 34,0 € | 20 % |
 
-Marie porte 45 % de l'espérance en euros des comptes.
+Marie porte 57 % de l'espérance en euros des comptes.
 
 ---
 
@@ -112,49 +112,49 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
+**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 3,0 % en jouant tout (1 équipe)
+**2,5 %** de passer le palier avec ce plan · plafond 5,8 % en jouant tout (2 équipes)
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+⏳ 1 équipe déjà en jeu gardée : 2,5 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 2,1 % |
-| 2 | 🟡 attendre | — |
-| 3 | 🟡 attendre | — |
-| 4 | 🟡 attendre | 3,0 % |
+| 1 | 🔵 1 équipe | 1,7 % |
+| 2 | 🟡 attendre | 2,5 % |
+| 3 | 🟡 attendre | 2,5 % |
+| 4 | 🟡 attendre | 2,5 % |
 
 </details>
 
-### 👥 Squad · samedi 5 · 181 pts attendus
+### 👥 Squad · dimanche 6 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | dim. 04:00 | 4 | 46,6 |
-| Donovan Clingan | dim. 04:00 | 3,5 | 41,5 |
-| Ja Morant ✨ | dim. 04:00 | 3 | 37,3 |
-| Ty Jerome | dim. 04:00 | 3 | 33,6 |
-| Toumani Camara ✨ | dim. 04:00 | 2,5 | 28,2 |
-| | | **16** | **181,1** |
+| Donovan Mitchell ✨ | lun. 00:00 | 4 | 50,2 |
+| Jalen Brunson ✨ | lun. 00:00 | 3,5 | 44,0 |
+| Miles Bridges ✨ | dim. 21:30 | 2,5 | 38,9 |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
+| Keyonte George | dim. 23:00 | 3 | 37,2 |
+| | | **16** | **202,9** |
 
-### 🎯 Défi +7 · Ty Jerome
+### 🎯 Défi +7 · Kyle Filipowski
 
-**33 %** de réussir · objectif **38 pts** (L10 31) · projeté 33,6 · dim. 04:00 @ Portland Trail Blazers
+**46 %** de réussir · objectif **21 pts** (L10 14) · projeté 21,3 · dim. 23:00 vs Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kris Murray | 24 | 20,3 | 33 % |
-| Donovan Clingan | 46 | 41,5 | 32 % |
-| Taylor Hendricks | 25 | 19,6 | 28 % |
+| Darryn Peterson | 37 | 35,2 | 40 % |
+| Precious Achiuwa | 24 | 21,8 | 39 % |
+| Miles Bridges | 36 | 33,8 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 18 389 essences, **30,0 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **38 💎**, 16 831 essences, **14,1 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -239,4 +239,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 3500 cas (240 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 3530 cas (241 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
