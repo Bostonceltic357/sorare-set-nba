@@ -279,6 +279,7 @@ def sortie_compte(alias: str, tableau: list[dict], cartes: list[dict], joueurs: 
                    "q": [float(x) for x in p["connues"].nuit[i, :, 0]]} for i, s in enumerate(p["soirs"])],
         "nb_soirs_observes": p["nb_soirs_observes"],
         "absence_par_jour": cfg["absence_par_jour"],
+        "calcule_le": lu_le,          # heure du calcul de CE compte (un recalcul d'un seul compte recopie les autres)
     }
     # Opportunités du soir : cartes à 1 ou 1,5 étoile gonflées par l'absence d'un titulaire (forfait ou incertain)
     dans_le_plan = {x["joueur"] for e in ((plan or {}).get("equipes") or []) if e.get("ce_soir") for x in e["cartes"]}
@@ -296,6 +297,15 @@ def _calculer_compte(args: tuple) -> tuple[dict, dict]:
     modele.poser_reglages(reglages)
     sortie, p = sortie_compte(*reste)
     return sortie, {"soirs": p["soirs"], "lineups": p["lineups"], "mixtes": p["mixtes"]}
+
+
+def perime(compte: dict, lu_le: str, matchs: list[dict], lignes: list[dict]) -> bool:
+    """Compte repris d'un passage précédent : à recalculer s'il date d'un autre soir NBA ou si un match a commencé
+    depuis (son plan proposerait des joueurs déjà en jeu ou déjà joués ; bug du 06/12/2026)."""
+    avant = compte.get("calcule_le")
+    if not avant or modele.soir_de(avant) != modele.soir_de(lu_le):
+        return True
+    return any(avant < m["date"] <= lu_le for m in matchs) or any(avant < l["date"] <= lu_le for l in lignes)
 
 
 def etoiles_speciales(cfg: dict, maintenant: datetime) -> list[tuple[str, str, float]]:
@@ -392,7 +402,9 @@ def main() -> int:
     a_calculer, infos = [], {}
     for rang, slug in enumerate(slugs):
         if seul and alias[rang] != seul and alias[rang] in precedent:
-            continue
+            if not perime(precedent[alias[rang]], lu_le, matchs, h["lignes"]):
+                continue
+            print("%s : repris d'un passage périmé (%s), recalculé aussi." % (alias[rang], precedent[alias[rang]].get("calcule_le") or "heure inconnue"))
         etat = lire_etat(c, slug)
         fin_edition = etat["set"]["endDate"]
         cartes = lire_galerie(c, slug, etat["set"]["slug"])
