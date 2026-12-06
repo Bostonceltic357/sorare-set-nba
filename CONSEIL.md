@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 16:09** · 29 soirs de match avant la fin du set
+Mis à jour **dimanche 6 décembre à 19:50** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 25 soirs résolus, 829 passages annoncés pour 847 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 6 décembre à 16:09** · 29 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 48 % | ⏳ garder · 1,3 % | ⏳ garder · 94 % |
-| 👥 Squad | 179 pts | 203 pts | 156 pts |
-| 🎯 Défi +7 | Jerome · 33 % | Filipowski · 46 % | Jerome · 33 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 69 % | ⏳ garder · 0,7 % | 🟢 2 équipes · 93 % |
+| 👥 Squad | 195 pts | 199 pts | 193 pts |
+| 🎯 Défi +7 | Filipowski · 46 % | Filipowski · 46 % | Filipowski · 46 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,9 +18,9 @@ Mis à jour **dimanche 6 décembre à 16:09** · 29 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 3 libres + 1 en jeu | 46 | 11,9 € | 8,9 % |
-| Martin | P5 · 1 libre + 1 en jeu | 38 | 12,7 € | 10 % |
-| Marie | P1 · 0 libre + 4 en jeu | 50 | 34,0 € | 20 % |
+| William | P2 · 3 libres | 45 | 8,3 € | 7,3 % |
+| Martin | P5 · 1 libre + 1 en jeu | 37 | 14,9 € | 11 % |
+| Marie | P2 · 4 libres | 53 | 31,8 € | 21 % |
 
 Marie porte 58 % de l'espérance en euros des comptes.
 
@@ -30,62 +30,60 @@ Marie porte 58 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 3 vies libres
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**48 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (3 équipes)
+**69 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (3 équipes)
 
-Équipe 1 · 48 % · résultat cette nuit
+Équipe 1 · 68 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | dim. 04:00 | 4 | 46,6 |
-| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,6 |
-| Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
-| Cam Spencer ✨ | dim. 04:00 | 3 | 31,2 |
-| Toumani Camara ✨ | dim. 04:00 | 2,5 | 28,2 |
-| | | **16** | **184,8** |
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+| Anthony Davis ✨ | lun. 00:00 | 4,5 | 51,8 |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
+| Keyonte George | dim. 23:00 | 3 | 37,2 |
+| Ace Bailey ✨ | dim. 23:00 | 2,5 | 36,9 |
+| Walker Kessler | lun. 01:00 | 3 | 36,4 |
+| | | **16** | **201,1** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 48 % |
-| 2 | 🔵 1 équipe | 81 % |
-| 3 | 🔵 1 équipe | 92 % |
-| 4 | 🔵 1 équipe | 97 % |
+| 1 | 🟢 1 équipe | 69 % |
+| 2 | 🟢 2 équipes | 78 % |
+| 3 | 🟢 1 équipe | 94 % |
+| 4 | 🟢 1 équipe | 98 % |
 
 </details>
 
-### 👥 Squad · samedi 5 · 179 pts attendus
+### 👥 Squad · dimanche 6 · 195 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | dim. 04:00 | 4 | 46,6 |
-| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,6 |
-| Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
-| Cam Spencer ✨ | dim. 04:00 | 3 | 31,2 |
-| Toumani Camara ✨ | dim. 04:00 | 2,5 | 28,2 |
-| | | **16** | **178,9** |
+| Anthony Davis ✨ | lun. 00:00 | 4,5 | 51,8 |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
+| Keyonte George | dim. 23:00 | 3 | 37,2 |
+| Ace Bailey ✨ | dim. 23:00 | 2,5 | 36,9 |
+| Walker Kessler | lun. 01:00 | 3 | 36,4 |
+| | | **16** | **194,8** |
 
-### 🎯 Défi +7 · Ty Jerome
+### 🎯 Défi +7 · Kyle Filipowski
 
-**33 %** de réussir · objectif **38 pts** (L10 31) · projeté 33,6 · dim. 04:00 @ Portland Trail Blazers
+**46 %** de réussir · objectif **21 pts** (L10 14) · projeté 21,3 · dim. 23:00 vs Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kris Murray | 24 | 20,3 | 33 % |
-| Donovan Clingan | 46 | 41,5 | 32 % |
-| Taylor Hendricks | 25 | 19,6 | 28 % |
+| Darryn Peterson | 37 | 35,3 | 40 % |
+| Bones Hyland | 31 | 28,1 | 37 % |
+| Ousmane Dieng | 23 | 19,3 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **46 💎**, 21 634 essences, **11,9 €** espérés · palier 5 : 8,9 %
+📈 D'ici la fin du set : **45 💎**, 21 621 essences, **8,3 €** espérés · palier 5 : 7,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -112,33 +110,33 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
+**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**1,3 %** de passer le palier avec ce plan · plafond 4,5 % en jouant tout (2 équipes)
+**0,7 %** de passer le palier avec ce plan · plafond 4,2 % en jouant tout (2 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 1,3 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 0,7 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 1,7 % |
-| 2 | 🟡 attendre | 2,4 % |
-| 3 | 🟡 attendre | 2,4 % |
-| 4 | 🟡 attendre | 2,4 % |
+| 1 | 🔵 1 équipe | 1,5 % |
+| 2 | 🟡 attendre | 2,6 % |
+| 3 | 🟡 attendre | 2,6 % |
+| 4 | 🟡 attendre | 2,6 % |
 
 </details>
 
-### 👥 Squad · dimanche 6 · 203 pts attendus
+### 👥 Squad · dimanche 6 · 199 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | lun. 00:00 | 4 | 50,2 |
+| Anthony Davis ✨ | lun. 00:00 | 4,5 | 51,8 |
+| Donovan Mitchell ✨ | lun. 00:00 | 4 | 50,1 |
 | Jalen Brunson ✨ | lun. 00:00 | 3,5 | 43,9 |
-| Miles Bridges ✨ | dim. 21:30 | 2,5 | 38,9 |
-| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,7 |
-| Keyonte George | dim. 23:00 | 3 | 37,2 |
-| | | **16** | **202,6** |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
+| Kyle Filipowski | dim. 23:00 | 1 | 21,3 |
+| | | **16** | **199,3** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -148,13 +146,13 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Darryn Peterson | 37 | 35,2 | 40 % |
-| Precious Achiuwa | 24 | 21,8 | 39 % |
-| Miles Bridges | 36 | 33,8 | 39 % |
+| Darryn Peterson | 37 | 35,3 | 40 % |
+| Nikola Jokić | 58 | 54,7 | 37 % |
+| Bones Hyland | 31 | 28,1 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 17 510 essences, **12,7 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **37 💎**, 17 065 essences, **14,9 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -173,53 +171,75 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ## 👤 Marie
 
-### 🔥 Hot Streak · palier 1 (150 pts)
+### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
+❤️ 4 vies libres
 
-**⏳ Le plan : rien de plus ce soir**
+**🟢 Le plan : 2 équipes ce soir · 1 vie gardée**
 
-**94 %** de passer le palier avec ce plan · plafond 94 % en jouant tout (4 équipes)
+**93 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
 
-⏳ 4 équipes déjà en jeu gardées : 94 % à elles seules, comprises dans le plan.
+Équipe 1 · 66 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Keyonte George ✨ | dim. 23:00 | 3 | 40,9 |
+| Kel'el Ware ✨ | dim. 23:00 | 3 | 40,6 |
+| Jalen Brunson | lun. 00:00 | 3,5 | 39,9 |
+| Darius Acuff Jr. | lun. 03:00 | 3,5 | 39,5 |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
+| | | **16** | **199,7** |
+
+Équipe 2 · 50 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Franz Wagner | lun. 00:00 | 4,5 | 45,0 |
+| Alperen Şengün | dim. 21:30 | 4 | 42,5 |
+| Walker Kessler | lun. 01:00 | 3 | 36,4 |
+| Ace Bailey ✨ | dim. 23:00 | 2,5 | 32,3 |
+| Bones Hyland ✨ | lun. 01:00 | 2 | 29,5 |
+| | | **16** | **185,7** |
+
+Ensuite, si rien n'est passé : lundi 7 → Antetokounmpo, Sharpe, Lendeborg, Siakam, Bassey (60 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 7,9 % |
-| 2 | 🟢 1 équipe | 93 % |
-| 3 | 🟢 1 équipe | 99 % |
-| 4 | 🟢 1 équipe | 100 % |
+| 1 | 🟢 1 équipe | 66 % |
+| 2 | 🔵 2 équipes | 87 % |
+| 3 | 🔵 3 équipes | 93 % |
+| 4 | 🔵 3 équipes | 97 % |
 
 </details>
 
-### 👥 Squad · samedi 5 · 156 pts attendus
+### 👥 Squad · dimanche 6 · 193 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cedric Coward ✨ | dim. 04:00 | 3,5 | 36,7 |
-| Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
-| Cam Spencer ✨ | dim. 04:00 | 3 | 31,2 |
-| Ja Morant | dim. 04:00 | 3 | 31,1 |
-| Toumani Camara | dim. 04:00 | 2,5 | 26,8 |
-| | | **15** | **155,6** |
+| Keyonte George ✨ | dim. 23:00 | 3 | 40,9 |
+| Kel'el Ware ✨ | dim. 23:00 | 3 | 40,6 |
+| Jalen Brunson | lun. 00:00 | 3,5 | 39,9 |
+| Darius Acuff Jr. | lun. 03:00 | 3,5 | 39,5 |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
+| | | **16** | **193,2** |
 
-### 🎯 Défi +7 · Ty Jerome
+### 🎯 Défi +7 · Kyle Filipowski
 
-**33 %** de réussir · objectif **38 pts** (L10 31) · projeté 33,6 · dim. 04:00 @ Portland Trail Blazers
+**46 %** de réussir · objectif **21 pts** (L10 14) · projeté 21,3 · dim. 23:00 vs Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kris Murray | 24 | 20,3 | 33 % |
-| Taylor Hendricks | 25 | 19,6 | 28 % |
-| Micah Potter | 20 | 14,6 | 27 % |
+| Darryn Peterson | 37 | 35,3 | 40 % |
+| Bones Hyland | 31 | 28,1 | 37 % |
+| Ousmane Dieng | 23 | 19,3 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 17 986 essences, **34,0 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **53 💎**, 17 825 essences, **31,8 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
