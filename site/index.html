@@ -236,7 +236,7 @@ details[open] summary::after { transform: rotate(90deg); }
 <script>
 "use strict";
 let D = null, compte = 0, flash = "";
-const etatChoisi = {};          // par compte : {palier, vies} choisis à la main
+let etatChoisi = {};            // par compte : {palier, vies} choisis à la main
 let SAISIES = null;             // équipes enregistrées dans le service, par compte (null : pas encore lues)
 let SERVICE = "inconnu";        // "ok", "absent" (page locale ou service non installé), "refuse"
 
@@ -278,6 +278,7 @@ function carteJeu(c, opts = {}) {
     v.appendChild(im);
   } else v.appendChild(el("div", "sans", initiales(c.nom)));
   const b = bonusPct(c);
+  if (c.capitaine) v.appendChild(el("div", "capitaine", "C"));              // foot : capitaine, +50 %
   k.appendChild(v);
   k.appendChild(el("div", "ed" + (b >= 15 ? " fort" : ""), b > 0 ? "+" + b + " %" : ""));
   if (opts.nom) k.appendChild(el("div", "nom-carte", c.nom));
@@ -305,6 +306,7 @@ async function jetonEcriture() {
   return [...new Uint8Array(bits)].map(x => x.toString(16).padStart(2, "0")).join("");
 }
 async function lireSaisies() {
+  if (SPORT === "foot") return lireSaisiesFoot();
   const jeton = await jetonEcriture();
   if (!jeton) { SERVICE = "absent"; return; }
   try {
@@ -319,12 +321,12 @@ async function enregistrer(c, liste) {
   liste = sansVieillesEquipes(c, liste);       // ménage : les vieilles équipes ne bloquent plus de cartes
   const jeton = await jetonEcriture();
   if (!jeton) throw new Error("mot de passe absent");
-  const r = await fetch("api/equipes?compte=" + encodeURIComponent(c.alias), {
+  const r = await fetch(serviceEquipes() + "?compte=" + encodeURIComponent(c.alias), {
     method: "PUT", headers: { Authorization: "Bearer " + jeton, "content-type": "application/json" }, body: JSON.stringify(liste) });
   if (!r.ok) throw new Error(r.status === 401 ? "mot de passe refusé" : "erreur " + r.status);
   SAISIES = SAISIES || {}; SAISIES[c.alias] = liste;
   const rep = await r.json().catch(() => ({}));
-  if (rep.recalcul) { memo("recalcul", { depuis: Date.now(), avant: calc(c), compte: c.alias }); surveiller(); }
+  if (rep.recalcul) { memo(cleRecalcul(), { depuis: Date.now(), avant: calc(c), compte: c.alias }); surveiller(); }
   else if (rep.raison) avertissementRecalcul = "⚠️ Recalcul automatique non lancé : " + rep.raison + ". L'équipe est bien enregistrée ; elle sera prise en compte au prochain passage.";
 }
 
@@ -332,7 +334,7 @@ async function enregistrer(c, liste) {
 let minuterie = null;
 function bandeauRecalcul() {
   const ancien = document.getElementById("recalcul"); if (ancien) ancien.remove();
-  const r = memo("recalcul"); if (!r || !D) return;
+  const r = memo(cleRecalcul()); if (!r || !D) return;
   const minutes = Math.floor((Date.now() - r.depuis) / 60000);
   const b = el("div", "recalcul"); b.id = "recalcul";
   b.appendChild(el("span", "roue"));
@@ -341,22 +343,23 @@ function bandeauRecalcul() {
 }
 async function surveiller() {
   clearTimeout(minuterie);
-  const r = memo("recalcul"); if (!r) return;
+  const r = memo(cleRecalcul()); if (!r) return;
   if (Date.now() - r.depuis > 12 * 60000) {
-    memo("recalcul", null); bandeauRecalcul(); flash = "⚠️ Le recalcul n'est pas arrivé : il se fera au prochain passage planifié."; afficher(); return;
+    memo(cleRecalcul(), null); bandeauRecalcul(); flash = "⚠️ Le recalcul n'est pas arrivé : il se fera au prochain passage planifié."; afficher(); return;
   }
   bandeauRecalcul();
   try {
     const nouveau = await lireDonnees();
     // Un calcul commencé après l'enregistrement, et non un passage publié entre-temps (qui n'a pas vu l'équipe)
     if (nouveau && Date.parse(nouveau.calcule_le) > r.depuis) {
-      memo("recalcul", null); flash = "✓ Recalcul terminé : conseils et équipes à jour."; SAISIES = null;
-      await demarrer(nouveau); return;
+      memo(cleRecalcul(), null); flash = "✓ Recalcul terminé : conseils et équipes à jour."; SAISIES = null;
+      await (SPORT === "foot" ? demarrerFoot(nouveau) : demarrer(nouveau)); return;
     }
   } catch (e) { /* réseau : on réessaie */ }
   minuterie = setTimeout(surveiller, 20000);
 }
 async function lireDonnees() {
+  if (SPORT === "foot") return lireDonneesFoot();
   const clair = await fetch("donnees.json", { cache: "no-store" });
   if (clair.ok && (clair.headers.get("content-type") || "").includes("json")) return clair.json();
   const rep = await fetch("donnees.chiffrees.json", { cache: "no-store" });
@@ -367,7 +370,7 @@ async function lireDonnees() {
 function listeSaisie(c) {
   if (SAISIES) return SAISIES[c.alias] || [];
   return (c.equipes || []).map(e => ({ id: e.id, le: e.le, saisie: e.saisie, palier: e.palier, cible: e.cible,
-    cartes: e.cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }));
+    cartes: e.cartes.map(x => avecCapitaine({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom }, x)) }));
 }
 const nouvelId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 // `fait(id, ancienne)` : appelé une fois l'équipe enregistrée (la proposition passe alors « en cours »)
@@ -377,7 +380,7 @@ async function ajouterEquipe(c, cartes, le, fait, remplace) {
   const ancienne = remplace ? listeSaisie(c).find(e => e.id === remplace) || null : null;
   const maintenant = new Date().toISOString().replace(/\.\d+Z$/, "Z");
   const liste = listeSaisie(c).filter(e => e.id !== remplace).concat([{ id, le: le || maintenant, saisie: maintenant, palier: st.palier,
-    cible: D.cibles[st.palier], cartes: cartes.map(x => ({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom })) }]);
+    cible: D.cibles[st.palier], cartes: cartes.map(x => avecCapitaine({ joueur: x.joueur, edition: x.edition, bonus: x.bonus, nom: x.nom }, x)) }]);
   try { avertissementRecalcul = ""; await enregistrer(c, liste); flash = avertissementRecalcul || (ancienne ? "✓ Équipe remplacée." : "✓ Équipe en cours."); if (fait) fait(id, ancienne); }
   catch (e) { flash = "⚠️ Enregistrement impossible (" + e.message + ")."; }
   afficher();
@@ -405,7 +408,7 @@ function vueScene(c, z) {
   const t = echec ? (c.tableau || []).map(s => ({ ...s, etat: s.palier === 1 ? "PLAYABLE" : "LOCKED", restantes: 4, en_jeu: 0 })) : (c.tableau || []);
   const courant = t.find(s => s.etat !== "CLAIMED" && s.etat !== "LOCKED");
   const s = el("div", "scene");
-  s.appendChild(el("div", "badge-mode", "🔥 Hot Streak"));
+  s.appendChild(el("div", "badge-mode", SPORT === "foot" ? "⚽ Set Foot" : "🔥 Hot Streak"));
   const cons = el("div", "consigne"); cons.appendChild(document.createTextNode("Compose une équipe qui dépasse les ")); cons.appendChild(el("b", "", "◆ " + D.cibles[st.palier] + " pts")); s.appendChild(cons);
   if (courant && !etatChoisi[c.alias]) {
     const perdues = Math.max(0, (courant.max || 4) - courant.restantes - courant.en_jeu);
@@ -510,7 +513,7 @@ function vueConseil(c, z, mesEquipes) {
   }
   if (!p) {
     b.appendChild(el("div", "action", "Tout est en jeu"));
-    b.appendChild(el("div", "detail", "Aucune vie libre et aucune équipe saisie à changer : rien à faire ce soir."));
+    b.appendChild(el("div", "detail", "Aucune vie libre et aucune équipe saisie à changer : rien à faire " + ICI() + "."));
     z.appendChild(b);
     const q = el("div", "panneau");
     q.appendChild(el("div", "note", "État lu dans Sorare au dernier passage (" + fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(calc(c))) +
@@ -551,19 +554,22 @@ function vueConseil(c, z, mesEquipes) {
   const g = p.vies_gardees;
   let action;
   if (annulerAFaire.length || aFaire.some(x => remplacee(x.i) && ids.has(remplacee(x.i)))) action = "Change tes équipes en jeu";
-  else if (nbFaites && !aFaire.length) action = "C'est fait pour ce soir";
+  else if (nbFaites && !aFaire.length) action = SPORT === "foot" ? "C'est fait" : "C'est fait pour ce soir";
   else if (nbFaites) action = aFaire.length + " équipe" + (aFaire.length > 1 ? "s" : "") + " encore à faire";
-  else if (aFaire.length) action = aFaire.length + " équipe" + (aFaire.length > 1 ? "s" : "") + " ce soir";
+  else if (aFaire.length) action = aFaire.length + " équipe" + (aFaire.length > 1 ? "s" : "") + (SPORT === "foot" ? " à faire" : " ce soir");
   else action = p.nb_en_jeu ? "Garde tes équipes" : "Attendre";
   b.appendChild(el("div", "action", action));
   const derniere = ceSoir.reduce((m, e) => e.fin > m ? e.fin : m, "");
   let detail;
   if (nbFaites) detail = "✓ " + nbFaites + " équipe" + (nbFaites > 1 ? "s" : "") + " en cours" + (aFaire.length ? "" : " · nouveau plan au prochain passage");
-  else if (ceSoir.length) detail = (ceSoir.every(e => e.fin === e.debut) ? "Résultat cette nuit" : "Dernier résultat " + soirLong(derniere)) + (g ? " · " + sVies(g) + " gardée" + (g > 1 ? "s" : "") : "");
-  else detail = p.nb_en_jeu ? "Rien de plus à engager ce soir." : "Aucune équipe ne vaut sa vie ce soir : mieux vaut garder tes vies pour les prochains soirs.";
+  else if (ceSoir.length) detail = (SPORT === "foot" ? "Dernier résultat " + jourResultat(derniere) : ceSoir.every(e => e.fin === e.debut) ? "Résultat cette nuit" : "Dernier résultat " + soirLong(derniere)) + (g ? " · " + sVies(g) + " gardée" + (g > 1 ? "s" : "") : "");
+  else detail = p.nb_en_jeu ? "Rien de plus à engager " + ICI() + "." : SPORT === "foot"
+    ? "Aucune équipe ne vaut sa vie au prochain créneau" + (c.prochain_creneau ? " (" + quand(c.prochain_creneau) + ")" : "") + " : mieux vaut garder tes vies pour les matchs suivants. Le calcul est refait avant chaque créneau."
+    : "Aucune équipe ne vaut sa vie ce soir : mieux vaut garder tes vies pour les prochains soirs.";
   b.appendChild(el("div", "detail", detail));
   const hv = !manuel && aFaire.length && heureVeille([].concat(...aFaire.map(x => ceSoir[x.i].cartes)));
-  if (hv) b.appendChild(el("div", "detail", "🔎 Absences revérifiées vers " + hv + ", 30 min avant le premier match."));
+  if (hv) b.appendChild(el("div", "detail", SPORT === "foot" ? "🔎 Compos officielles revérifiées vers " + hv + ", " + VEILLE_MIN() + " min avant le premier match."
+                                                              : "🔎 Absences revérifiées vers " + hv + ", 30 min avant le premier match."));
   if (!nbFaites && !gardees.length && (ceSoir.length || p.nb_en_jeu)) {
     const ch = el("div", "chance"); ch.appendChild(el("b", "", pct(p.chance))); ch.appendChild(el("span", "", "de passer avec ce plan")); b.appendChild(ch);
   }
@@ -609,7 +615,7 @@ function vueConseil(c, z, mesEquipes) {
   let dernier = ref;
   if (aFaire.length) {
     const t = el("div", "panneau"); const h = el("div", "entete");
-    h.appendChild(el("h2", "", "➕ À faire ce soir dans Sorare"));
+    h.appendChild(el("h2", "", SPORT === "foot" ? "➕ À faire dans Sorare" : "➕ À faire ce soir dans Sorare"));
     h.appendChild(el("span", "info", aFaire.length + " équipe" + (aFaire.length > 1 ? "s" : "")));
     t.appendChild(h);
     t.appendChild(el("div", "note", "Une fois faite dans Sorare, touche « Je l'ai faite » : elle passe en cours."));
@@ -633,7 +639,7 @@ function vueConseil(c, z, mesEquipes) {
       : panneauEquipe(c, p.rapide.equipes[x.i], x.i, p.rapide.equipes.length, palier, { fait: marquer("r" + x.i) })));
     dernier.appendChild(d);
   }
-  const lien = el("a", "lien-texte", "Comment l'assistant décide"); lien.href = "comment.html"; lien.style.display = "inline-block"; dernier.appendChild(lien);
+  if (SPORT !== "foot") { const lien = el("a", "lien-texte", "Comment l'assistant décide"); lien.href = "comment.html"; lien.style.display = "inline-block"; dernier.appendChild(lien); }
   const eng = c.engages || {};
   if (eng.reconnus && eng.reconnus.length) dernier.appendChild(el("div", "note", "🔒 Écartés (engages.yaml) : " + eng.reconnus.join(", ")));
   dernier.appendChild(choixEtat(c, palier, Math.max(1, vies)));
@@ -649,9 +655,11 @@ function panneauTraite(c, texte, lienTexte, action) {
 // `o` : { fait(id, ancienne), remplace : id de l'équipe en attente qu'elle remplacerait, garder() : refuser le remplacement }
 function panneauEquipe(c, l, i, n, palier, o) {
   const q = el("div", "panneau");
-  q.appendChild(el("div", "titre-centre", (n > 1 ? "Équipe " + (i + 1) + " · " : "Équipe · ") + pct(l.q) + " · " + (l.fin === l.debut ? "résultat cette nuit" : "résultat " + soirLong(l.fin))));
+  q.appendChild(el("div", "titre-centre", (n > 1 ? "Équipe " + (i + 1) + " · " : "Équipe · ") + pct(l.q) + " · " + (SPORT === "foot" ? "résultat " + jourResultat(l.fin) : l.fin === l.debut ? "résultat cette nuit" : "résultat " + soirLong(l.fin))));
   q.appendChild(rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }));
-  q.appendChild(barreTotal(l.total, D.cibles[palier], nb(l.total, 0) + " pts", etoiles(l.etoiles) + " / " + (l.etoiles_max || 16) + " · cible " + D.cibles[palier]));
+  q.appendChild(barreTotal(l.total, D.cibles[palier], nb(l.total, 0) + " pts", SPORT === "foot"
+    ? "capitaine " + ((l.cartes.find(x => x.capitaine) || {}).nom || "?").split(" ").slice(-1)[0] + " · cible " + D.cibles[palier]
+    : etoiles(l.etoiles) + " / " + (l.etoiles_max || 16) + " · cible " + D.cibles[palier]));
   // Joueur déjà dans une équipe en jeu : c'est une autre carte de lui (le compte en a plusieurs)
   const enJeu = new Set((c.equipes || []).filter(e => e.etat !== "terminee" && e.id !== o.remplace).flatMap(e => e.cartes.map(x => x.joueur)));
   const doubles = l.cartes.filter(x => enJeu.has(x.joueur)).map(x => x.nom.split(" ").slice(-1)[0]);
@@ -667,12 +675,12 @@ function panneauEquipe(c, l, i, n, palier, o) {
     " par celle-ci (modification gratuite dans Sorare, avant son premier match)."));
   if (SERVICE === "ok") {
     const a = el("div", "actions");
-    const cartes = l.cartes.map(x => ({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom }));
+    const cartes = l.cartes.map(x => avecCapitaine({ joueur: x.joueur, edition: x.edition_brute, bonus: x.bonus_brut, nom: x.nom }, x));
     const oui = el("button", "bouton plein", o.remplace ? "✏️ Remplacer" : "✓ Je l'ai faite");
     oui.onclick = () => ajouterEquipe(c, cartes, null, o.fait, o.remplace);
     a.appendChild(oui);
     if (o.remplace) { const non = el("button", "bouton", "Garder la mienne"); non.onclick = o.garder; a.appendChild(non); }
-    else { const autre = el("button", "bouton", "J'en ai fait une autre"); autre.onclick = () => ouvrirSelection(c, o.fait, null); a.appendChild(autre); }
+    else { const autre = el("button", "bouton", "J'en ai fait une autre"); autre.onclick = () => composer(c, o.fait, null); a.appendChild(autre); }
     q.appendChild(a);
   }
   return q;
@@ -686,10 +694,10 @@ function choixEtat(c, palier, vies) {
   const cv = el("div", "choix vies");
   [1, 2, 3, 4].forEach(x => { const bt = el("button", "", String(x)); bt.setAttribute("aria-pressed", x === vies); bt.onclick = () => choisir(c, palier, x); cv.appendChild(bt); });
   d.appendChild(cv);
-  if (etatChoisi[c.alias]) { const r = el("button", "lien-texte", "Revenir à l'état lu dans Sorare"); r.onclick = () => { delete etatChoisi[c.alias]; memo("etat:" + c.alias, null); afficher(); }; d.appendChild(r); d.open = true; }
+  if (etatChoisi[c.alias]) { const r = el("button", "lien-texte", "Revenir à l'état lu dans Sorare"); r.onclick = () => { delete etatChoisi[c.alias]; memo(cleEtat(c.alias), null); afficher(); }; d.appendChild(r); d.open = true; }
   return d;
 }
-function choisir(c, palier, vies) { etatChoisi[c.alias] = { palier, vies }; memo("etat:" + c.alias, etatChoisi[c.alias]); afficher(); }
+function choisir(c, palier, vies) { etatChoisi[c.alias] = { palier, vies }; memo(cleEtat(c.alias), etatChoisi[c.alias]); afficher(); }
 
 /* ---------- Mes équipes, comme dans le jeu ---------- */
 // Seulement le palier en cours (les équipes d'un palier passé n'existent plus dans Sorare), et pas les vieilles
@@ -698,7 +706,7 @@ function choisir(c, palier, vies) { etatChoisi[c.alias] = { palier, vies }; memo
 function heureVeille(cartes) {
   const d = cartes.map(x => x.date).filter(Boolean).sort()[0];
   if (!d) return null;
-  const t = new Date(Date.parse(d) - 30 * 60000);
+  const t = new Date(Date.parse(d) - VEILLE_MIN() * 60000);
   return t > new Date() ? fmt({ hour: "2-digit", minute: "2-digit" }).format(t) : null;
 }
 // Saisie depuis le dernier calcul (heure de saisie, sinon date d'engagement) : le calcul ne l'a pas encore vue.
@@ -746,7 +754,7 @@ function etatImmediat(c, s) {
   const parJour = c.absence_par_jour || D.absence_par_jour || 0;
   let total = 0; const restants = [];
   const cartes = s.cartes.map(x => {
-    const g = galerie[x.joueur + "|" + x.edition] || {}, b = x.bonus || 1;
+    const g = galerie[x.joueur + "|" + x.edition] || {}, b = (x.bonus || 1) + (x.capitaine ? 0.5 : 0);
     const apres = [s.le, x.apres || ""].sort().pop(), info = suivi[x.joueur] || { j: [], v: [] };
     const joue = info.j.find(m => m[0] > apres);
     if (joue) { total += joue[1] * b; return { ...g, ...x, joue: true, points: joue[1] * b, date: joue[0] }; }
@@ -779,6 +787,8 @@ function vueEquipes(c, z) {
   if (!liste.length) p.appendChild(el("div", "note",
     SERVICE === "ok" ? "Aucune équipe enregistrée. Touche « Je l'ai faite » sous le conseil, ou ajoute la tienne avec tes cartes."
     : SERVICE === "refuse" ? "Mot de passe refusé par le service : recharge la page." : "La saisie des équipes n'est disponible que sur la page en ligne."));
+  if (SPORT === "foot" && c.etat_lu && c.etat_lu.engagees && !liste.length) p.appendChild(el("div", "note",
+    "Le plateau Sorare compte " + c.etat_lu.engagees + " équipe" + (c.etat_lu.engagees > 1 ? "s" : "") + " en jeu : ajoute-" + (c.etat_lu.engagees > 1 ? "les" : "la") + " ici pour la suivre et écarter ses cartes des propositions."));
   const ordre = { en_cours: 0, en_attente: 1, nouvelle: 2, terminee: 3 };
   liste.slice().sort((a, b) => ordre[(suivies[a.id] || { etat: "nouvelle" }).etat] - ordre[(suivies[b.id] || { etat: "nouvelle" }).etat]).forEach(s => {
     // (données de suivi absentes : page publiée par un passage plus ancien que cette fonction)
@@ -834,7 +844,7 @@ function vueEquipes(c, z) {
     if (SERVICE === "ok") { const rt = el("button", "lien-texte", "Retirer cette équipe"); rt.onclick = () => retirerEquipe(c, s.id); bloc.appendChild(rt); }
     p.appendChild(bloc);
   });
-  if (SERVICE === "ok") { const a = el("button", "bouton", "＋ Ajouter une équipe avec mes cartes"); a.style.width = "100%"; a.style.marginTop = "10px"; a.onclick = () => ouvrirSelection(c, null); p.appendChild(a); }
+  if (SERVICE === "ok") { const a = el("button", "bouton", "＋ Ajouter une équipe avec mes cartes"); a.style.width = "100%"; a.style.marginTop = "10px"; a.onclick = () => composer(c, null); p.appendChild(a); }
   z.appendChild(p);
 }
 
@@ -992,19 +1002,22 @@ function vueValeurCartes(c, z) {
 /* ---------- Page ---------- */
 function afficher() {
   barreSports();                                  // NBA | Foot (foot.js)
-  if (SPORT === "foot") return afficherFoot();
+  if (!D) return afficherSansDonnees();
   const ong = document.getElementById("onglets"); ong.replaceChildren();
   D.comptes.forEach((c, i) => {
     const teinte = couleurPlan(planAffiche(c).p);
     const b = el("button"); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", i === compte);
     const pt = el("span", "point"); pt.style.background = "var(--" + { vert: "vert", bleu: "bleu", jaune: "jaune", rouge: "rouge", gris: "pale" }[teinte] + ")"; b.appendChild(pt);
     b.appendChild(document.createTextNode(c.alias));
-    b.onclick = () => { compte = i; memo("onglet", i); afficher(); window.scrollTo({ top: 0 }); };
+    b.onclick = () => { compte = i; memo(SPORT === "foot" ? "onglet-foot" : "onglet", i); afficher(); window.scrollTo({ top: 0 }); };
     ong.appendChild(b);
   });
   const c = D.comptes[compte], z = document.getElementById("vue"); z.replaceChildren();
+  if (c.erreur) { const a = el("div", "alerte"); a.appendChild(el("b", "", "⚠️ Calcul en échec pour ce compte")); a.appendChild(el("div", "", c.erreur)); z.appendChild(a); return; }
   vueScene(c, z); vueConseil(c, z, () => vueEquipes(c, z)); vuePack(c, z); vueSquad(c, z); vueDefi(c, z);
-  const a = el("a", "lien", "Ouvrir Sorare"); a.href = "https://sorare.com/fr/nba"; a.rel = "noopener"; z.appendChild(a);
+  if (SPORT === "foot") z.appendChild(el("div", "note", "Galerie lue " + (c.galerie_lue_le ? fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(c.galerie_lue_le)) : "?") +
+    " · joueurs retenus : titulaires officiels ou au moins 85 % de chances (70 % au-delà de 48 h). L'outil ne pose rien dans Sorare."));
+  const a = el("a", "lien", "Ouvrir Sorare"); a.href = SPORT === "foot" ? "https://sorare.com/fr/football" : "https://sorare.com/fr/nba"; a.rel = "noopener"; z.appendChild(a);
 }
 
 /* ---------- Chargement : données en clair en local, chiffrées en ligne ---------- */
@@ -1028,13 +1041,13 @@ async function demarrer(d) {
   pied.replaceChildren(document.createTextNode("Gemme comptée " + nb(D.valeur_gemme, 2) + " € · risque d'absence " + pct(D.absence_par_jour) + " par jour · l'outil ne soumet rien à Sorare."));
   if (memo("motdepasse")) { const b = el("button", "lien-texte", "Oublier le mot de passe sur cet appareil"); b.onclick = () => { memo("motdepasse", null); location.reload(); }; pied.appendChild(el("br")); pied.appendChild(b); }
   const message = flash;
-  if (SPORT === "foot") await chargerFoot();
   afficher();
   await lireSaisies();
   flash = message;
   afficher();
   bandeauRecalcul();
-  if (memo("recalcul")) surveiller();
+  if (memo(cleRecalcul())) surveiller();
+  if (!premierDemarrage) { premierDemarrage = true; if (memo("sport") === "foot") await allerSport("foot"); }
 }
 function ecranMotDePasse(paquet, message) {
   document.getElementById("maj").textContent = "🔒 protégé";
