@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 21:33** · 29 soirs de match avant la fin du set
+Mis à jour **dimanche 6 décembre à 22:25** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 25 soirs résolus, 829 passages annoncés pour 847 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 6 décembre à 21:33** · 29 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 92 % | ⏳ garder · 0,8 % | 🟢 1 équipe · 93 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 92 % | ⏳ garder · 1,0 % | 🟢 1 équipe · 93 % |
 | 👥 Squad | 196 pts | 200 pts | 193 pts |
 | 🎯 Défi +7 | Filipowski · 46 % | Filipowski · 46 % | Filipowski · 46 % |
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 6 décembre à 21:33** · 29 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 1 libre + 2 en jeu | 39 | 7,1 € | 6,1 % |
-| Martin | P5 · 1 libre + 1 en jeu | 46 | 12,8 € | 10 % |
-| Marie | P2 · 1 libre + 3 en jeu | 47 | 18,5 € | 15 % |
+| William | P2 · 1 libre + 2 en jeu | 39 | 7,3 € | 6,0 % |
+| Martin | P5 · 1 libre + 1 en jeu | 45 | 14,4 € | 10 % |
+| Marie | P2 · 1 libre + 3 en jeu | 47 | 22,8 € | 16 % |
 
-Marie porte 48 % de l'espérance en euros des comptes.
+Marie porte 51 % de l'espérance en euros des comptes.
 
 ---
 
@@ -46,14 +46,14 @@ Marie porte 48 % de l'espérance en euros des comptes.
 | Franz Wagner | lun. 00:00 | 4,5 | 45,1 |
 | Tyler Herro ✨ | dim. 23:00 | 3,5 | 38,8 |
 | Bones Hyland | lun. 01:00 | 2 | 28,1 |
-| Kyle Filipowski ✨ | dim. 23:00 | 1 | 22,3 |
+| Kyle Filipowski ✨ | dim. 23:00 | 1 | 22,4 |
 | | | **16** | **182,3** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 45 % |
+| 1 | 🟢 1 équipe | 46 % |
 | 2 | 🔵 2 équipes | 75 % |
 | 3 | 🔵 2 équipes | 87 % |
 | 4 | 🔵 3 équipes | 92 % |
@@ -69,7 +69,7 @@ Marie porte 48 % de l'espérance en euros des comptes.
 | Keyonte George | dim. 23:00 | 3 | 37,2 |
 | Ace Bailey ✨ | dim. 23:00 | 2,5 | 36,9 |
 | Walker Kessler | lun. 01:00 | 3 | 36,4 |
-| | | **16** | **195,6** |
+| | | **16** | **195,7** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -80,12 +80,12 @@ Marie porte 48 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Darryn Peterson | 37 | 35,3 | 40 % |
-| Luke Kennard | 20 | 17,8 | 37 % |
 | Bones Hyland | 31 | 28,1 | 37 % |
+| Ousmane Dieng | 23 | 19,3 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 22 532 essences, **7,1 €** espérés · palier 5 : 6,1 %
+📈 D'ici la fin du set : **39 💎**, 22 666 essences, **7,3 €** espérés · palier 5 : 6,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,9 +114,9 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**0,8 %** de passer le palier avec ce plan · plafond 4,3 % en jouant tout (2 équipes)
+**1,0 %** de passer le palier avec ce plan · plafond 4,4 % en jouant tout (2 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 0,8 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 1,0 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -138,7 +138,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Jalen Brunson ✨ | lun. 00:00 | 3,5 | 43,9 |
 | Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
 | Kyle Filipowski | dim. 23:00 | 1 | 21,3 |
-| | | **16** | **200,1** |
+| | | **16** | **200,2** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -149,12 +149,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Darryn Peterson | 37 | 35,3 | 40 % |
-| Nikola Jokić | 58 | 54,8 | 37 % |
+| Nikola Jokić | 58 | 54,7 | 37 % |
 | Bones Hyland | 31 | 28,1 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **46 💎**, 21 439 essences, **12,8 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **45 💎**, 20 935 essences, **14,4 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -192,16 +192,16 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Walker Kessler | lun. 01:00 | 3 | 36,4 |
 | Ayo Dosunmu ✨ | lun. 01:00 | 3 | 35,3 |
 | Bones Hyland ✨ | lun. 01:00 | 2 | 29,5 |
-| | | **16** | **185,2** |
+| | | **16** | **185,1** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 49 % |
-| 2 | 🔵 2 équipes | 84 % |
-| 3 | 🔵 2 équipes | 92 % |
-| 4 | 🔵 3 équipes | 94 % |
+| 2 | 🔵 2 équipes | 82 % |
+| 3 | 🔵 3 équipes | 91 % |
+| 4 | 🔵 4 équipes | 93 % |
 
 </details>
 
@@ -209,12 +209,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Keyonte George ✨ | dim. 23:00 | 3 | 40,9 |
+| Keyonte George ✨ | dim. 23:00 | 3 | 41,0 |
 | Kel'el Ware ✨ | dim. 23:00 | 3 | 40,6 |
 | Jalen Brunson | lun. 00:00 | 3,5 | 39,9 |
-| Darius Acuff Jr. | lun. 03:00 | 3,5 | 39,5 |
+| Darius Acuff Jr. | lun. 03:00 | 3,5 | 39,4 |
 | Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
-| | | **16** | **193,2** |
+| | | **16** | **193,3** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -230,7 +230,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 17 880 essences, **18,5 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **47 💎**, 17 683 essences, **22,8 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
