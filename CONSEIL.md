@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 16:04** · 29 soirs de match avant la fin du set
+Mis à jour **dimanche 6 décembre à 16:09** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 25 soirs résolus, 829 passages annoncés pour 847 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 6 décembre à 16:04** · 29 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 48 % | 🟡 attendre | ⏳ garder · 94 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 48 % | ⏳ garder · 1,3 % | ⏳ garder · 94 % |
 | 👥 Squad | 179 pts | 203 pts | 156 pts |
 | 🎯 Défi +7 | Jerome · 33 % | Filipowski · 46 % | Jerome · 33 % |
 
@@ -19,10 +19,10 @@ Mis à jour **dimanche 6 décembre à 16:04** · 29 soirs de match avant la fin 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P2 · 3 libres + 1 en jeu | 46 | 11,9 € | 8,9 % |
-| Martin | P5 · 1 libre + 1 en jeu | 50 | 26,8 € | 18 % |
+| Martin | P5 · 1 libre + 1 en jeu | 38 | 12,7 € | 10 % |
 | Marie | P1 · 0 libre + 4 en jeu | 50 | 34,0 € | 20 % |
 
-Marie porte 47 % de l'espérance en euros des comptes.
+Marie porte 58 % de l'espérance en euros des comptes.
 
 ---
 
@@ -114,18 +114,18 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 3,3 % en jouant tout (1 équipe)
+**1,3 %** de passer le palier avec ce plan · plafond 4,5 % en jouant tout (2 équipes)
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+⏳ 1 équipe déjà en jeu gardée : 1,3 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 2,4 % |
-| 2 | 🟡 attendre | 3,3 % |
-| 3 | 🟡 attendre | 3,3 % |
-| 4 | 🟡 attendre | 3,3 % |
+| 1 | 🔵 1 équipe | 1,7 % |
+| 2 | 🟡 attendre | 2,4 % |
+| 3 | 🟡 attendre | 2,4 % |
+| 4 | 🟡 attendre | 2,4 % |
 
 </details>
 
@@ -134,11 +134,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Donovan Mitchell ✨ | lun. 00:00 | 4 | 50,2 |
-| Jalen Brunson ✨ | lun. 00:00 | 3,5 | 44,0 |
+| Jalen Brunson ✨ | lun. 00:00 | 3,5 | 43,9 |
 | Miles Bridges ✨ | dim. 21:30 | 2,5 | 38,9 |
-| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,7 |
 | Keyonte George | dim. 23:00 | 3 | 37,2 |
-| | | **16** | **202,8** |
+| | | **16** | **202,6** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -154,7 +154,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 18 049 essences, **26,8 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **38 💎**, 17 510 essences, **12,7 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
