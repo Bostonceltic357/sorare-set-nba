@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 20:17** · 29 soirs de match avant la fin du set
+Mis à jour **dimanche 6 décembre à 20:24** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 25 soirs résolus, 829 passages annoncés pour 847 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **dimanche 6 décembre à 20:17** · 29 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 69 % | ⏳ garder · 0,7 % | 🟢 1 équipe · 86 % |
-| 👥 Squad | 195 pts | 199 pts | 193 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 84 % | ⏳ garder · 0,7 % | 🟢 1 équipe · 86 % |
+| 👥 Squad | 196 pts | 199 pts | 193 pts |
 | 🎯 Défi +7 | Filipowski · 46 % | Filipowski · 46 % | Filipowski · 46 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **dimanche 6 décembre à 20:17** · 29 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 3 libres | 45 | 8,3 € | 7,3 % |
+| William | P2 · 2 libres + 1 en jeu | 41 | 6,5 € | 5,5 % |
 | Martin | P5 · 1 libre + 1 en jeu | 37 | 14,9 € | 11 % |
 | Marie | P2 · 2 libres + 2 en jeu | 53 | 29,3 € | 19 % |
 
-Marie porte 56 % de l'espérance en euros des comptes.
+Marie porte 58 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,44 +30,46 @@ Marie porte 56 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 3 vies libres
+❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**69 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (3 équipes)
+**84 %** de passer le palier avec ce plan · plafond 96 % en jouant tout (3 équipes)
 
-Équipe 1 · 68 % · résultat cette nuit
+⏳ 1 équipe déjà en jeu gardée : 66 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 53 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | lun. 00:00 | 4,5 | 51,8 |
-| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
+| Donovan Mitchell | lun. 00:00 | 4 | 41,7 |
+| Darius Acuff Jr. | lun. 03:00 | 3,5 | 39,5 |
 | Keyonte George | dim. 23:00 | 3 | 37,2 |
-| Ace Bailey ✨ | dim. 23:00 | 2,5 | 36,9 |
-| Walker Kessler | lun. 01:00 | 3 | 36,4 |
-| | | **16** | **201,1** |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 37,0 |
+| Isaiah Hartenstein ✨ | lun. 01:00 | 2,5 | 32,5 |
+| | | **16** | **188,0** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 69 % |
-| 2 | 🟢 2 équipes | 78 % |
-| 3 | 🟢 1 équipe | 94 % |
-| 4 | 🟢 1 équipe | 98 % |
+| 1 | 🟢 1 équipe | 53 % |
+| 2 | 🟢 2 équipes | 74 % |
+| 3 | 🟢 2 équipes | 89 % |
+| 4 | 🟢 3 équipes | 93 % |
 
 </details>
 
-### 👥 Squad · dimanche 6 · 195 pts attendus
+### 👥 Squad · dimanche 6 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | lun. 00:00 | 4,5 | 51,8 |
+| Anthony Davis ✨ | lun. 00:00 | 4,5 | 52,6 |
 | Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
 | Keyonte George | dim. 23:00 | 3 | 37,2 |
 | Ace Bailey ✨ | dim. 23:00 | 2,5 | 36,9 |
 | Walker Kessler | lun. 01:00 | 3 | 36,4 |
-| | | **16** | **194,8** |
+| | | **16** | **195,5** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -83,7 +85,7 @@ Marie porte 56 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 21 621 essences, **8,3 €** espérés · palier 5 : 7,3 %
+📈 D'ici la fin du set : **41 💎**, 23 570 essences, **6,5 €** espérés · palier 5 : 5,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
