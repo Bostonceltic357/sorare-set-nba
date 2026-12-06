@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 00:55** · 29 soirs de match avant la fin du set
+Mis à jour **dimanche 6 décembre à 01:29** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 24 soirs résolus, 821 passages annoncés pour 841 réels · correction appliquée (+0.07 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 6 décembre à 00:55** · 29 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 3 libres + 1 en jeu | 47 | 11,4 € | 9,4 % |
-| Martin | P5 · 1 libre + 1 en jeu | 52 | 28,2 € | 19 % |
-| Marie | P1 · 0 libre + 4 en jeu | 50 | 33,5 € | 20 % |
+| William | P2 · 3 libres + 1 en jeu | 47 | 11,0 € | 8,6 % |
+| Martin | P5 · 1 libre + 1 en jeu | 52 | 27,8 € | 19 % |
+| Marie | P1 · 0 libre + 4 en jeu | 50 | 30,9 € | 20 % |
 
-Marie porte 46 % de l'espérance en euros des comptes.
+Marie porte 44 % de l'espérance en euros des comptes.
 
 ---
 
@@ -85,7 +85,7 @@ Marie porte 46 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 21 405 essences, **11,4 €** espérés · palier 5 : 9,4 %
+📈 D'ici la fin du set : **47 💎**, 21 782 essences, **11,0 €** espérés · palier 5 : 8,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -154,7 +154,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 18 552 essences, **28,2 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **52 💎**, 18 575 essences, **27,8 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -219,7 +219,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 18 170 essences, **33,5 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **50 💎**, 17 955 essences, **30,9 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
