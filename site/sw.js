@@ -1,7 +1,7 @@
 // Réseau d'abord, copie locale en secours : la page reste lisible hors connexion avec le dernier calcul chargé.
 // Les fichiers de données (en clair en local, chiffrés en ligne) sont mis en cache au premier chargement réussi.
-const CACHE = "set-nba-v44";
-const FICHIERS = ["./", "index.html", "comment.html", "manifest.webmanifest", "icone-192.png", "icone-512.png"];
+const CACHE = "set-nba-v45";
+const FICHIERS = ["./", "index.html", "foot.js", "comment.html", "manifest.webmanifest", "icone-192.png", "icone-512.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE)

@@ -23,7 +23,7 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 RACINE = os.path.dirname(os.path.abspath(__file__))
 ITERATIONS = 600_000
-FICHIERS_PAGE = ["index.html", "comment.html", "sw.js", "manifest.webmanifest", "icone-192.png", "icone-512.png"]
+FICHIERS_PAGE = ["index.html", "foot.js", "comment.html", "sw.js", "manifest.webmanifest", "icone-192.png", "icone-512.png"]
 SORTIE_CHIFFREE = "donnees.chiffrees.json"
 
 

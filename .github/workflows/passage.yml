@@ -68,6 +68,7 @@ jobs:
         env:
           PAGE_MOT_DE_PASSE: ${{ secrets.PAGE_MOT_DE_PASSE }}
           JETON_RELANCE: ${{ secrets.JETON_RELANCE }}   # nom libre : GitHub refuse les secrets en GITHUB_…
+          JETON_RELANCE_FOOT: ${{ secrets.JETON_RELANCE_FOOT }}   # onglet Foot : relance du dépôt sorare-set-foot
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: PROJET=set-nba-l14r8b bash publier.sh

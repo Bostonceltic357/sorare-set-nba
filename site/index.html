@@ -232,6 +232,7 @@ details[open] summary::after { transform: rotate(90deg); }
   <div id="vue"></div>
   <div class="pied" id="pied"></div>
 </main>
+<script src="foot.js"></script>
 <script>
 "use strict";
 let D = null, compte = 0, flash = "";
@@ -258,6 +259,8 @@ function memo(cle, val) {
   catch (e) { /* stockage indisponible : la page marche sans */ }
   return null;
 }
+// Heure du calcul de CE compte : un recalcul d'un seul compte recopie les autres tels quels (bug du 06/12/2026)
+const calc = c => c.calcule_le || D.calcule_le;
 function etat(c) {
   const lu = c.etat_lu ? { palier: c.etat_lu.palier, vies: Math.max(1, c.etat_lu.vies) } : { palier: 1, vies: 4 };
   return etatChoisi[c.alias] || lu;
@@ -321,7 +324,7 @@ async function enregistrer(c, liste) {
   if (!r.ok) throw new Error(r.status === 401 ? "mot de passe refusé" : "erreur " + r.status);
   SAISIES = SAISIES || {}; SAISIES[c.alias] = liste;
   const rep = await r.json().catch(() => ({}));
-  if (rep.recalcul) { memo("recalcul", { depuis: Date.now(), avant: D.calcule_le, compte: c.alias }); surveiller(); }
+  if (rep.recalcul) { memo("recalcul", { depuis: Date.now(), avant: calc(c), compte: c.alias }); surveiller(); }
   else if (rep.raison) avertissementRecalcul = "⚠️ Recalcul automatique non lancé : " + rep.raison + ". L'équipe est bien enregistrée ; elle sera prise en compte au prochain passage.";
 }
 
@@ -496,7 +499,7 @@ function vueConseil(c, z, mesEquipes) {
     fmt({ weekday: "long", day: "numeric", month: "long" }).format(new Date(special.au + "T12:00:00Z")) + " : le plan en profite, puis revient à 16."));
   const { p, manuel, palier, vies } = planAffiche(c);
   const b = el("div", "conseil " + couleurPlan(p));
-  b.appendChild(el("div", "sur", manuel ? "Le plan · état choisi à la main" : "Le plan · état Sorare de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le))));
+  b.appendChild(el("div", "sur", manuel ? "Le plan · état choisi à la main" : "Le plan · état Sorare de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(calc(c)))));
   if (!p && manuel) {
     b.appendChild(el("div", "action", "Palier non calculé"));
     b.appendChild(el("div", "detail", "Seul le palier lu dans Sorare est calculé. Reviens à l'état lu, ou attends le prochain passage."));
@@ -510,7 +513,7 @@ function vueConseil(c, z, mesEquipes) {
     b.appendChild(el("div", "detail", "Aucune vie libre et aucune équipe saisie à changer : rien à faire ce soir."));
     z.appendChild(b);
     const q = el("div", "panneau");
-    q.appendChild(el("div", "note", "État lu dans Sorare au dernier passage (" + fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le)) +
+    q.appendChild(el("div", "note", "État lu dans Sorare au dernier passage (" + fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(calc(c))) +
       "). Si tu as annulé une équipe ou perdu une vie depuis, indique tes vies libres ici :"));
     const d = choixEtat(c, palier, Math.max(1, vies)); d.open = true; q.appendChild(d); z.appendChild(q);
     mesEquipes();
@@ -525,12 +528,12 @@ function vueConseil(c, z, mesEquipes) {
   // Suivi des propositions depuis ce calcul (remis à zéro par le calcul suivant), clés « p<i> » (plan) et « r<i> » (option rapide) :
   // - faites : clé -> { id de l'équipe enregistrée, équipe remplacée } ; une équipe enregistrée avec les mêmes cartes compte aussi
   // - gardees : propositions de remplacement refusées et équipes à annuler que le joueur garde
-  const cleFaites = "faites2:" + c.alias + ":" + D.calcule_le, cleGardees = "gardees:" + c.alias + ":" + D.calcule_le;
+  const cleFaites = "faites2:" + c.alias + ":" + calc(c), cleGardees = "gardees:" + c.alias + ":" + calc(c);
   const faitesMemo = memo(cleFaites) || {}, gardees = memo(cleGardees) || [];
   const marquer = cle => (id, ancienne) => memo(cleFaites, { ...(memo(cleFaites) || {}), [cle]: { id, ancienne } });
   const basculer = (cles, oui) => () => { cles = [].concat(cles).filter(Boolean); const g2 = (memo(cleGardees) || []).filter(k => !cles.includes(k)); memo(cleGardees, oui ? g2.concat(cles) : g2); afficher(); };
   const cleCartes = cs => cs.map(x => x.joueur + "|" + (x.edition_brute !== undefined ? x.edition_brute : x.edition)).sort().join(",");
-  const recentes = liste.filter(s => s.le > D.calcule_le);
+  const recentes = liste.filter(s => recente(c, s));
   const faite = (cle, l) => {
     const m = faitesMemo[cle];
     if (m && ids.has(m.id)) return m;
@@ -700,12 +703,12 @@ function heureVeille(cartes) {
 }
 // Saisie depuis le dernier calcul (heure de saisie, sinon date d'engagement) : le calcul ne l'a pas encore vue.
 // Une équipe engagée hier et saisie aujourd'hui compte ainsi comme nouvelle (bug du 04/12/2026 : elle disparaissait).
-const recente = s => (s.saisie || s.le) > D.calcule_le;
+const recente = (c, s) => (s.saisie || s.le) > calc(c);
 function equipesVisibles(c) {
   const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
   const palierCourant = etat(c).palier;
   // Palier en cours seulement : une équipe d'un autre palier (franchi, ou quitté après 4 échecs) n'existe plus
-  return listeSaisie(c).filter(s => (!s.palier || s.palier === palierCourant) && (suivies[s.id] || recente(s)));
+  return listeSaisie(c).filter(s => (!s.palier || s.palier === palierCourant) && (suivies[s.id] || recente(c, s)));
 }
 // Équipes dont les cartes sont vraiment bloquées : visibles, et en jeu (ou enregistrées depuis le dernier calcul)
 function equipesBloquantes(c) {
@@ -717,7 +720,7 @@ function sansVieillesEquipes(c, liste) {
   const suivies = {}; (c.equipes || []).forEach(e => suivies[e.id] = e);
   const palierLu = (c.etat_lu || {}).palier;
   // une équipe enregistrée depuis le dernier calcul est toujours gardée (le calcul ne l'a pas encore vue)
-  return liste.filter(s => recente(s) || ((!s.palier || !palierLu || s.palier === palierLu) && suivies[s.id]));
+  return liste.filter(s => recente(c, s) || ((!s.palier || !palierLu || s.palier === palierLu) && suivies[s.id]));
 }
 // Équipe saisie depuis le dernier calcul : son état tout de suite, avec les données de la page (même règle que le
 // calcul : chaque carte compte sur le premier match de son joueur après l'engagement). Le recalcul le remplace.
@@ -763,7 +766,7 @@ function vueEquipes(c, z) {
   const liste = equipesVisibles(c);
   const { p: plan, manuel } = planAffiche(c);
   const verdict = id => {
-    if (manuel || !plan || !(plan.en_jeu || []).includes(id) || (memo("gardees:" + c.alias + ":" + D.calcule_le) || []).includes(id)) return null;
+    if (manuel || !plan || !(plan.en_jeu || []).includes(id) || (memo("gardees:" + c.alias + ":" + calc(c)) || []).includes(id)) return null;
     if ((plan.annuler || []).includes(id)) return ["annuler", "✖ À annuler : ses cartes servent mieux dans une nouvelle équipe (la vie reste perdue)"];
     if ((plan.refaire || []).includes(id)) return ["modifier", "✏️ Le plan propose de la remplacer : choisis « Remplacer » ou « Garder la mienne » plus bas"];
     return ["garder", "✓ À garder telle quelle"];
@@ -801,7 +804,7 @@ function vueEquipes(c, z) {
       if (!im.termine) { const g = el("span"); g.appendChild(document.createTextNode("Chance de passer ≈ ")); g.appendChild(el("b", "", pct(im.q))); sl.appendChild(g); }
       sl.appendChild(el("span", "", "palier " + (s.palier || "?") + " · engagée " + quand(s.le)));
       bloc.appendChild(sl);
-      bloc.appendChild(el("div", "note", "Calculé à l'instant avec les données de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(D.calcule_le)) +
+      bloc.appendChild(el("div", "note", "Calculé à l'instant avec les données de " + fmt({ hour: "2-digit", minute: "2-digit" }).format(new Date(calc(c))) +
         " : un match fini depuis reste « en jeu » jusqu'au recalcul, qui donne le calcul complet."));
     }
     // Blessure ou absence annoncée d'un joueur pas encore joué : à voir avant que l'équipe ne se fige
@@ -862,22 +865,24 @@ function ouvrirSelection(c, fait, remplace) {
   [0, 3, 4].forEach(n => { const b = filtreBouton(n ? n + " ★ et +" : "Toutes", () => { mini = n; niveaux.forEach(x => x.setAttribute("aria-pressed", x === b)); }); niveaux.push(b); });
   niveaux[0].setAttribute("aria-pressed", true);
   v.appendChild(f);
-  // Jour où l'équipe a été engagée dans Sorare : chaque carte compte sur le premier match de son joueur après
-  let engagee = null;      // null : maintenant ; sinon un nombre de jours en arrière (8 h du matin, heure de Paris)
-  const jours = el("div", "filtres"); jours.appendChild(el("span", "compteur", "Engagée :"));
+  // Nuit NBA pour laquelle l'équipe a été engagée : chaque carte compte sur le premier match de son joueur après
+  // l'engagement, placé à 13 h (heure de Paris) le jour où commence la nuit : après les matchs de la nuit d'avant,
+  // avant le premier de celle-ci (bug du 06/12/2026 : « hier » à 8 h ratait les matchs de 1 h du matin).
+  let engagee = null;      // null : maintenant ; sinon le soir NBA choisi (AAAA-MM-JJ)
+  const jours = el("div", "filtres"); jours.appendChild(el("span", "compteur", "Engagée pour :"));
   const boutonsJour = [];
-  [[null, "maintenant"], [1, "hier"], [2, "avant-hier"], [3, "il y a 3 j"], [4, "il y a 4 j"]].forEach(([n, txt]) => {
+  const soirActuel = soirDe(new Date().toISOString());
+  const decaler = (j, n) => new Date(Date.parse(j + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+  const nomJour = j => fmt({ weekday: "short", day: "numeric" }).format(new Date(j + "T12:00:00Z"));
+  const choix = [[null, "maintenant"]];
+  for (let n = 0; n <= 4; n++) { const j = decaler(soirActuel, -n); choix.push([j, "nuit " + nomJour(j) + " → " + nomJour(decaler(j, 1))]); }
+  choix.forEach(([n, txt]) => {
     const b = el("button", "", txt); b.setAttribute("aria-pressed", n === null);
     b.onclick = () => { engagee = n; boutonsJour.forEach(x => x.setAttribute("aria-pressed", x === b)); dessiner(); };
     boutonsJour.push(b); jours.appendChild(b);
   });
   v.appendChild(jours);
-  const dateEngagement = () => {
-    if (engagee === null) return null;
-    const d = new Date(Date.now() - engagee * 864e5);
-    const jour = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
-    return jour + "T07:00:00Z";      // 8 h à Paris (heure d'hiver) : les matchs du soir de ce jour comptent
-  };
+  const dateEngagement = () => engagee === null ? null : engagee + "T12:00:00Z";      // 13 h à Paris (heure d'hiver)
   const grille = el("div", "grille"); v.appendChild(grille);
   const bas = el("div", "bas"); const annuler = el("button", "bouton", "Annuler"); const valider = el("button", "bouton plein", "Enregistrer l'équipe");
   bas.appendChild(annuler); bas.appendChild(valider); v.appendChild(bas);
@@ -986,6 +991,8 @@ function vueValeurCartes(c, z) {
 
 /* ---------- Page ---------- */
 function afficher() {
+  barreSports();                                  // NBA | Foot (foot.js)
+  if (SPORT === "foot") return afficherFoot();
   const ong = document.getElementById("onglets"); ong.replaceChildren();
   D.comptes.forEach((c, i) => {
     const teinte = couleurPlan(planAffiche(c).p);
@@ -1010,7 +1017,8 @@ async function dechiffrer(paquet, motDePasse) {
 }
 async function demarrer(d) {
   D = d;
-  const quandCalc = new Date(D.calcule_le), age = (Date.now() - quandCalc) / 36e5;
+  // le compte calculé le plus anciennement : un compte recopié d'un vieux passage doit se voir
+  const quandCalc = new Date(Math.min(...D.comptes.map(c => Date.parse(c.calcule_le || D.calcule_le)))), age = (Date.now() - quandCalc) / 36e5;
   const m = document.getElementById("maj");
   m.textContent = (age > 12 ? "⚠️ " : "") + "maj " + fmt({ weekday: "short", hour: "2-digit", minute: "2-digit" }).format(quandCalc);
   m.classList.toggle("vieux", age > 12);
@@ -1020,6 +1028,7 @@ async function demarrer(d) {
   pied.replaceChildren(document.createTextNode("Gemme comptée " + nb(D.valeur_gemme, 2) + " € · risque d'absence " + pct(D.absence_par_jour) + " par jour · l'outil ne soumet rien à Sorare."));
   if (memo("motdepasse")) { const b = el("button", "lien-texte", "Oublier le mot de passe sur cet appareil"); b.onclick = () => { memo("motdepasse", null); location.reload(); }; pied.appendChild(el("br")); pied.appendChild(b); }
   const message = flash;
+  if (SPORT === "foot") await chargerFoot();
   afficher();
   await lireSaisies();
   flash = message;

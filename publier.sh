@@ -78,6 +78,11 @@ if [ -n "$ID" ]; then
     secret_page GITHUB_JETON "$JETON_RELANCE"
     echo "Recalcul après enregistrement : activé."
   fi
+  # Onglet Foot : jeton du dépôt sorare-set-foot (droit « Actions : écriture » sur ce seul dépôt)
+  if [ -n "${JETON_RELANCE_FOOT:-}" ]; then
+    secret_page GITHUB_JETON_FOOT "$JETON_RELANCE_FOOT"
+    echo "Recalcul foot après enregistrement : activé."
+  fi
 else
   echo "::warning::Stockage KV indisponible (droit « Workers KV Storage : Edit » manquant sur le jeton ?) : page publiée sans la saisie des équipes."
 fi
@@ -104,6 +109,9 @@ if [ -n "$ID" ] && [ -f donnees/veilles.json ]; then
     if sortie_worker=$($WR deploy --config worker/wrangler.toml 2>&1); then
       printf '%s' "$JETON_RELANCE" | $WR secret put GITHUB_JETON --config worker/wrangler.toml >/dev/null 2>&1 \
         && echo "Robot de veille : actif." || echo "::warning::Robot de veille installé sans son jeton GitHub."
+      if [ -n "${JETON_RELANCE_FOOT:-}" ]; then
+        printf '%s' "$JETON_RELANCE_FOOT" | $WR secret put GITHUB_JETON_FOOT --config worker/wrangler.toml >/dev/null 2>&1           && echo "Veille foot : active." || echo "::warning::Robot de veille installé sans le jeton foot."
+      fi
     else
       echo "::warning::Robot de veille non installé. Réponse de Cloudflare : $(echo "$sortie_worker" | grep -iE "error|erreur|authentication|permission|code" | head -3 | tr '
 ' ' ')"
