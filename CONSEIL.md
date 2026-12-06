@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 19:50** · 29 soirs de match avant la fin du set
+Mis à jour **dimanche 6 décembre à 20:17** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 25 soirs résolus, 829 passages annoncés pour 847 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 6 décembre à 19:50** · 29 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 69 % | ⏳ garder · 0,7 % | 🟢 2 équipes · 93 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 69 % | ⏳ garder · 0,7 % | 🟢 1 équipe · 86 % |
 | 👥 Squad | 195 pts | 199 pts | 193 pts |
 | 🎯 Défi +7 | Filipowski · 46 % | Filipowski · 46 % | Filipowski · 46 % |
 
@@ -20,9 +20,9 @@ Mis à jour **dimanche 6 décembre à 19:50** · 29 soirs de match avant la fin 
 | :-- | :-- | --: | --: | --: |
 | William | P2 · 3 libres | 45 | 8,3 € | 7,3 % |
 | Martin | P5 · 1 libre + 1 en jeu | 37 | 14,9 € | 11 % |
-| Marie | P2 · 4 libres | 53 | 31,8 € | 21 % |
+| Marie | P2 · 2 libres + 2 en jeu | 53 | 29,3 € | 19 % |
 
-Marie porte 58 % de l'espérance en euros des comptes.
+Marie porte 56 % de l'espérance en euros des comptes.
 
 ---
 
@@ -173,44 +173,33 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 2 équipes ce soir · 1 vie gardée**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**93 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
+**86 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (3 équipes)
 
-Équipe 1 · 66 % · résultat cette nuit
+⏳ 1 équipe déjà en jeu gardée : 66 % à elles seules, comprises dans le plan.
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Keyonte George ✨ | dim. 23:00 | 3 | 40,9 |
-| Kel'el Ware ✨ | dim. 23:00 | 3 | 40,6 |
-| Jalen Brunson | lun. 00:00 | 3,5 | 39,9 |
-| Darius Acuff Jr. | lun. 03:00 | 3,5 | 39,5 |
-| Darryn Peterson ✨ | dim. 23:00 | 3 | 38,8 |
-| | | **16** | **199,7** |
-
-Équipe 2 · 50 % · résultat cette nuit
+Équipe 1 · 57 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Franz Wagner | lun. 00:00 | 4,5 | 45,0 |
-| Alperen Şengün | dim. 21:30 | 4 | 42,5 |
-| Walker Kessler | lun. 01:00 | 3 | 36,4 |
-| Ace Bailey ✨ | dim. 23:00 | 2,5 | 32,3 |
-| Bones Hyland ✨ | lun. 01:00 | 2 | 29,5 |
-| | | **16** | **185,7** |
-
-Ensuite, si rien n'est passé : lundi 7 → Antetokounmpo, Sharpe, Lendeborg, Siakam, Bassey (60 %).
+| Shai Gilgeous-Alexander | lun. 01:00 | 5 | 48,3 |
+| Keyonte George | dim. 23:00 | 3 | 37,2 |
+| Darryn Peterson ✨ | dim. 23:00 | 3 | 37,0 |
+| Miles Bridges ✨ | dim. 21:30 | 2,5 | 34,3 |
+| Ajay Mitchell ✨ | lun. 01:00 | 2,5 | 34,1 |
+| | | **16** | **191,0** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 66 % |
-| 2 | 🔵 2 équipes | 87 % |
-| 3 | 🔵 3 équipes | 93 % |
-| 4 | 🔵 3 équipes | 97 % |
+| 1 | 🟢 1 équipe | 57 % |
+| 2 | 🔵 2 équipes | 88 % |
+| 3 | 🔵 3 équipes | 94 % |
+| 4 | 🔵 4 équipes | 96 % |
 
 </details>
 
@@ -239,7 +228,7 @@ Ensuite, si rien n'est passé : lundi 7 → Antetokounmpo, Sharpe, Lendeborg, Si
 
 </details>
 
-📈 D'ici la fin du set : **53 💎**, 17 825 essences, **31,8 €** espérés · palier 5 : 21 %
+📈 D'ici la fin du set : **53 💎**, 18 719 essences, **29,3 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
