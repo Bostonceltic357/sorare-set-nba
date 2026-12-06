@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 01:29** · 29 soirs de match avant la fin du set
+Mis à jour **dimanche 6 décembre à 03:38** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 24 soirs résolus, 821 passages annoncés pour 841 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **dimanche 6 décembre à 01:29** · 29 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 55 % | 🟡 attendre | ⏳ garder · 94 % |
-| 👥 Squad | 184 pts | 184 pts | 169 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 48 % | 🟡 attendre | ⏳ garder · 94 % |
+| 👥 Squad | 179 pts | 181 pts | 156 pts |
 | 🎯 Défi +7 | Jerome · 33 % | Jerome · 33 % | Jerome · 33 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **dimanche 6 décembre à 01:29** · 29 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 3 libres + 1 en jeu | 47 | 11,0 € | 8,6 % |
-| Martin | P5 · 1 libre + 1 en jeu | 52 | 27,8 € | 19 % |
-| Marie | P1 · 0 libre + 4 en jeu | 50 | 30,9 € | 20 % |
+| William | P2 · 3 libres + 1 en jeu | 46 | 11,9 € | 8,9 % |
+| Martin | P5 · 1 libre + 1 en jeu | 52 | 30,0 € | 20 % |
+| Marie | P1 · 0 libre + 4 en jeu | 50 | 34,0 € | 20 % |
 
-Marie porte 44 % de l'espérance en euros des comptes.
+Marie porte 45 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,18 +34,18 @@ Marie porte 44 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**55 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (3 équipes)
+**48 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (3 équipes)
 
-Équipe 1 · 55 % · résultat cette nuit
+Équipe 1 · 48 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Deni Avdija ✨ | dim. 04:00 | 4 | 46,6 |
 | Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,6 |
 | Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
-| Paul George ✨ | dim. 01:30 | 3 | 34,5 |
-| Isaiah Joe | dim. 01:30 | 2,5 | 30,1 |
-| | | **16** | **190,1** |
+| Cam Spencer ✨ | dim. 04:00 | 3 | 31,2 |
+| Toumani Camara ✨ | dim. 04:00 | 2,5 | 28,2 |
+| | | **16** | **184,8** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -53,23 +53,23 @@ Marie porte 44 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 55 % |
-| 2 | 🟢 1 équipe | 85 % |
-| 3 | 🟢 1 équipe | 92 % |
-| 4 | 🟢 1 équipe | 96 % |
+| 1 | 🟢 1 équipe | 48 % |
+| 2 | 🔵 1 équipe | 81 % |
+| 3 | 🔵 1 équipe | 92 % |
+| 4 | 🔵 1 équipe | 97 % |
 
 </details>
 
-### 👥 Squad · samedi 5 · 184 pts attendus
+### 👥 Squad · samedi 5 · 179 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Deni Avdija ✨ | dim. 04:00 | 4 | 46,6 |
 | Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,6 |
 | Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
-| Paul George ✨ | dim. 01:30 | 3 | 34,5 |
-| Isaiah Joe | dim. 01:30 | 2,5 | 30,1 |
-| | | **16** | **183,9** |
+| Cam Spencer ✨ | dim. 04:00 | 3 | 31,2 |
+| Toumani Camara ✨ | dim. 04:00 | 2,5 | 28,2 |
+| | | **16** | **178,9** |
 
 ### 🎯 Défi +7 · Ty Jerome
 
@@ -81,11 +81,11 @@ Marie porte 44 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Kris Murray | 24 | 20,3 | 33 % |
 | Donovan Clingan | 46 | 41,5 | 32 % |
-| Isaiah Joe | 35 | 30,1 | 31 % |
+| Taylor Hendricks | 25 | 19,6 | 28 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 21 782 essences, **11,0 €** espérés · palier 5 : 8,6 %
+📈 D'ici la fin du set : **46 💎**, 21 634 essences, **11,9 €** espérés · palier 5 : 8,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -129,7 +129,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-### 👥 Squad · samedi 5 · 184 pts attendus
+### 👥 Squad · samedi 5 · 181 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -137,8 +137,8 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Donovan Clingan | dim. 04:00 | 3,5 | 41,5 |
 | Ja Morant ✨ | dim. 04:00 | 3 | 37,3 |
 | Ty Jerome | dim. 04:00 | 3 | 33,6 |
-| Isaiah Joe ✨ | dim. 01:30 | 2,5 | 31,6 |
-| | | **16** | **184,5** |
+| Toumani Camara ✨ | dim. 04:00 | 2,5 | 28,2 |
+| | | **16** | **181,1** |
 
 ### 🎯 Défi +7 · Ty Jerome
 
@@ -150,11 +150,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | --: | --: | --: |
 | Kris Murray | 24 | 20,3 | 33 % |
 | Donovan Clingan | 46 | 41,5 | 32 % |
-| Isaiah Joe | 35 | 30,1 | 31 % |
+| Taylor Hendricks | 25 | 19,6 | 28 % |
 
 </details>
 
-📈 D'ici la fin du set : **52 💎**, 18 575 essences, **27,8 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **52 💎**, 18 389 essences, **30,0 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -187,23 +187,23 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 17 % |
-| 2 | 🟢 1 équipe | 94 % |
+| 1 | 🟢 1 équipe | 7,9 % |
+| 2 | 🟢 1 équipe | 93 % |
 | 3 | 🟢 1 équipe | 99 % |
 | 4 | 🟢 1 équipe | 100 % |
 
 </details>
 
-### 👥 Squad · samedi 5 · 169 pts attendus
+### 👥 Squad · samedi 5 · 156 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum | dim. 01:30 | 4,5 | 43,1 |
-| Ausar Thompson ✨ | dim. 01:30 | 3,5 | 36,9 |
 | Cedric Coward ✨ | dim. 04:00 | 3,5 | 36,7 |
 | Ty Jerome ✨ | dim. 04:00 | 3 | 35,3 |
-| Taylor Hendricks ✨ | dim. 04:00 | 1,5 | 22,6 |
-| | | **16** | **168,9** |
+| Cam Spencer ✨ | dim. 04:00 | 3 | 31,2 |
+| Ja Morant | dim. 04:00 | 3 | 31,1 |
+| Toumani Camara | dim. 04:00 | 2,5 | 26,8 |
+| | | **15** | **155,6** |
 
 ### 🎯 Défi +7 · Ty Jerome
 
@@ -214,12 +214,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Kris Murray | 24 | 20,3 | 33 % |
-| Isaiah Joe | 35 | 30,1 | 31 % |
-| John Collins | 30 | 24,6 | 29 % |
+| Taylor Hendricks | 25 | 19,6 | 28 % |
+| Micah Potter | 20 | 14,6 | 27 % |
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 17 955 essences, **30,9 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **50 💎**, 17 986 essences, **34,0 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
