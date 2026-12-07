@@ -23,7 +23,9 @@ let fMessage = "";
 .visuel .poste { position: absolute; top: 4px; right: 4px; padding: 1px 5px; border-radius: 6px; background: rgba(0,0,0,.6); color: #fff; font-size: 10px; font-weight: 800; }
 .choix-capitaine { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0; align-items: center; }
 .choix-capitaine button { min-height: 30px; padding: 0 8px; border: 1px solid rgba(255,255,255,.15); border-radius: 8px; background: transparent; color: var(--doux); font-weight: 700; }
-.choix-capitaine button[aria-pressed="true"] { background: #f5c542; color: #1a1400; border-color: #f5c542; }`;
+.choix-capitaine button[aria-pressed="true"] { background: #f5c542; color: #1a1400; border-color: #f5c542; }
+.suite { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.08); }
+.titre-suite { font-weight: 700; font-size: 14px; margin-bottom: 6px; }`;
   document.head.appendChild(s);
 })();
 

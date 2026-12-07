@@ -630,7 +630,27 @@ function vueConseil(c, z, mesEquipes) {
     else q = panneauEquipe(c, l, x.i, ceSoir.length, palier, { fait: marquer("p" + x.i), remplace: rem && ids.has(rem) ? rem : null, garder: basculer(["p" + x.i, rem], true) });
     z.appendChild(q); dernier = q;
   });
-  // Équipes des soirs suivants : intentions recalculées à chaque passage, non affichées (elles apparaîtront le soir venu).
+  // NBA : équipes des soirs suivants non affichées (elles apparaîtront le soir venu). Foot : les matchs sont espacés,
+  // on montre la suite que le moteur jouerait sur les créneaux connus (si ça rate, si ça passe).
+  if (SPORT === "foot" && (p.suite || []).length) {
+    const t = el("div", "panneau"); const h = el("div", "entete");
+    h.appendChild(el("h2", "", "📅 Et ensuite")); t.appendChild(h);
+    t.appendChild(el("div", "note", "Ce que le plan jouerait sur les prochains matchs connus. Rien à faire maintenant : le calcul est refait avant chaque créneau, avec les compos officielles."));
+    p.suite.forEach(s => {
+      const titre = s.si === "attente" ? "Première équipe prévue · " + quand(s.creneau)
+        : s.si === "passe" ? "Si ça passe → palier " + s.palier + " (◆ " + D.cibles[s.palier] + ") · " + quand(s.creneau)
+        : "Si ça rate (" + sVies(s.vies) + ") → " + quand(s.creneau);
+      const bloc = el("div", "suite");
+      bloc.appendChild(el("div", "titre-suite", titre + " · " + pct(s.chance) + (s.equipes.length > 1 ? " · " + s.equipes.length + " équipes" : "")));
+      s.equipes.forEach(l => {
+        bloc.appendChild(rangeeCartes(l.cartes.map(x => ({ ...x, joue: false })), { projete: true }));
+        bloc.appendChild(barreTotal(l.total, D.cibles[s.palier], nb(l.total, 0) + " pts",
+          "capitaine " + ((l.cartes.find(x => x.capitaine) || {}).nom || "?").split(" ").slice(-1)[0] + " · " + pct(l.q)));
+      });
+      t.appendChild(bloc);
+    });
+    z.appendChild(t); dernier = t;
+  }
   if (p.rapide && !planEntame) {
     const d = el("details"); d.appendChild(el("summary", "", "⚡ Option rapide : " + pct(p.rapide.chance) + ", tout résolu cette nuit"));
     if (rapideChoisi) d.open = true;
