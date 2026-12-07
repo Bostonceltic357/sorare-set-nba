@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 6 décembre à 23:47** · 29 soirs de match avant la fin du set
+Mis à jour **lundi 7 décembre à 01:33** · 29 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 25 soirs résolus, 829 passages annoncés pour 847 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 6 décembre à 23:47** · 29 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 91 % | ⏳ garder · 0,9 % | 🟢 1 équipe · 92 % |
-| 👥 Squad | 186 pts | 196 pts | 183 pts |
-| 🎯 Défi +7 | Hyland · 37 % | Jokić · 37 % | Hyland · 37 % |
+| 🔥 Hot Streak | ⏳ garder · 98 % | ⏳ garder · < 0,1 % | ⏳ garder · 93 % |
+| 👥 Squad | 155 pts | 171 pts | 152 pts |
+| 🎯 Défi +7 | Jr. · 34 % | Jokić · 37 % | Jr. · 34 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 6 décembre à 23:47** · 29 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 1 libre + 2 en jeu | 39 | 6,5 € | 5,5 % |
-| Martin | P5 · 1 libre + 1 en jeu | 47 | 16,0 € | 11 % |
-| Marie | P2 · 1 libre + 3 en jeu | 47 | 23,6 € | 15 % |
+| William | P2 · 1 libre + 2 en jeu | 37 | 5,6 € | 5,0 % |
+| Martin | P5 · 1 libre + 1 en jeu | 38 | 13,3 € | 11 % |
+| Marie | P2 · 1 libre + 3 en jeu | 45 | 18,1 € | 13 % |
 
-Marie porte 51 % de l'espérance en euros des comptes.
+Marie porte 49 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,60 +32,49 @@ Marie porte 51 % de l'espérance en euros des comptes.
 
 ❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**91 %** de passer le palier avec ce plan · plafond 95 % en jouant tout (3 équipes)
+**98 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 85 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 42 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Karl-Anthony Towns | lun. 00:00 | 5 | 47,9 |
-| Franz Wagner | lun. 00:00 | 4,5 | 45,1 |
-| Ajay Mitchell | lun. 01:00 | 2,5 | 31,0 |
-| Bones Hyland | lun. 01:00 | 2 | 28,1 |
-| Terrence Shannon Jr. ✨ | lun. 01:00 | 2 | 27,7 |
-| | | **16** | **179,9** |
+⏳ 2 équipes déjà en jeu gardées : 98 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 41 % |
-| 2 | 🟢 1 équipe | 77 % |
-| 3 | 🟢 2 équipes | 84 % |
-| 4 | 🟢 2 équipes | 93 % |
+| 1 | 🟡 attendre | 60 % |
+| 2 | 🟡 attendre | 78 % |
+| 3 | 🟡 attendre | 88 % |
+| 4 | 🟡 attendre | 95 % |
 
 </details>
 
-### 👥 Squad · dimanche 6 · 186 pts attendus
+### 👥 Squad · dimanche 6 · 155 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | lun. 00:00 | 4,5 | 52,7 |
 | Darius Acuff Jr. | lun. 03:00 | 3,5 | 39,5 |
-| Walker Kessler | lun. 01:00 | 3 | 36,4 |
-| Isaiah Hartenstein ✨ | lun. 01:00 | 2,5 | 32,5 |
-| Ajay Mitchell | lun. 01:00 | 2,5 | 31,0 |
-| | | **16** | **186,5** |
+| Domantas Sabonis ✨ | lun. 03:00 | 3,5 | 35,7 |
+| Christian Braun | lun. 03:00 | 3 | 29,6 |
+| Cameron Johnson ✨ | lun. 03:00 | 2,5 | 28,9 |
+| De'Andre Hunter ✨ | lun. 03:00 | 2,5 | 27,1 |
+| | | **15** | **155,3** |
 
-### 🎯 Défi +7 · Bones Hyland
+### 🎯 Défi +7 · Darius Acuff Jr.
 
-**37 %** de réussir · objectif **31 pts** (L10 24) · projeté 28,1 · lun. 01:00 vs LA Clippers
+**34 %** de réussir · objectif **43 pts** (L10 36) · projeté 39,5 · lun. 03:00 @ Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jonathan Kuminga | 33 | 29,9 | 35 % |
-| Ajay Mitchell | 34 | 31,0 | 34 % |
-| Darius Acuff Jr. | 43 | 39,5 | 34 % |
+| Marvin Bagley III | 20 | 16,3 | 32 % |
+| Precious Achiuwa | 24 | 18,3 | 30 % |
+| DeMar DeRozan | 20 | 14,3 | 28 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 22 466 essences, **6,5 €** espérés · palier 5 : 5,5 %
+📈 D'ici la fin du set : **37 💎**, 19 431 essences, **5,6 €** espérés · palier 5 : 5,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,47 +103,47 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**0,9 %** de passer le palier avec ce plan · plafond 5,6 % en jouant tout (2 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 4,9 % en jouant tout (2 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 0,9 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : < 0,1 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 2,8 % |
-| 2 | 🟡 attendre | 6,2 % |
-| 3 | 🟡 attendre | 6,2 % |
-| 4 | 🟡 attendre | 6,2 % |
+| 1 | 🟡 attendre | 3,8 % |
+| 2 | 🟡 attendre | 6,3 % |
+| 3 | 🟡 attendre | 6,3 % |
+| 4 | 🟡 attendre | 6,3 % |
 
 </details>
 
-### 👥 Squad · dimanche 6 · 196 pts attendus
+### 👥 Squad · dimanche 6 · 171 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | lun. 00:00 | 4,5 | 52,7 |
-| Donovan Mitchell ✨ | lun. 00:00 | 4 | 50,1 |
-| Jalen Brunson ✨ | lun. 00:00 | 3,5 | 43,8 |
-| Bones Hyland | lun. 01:00 | 2 | 28,1 |
-| Terrence Shannon Jr. ✨ | lun. 01:00 | 2 | 27,7 |
-| | | **16** | **196,3** |
+| Nikola Jokić | lun. 03:00 | 5 | 54,8 |
+| Jamal Murray | lun. 03:00 | 4,5 | 45,2 |
+| Aaron Gordon ✨ | lun. 03:00 | 2 | 27,4 |
+| Cameron Johnson ✨ | lun. 03:00 | 2,5 | 26,4 |
+| Keegan Murray | lun. 03:00 | 2 | 23,3 |
+| | | **16** | **171,1** |
 
 ### 🎯 Défi +7 · Nikola Jokić
 
-**37 %** de réussir · objectif **58 pts** (L10 51) · projeté 54,7 · lun. 03:00 vs Sacramento Kings
+**37 %** de réussir · objectif **58 pts** (L10 51) · projeté 54,8 · lun. 03:00 vs Sacramento Kings
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Bones Hyland | 31 | 28,1 | 37 % |
-| Jonathan Kuminga | 33 | 29,9 | 35 % |
-| Ajay Mitchell | 34 | 31,0 | 34 % |
+| Marvin Bagley III | 20 | 16,3 | 32 % |
+| Precious Achiuwa | 24 | 18,3 | 30 % |
+| Jamal Murray | 52 | 45,2 | 28 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 21 562 essences, **16,0 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **38 💎**, 16 889 essences, **13,3 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -177,60 +166,49 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**92 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (3 équipes)
+**93 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 86 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 47 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Franz Wagner | lun. 00:00 | 4,5 | 45,1 |
-| James Harden ✨ | lun. 00:00 | 3,5 | 37,2 |
-| Walker Kessler | lun. 01:00 | 3 | 36,4 |
-| Ayo Dosunmu ✨ | lun. 01:00 | 3 | 35,3 |
-| Bones Hyland ✨ | lun. 01:00 | 2 | 29,5 |
-| | | **16** | **183,5** |
+⏳ 2 équipes déjà en jeu gardées : 93 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 47 % |
-| 2 | 🔵 2 équipes | 81 % |
-| 3 | 🔵 2 équipes | 89 % |
-| 4 | 🔵 2 équipes | 96 % |
+| 1 | 🟡 attendre | 60 % |
+| 2 | 🟡 attendre | 83 % |
+| 3 | 🟡 attendre | 94 % |
+| 4 | 🟡 attendre | 95 % |
 
 </details>
 
-### 👥 Squad · dimanche 6 · 183 pts attendus
+### 👥 Squad · dimanche 6 · 152 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | lun. 01:00 | 5 | 48,3 |
-| Jalen Brunson | lun. 00:00 | 3,5 | 39,9 |
-| Walker Kessler | lun. 01:00 | 3 | 36,4 |
-| Ajay Mitchell ✨ | lun. 01:00 | 2,5 | 34,1 |
-| Bones Hyland ✨ | lun. 01:00 | 2 | 29,5 |
-| | | **16** | **182,9** |
+| Darius Acuff Jr. | lun. 03:00 | 3,5 | 39,5 |
+| Domantas Sabonis | lun. 03:00 | 3,5 | 34,0 |
+| Christian Braun | lun. 03:00 | 3 | 29,6 |
+| Aaron Gordon ✨ | lun. 03:00 | 2 | 27,4 |
+| De'Andre Hunter ✨ | lun. 03:00 | 2,5 | 27,1 |
+| | | **14,5** | **152,0** |
 
-### 🎯 Défi +7 · Bones Hyland
+### 🎯 Défi +7 · Darius Acuff Jr.
 
-**37 %** de réussir · objectif **31 pts** (L10 24) · projeté 28,1 · lun. 01:00 vs LA Clippers
+**34 %** de réussir · objectif **43 pts** (L10 36) · projeté 39,5 · lun. 03:00 @ Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ajay Mitchell | 34 | 31,0 | 34 % |
-| Darius Acuff Jr. | 43 | 39,5 | 34 % |
-| Ayo Dosunmu | 38 | 33,6 | 34 % |
+| Marvin Bagley III | 20 | 16,3 | 32 % |
+| Precious Achiuwa | 24 | 18,3 | 30 % |
+| DeMar DeRozan | 20 | 14,3 | 28 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 17 778 essences, **23,6 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **45 💎**, 16 421 essences, **18,1 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -250,4 +228,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 3530 cas (241 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 3550 cas (241 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
