@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 7 décembre à 18:54** · 28 soirs de match avant la fin du set
+Mis à jour **mardi 8 décembre à 00:25** · 28 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 26 soirs résolus, 881 passages annoncés pour 901 réels · correction appliquée (+0.06 écart-type)
+🎯 Fiabilité des chances : 26 soirs résolus, 881 passages annoncés pour 901 réels · correction appliquée (+0.07 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 24 % | 🟡 attendre | 🟢 1 équipe · 22 % |
-| 👥 Squad | 189 pts | 187 pts | 188 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 29 % | 🟡 attendre | 🟢 1 équipe · 22 % |
+| 👥 Squad | 193 pts | 187 pts | 188 pts |
 | 🎯 Défi +7 | Jr. · 43 % | Jr. · 43 % | Jr. · 43 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **lundi 7 décembre à 18:54** · 28 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 4 libres | 47 | 8,7 € | 8,0 % |
+| William | P3 · 3 libres + 1 en jeu | 47 | 10,7 € | 8,7 % |
 | Martin | P5 · 1 libre | 46 | 24,2 € | 17 % |
 | Marie | P3 · 4 libres | 53 | 32,1 € | 20 % |
 
-Marie porte 49 % de l'espérance en euros des comptes.
+Marie porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,60 +30,62 @@ Marie porte 49 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**24 %** de passer le palier avec ce plan · plafond 78 % en jouant tout (4 équipes)
+**29 %** de passer le palier avec ce plan · plafond 72 % en jouant tout (3 équipes)
 
-Équipe 1 · 24 % · résultat cette nuit
+Équipe 1 · 29 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Bam Adebayo ✨ | mar. 01:00 | 4 | 46,2 |
-| Davion Mitchell ✨ | mar. 01:00 | 3,5 | 40,5 |
+| Bam Adebayo ✨ | mar. 01:00 | 4 | 48,6 |
+| Davion Mitchell ✨ | mar. 01:00 | 3,5 | 42,2 |
 | Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
-| Yaxel Lendeborg | mar. 02:00 | 3 | 36,9 |
-| Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 33,5 |
-| | | **16** | **195,2** |
+| Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
+| Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 33,6 |
+| | | **16** | **199,5** |
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 24 % |
-| 2 | 🔵 1 équipe | 57 % |
-| 3 | 🔵 2 équipes | 68 % |
-| 4 | 🔵 3 équipes | 72 % |
+| 1 | 🟢 1 équipe | 29 % |
+| 2 | 🟢 1 équipe | 56 % |
+| 3 | 🔵 2 équipes | 67 % |
+| 4 | 🔵 2 équipes | 74 % |
 
 </details>
 
-### 👥 Squad · lundi 7 · 189 pts attendus
+### 👥 Squad · lundi 7 · 193 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Bam Adebayo ✨ | mar. 01:00 | 4 | 46,2 |
-| Davion Mitchell ✨ | mar. 01:00 | 3,5 | 40,5 |
+| Bam Adebayo ✨ | mar. 01:00 | 4 | 48,6 |
+| Davion Mitchell ✨ | mar. 01:00 | 3,5 | 42,2 |
 | Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
-| Yaxel Lendeborg | mar. 02:00 | 3 | 36,9 |
-| Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 33,5 |
-| | | **16** | **189,1** |
+| Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
+| Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 33,6 |
+| | | **16** | **193,4** |
 
-### 🎯 Défi +7 · Michael Porter Jr.
+### 🎯 Défi +7 · Bobby Portis Jr.
 
-**43 %** de réussir · objectif **39 pts** (L10 32) · projeté 38,0 · mar. 02:00 @ Chicago Bulls
+**43 %** de réussir · objectif **25 pts** (L10 18) · projeté 24,2 · mar. 01:00 @ Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
+| Michael Porter Jr. | 39 | 38,0 | 43 % |
 | Danny Wolf | 24 | 22,7 | 41 % |
-| Yaxel Lendeborg | 40 | 36,9 | 37 % |
-| Charles Bassey | 29 | 26,3 | 36 % |
+| Yaxel Lendeborg | 40 | 37,0 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 16 680 essences, **8,7 €** espérés · palier 5 : 8,0 %
+📈 D'ici la fin du set : **47 💎**, 19 039 essences, **10,7 €** espérés · palier 5 : 8,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 

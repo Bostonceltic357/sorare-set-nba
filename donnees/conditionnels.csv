@@ -1,10 +1,8 @@
 soir;match;date;remplacant;nom_remplacant;equipe;l10_remplacant;projection;titulaire;nom_titulaire;statut;l10_titulaire;projection_titulaire;lu_le;titulaire_a_joue;score_remplacant
 2026-12-02;Game:a496195a-06ed-478d-9480-43413c3a38f1;2026-12-03T01:00:00Z;ousmane-dieng-20030521;Ousmane Dieng;milwaukee-bucks;11.0;20.26;cormac-ryan-19981026;Cormac Ryan;GTD;24.0;0.0;2026-12-03T00:25:49Z;0;15.6
-2026-12-08;Game:940ff773-a46b-4757-b6a3-d453cfe4fc2e;2026-12-09T02:30:00Z;deaaron-fox-19971220;De'Aaron Fox;san-antonio-spurs;21.0;28.31;tobias-harris-19920715;Tobias Harris;GTD;35.0;10.94;2026-12-07T17:54:54Z;;
-2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;24.0;34.24;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T17:54:54Z;;
-2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;2.0;9.87;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T17:54:54Z;;
-2026-12-12;Game:e244c80a-2bd8-4d57-9e9e-c649194b50dd;2026-12-13T02:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;24.0;32.78;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T17:54:54Z;;
-2026-12-12;Game:e244c80a-2bd8-4d57-9e9e-c649194b50dd;2026-12-13T02:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;2.0;9.39;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T17:54:54Z;;
-2026-12-13;Game:a6ea0b4d-6c9c-4acd-8e01-78e0e6502253;2026-12-14T00:00:00Z;deaaron-fox-19971220;De'Aaron Fox;san-antonio-spurs;21.0;29.26;tobias-harris-19920715;Tobias Harris;GTD;35.0;11.09;2026-12-07T17:54:54Z;;
-2026-12-14;Game:0c2e6e97-1fb2-40c9-a54b-0fc94ee94908;2026-12-15T02:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;24.0;33.17;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T17:54:54Z;;
-2026-12-14;Game:0c2e6e97-1fb2-40c9-a54b-0fc94ee94908;2026-12-15T02:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;2.0;9.59;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T17:54:54Z;;
+2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;24.0;34.24;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T23:25:49Z;;
+2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;2.0;9.87;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T23:25:49Z;;
+2026-12-12;Game:e244c80a-2bd8-4d57-9e9e-c649194b50dd;2026-12-13T02:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;24.0;32.78;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T23:25:49Z;;
+2026-12-12;Game:e244c80a-2bd8-4d57-9e9e-c649194b50dd;2026-12-13T02:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;2.0;9.39;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T23:25:49Z;;
+2026-12-14;Game:0c2e6e97-1fb2-40c9-a54b-0fc94ee94908;2026-12-15T02:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;24.0;33.17;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T23:25:49Z;;
+2026-12-14;Game:0c2e6e97-1fb2-40c9-a54b-0fc94ee94908;2026-12-15T02:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;2.0;9.59;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-07T23:25:49Z;;
