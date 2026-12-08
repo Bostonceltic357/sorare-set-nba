@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 8 décembre à 01:40** · 28 soirs de match avant la fin du set
+Mis à jour **mardi 8 décembre à 07:13** · 28 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 26 soirs résolus, 881 passages annoncés pour 901 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mardi 8 décembre à 01:40** · 28 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 20 % | 🟡 attendre | 🔵 1 équipe · 49 % |
-| 👥 Squad | 184 pts | 182 pts | 188 pts |
-| 🎯 Défi +7 | Jr. · 43 % | Jr. · 43 % | Jr. · 43 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 53 % | ⚪ tout est en jeu | 🔵 2 équipes · 71 % |
+| 👥 Squad | 176 pts | 186 pts | 194 pts |
+| 🎯 Défi +7 | Fox · 33 % | Fox · 33 % | Fox · 33 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 8 décembre à 01:40** · 28 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 45 | 10,6 € | 8,3 % |
-| Martin | P5 · 1 libre | 40 | 34,3 € | 20 % |
-| Marie | P3 · 3 libres + 1 en jeu | 48 | 22,8 € | 16 % |
+| William | P3 · 3 libres | 42 | 9,8 € | 7,8 % |
+| Martin | P5 · 0 libre + 1 en jeu | 47 | 30,8 € | 19 % |
+| Marie | P3 · 3 libres | 50 | 25,7 € | 16 % |
 
-Martin porte 51 % de l'espérance en euros des comptes.
+Martin porte 46 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,62 +30,64 @@ Martin porte 51 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 3 vies libres
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**20 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
+**53 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
 
-Équipe 1 · 20 % · résultat cette nuit
+Équipe 1 · 32 % · résultat jeudi 10
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Stephen Curry | mar. 02:00 | 4 | 41,3 |
-| Zion Williamson ✨ | mar. 02:00 | 3,5 | 39,7 |
-| Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
-| Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
-| Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 33,6 |
-| | | **16** | **189,7** |
+| Anthony Davis ✨ | ven. 01:00 | 4,5 | 55,2 |
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,0 |
+| Darryn Peterson ✨ | ven. 04:00 | 3 | 38,0 |
+| Brandon Miller ✨ | ven. 01:00 | 2,5 | 35,0 |
+| Terrence Shannon Jr. ✨ | ven. 04:00 | 2 | 30,2 |
+| | | **16** | **205,5** |
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Peterson, Filipowski (39 %).
+
+⚡ Option rapide, tout résolu cette nuit : 14 % avec 2 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 20 % |
+| 1 | 🔵 1 équipe | 29 % |
 | 2 | 🔵 1 équipe | 53 % |
-| 3 | 🔵 1 équipe | 64 % |
-| 4 | 🔵 2 équipes | 68 % |
+| 3 | 🔵 1 équipe | 63 % |
+| 4 | 🔵 1 équipe | 70 % |
 
 </details>
 
-### 👥 Squad · lundi 7 · 184 pts attendus
+### 👥 Squad · mardi 8 · 176 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Stephen Curry | mar. 02:00 | 4 | 41,3 |
-| Zion Williamson ✨ | mar. 02:00 | 3,5 | 39,7 |
-| Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
-| Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
-| Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 33,6 |
-| | | **16** | **183,6** |
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,0 |
+| Dyson Daniels | mer. 01:00 | 3,5 | 36,5 |
+| Paul George ✨ | mer. 01:00 | 3 | 35,8 |
+| Nickeil Alexander-Walker ✨ | mer. 01:00 | 3 | 33,0 |
+| Onyeka Okongwu | mer. 01:00 | 2,5 | 29,3 |
+| | | **16** | **175,7** |
 
-### 🎯 Défi +7 · Michael Porter Jr.
+### 🎯 Défi +7 · De'Aaron Fox
 
-**43 %** de réussir · objectif **39 pts** (L10 32) · projeté 38,0 · mar. 02:00 @ Chicago Bulls
+**33 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Danny Wolf | 24 | 22,7 | 41 % |
-| Yaxel Lendeborg | 40 | 37,0 | 37 % |
-| Charles Bassey | 29 | 26,3 | 37 % |
+| Baylor Scheierman | 20 | 16,1 | 32 % |
+| Aaron Wiggins | 29 | 24,1 | 30 % |
+| Paul George | 40 | 34,1 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 19 716 essences, **10,6 €** espérés · palier 5 : 8,3 %
+📈 D'ici la fin du set : **42 💎**, 16 462 essences, **9,8 €** espérés · palier 5 : 7,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -110,49 +112,36 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 5 (270 pts)
 
-❤️ 1 vie libre
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 4,3 % en jouant tout (1 équipe)
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟡 attendre | 4,3 % |
-| 2 | 🟡 attendre | 4,3 % |
-| 3 | 🟡 attendre | 4,3 % |
-| 4 | 🟡 attendre | 4,3 % |
-
-</details>
-
-### 👥 Squad · lundi 7 · 182 pts attendus
+### 👥 Squad · mardi 8 · 186 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Stephen Curry | mar. 02:00 | 4 | 41,3 |
-| Jalen Smith ✨ | mar. 02:00 | 3,5 | 40,8 |
-| Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
-| Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
-| Brandin Podziemski | mar. 02:00 | 2,5 | 30,6 |
-| | | **16** | **181,5** |
+| Jayson Tatum ✨ | mer. 01:00 | 4,5 | 50,2 |
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,0 |
+| Onyeka Okongwu ✨ | mer. 01:00 | 2,5 | 35,1 |
+| Dylan Harper ✨ | mer. 03:30 | 3 | 34,3 |
+| De'Aaron Fox | mer. 03:30 | 2 | 25,6 |
+| | | **16** | **186,0** |
 
-### 🎯 Défi +7 · Michael Porter Jr.
+### 🎯 Défi +7 · De'Aaron Fox
 
-**43 %** de réussir · objectif **39 pts** (L10 32) · projeté 38,0 · mar. 02:00 @ Chicago Bulls
+**33 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Danny Wolf | 24 | 22,7 | 41 % |
-| Yaxel Lendeborg | 40 | 37,0 | 37 % |
-| Charles Bassey | 29 | 26,3 | 37 % |
+| Baylor Scheierman | 20 | 16,1 | 32 % |
+| Aaron Wiggins | 29 | 24,1 | 30 % |
+| Paul George | 40 | 34,1 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 13 910 essences, **34,3 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **47 💎**, 16 302 essences, **30,8 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -173,64 +162,75 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 3 vies libres
 
-**🔵 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🔵 Le plan : 2 équipes ce soir**
 
-**49 %** de passer le palier avec ce plan · plafond 82 % en jouant tout (4 équipes)
+**71 %** de passer le palier avec ce plan · plafond 77 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 22 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 36 % · résultat mardi 8
+Équipe 1 · 39 % · résultat jeudi 10
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | mer. 03:30 | 5 | 66,4 |
-| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,8 |
-| Day'Ron Sharpe ✨ | mar. 02:00 | 3 | 37,5 |
-| Charles Bassey ✨ | mar. 02:00 | 2 | 27,6 |
-| De'Aaron Fox ✨ | mer. 03:30 | 2 | 27,6 |
-| | | **16** | **206,8** |
+| Victor Wembanyama | mer. 03:30 | 5 | 65,8 |
+| Day'Ron Sharpe ✨ | ven. 01:30 | 3 | 38,8 |
+| Coby White ✨ | ven. 01:00 | 3 | 37,6 |
+| Ajay Mitchell ✨ | ven. 03:00 | 2,5 | 36,3 |
+| Isaiah Joe | ven. 01:00 | 2,5 | 34,2 |
+| | | **16** | **212,8** |
 
-⚡ Option rapide, tout résolu cette nuit : 35 % avec 2 équipes.
+Équipe 2 · 29 % · résultat jeudi 10
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Cooper Flagg ✨ | ven. 02:00 | 5 | 53,0 |
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,0 |
+| Kel'el Ware ✨ | ven. 02:00 | 3 | 40,8 |
+| Darryn Peterson ✨ | ven. 04:00 | 3 | 38,0 |
+| Kyle Filipowski ✨ | ven. 04:00 | 1 | 22,1 |
+| | | **16** | **201,0** |
+
+Ensuite, si rien n'est passé : samedi 12 → Johnson, Ware, Daniels, Peterson, Hyland (37 %).
+
+⚡ Option rapide, tout résolu cette nuit : 35 % avec 3 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 34 % |
-| 2 | 🔵 1 équipe | 55 % |
-| 3 | 🔵 1 équipe | 75 % |
-| 4 | 🔵 1 équipe | 80 % |
+| 1 | 🟢 1 équipe | 31 % |
+| 2 | 🔵 1 équipe | 57 % |
+| 3 | 🔵 1 équipe | 76 % |
+| 4 | 🔵 1 équipe | 82 % |
 
 </details>
 
-### 👥 Squad · lundi 7 · 188 pts attendus
+### 👥 Squad · mardi 8 · 194 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Julius Randle ✨ | mar. 02:00 | 3,5 | 40,4 |
-| Day'Ron Sharpe ✨ | mar. 02:00 | 3 | 39,2 |
-| Jalen Smith ✨ | mar. 02:00 | 3,5 | 39,0 |
-| Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
-| Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
-| | | **16** | **187,7** |
+| Victor Wembanyama | mer. 03:30 | 5 | 65,8 |
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,0 |
+| Dyson Daniels ✨ | mer. 01:00 | 3,5 | 40,1 |
+| De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,9 |
+| Zach Edey ✨ | mer. 03:30 | 1,5 | 20,2 |
+| | | **16** | **193,6** |
 
-### 🎯 Défi +7 · Michael Porter Jr.
+### 🎯 Défi +7 · De'Aaron Fox
 
-**43 %** de réussir · objectif **39 pts** (L10 32) · projeté 38,0 · mar. 02:00 @ Chicago Bulls
+**33 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Danny Wolf | 24 | 22,7 | 41 % |
-| Yaxel Lendeborg | 40 | 37,0 | 37 % |
-| Charles Bassey | 29 | 26,3 | 37 % |
+| Baylor Scheierman | 20 | 16,1 | 32 % |
+| Victor Wembanyama | 73 | 65,8 | 31 % |
+| Aaron Wiggins | 29 | 24,1 | 30 % |
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 13 612 essences, **22,8 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **50 💎**, 14 001 essences, **25,7 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -250,4 +250,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3609 cas (244 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3625 cas (246 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
