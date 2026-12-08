@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 8 décembre à 20:54** · 27 soirs de match avant la fin du set
+Mis à jour **mercredi 9 décembre à 00:25** · 27 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 27 soirs résolus, 916 passages annoncés pour 922 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mardi 8 décembre à 20:54** · 27 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 23 % | ⚪ tout est en jeu | ⏳ garder · 52 % |
-| 👥 Squad | 180 pts | 186 pts | 193 pts |
-| 🎯 Défi +7 | Mashack · 34 % | Fox · 32 % | Fox · 32 % |
+| 🔥 Hot Streak | ⏳ garder · 23 % | ⚪ tout est en jeu | 🟢 1 équipe · 60 % |
+| 👥 Squad | 182 pts | 188 pts | 197 pts |
+| 🎯 Défi +7 | Mashack · 34 % | Mashack · 34 % | Mashack · 34 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 8 décembre à 20:54** · 27 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres + 1 en jeu | 37 | 3,8 € | 3,5 % |
-| Martin | P5 · 0 libre + 1 en jeu | 47 | 30,5 € | 19 % |
-| Marie | P3 · 1 libre + 2 en jeu | 37 | 2,7 € | 2,7 % |
+| William | P3 · 2 libres + 1 en jeu | 37 | 3,7 € | 3,7 % |
+| Martin | P5 · 0 libre + 1 en jeu | 47 | 32,6 € | 21 % |
+| Marie | P3 · 1 libre + 2 en jeu | 38 | 2,8 € | 2,8 % |
 
-Martin porte 82 % de l'espérance en euros des comptes.
+Martin porte 83 % de l'espérance en euros des comptes.
 
 ---
 
@@ -42,23 +42,23 @@ Martin porte 82 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 21 % |
-| 2 | 🟡 attendre | 41 % |
-| 3 | 🟡 attendre | 53 % |
-| 4 | 🟡 attendre | 62 % |
+| 1 | 🔵 1 équipe | 23 % |
+| 2 | 🔵 1 équipe | 42 % |
+| 3 | 🔵 1 équipe | 55 % |
+| 4 | 🔵 1 équipe | 64 % |
 
 </details>
 
-### 👥 Squad · mardi 8 · 180 pts attendus
+### 👥 Squad · mardi 8 · 182 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,1 |
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,2 |
+| Paul George ✨ | mer. 01:00 | 3 | 37,7 |
 | Cam Spencer ✨ | mer. 03:30 | 3 | 37,0 |
 | Dyson Daniels | mer. 01:00 | 3,5 | 36,5 |
-| Paul George ✨ | mer. 01:00 | 3 | 35,8 |
 | Onyeka Okongwu | mer. 01:00 | 2,5 | 29,4 |
-| | | **16** | **179,6** |
+| | | **16** | **181,5** |
 
 ### 🎯 Défi +7 · Jahmai Mashack
 
@@ -68,13 +68,13 @@ Martin porte 82 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| De'Aaron Fox | 30 | 25,5 | 32 % |
+| Paul George | 40 | 35,9 | 34 % |
+| De'Aaron Fox | 30 | 25,6 | 32 % |
 | Baylor Scheierman | 20 | 16,1 | 32 % |
-| Javon Small | 25 | 21,0 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **37 💎**, 20 119 essences, **3,8 €** espérés · palier 5 : 3,5 %
+📈 D'ici la fin du set : **37 💎**, 19 955 essences, **3,7 €** espérés · palier 5 : 3,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -103,32 +103,32 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mardi 8 · 186 pts attendus
+### 👥 Squad · mardi 8 · 188 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | mer. 01:00 | 4,5 | 50,2 |
+| Jayson Tatum ✨ | mer. 01:00 | 4,5 | 50,9 |
 | Jalen Johnson ✨ | mer. 01:00 | 4 | 47,2 |
+| Paul George | mer. 01:00 | 3 | 35,9 |
 | Onyeka Okongwu ✨ | mer. 01:00 | 2,5 | 35,2 |
-| Dylan Harper ✨ | mer. 03:30 | 3 | 34,3 |
 | De'Aaron Fox | mer. 03:30 | 2 | 25,6 |
-| | | **16** | **185,6** |
+| | | **16** | **188,0** |
 
-### 🎯 Défi +7 · De'Aaron Fox
+### 🎯 Défi +7 · Jahmai Mashack
 
-**32 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
+**34 %** de réussir · objectif **20 pts** (L10 9) · projeté 16,8 · mer. 03:30 vs San Antonio Spurs
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
+| Paul George | 40 | 35,9 | 34 % |
+| De'Aaron Fox | 30 | 25,6 | 32 % |
 | Baylor Scheierman | 20 | 16,1 | 32 % |
-| Aaron Wiggins | 29 | 24,2 | 30 % |
-| Paul George | 40 | 34,1 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 16 576 essences, **30,5 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **47 💎**, 16 732 essences, **32,6 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -151,49 +151,60 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
+**🟢 Le plan : 1 équipe ce soir**
 
-**52 %** de passer le palier avec ce plan · plafond 75 % en jouant tout (3 équipes)
+**60 %** de passer le palier avec ce plan · plafond 75 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 52 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 53 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 14 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Jayson Tatum | mer. 01:00 | 4,5 | 46,3 |
+| Dyson Daniels ✨ | mer. 01:00 | 3,5 | 40,2 |
+| Cam Spencer ✨ | mer. 03:30 | 3 | 37,0 |
+| Paul George | mer. 01:00 | 3 | 35,9 |
+| De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,9 |
+| | | **16** | **186,3** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 24 % |
-| 2 | 🟡 attendre | 36 % |
+| 1 | 🟢 1 équipe | 14 % |
+| 2 | 🟡 attendre | 42 % |
 | 3 | 🟡 attendre | 54 % |
-| 4 | 🔵 1 équipe | 62 % |
+| 4 | 🟢 1 équipe | 60 % |
 
 </details>
 
-### 👥 Squad · mardi 8 · 193 pts attendus
+### 👥 Squad · mardi 8 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | mer. 03:30 | 5 | 65,7 |
-| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,1 |
-| Dyson Daniels ✨ | mer. 01:00 | 3,5 | 40,2 |
-| De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,8 |
-| Zach Edey ✨ | mer. 03:30 | 1,5 | 19,9 |
-| | | **16** | **192,7** |
+| Victor Wembanyama | mer. 03:30 | 5 | 65,8 |
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,2 |
+| Cam Spencer ✨ | mer. 03:30 | 3 | 37,0 |
+| Paul George | mer. 01:00 | 3 | 35,9 |
+| Jahmai Mashack ✨ | mer. 03:30 | 1 | 17,7 |
+| | | **16** | **196,6** |
 
-### 🎯 Défi +7 · De'Aaron Fox
+### 🎯 Défi +7 · Jahmai Mashack
 
-**32 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,5 · mer. 03:30 @ Memphis Grizzlies
+**34 %** de réussir · objectif **20 pts** (L10 9) · projeté 16,8 · mer. 03:30 vs San Antonio Spurs
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
+| Paul George | 40 | 35,9 | 34 % |
+| De'Aaron Fox | 30 | 25,6 | 32 % |
 | Baylor Scheierman | 20 | 16,1 | 32 % |
-| Victor Wembanyama | 73 | 65,7 | 30 % |
-| Aaron Wiggins | 29 | 24,2 | 30 % |
 
 </details>
 
-📈 D'ici la fin du set : **37 💎**, 22 845 essences, **2,7 €** espérés · palier 5 : 2,7 %
+📈 D'ici la fin du set : **38 💎**, 24 011 essences, **2,8 €** espérés · palier 5 : 2,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
