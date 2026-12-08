@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 8 décembre à 07:13** · 28 soirs de match avant la fin du set
+Mis à jour **mardi 8 décembre à 08:14** · 28 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 26 soirs résolus, 881 passages annoncés pour 901 réels · correction appliquée (+0.07 écart-type)
+🎯 Fiabilité des chances : 27 soirs résolus, 916 passages annoncés pour 922 réels · correction appliquée (+0.06 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 53 % | ⚪ tout est en jeu | 🔵 2 équipes · 71 % |
-| 👥 Squad | 176 pts | 186 pts | 194 pts |
-| 🎯 Défi +7 | Fox · 33 % | Fox · 33 % | Fox · 33 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 52 % | ⚪ tout est en jeu | 🔵 2 équipes · 70 % |
+| 👥 Squad | 175 pts | 185 pts | 193 pts |
+| 🎯 Défi +7 | Fox · 32 % | Fox · 32 % | Fox · 32 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 8 décembre à 07:13** · 28 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres | 42 | 9,8 € | 7,8 % |
-| Martin | P5 · 0 libre + 1 en jeu | 47 | 30,8 € | 19 % |
-| Marie | P3 · 3 libres | 50 | 25,7 € | 16 % |
+| William | P3 · 3 libres | 42 | 8,6 € | 6,9 % |
+| Martin | P5 · 0 libre + 1 en jeu | 46 | 29,9 € | 20 % |
+| Marie | P3 · 3 libres | 49 | 25,3 € | 16 % |
 
-Martin porte 46 % de l'espérance en euros des comptes.
+Martin porte 47 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,9 +34,9 @@ Martin porte 46 % de l'espérance en euros des comptes.
 
 **🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**53 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
+**52 %** de passer le palier avec ce plan · plafond 64 % en jouant tout (3 équipes)
 
-Équipe 1 · 32 % · résultat jeudi 10
+Équipe 1 · 31 % · résultat jeudi 10
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -47,22 +47,22 @@ Martin porte 46 % de l'espérance en euros des comptes.
 | Terrence Shannon Jr. ✨ | ven. 04:00 | 2 | 30,2 |
 | | | **16** | **205,5** |
 
-Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Peterson, Filipowski (39 %).
+Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Peterson, Filipowski (38 %).
 
-⚡ Option rapide, tout résolu cette nuit : 14 % avec 2 équipes.
+⚡ Option rapide, tout résolu cette nuit : 13 % avec 2 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🔵 1 équipe | 29 % |
-| 2 | 🔵 1 équipe | 53 % |
-| 3 | 🔵 1 équipe | 63 % |
-| 4 | 🔵 1 équipe | 70 % |
+| 2 | 🔵 1 équipe | 52 % |
+| 3 | 🔵 1 équipe | 62 % |
+| 4 | 🔵 1 équipe | 69 % |
 
 </details>
 
-### 👥 Squad · mardi 8 · 176 pts attendus
+### 👥 Squad · mardi 8 · 175 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -71,11 +71,11 @@ Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Peterson,
 | Paul George ✨ | mer. 01:00 | 3 | 35,8 |
 | Nickeil Alexander-Walker ✨ | mer. 01:00 | 3 | 33,0 |
 | Onyeka Okongwu | mer. 01:00 | 2,5 | 29,3 |
-| | | **16** | **175,7** |
+| | | **16** | **175,2** |
 
 ### 🎯 Défi +7 · De'Aaron Fox
 
-**33 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
+**32 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
@@ -87,7 +87,7 @@ Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Peterson,
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 16 462 essences, **9,8 €** espérés · palier 5 : 7,8 %
+📈 D'ici la fin du set : **42 💎**, 16 691 essences, **8,6 €** espérés · palier 5 : 6,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -116,7 +116,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mardi 8 · 186 pts attendus
+### 👥 Squad · mardi 8 · 185 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -125,11 +125,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Onyeka Okongwu ✨ | mer. 01:00 | 2,5 | 35,1 |
 | Dylan Harper ✨ | mer. 03:30 | 3 | 34,3 |
 | De'Aaron Fox | mer. 03:30 | 2 | 25,6 |
-| | | **16** | **186,0** |
+| | | **16** | **185,4** |
 
 ### 🎯 Défi +7 · De'Aaron Fox
 
-**33 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
+**32 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
@@ -141,7 +141,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 16 302 essences, **30,8 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **46 💎**, 16 407 essences, **29,9 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -166,7 +166,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🔵 Le plan : 2 équipes ce soir**
 
-**71 %** de passer le palier avec ce plan · plafond 77 % en jouant tout (3 équipes)
+**70 %** de passer le palier avec ce plan · plafond 76 % en jouant tout (3 équipes)
 
 Équipe 1 · 39 % · résultat jeudi 10
 
@@ -179,7 +179,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Isaiah Joe | ven. 01:00 | 2,5 | 34,2 |
 | | | **16** | **212,8** |
 
-Équipe 2 · 29 % · résultat jeudi 10
+Équipe 2 · 28 % · résultat jeudi 10
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -192,20 +192,20 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 Ensuite, si rien n'est passé : samedi 12 → Johnson, Ware, Daniels, Peterson, Hyland (37 %).
 
-⚡ Option rapide, tout résolu cette nuit : 35 % avec 3 équipes.
+⚡ Option rapide, tout résolu cette nuit : 34 % avec 3 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 31 % |
-| 2 | 🔵 1 équipe | 57 % |
-| 3 | 🔵 1 équipe | 76 % |
-| 4 | 🔵 1 équipe | 82 % |
+| 1 | 🟢 1 équipe | 30 % |
+| 2 | 🔵 1 équipe | 56 % |
+| 3 | 🔵 1 équipe | 75 % |
+| 4 | 🔵 1 équipe | 81 % |
 
 </details>
 
-### 👥 Squad · mardi 8 · 194 pts attendus
+### 👥 Squad · mardi 8 · 193 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -214,11 +214,11 @@ Ensuite, si rien n'est passé : samedi 12 → Johnson, Ware, Daniels, Peterson, 
 | Dyson Daniels ✨ | mer. 01:00 | 3,5 | 40,1 |
 | De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,9 |
 | Zach Edey ✨ | mer. 03:30 | 1,5 | 20,2 |
-| | | **16** | **193,6** |
+| | | **16** | **193,0** |
 
 ### 🎯 Défi +7 · De'Aaron Fox
 
-**33 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
+**32 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
@@ -230,7 +230,7 @@ Ensuite, si rien n'est passé : samedi 12 → Johnson, Ware, Daniels, Peterson, 
 
 </details>
 
-📈 D'ici la fin du set : **50 💎**, 14 001 essences, **25,7 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **49 💎**, 14 079 essences, **25,3 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
