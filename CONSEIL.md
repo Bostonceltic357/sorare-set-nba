@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 8 décembre à 01:25** · 28 soirs de match avant la fin du set
+Mis à jour **mardi 8 décembre à 01:40** · 28 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 26 soirs résolus, 881 passages annoncés pour 901 réels · correction appliquée (+0.07 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 8 décembre à 01:25** · 28 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 45 | 10,1 € | 8,8 % |
-| Martin | P5 · 1 libre | 40 | 35,1 € | 20 % |
-| Marie | P3 · 3 libres + 1 en jeu | 48 | 27,0 € | 18 % |
+| William | P3 · 3 libres + 1 en jeu | 45 | 10,6 € | 8,3 % |
+| Martin | P5 · 1 libre | 40 | 34,3 € | 20 % |
+| Marie | P3 · 3 libres + 1 en jeu | 48 | 22,8 € | 16 % |
 
-Martin porte 49 % de l'espérance en euros des comptes.
+Martin porte 51 % de l'espérance en euros des comptes.
 
 ---
 
@@ -85,7 +85,7 @@ Martin porte 49 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 19 764 essences, **10,1 €** espérés · palier 5 : 8,8 %
+📈 D'ici la fin du set : **45 💎**, 19 716 essences, **10,6 €** espérés · palier 5 : 8,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -135,8 +135,8 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Jalen Smith ✨ | mar. 02:00 | 3,5 | 40,8 |
 | Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
 | Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
-| Collin Murray-Boyles ✨ | mar. 01:30 | 2,5 | 31,4 |
-| | | **16** | **182,0** |
+| Brandin Podziemski | mar. 02:00 | 2,5 | 30,6 |
+| | | **16** | **181,5** |
 
 ### 🎯 Défi +7 · Michael Porter Jr.
 
@@ -152,7 +152,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 14 149 essences, **35,1 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **40 💎**, 13 910 essences, **34,3 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -192,7 +192,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | De'Aaron Fox ✨ | mer. 03:30 | 2 | 27,6 |
 | | | **16** | **206,8** |
 
-⚡ Option rapide, tout résolu cette nuit : 37 % avec 3 équipes.
+⚡ Option rapide, tout résolu cette nuit : 35 % avec 2 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -230,7 +230,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 13 630 essences, **27,0 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **48 💎**, 13 612 essences, **22,8 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
