@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 8 décembre à 00:25** · 28 soirs de match avant la fin du set
+Mis à jour **mardi 8 décembre à 01:25** · 28 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 26 soirs résolus, 881 passages annoncés pour 901 réels · correction appliquée (+0.07 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **mardi 8 décembre à 00:25** · 28 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 29 % | 🟡 attendre | 🟢 1 équipe · 22 % |
-| 👥 Squad | 193 pts | 187 pts | 188 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 20 % | 🟡 attendre | 🔵 1 équipe · 49 % |
+| 👥 Squad | 184 pts | 182 pts | 188 pts |
 | 🎯 Défi +7 | Jr. · 43 % | Jr. · 43 % | Jr. · 43 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mardi 8 décembre à 00:25** · 28 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 47 | 10,7 € | 8,7 % |
-| Martin | P5 · 1 libre | 46 | 24,2 € | 17 % |
-| Marie | P3 · 4 libres | 53 | 32,1 € | 20 % |
+| William | P3 · 3 libres + 1 en jeu | 45 | 10,1 € | 8,8 % |
+| Martin | P5 · 1 libre | 40 | 35,1 € | 20 % |
+| Marie | P3 · 3 libres + 1 en jeu | 48 | 27,0 € | 18 % |
 
-Marie porte 48 % de l'espérance en euros des comptes.
+Martin porte 49 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,18 +34,18 @@ Marie porte 48 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**29 %** de passer le palier avec ce plan · plafond 72 % en jouant tout (3 équipes)
+**20 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
 
-Équipe 1 · 29 % · résultat cette nuit
+Équipe 1 · 20 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Bam Adebayo ✨ | mar. 01:00 | 4 | 48,6 |
-| Davion Mitchell ✨ | mar. 01:00 | 3,5 | 42,2 |
+| Stephen Curry | mar. 02:00 | 4 | 41,3 |
+| Zion Williamson ✨ | mar. 02:00 | 3,5 | 39,7 |
 | Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
 | Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
 | Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 33,6 |
-| | | **16** | **199,5** |
+| | | **16** | **189,7** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -53,39 +53,39 @@ Marie porte 48 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 29 % |
-| 2 | 🟢 1 équipe | 56 % |
-| 3 | 🔵 2 équipes | 67 % |
-| 4 | 🔵 2 équipes | 74 % |
+| 1 | 🟢 1 équipe | 20 % |
+| 2 | 🔵 1 équipe | 53 % |
+| 3 | 🔵 1 équipe | 64 % |
+| 4 | 🔵 2 équipes | 68 % |
 
 </details>
 
-### 👥 Squad · lundi 7 · 193 pts attendus
+### 👥 Squad · lundi 7 · 184 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Bam Adebayo ✨ | mar. 01:00 | 4 | 48,6 |
-| Davion Mitchell ✨ | mar. 01:00 | 3,5 | 42,2 |
+| Stephen Curry | mar. 02:00 | 4 | 41,3 |
+| Zion Williamson ✨ | mar. 02:00 | 3,5 | 39,7 |
 | Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
 | Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
 | Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 33,6 |
-| | | **16** | **193,4** |
+| | | **16** | **183,6** |
 
-### 🎯 Défi +7 · Bobby Portis Jr.
+### 🎯 Défi +7 · Michael Porter Jr.
 
-**43 %** de réussir · objectif **25 pts** (L10 18) · projeté 24,2 · mar. 01:00 @ Indiana Pacers
+**43 %** de réussir · objectif **39 pts** (L10 32) · projeté 38,0 · mar. 02:00 @ Chicago Bulls
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Michael Porter Jr. | 39 | 38,0 | 43 % |
 | Danny Wolf | 24 | 22,7 | 41 % |
 | Yaxel Lendeborg | 40 | 37,0 | 37 % |
+| Charles Bassey | 29 | 26,3 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 19 039 essences, **10,7 €** espérés · palier 5 : 8,7 %
+📈 D'ici la fin du set : **45 💎**, 19 764 essences, **10,1 €** espérés · palier 5 : 8,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,29 +114,29 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 4,4 % en jouant tout (1 équipe)
+**< 0,1 %** de passer le palier avec ce plan · plafond 4,3 % en jouant tout (1 équipe)
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 3,0 % |
-| 2 | 🟡 attendre | 7,3 % |
-| 3 | 🟡 attendre | 4,4 % |
-| 4 | 🟡 attendre | 7,3 % |
+| 1 | 🟡 attendre | 4,3 % |
+| 2 | 🟡 attendre | 4,3 % |
+| 3 | 🟡 attendre | 4,3 % |
+| 4 | 🟡 attendre | 4,3 % |
 
 </details>
 
-### 👥 Squad · lundi 7 · 187 pts attendus
+### 👥 Squad · lundi 7 · 182 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Bam Adebayo ✨ | mar. 01:00 | 4 | 46,2 |
-| Jalen Smith ✨ | mar. 02:00 | 3,5 | 40,9 |
+| Stephen Curry | mar. 02:00 | 4 | 41,3 |
+| Jalen Smith ✨ | mar. 02:00 | 3,5 | 40,8 |
 | Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
-| Yaxel Lendeborg | mar. 02:00 | 3 | 36,9 |
-| Andrew Nembhard ✨ | mar. 01:00 | 2,5 | 30,8 |
-| | | **16** | **186,6** |
+| Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
+| Collin Murray-Boyles ✨ | mar. 01:30 | 2,5 | 31,4 |
+| | | **16** | **182,0** |
 
 ### 🎯 Défi +7 · Michael Porter Jr.
 
@@ -147,12 +147,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Danny Wolf | 24 | 22,7 | 41 % |
-| Yaxel Lendeborg | 40 | 36,9 | 37 % |
-| Charles Bassey | 29 | 26,3 | 36 % |
+| Yaxel Lendeborg | 40 | 37,0 | 37 % |
+| Charles Bassey | 29 | 26,3 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **46 💎**, 16 678 essences, **24,2 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **40 💎**, 14 149 essences, **35,1 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -173,31 +173,35 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🔵 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**22 %** de passer le palier avec ce plan · plafond 87 % en jouant tout (4 équipes)
+**49 %** de passer le palier avec ce plan · plafond 82 % en jouant tout (4 équipes)
 
-Équipe 1 · 23 % · résultat cette nuit
+⏳ 1 équipe déjà en jeu gardée : 22 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 36 % · résultat mardi 8
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Julius Randle ✨ | mar. 02:00 | 3,5 | 40,4 |
-| Day'Ron Sharpe ✨ | mar. 02:00 | 3 | 39,2 |
-| Jalen Smith ✨ | mar. 02:00 | 3,5 | 39,1 |
-| Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
-| Yaxel Lendeborg | mar. 02:00 | 3 | 36,9 |
-| | | **16** | **193,6** |
+| Victor Wembanyama | mer. 03:30 | 5 | 66,4 |
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,8 |
+| Day'Ron Sharpe ✨ | mar. 02:00 | 3 | 37,5 |
+| Charles Bassey ✨ | mar. 02:00 | 2 | 27,6 |
+| De'Aaron Fox ✨ | mer. 03:30 | 2 | 27,6 |
+| | | **16** | **206,8** |
+
+⚡ Option rapide, tout résolu cette nuit : 37 % avec 3 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 22 % |
-| 2 | 🔵 2 équipes | 61 % |
-| 3 | 🔵 2 équipes | 79 % |
-| 4 | 🔵 2 équipes | 82 % |
+| 1 | 🔵 1 équipe | 34 % |
+| 2 | 🔵 1 équipe | 55 % |
+| 3 | 🔵 1 équipe | 75 % |
+| 4 | 🔵 1 équipe | 80 % |
 
 </details>
 
@@ -207,10 +211,10 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | :-- | :-- | --: | --: |
 | Julius Randle ✨ | mar. 02:00 | 3,5 | 40,4 |
 | Day'Ron Sharpe ✨ | mar. 02:00 | 3 | 39,2 |
-| Jalen Smith ✨ | mar. 02:00 | 3,5 | 39,1 |
+| Jalen Smith ✨ | mar. 02:00 | 3,5 | 39,0 |
 | Michael Porter Jr. | mar. 02:00 | 3 | 38,0 |
-| Yaxel Lendeborg | mar. 02:00 | 3 | 36,9 |
-| | | **16** | **187,6** |
+| Yaxel Lendeborg | mar. 02:00 | 3 | 37,0 |
+| | | **16** | **187,7** |
 
 ### 🎯 Défi +7 · Michael Porter Jr.
 
@@ -221,12 +225,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Danny Wolf | 24 | 22,7 | 41 % |
-| Yaxel Lendeborg | 40 | 36,9 | 37 % |
-| Charles Bassey | 29 | 26,3 | 36 % |
+| Yaxel Lendeborg | 40 | 37,0 | 37 % |
+| Charles Bassey | 29 | 26,3 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **53 💎**, 13 397 essences, **32,1 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **48 💎**, 13 630 essences, **27,0 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
