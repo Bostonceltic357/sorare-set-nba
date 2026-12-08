@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 8 décembre à 19:39** · 27 soirs de match avant la fin du set
+Mis à jour **mardi 8 décembre à 19:44** · 27 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 27 soirs résolus, 916 passages annoncés pour 922 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **mardi 8 décembre à 19:39** · 27 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 53 % | ⚪ tout est en jeu | 🟢 1 équipe · 45 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 53 % | ⚪ tout est en jeu | ⏳ garder · 52 % |
 | 👥 Squad | 176 pts | 186 pts | 193 pts |
 | 🎯 Défi +7 | Fox · 32 % | Fox · 32 % | Fox · 32 % |
 
@@ -20,9 +20,9 @@ Mis à jour **mardi 8 décembre à 19:39** · 27 soirs de match avant la fin du 
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 3 libres | 42 | 8,9 € | 7,6 % |
 | Martin | P5 · 0 libre + 1 en jeu | 47 | 30,5 € | 19 % |
-| Marie | P3 · 1 libre + 2 en jeu | 40 | 9,3 € | 7,0 % |
+| Marie | P3 · 1 libre + 2 en jeu | 37 | 2,7 € | 2,7 % |
 
-Martin porte 63 % de l'espérance en euros des comptes.
+Martin porte 72 % de l'espérance en euros des comptes.
 
 ---
 
@@ -164,31 +164,20 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**45 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (2 équipes)
+**52 %** de passer le palier avec ce plan · plafond 75 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 36 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 15 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,1 |
-| Jayson Tatum | mer. 01:00 | 4,5 | 45,7 |
-| Dyson Daniels ✨ | mer. 01:00 | 3,5 | 40,2 |
-| De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,8 |
-| Aaron Wiggins ✨ | mer. 01:00 | 2 | 25,4 |
-| | | **16** | **185,2** |
+⏳ 2 équipes déjà en jeu gardées : 52 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 26 % |
-| 2 | 🔵 1 équipe | 51 % |
-| 3 | 🔵 1 équipe | 63 % |
-| 4 | 🔵 1 équipe | 69 % |
+| 1 | 🟡 attendre | 24 % |
+| 2 | 🟡 attendre | 36 % |
+| 3 | 🟡 attendre | 54 % |
+| 4 | 🔵 1 équipe | 62 % |
 
 </details>
 
@@ -217,7 +206,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 18 536 essences, **9,3 €** espérés · palier 5 : 7,0 %
+📈 D'ici la fin du set : **37 💎**, 22 845 essences, **2,7 €** espérés · palier 5 : 2,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
