@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 8 décembre à 17:56** · 27 soirs de match avant la fin du set
+Mis à jour **mardi 8 décembre à 19:39** · 27 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 27 soirs résolus, 916 passages annoncés pour 922 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **mardi 8 décembre à 17:56** · 27 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 53 % | ⚪ tout est en jeu | 🔵 2 équipes · 72 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 53 % | ⚪ tout est en jeu | 🟢 1 équipe · 45 % |
 | 👥 Squad | 176 pts | 186 pts | 193 pts |
 | 🎯 Défi +7 | Fox · 32 % | Fox · 32 % | Fox · 32 % |
 
@@ -20,9 +20,9 @@ Mis à jour **mardi 8 décembre à 17:56** · 27 soirs de match avant la fin du 
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 3 libres | 42 | 8,9 € | 7,6 % |
 | Martin | P5 · 0 libre + 1 en jeu | 47 | 30,5 € | 19 % |
-| Marie | P3 · 3 libres | 49 | 25,0 € | 17 % |
+| Marie | P3 · 1 libre + 2 en jeu | 40 | 9,3 € | 7,0 % |
 
-Martin porte 47 % de l'espérance en euros des comptes.
+Martin porte 63 % de l'espérance en euros des comptes.
 
 ---
 
@@ -162,46 +162,33 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres
+❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🔵 Le plan : 2 équipes ce soir**
+**🟢 Le plan : 1 équipe ce soir**
 
-**72 %** de passer le palier avec ce plan · plafond 80 % en jouant tout (3 équipes)
+**45 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (2 équipes)
 
-Équipe 1 · 38 % · résultat jeudi 10
+⏳ 1 équipe déjà en jeu gardée : 36 % à elles seules, comprises dans le plan.
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Victor Wembanyama | mer. 03:30 | 5 | 65,8 |
-| Day'Ron Sharpe ✨ | ven. 01:30 | 3 | 38,6 |
-| Michael Porter Jr. | ven. 01:30 | 3 | 37,6 |
-| Ajay Mitchell ✨ | ven. 03:00 | 2,5 | 36,3 |
-| Isaiah Joe | ven. 01:00 | 2,5 | 34,2 |
-| | | **16** | **212,6** |
-
-Équipe 2 · 28 % · résultat jeudi 10
+Équipe 1 · 15 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | ven. 02:00 | 5 | 53,2 |
-| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,2 |
-| Kel'el Ware ✨ | ven. 02:00 | 3 | 40,7 |
-| Darryn Peterson ✨ | ven. 04:00 | 3 | 38,0 |
-| Kyle Filipowski ✨ | ven. 04:00 | 1 | 22,2 |
-| | | **16** | **201,2** |
-
-Ensuite, si rien n'est passé : samedi 12 → Johnson, Daniels, Ware, Peterson, Hyland (39 %).
-
-⚡ Option rapide, tout résolu cette nuit : 34 % avec 3 équipes.
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,1 |
+| Jayson Tatum | mer. 01:00 | 4,5 | 45,7 |
+| Dyson Daniels ✨ | mer. 01:00 | 3,5 | 40,2 |
+| De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,8 |
+| Aaron Wiggins ✨ | mer. 01:00 | 2 | 25,4 |
+| | | **16** | **185,2** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 30 % |
-| 2 | 🔵 1 équipe | 56 % |
-| 3 | 🔵 1 équipe | 76 % |
-| 4 | 🔵 1 équipe | 81 % |
+| 1 | 🔵 1 équipe | 26 % |
+| 2 | 🔵 1 équipe | 51 % |
+| 3 | 🔵 1 équipe | 63 % |
+| 4 | 🔵 1 équipe | 69 % |
 
 </details>
 
@@ -209,28 +196,28 @@ Ensuite, si rien n'est passé : samedi 12 → Johnson, Daniels, Ware, Peterson, 
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | mer. 03:30 | 5 | 65,8 |
-| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,2 |
+| Victor Wembanyama | mer. 03:30 | 5 | 65,7 |
+| Jalen Johnson ✨ | mer. 01:00 | 4 | 47,1 |
 | Dyson Daniels ✨ | mer. 01:00 | 3,5 | 40,2 |
-| De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,9 |
-| Zach Edey ✨ | mer. 03:30 | 1,5 | 20,2 |
-| | | **16** | **193,2** |
+| De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,8 |
+| Zach Edey ✨ | mer. 03:30 | 1,5 | 19,9 |
+| | | **16** | **192,7** |
 
 ### 🎯 Défi +7 · De'Aaron Fox
 
-**32 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,6 · mer. 03:30 @ Memphis Grizzlies
+**32 %** de réussir · objectif **30 pts** (L10 23) · projeté 25,5 · mer. 03:30 @ Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Baylor Scheierman | 20 | 16,1 | 32 % |
-| Victor Wembanyama | 73 | 65,8 | 31 % |
+| Victor Wembanyama | 73 | 65,7 | 30 % |
 | Aaron Wiggins | 29 | 24,2 | 30 % |
 
 </details>
 
-📈 D'ici la fin du set : **49 💎**, 14 282 essences, **25,0 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **40 💎**, 18 536 essences, **9,3 €** espérés · palier 5 : 7,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
