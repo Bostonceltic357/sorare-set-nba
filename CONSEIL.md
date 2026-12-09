@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 9 décembre à 02:55** · 27 soirs de match avant la fin du set
+Mis à jour **mercredi 9 décembre à 04:54** · 27 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 27 soirs résolus, 916 passages annoncés pour 922 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mercredi 9 décembre à 02:55** · 27 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 24 % | ⚪ tout est en jeu | ⏳ garder · 53 % |
-| 👥 Squad | 155 pts | 156 pts | 184 pts |
-| 🎯 Défi +7 | Mashack · 34 % | Mashack · 34 % | Mashack · 34 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 30 % | ⚪ tout est en jeu | 🟢 1 équipe · 58 % |
+| 👥 Squad | 196 pts | 205 pts | 197 pts |
+| 🎯 Défi +7 | Wolf · 47 % | Wolf · 47 % | Wolf · 47 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 9 décembre à 02:55** · 27 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres + 1 en jeu | 37 | 4,2 € | 3,9 % |
-| Martin | P5 · 0 libre + 1 en jeu | 45 | 34,4 € | 20 % |
-| Marie | P3 · 1 libre + 2 en jeu | 37 | 2,9 € | 2,9 % |
+| William | P3 · 2 libres + 1 en jeu | 36 | 3,4 € | 3,4 % |
+| Martin | P5 · 0 libre + 1 en jeu | 43 | 28,3 € | 19 % |
+| Marie | P3 · 1 libre + 2 en jeu | 36 | 2,6 € | 2,3 % |
 
-Martin porte 83 % de l'espérance en euros des comptes.
+Martin porte 82 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,49 +32,60 @@ Martin porte 83 % de l'espérance en euros des comptes.
 
 ❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir** · 2 vies gardées
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**24 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
+**30 %** de passer le palier avec ce plan · plafond 55 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 24 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 5,2 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 26 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Stephen Curry | ven. 04:00 | 4 | 44,6 |
+| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,6 |
+| Michael Porter Jr. | ven. 01:30 | 3 | 38,3 |
+| Darryn Peterson ✨ | ven. 04:00 | 3 | 37,4 |
+| Brandon Miller ✨ | ven. 01:00 | 2,5 | 34,2 |
+| | | **16** | **196,2** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 26 % |
-| 2 | 🟡 attendre | 41 % |
-| 3 | 🟡 attendre | 56 % |
-| 4 | 🟡 attendre | 66 % |
+| 1 | 🟢 1 équipe | 26 % |
+| 2 | 🟢 2 équipes | 41 % |
+| 3 | 🟢 2 équipes | 58 % |
+| 4 | 🟢 2 équipes | 66 % |
 
 </details>
 
-### 👥 Squad · mardi 8 · 155 pts attendus
+### 👥 Squad · jeudi 10 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Stephon Castle | mer. 03:30 | 4 | 38,0 |
-| Cam Spencer ✨ | mer. 03:30 | 3 | 37,0 |
-| Dylan Harper | mer. 03:30 | 3 | 31,1 |
-| Devin Vassell | mer. 03:30 | 3 | 28,2 |
-| De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,9 |
-| | | **15** | **155,3** |
+| Anthony Davis ✨ | ven. 01:00 | 4,5 | 54,5 |
+| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,6 |
+| Michael Porter Jr. | ven. 01:30 | 3 | 38,3 |
+| Brandon Miller ✨ | ven. 01:00 | 2,5 | 34,2 |
+| Brandin Podziemski ✨ | ven. 04:00 | 2,5 | 33,9 |
+| | | **16** | **195,6** |
 
-### 🎯 Défi +7 · Jahmai Mashack
+### 🎯 Défi +7 · Danny Wolf
 
-**34 %** de réussir · objectif **20 pts** (L10 9) · projeté 16,8 · mer. 03:30 vs San Antonio Spurs
+**47 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,6 · ven. 01:30 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| De'Aaron Fox | 30 | 25,6 | 32 % |
-| Javon Small | 25 | 21,0 | 32 % |
-| Cam Spencer | 38 | 33,7 | 29 % |
+| Kyle Filipowski | 21 | 20,6 | 44 % |
+| Michael Porter Jr. | 39 | 38,3 | 43 % |
+| Brandon Miller | 32 | 31,1 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **37 💎**, 19 518 essences, **4,2 €** espérés · palier 5 : 3,9 %
+📈 D'ici la fin du set : **36 💎**, 19 621 essences, **3,4 €** espérés · palier 5 : 3,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -103,32 +114,32 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mardi 8 · 156 pts attendus
+### 👥 Squad · jeudi 10 · 205 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Stephon Castle | mer. 03:30 | 4 | 38,0 |
-| Cam Spencer ✨ | mer. 03:30 | 3 | 35,3 |
-| Dylan Harper ✨ | mer. 03:30 | 3 | 34,2 |
-| Devin Vassell | mer. 03:30 | 3 | 28,2 |
-| Julian Champagnie | mer. 03:30 | 2,5 | 25,8 |
-| | | **15,5** | **156,0** |
+| Anthony Davis ✨ | ven. 01:00 | 4,5 | 54,5 |
+| Donovan Mitchell ✨ | ven. 01:30 | 4 | 52,6 |
+| Jalen Brunson ✨ | ven. 01:00 | 3,5 | 43,2 |
+| Isaiah Joe ✨ | ven. 01:00 | 2,5 | 35,4 |
+| Danny Wolf ✨ | ven. 01:30 | 1,5 | 25,8 |
+| | | **16** | **204,6** |
 
-### 🎯 Défi +7 · Jahmai Mashack
+### 🎯 Défi +7 · Danny Wolf
 
-**34 %** de réussir · objectif **20 pts** (L10 9) · projeté 16,8 · mer. 03:30 vs San Antonio Spurs
+**47 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,6 · ven. 01:30 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| De'Aaron Fox | 30 | 25,6 | 32 % |
-| Javon Small | 25 | 21,0 | 32 % |
-| Cam Spencer | 38 | 33,7 | 29 % |
+| Kyle Filipowski | 21 | 20,6 | 44 % |
+| Michael Porter Jr. | 39 | 38,3 | 43 % |
+| Brandon Miller | 32 | 31,1 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 15 823 essences, **34,4 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **43 💎**, 15 099 essences, **28,3 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -151,49 +162,60 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
+**🟢 Le plan : 1 équipe ce soir**
 
-**53 %** de passer le palier avec ce plan · plafond 75 % en jouant tout (3 équipes)
+**58 %** de passer le palier avec ce plan · plafond 70 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 53 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 43 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 27 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Alperen Şengün ✨ | ven. 04:30 | 4 | 48,0 |
+| Stephen Curry | ven. 04:00 | 4 | 44,6 |
+| Ausar Thompson ✨ | ven. 01:00 | 3,5 | 41,8 |
+| Coby White ✨ | ven. 01:00 | 3 | 36,6 |
+| Danny Wolf ✨ | ven. 01:30 | 1,5 | 25,8 |
+| | | **16** | **196,7** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 23 % |
-| 2 | 🟡 attendre | 42 % |
-| 3 | 🟡 attendre | 54 % |
-| 4 | 🔵 1 équipe | 62 % |
+| 1 | 🟢 1 équipe | 27 % |
+| 2 | 🔵 1 équipe | 45 % |
+| 3 | 🔵 1 équipe | 58 % |
+| 4 | 🔵 2 équipes | 66 % |
 
 </details>
 
-### 👥 Squad · mardi 8 · 184 pts attendus
+### 👥 Squad · jeudi 10 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | mer. 03:30 | 5 | 65,8 |
-| Cam Spencer ✨ | mer. 03:30 | 3 | 37,0 |
-| Dylan Harper | mer. 03:30 | 3 | 31,1 |
-| Devin Vassell ✨ | mer. 03:30 | 3 | 29,6 |
-| De'Aaron Fox ✨ | mer. 03:30 | 2 | 26,9 |
-| | | **16** | **183,8** |
+| Alperen Şengün ✨ | ven. 04:30 | 4 | 48,0 |
+| Ausar Thompson ✨ | ven. 01:00 | 3,5 | 41,8 |
+| Kel'el Ware ✨ | ven. 02:00 | 3 | 40,1 |
+| Michael Porter Jr. | ven. 01:30 | 3 | 38,3 |
+| Ajay Mitchell ✨ | ven. 03:00 | 2,5 | 35,7 |
+| | | **16** | **196,6** |
 
-### 🎯 Défi +7 · Jahmai Mashack
+### 🎯 Défi +7 · Danny Wolf
 
-**34 %** de réussir · objectif **20 pts** (L10 9) · projeté 16,8 · mer. 03:30 vs San Antonio Spurs
+**47 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,6 · ven. 01:30 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| De'Aaron Fox | 30 | 25,6 | 32 % |
-| Javon Small | 25 | 21,0 | 32 % |
-| Victor Wembanyama | 73 | 65,8 | 30 % |
+| Kyle Filipowski | 21 | 20,6 | 44 % |
+| Michael Porter Jr. | 39 | 38,3 | 43 % |
+| Brandon Miller | 32 | 31,1 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **37 💎**, 21 990 essences, **2,9 €** espérés · palier 5 : 2,9 %
+📈 D'ici la fin du set : **36 💎**, 22 536 essences, **2,6 €** espérés · palier 5 : 2,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -213,4 +235,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3625 cas (246 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3637 cas (247 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
