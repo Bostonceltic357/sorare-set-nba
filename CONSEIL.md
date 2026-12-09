@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 9 décembre à 04:54** · 27 soirs de match avant la fin du set
+Mis à jour **mercredi 9 décembre à 07:02** · 28 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 27 soirs résolus, 916 passages annoncés pour 922 réels · correction appliquée (+0.06 écart-type)
+🎯 Fiabilité des chances : 27 soirs résolus, 918 passages annoncés pour 923 réels · correction appliquée (+0.06 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 30 % | ⚪ tout est en jeu | 🟢 1 équipe · 58 % |
-| 👥 Squad | 196 pts | 205 pts | 197 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 29 % | ⚪ tout est en jeu | 🟢 1 équipe · 53 % |
+| 👥 Squad | 195 pts | 204 pts | 196 pts |
 | 🎯 Défi +7 | Wolf · 47 % | Wolf · 47 % | Wolf · 47 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mercredi 9 décembre à 04:54** · 27 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres + 1 en jeu | 36 | 3,4 € | 3,4 % |
-| Martin | P5 · 0 libre + 1 en jeu | 43 | 28,3 € | 19 % |
-| Marie | P3 · 1 libre + 2 en jeu | 36 | 2,6 € | 2,3 % |
+| William | P3 · 2 libres + 1 en jeu | 35 | 3,0 € | 3,0 % |
+| Martin | P5 · 0 libre + 1 en jeu | 42 | 31,3 € | 20 % |
+| Marie | P3 · 1 libre + 2 en jeu | 35 | 2,7 € | 2,4 % |
 
-Martin porte 82 % de l'espérance en euros des comptes.
+Martin porte 85 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,9 +34,9 @@ Martin porte 82 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**30 %** de passer le palier avec ce plan · plafond 55 % en jouant tout (3 équipes)
+**29 %** de passer le palier avec ce plan · plafond 55 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 5,2 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 3,9 % à elles seules, comprises dans le plan.
 
 Équipe 1 · 26 % · résultat cette nuit
 
@@ -55,12 +55,12 @@ Martin porte 82 % de l'espérance en euros des comptes.
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 26 % |
 | 2 | 🟢 2 équipes | 41 % |
-| 3 | 🟢 2 équipes | 58 % |
-| 4 | 🟢 2 équipes | 66 % |
+| 3 | 🟢 2 équipes | 56 % |
+| 4 | 🟢 2 équipes | 65 % |
 
 </details>
 
-### 👥 Squad · jeudi 10 · 196 pts attendus
+### 👥 Squad · jeudi 10 · 195 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -69,7 +69,7 @@ Martin porte 82 % de l'espérance en euros des comptes.
 | Michael Porter Jr. | ven. 01:30 | 3 | 38,3 |
 | Brandon Miller ✨ | ven. 01:00 | 2,5 | 34,2 |
 | Brandin Podziemski ✨ | ven. 04:00 | 2,5 | 33,9 |
-| | | **16** | **195,6** |
+| | | **16** | **195,4** |
 
 ### 🎯 Défi +7 · Danny Wolf
 
@@ -85,7 +85,7 @@ Martin porte 82 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 19 621 essences, **3,4 €** espérés · palier 5 : 3,4 %
+📈 D'ici la fin du set : **35 💎**, 18 353 essences, **3,0 €** espérés · palier 5 : 3,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,7 +114,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · jeudi 10 · 205 pts attendus
+### 👥 Squad · jeudi 10 · 204 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -123,7 +123,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Jalen Brunson ✨ | ven. 01:00 | 3,5 | 43,2 |
 | Isaiah Joe ✨ | ven. 01:00 | 2,5 | 35,4 |
 | Danny Wolf ✨ | ven. 01:30 | 1,5 | 25,8 |
-| | | **16** | **204,6** |
+| | | **16** | **204,5** |
 
 ### 🎯 Défi +7 · Danny Wolf
 
@@ -139,7 +139,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 15 099 essences, **28,3 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **42 💎**, 14 658 essences, **31,3 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -164,9 +164,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**58 %** de passer le palier avec ce plan · plafond 70 % en jouant tout (3 équipes)
+**53 %** de passer le palier avec ce plan · plafond 66 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 43 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 35 % à elles seules, comprises dans le plan.
 
 Équipe 1 · 27 % · résultat cette nuit
 
@@ -184,13 +184,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 27 % |
-| 2 | 🔵 1 équipe | 45 % |
-| 3 | 🔵 1 équipe | 58 % |
-| 4 | 🔵 2 équipes | 66 % |
+| 2 | 🟢 2 équipes | 40 % |
+| 3 | 🟢 1 équipe | 57 % |
+| 4 | 🟢 2 équipes | 65 % |
 
 </details>
 
-### 👥 Squad · jeudi 10 · 197 pts attendus
+### 👥 Squad · jeudi 10 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -199,7 +199,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Kel'el Ware ✨ | ven. 02:00 | 3 | 40,1 |
 | Michael Porter Jr. | ven. 01:30 | 3 | 38,3 |
 | Ajay Mitchell ✨ | ven. 03:00 | 2,5 | 35,7 |
-| | | **16** | **196,6** |
+| | | **16** | **196,5** |
 
 ### 🎯 Défi +7 · Danny Wolf
 
@@ -215,7 +215,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 22 536 essences, **2,6 €** espérés · palier 5 : 2,3 %
+📈 D'ici la fin du set : **35 💎**, 21 238 essences, **2,7 €** espérés · palier 5 : 2,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -235,4 +235,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3637 cas (247 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3653 cas (248 absences au match suivant, hors 2.3 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
