@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 10 décembre à 08:51** · 27 soirs de match avant la fin du set
+Mis à jour **jeudi 10 décembre à 10:54** · 27 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 28 soirs résolus, 934 passages annoncés pour 934 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **jeudi 10 décembre à 08:51** · 27 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 32 % | ⚪ tout est en jeu | 🟢 1 équipe · 52 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 32 % | ⚪ tout est en jeu | 🟢 1 équipe · 51 % |
 | 👥 Squad | 199 pts | 207 pts | 197 pts |
 | 🎯 Défi +7 | Williams · 53 % | Williams · 53 % | Williams · 53 % |
 
@@ -18,11 +18,11 @@ Mis à jour **jeudi 10 décembre à 08:51** · 27 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres + 1 en jeu | 36 | 3,4 € | 3,4 % |
-| Martin | P5 · 0 libre + 1 en jeu | 42 | 29,9 € | 20 % |
-| Marie | P3 · 1 libre + 2 en jeu | 35 | 2,9 € | 2,5 % |
+| William | P3 · 2 libres + 1 en jeu | 36 | 4,1 € | 3,5 % |
+| Martin | P5 · 0 libre + 1 en jeu | 42 | 34,2 € | 22 % |
+| Marie | P3 · 1 libre + 2 en jeu | 34 | 2,5 € | 2,5 % |
 
-Martin porte 83 % de l'espérance en euros des comptes.
+Martin porte 84 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,9 +34,9 @@ Martin porte 83 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**32 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (3 équipes)
+**32 %** de passer le palier avec ce plan · plafond 61 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 6,8 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 6,7 % à elles seules, comprises dans le plan.
 
 Équipe 1 · 27 % · résultat cette nuit
 
@@ -44,7 +44,7 @@ Martin porte 83 % de l'espérance en euros des comptes.
 | :-- | :-- | --: | --: |
 | Donovan Clingan ✨ | ven. 02:00 | 3,5 | 42,6 |
 | Austin Reaves | ven. 04:00 | 3,5 | 42,3 |
-| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,2 |
+| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,1 |
 | Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
 | Brandin Podziemski ✨ | ven. 04:00 | 2,5 | 33,8 |
 | | | **16** | **198,4** |
@@ -54,9 +54,9 @@ Martin porte 83 % de l'espérance en euros des comptes.
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 27 % |
-| 2 | 🟢 2 équipes | 43 % |
-| 3 | 🟢 2 équipes | 58 % |
-| 4 | 🟢 3 équipes | 66 % |
+| 2 | 🟢 1 équipe | 49 % |
+| 3 | 🟢 2 équipes | 61 % |
+| 4 | 🟢 2 équipes | 70 % |
 
 </details>
 
@@ -85,7 +85,7 @@ Martin porte 83 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 18 324 essences, **3,4 €** espérés · palier 5 : 3,4 %
+📈 D'ici la fin du set : **36 💎**, 18 146 essences, **4,1 €** espérés · palier 5 : 3,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -120,8 +120,8 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | ven. 01:00 | 4,5 | 57,6 |
 | Donovan Mitchell ✨ | ven. 01:30 | 4 | 52,1 |
-| Jalen Brunson ✨ | ven. 01:00 | 3,5 | 44,1 |
-| Isaiah Joe ✨ | ven. 01:00 | 2,5 | 34,2 |
+| Jalen Brunson ✨ | ven. 01:00 | 3,5 | 44,2 |
+| Isaiah Joe ✨ | ven. 01:00 | 2,5 | 34,1 |
 | Danny Wolf ✨ | ven. 01:30 | 1,5 | 25,9 |
 | | | **16** | **206,7** |
 
@@ -139,7 +139,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 14 484 essences, **29,9 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **42 💎**, 14 656 essences, **34,2 €** espérés · palier 5 : 22 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -164,7 +164,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**52 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
+**51 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 35 % à elles seules, comprises dans le plan.
 
@@ -185,8 +185,8 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 26 % |
 | 2 | 🟢 2 équipes | 39 % |
-| 3 | 🟢 1 équipe | 57 % |
-| 4 | 🟢 2 équipes | 65 % |
+| 3 | 🟢 2 équipes | 55 % |
+| 4 | 🟢 2 équipes | 66 % |
 
 </details>
 
@@ -215,7 +215,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 21 217 essences, **2,9 €** espérés · palier 5 : 2,5 %
+📈 D'ici la fin du set : **34 💎**, 20 709 essences, **2,5 €** espérés · palier 5 : 2,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
