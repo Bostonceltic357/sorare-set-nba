@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 10 décembre à 19:35** · 27 soirs de match avant la fin du set
+Mis à jour **jeudi 10 décembre à 21:05** · 27 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 28 soirs résolus, 934 passages annoncés pour 934 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **jeudi 10 décembre à 19:35** · 27 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⏳ garder · 6,8 % | ⚪ tout est en jeu | 🟢 1 équipe · 54 % |
-| 👥 Squad | 199 pts | 207 pts | 197 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 32 % | ⚪ tout est en jeu | ⏳ garder · 38 % |
+| 👥 Squad | 199 pts | 208 pts | 197 pts |
 | 🎯 Défi +7 | Williams · 53 % | Williams · 53 % | Williams · 53 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **jeudi 10 décembre à 19:35** · 27 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 0 libre + 2 en jeu | 35 | 3,2 € | 3,2 % |
-| Martin | P5 · 0 libre + 1 en jeu | 43 | 31,9 € | 22 % |
-| Marie | P3 · 1 libre + 2 en jeu | 35 | 2,9 € | 2,6 % |
+| William | P3 · 2 libres | 36 | 3,3 € | 3,0 % |
+| Martin | P5 · 0 libre + 1 en jeu | 43 | 33,2 € | 22 % |
+| Marie | P3 · 0 libre + 3 en jeu | 35 | 2,2 € | 2,2 % |
 
-Martin porte 84 % de l'espérance en euros des comptes.
+Martin porte 86 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,13 +30,24 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 2 vies libres
 
-**⏳ Le plan : rien de plus ce soir**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**6,8 %** de passer le palier avec ce plan · plafond 6,8 % en jouant tout (1 équipe)
+**32 %** de passer le palier avec ce plan · plafond 61 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 6,8 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 7,0 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 27 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Donovan Clingan ✨ | ven. 02:00 | 3,5 | 42,6 |
+| Austin Reaves | ven. 04:00 | 3,5 | 42,3 |
+| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,2 |
+| Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
+| Brandin Podziemski ✨ | ven. 04:00 | 2,5 | 33,8 |
+| | | **16** | **198,3** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -74,7 +85,7 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 19 463 essences, **3,2 €** espérés · palier 5 : 3,2 %
+📈 D'ici la fin du set : **36 💎**, 18 072 essences, **3,3 €** espérés · palier 5 : 3,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -103,16 +114,16 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · jeudi 10 · 207 pts attendus
+### 👥 Squad · jeudi 10 · 208 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | ven. 01:00 | 4,5 | 57,7 |
-| Donovan Mitchell ✨ | ven. 01:30 | 4 | 52,1 |
+| Donovan Mitchell ✨ | ven. 01:30 | 4 | 52,9 |
 | Jalen Brunson ✨ | ven. 01:00 | 3,5 | 44,2 |
 | Isaiah Joe ✨ | ven. 01:00 | 2,5 | 34,1 |
 | Danny Wolf ✨ | ven. 01:30 | 1,5 | 25,9 |
-| | | **16** | **206,8** |
+| | | **16** | **207,6** |
 
 ### 🎯 Défi +7 · Ziaire Williams
 
@@ -128,7 +139,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 14 688 essences, **31,9 €** espérés · palier 5 : 22 %
+📈 D'ici la fin du set : **43 💎**, 14 418 essences, **33,2 €** espérés · palier 5 : 22 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -149,24 +160,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 0 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**⏳ Le plan : rien de plus ce soir**
 
-**54 %** de passer le palier avec ce plan · plafond 60 % en jouant tout (3 équipes)
+**38 %** de passer le palier avec ce plan · plafond 38 % en jouant tout (2 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 38 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 26 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Alperen Şengün ✨ | ven. 04:30 | 4 | 47,3 |
-| Stephen Curry | ven. 04:00 | 4 | 43,6 |
-| Julius Randle ✨ | ven. 01:30 | 3,5 | 41,8 |
-| Walker Kessler | ven. 04:00 | 3 | 37,8 |
-| Ziaire Williams ✨ | ven. 04:00 | 1,5 | 26,1 |
-| | | **16** | **196,7** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -188,7 +188,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Kel'el Ware ✨ | ven. 02:00 | 3 | 41,2 |
 | Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
 | Ajay Mitchell ✨ | ven. 03:00 | 2,5 | 35,1 |
-| | | **16** | **196,5** |
+| | | **16** | **196,6** |
 
 ### 🎯 Défi +7 · Ziaire Williams
 
@@ -204,7 +204,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 20 677 essences, **2,9 €** espérés · palier 5 : 2,6 %
+📈 D'ici la fin du set : **35 💎**, 20 753 essences, **2,2 €** espérés · palier 5 : 2,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
