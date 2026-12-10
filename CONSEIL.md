@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 9 décembre à 20:04** · 27 soirs de match avant la fin du set
+Mis à jour **jeudi 10 décembre à 08:51** · 27 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 28 soirs résolus, 934 passages annoncés pour 934 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mercredi 9 décembre à 20:04** · 27 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 28 % | ⚪ tout est en jeu | 🟢 1 équipe · 54 % |
-| 👥 Squad | 195 pts | 203 pts | 196 pts |
-| 🎯 Défi +7 | Wolf · 47 % | Wolf · 47 % | Wolf · 47 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 32 % | ⚪ tout est en jeu | 🟢 1 équipe · 52 % |
+| 👥 Squad | 199 pts | 207 pts | 197 pts |
+| 🎯 Défi +7 | Williams · 53 % | Williams · 53 % | Williams · 53 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 9 décembre à 20:04** · 27 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres + 1 en jeu | 34 | 3,5 € | 3,2 % |
-| Martin | P5 · 0 libre + 1 en jeu | 42 | 32,5 € | 20 % |
-| Marie | P3 · 1 libre + 2 en jeu | 35 | 2,3 € | 2,3 % |
+| William | P3 · 2 libres + 1 en jeu | 36 | 3,4 € | 3,4 % |
+| Martin | P5 · 0 libre + 1 en jeu | 42 | 29,9 € | 20 % |
+| Marie | P3 · 1 libre + 2 en jeu | 35 | 2,9 € | 2,5 % |
 
-Martin porte 85 % de l'espérance en euros des comptes.
+Martin porte 83 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,58 +34,58 @@ Martin porte 85 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**28 %** de passer le palier avec ce plan · plafond 57 % en jouant tout (3 équipes)
+**32 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 4,0 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 6,8 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 25 % · résultat cette nuit
+Équipe 1 · 27 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Stephen Curry | ven. 04:00 | 4 | 44,6 |
-| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,6 |
-| Michael Porter Jr. | ven. 01:30 | 3 | 38,4 |
-| Darryn Peterson ✨ | ven. 04:00 | 3 | 37,4 |
-| Isaiah Joe | ven. 01:00 | 2,5 | 33,7 |
-| | | **16** | **195,7** |
+| Donovan Clingan ✨ | ven. 02:00 | 3,5 | 42,6 |
+| Austin Reaves | ven. 04:00 | 3,5 | 42,3 |
+| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,2 |
+| Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
+| Brandin Podziemski ✨ | ven. 04:00 | 2,5 | 33,8 |
+| | | **16** | **198,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 25 % |
-| 2 | 🟢 2 équipes | 39 % |
-| 3 | 🟢 2 équipes | 56 % |
-| 4 | 🟢 2 équipes | 67 % |
+| 1 | 🟢 1 équipe | 27 % |
+| 2 | 🟢 2 équipes | 43 % |
+| 3 | 🟢 2 équipes | 58 % |
+| 4 | 🟢 3 équipes | 66 % |
 
 </details>
 
-### 👥 Squad · jeudi 10 · 195 pts attendus
+### 👥 Squad · jeudi 10 · 199 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | ven. 01:00 | 4,5 | 54,4 |
-| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,6 |
-| Michael Porter Jr. | ven. 01:30 | 3 | 38,4 |
-| Brandin Podziemski ✨ | ven. 04:00 | 2,5 | 33,9 |
-| Isaiah Joe | ven. 01:00 | 2,5 | 33,7 |
-| | | **16** | **194,8** |
+| Anthony Davis ✨ | ven. 01:00 | 4,5 | 57,6 |
+| Donovan Clingan ✨ | ven. 02:00 | 3,5 | 42,6 |
+| Austin Reaves | ven. 04:00 | 3,5 | 42,3 |
+| Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
+| Collin Sexton ✨ | ven. 04:00 | 1,5 | 24,9 |
+| | | **16** | **198,9** |
 
-### 🎯 Défi +7 · Danny Wolf
+### 🎯 Défi +7 · Ziaire Williams
 
-**47 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,6 · ven. 01:30 vs New Orleans Pelicans
+**53 %** de réussir · objectif **22 pts** (L10 15) · projeté 23,8 · ven. 04:00 vs Utah Jazz
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kyle Filipowski | 21 | 20,6 | 44 % |
-| Michael Porter Jr. | 39 | 38,4 | 43 % |
-| Leaky Black | 22 | 20,4 | 40 % |
+| Collin Sexton | 22 | 22,6 | 48 % |
+| Danny Wolf | 24 | 24,6 | 47 % |
+| Michael Porter Jr. | 39 | 38,5 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 18 331 essences, **3,5 €** espérés · palier 5 : 3,2 %
+📈 D'ici la fin du set : **36 💎**, 18 324 essences, **3,4 €** espérés · palier 5 : 3,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,32 +114,32 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · jeudi 10 · 203 pts attendus
+### 👥 Squad · jeudi 10 · 207 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | ven. 01:00 | 4,5 | 54,4 |
-| Donovan Mitchell ✨ | ven. 01:30 | 4 | 52,6 |
-| Jalen Brunson ✨ | ven. 01:00 | 3,5 | 41,8 |
-| Isaiah Joe ✨ | ven. 01:00 | 2,5 | 35,4 |
-| Danny Wolf ✨ | ven. 01:30 | 1,5 | 25,8 |
-| | | **16** | **202,9** |
+| Anthony Davis ✨ | ven. 01:00 | 4,5 | 57,6 |
+| Donovan Mitchell ✨ | ven. 01:30 | 4 | 52,1 |
+| Jalen Brunson ✨ | ven. 01:00 | 3,5 | 44,1 |
+| Isaiah Joe ✨ | ven. 01:00 | 2,5 | 34,2 |
+| Danny Wolf ✨ | ven. 01:30 | 1,5 | 25,9 |
+| | | **16** | **206,7** |
 
-### 🎯 Défi +7 · Danny Wolf
+### 🎯 Défi +7 · Ziaire Williams
 
-**47 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,6 · ven. 01:30 vs New Orleans Pelicans
+**53 %** de réussir · objectif **22 pts** (L10 15) · projeté 23,8 · ven. 04:00 vs Utah Jazz
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kyle Filipowski | 21 | 20,6 | 44 % |
-| Michael Porter Jr. | 39 | 38,4 | 43 % |
-| Leaky Black | 22 | 20,4 | 40 % |
+| Collin Sexton | 22 | 22,6 | 48 % |
+| Danny Wolf | 24 | 24,6 | 47 % |
+| Michael Porter Jr. | 39 | 38,5 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 14 817 essences, **32,5 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **42 💎**, 14 484 essences, **29,9 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -164,58 +164,58 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**54 %** de passer le palier avec ce plan · plafond 66 % en jouant tout (3 équipes)
+**52 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 38 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 35 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 27 % · résultat cette nuit
+Équipe 1 · 26 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Alperen Şengün ✨ | ven. 04:30 | 4 | 47,9 |
-| Stephen Curry | ven. 04:00 | 4 | 44,6 |
-| Ausar Thompson ✨ | ven. 01:00 | 3,5 | 41,8 |
-| Pascal Siakam | ven. 01:00 | 3 | 37,2 |
-| Danny Wolf ✨ | ven. 01:30 | 1,5 | 25,8 |
-| | | **16** | **197,2** |
+| Alperen Şengün ✨ | ven. 04:30 | 4 | 47,3 |
+| Stephen Curry | ven. 04:00 | 4 | 43,6 |
+| Julius Randle ✨ | ven. 01:30 | 3,5 | 41,8 |
+| Walker Kessler | ven. 04:00 | 3 | 37,8 |
+| Ziaire Williams ✨ | ven. 04:00 | 1,5 | 26,2 |
+| | | **16** | **196,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 27 % |
-| 2 | 🟢 2 équipes | 40 % |
-| 3 | 🟢 1 équipe | 58 % |
+| 1 | 🟢 1 équipe | 26 % |
+| 2 | 🟢 2 équipes | 39 % |
+| 3 | 🟢 1 équipe | 57 % |
 | 4 | 🟢 2 équipes | 65 % |
 
 </details>
 
-### 👥 Squad · jeudi 10 · 196 pts attendus
+### 👥 Squad · jeudi 10 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Alperen Şengün ✨ | ven. 04:30 | 4 | 47,9 |
-| Julius Randle ✨ | ven. 01:30 | 3,5 | 41,7 |
-| Kel'el Ware ✨ | ven. 02:00 | 3 | 40,1 |
-| Michael Porter Jr. | ven. 01:30 | 3 | 38,4 |
-| Ajay Mitchell ✨ | ven. 03:00 | 2,5 | 35,3 |
-| | | **16** | **195,9** |
+| Alperen Şengün ✨ | ven. 04:30 | 4 | 47,3 |
+| Julius Randle ✨ | ven. 01:30 | 3,5 | 41,8 |
+| Kel'el Ware ✨ | ven. 02:00 | 3 | 41,1 |
+| Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
+| Ajay Mitchell ✨ | ven. 03:00 | 2,5 | 35,1 |
+| | | **16** | **196,6** |
 
-### 🎯 Défi +7 · Danny Wolf
+### 🎯 Défi +7 · Ziaire Williams
 
-**47 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,6 · ven. 01:30 vs New Orleans Pelicans
+**53 %** de réussir · objectif **22 pts** (L10 15) · projeté 23,8 · ven. 04:00 vs Utah Jazz
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kyle Filipowski | 21 | 20,6 | 44 % |
-| Michael Porter Jr. | 39 | 38,4 | 43 % |
-| Leaky Black | 22 | 20,4 | 40 % |
+| Collin Sexton | 22 | 22,6 | 48 % |
+| Danny Wolf | 24 | 24,6 | 47 % |
+| Michael Porter Jr. | 39 | 38,5 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 21 468 essences, **2,3 €** espérés · palier 5 : 2,3 %
+📈 D'ici la fin du set : **35 💎**, 21 217 essences, **2,9 €** espérés · palier 5 : 2,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 

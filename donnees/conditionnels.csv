@@ -1,9 +1,3 @@
 soir;match;date;remplacant;nom_remplacant;equipe;l10_remplacant;projection;titulaire;nom_titulaire;statut;l10_titulaire;projection_titulaire;lu_le;titulaire_a_joue;score_remplacant
 2026-12-02;Game:a496195a-06ed-478d-9480-43413c3a38f1;2026-12-03T01:00:00Z;ousmane-dieng-20030521;Ousmane Dieng;milwaukee-bucks;11.0;20.26;cormac-ryan-19981026;Cormac Ryan;GTD;24.0;0.0;2026-12-03T00:25:49Z;0;15.6
-2026-12-10;Game:96c988da-f759-4ad0-88a6-95254b720693;2026-12-11T00:00:00Z;jabari-walker-20020730;Jabari Walker;philadelphia-76ers;16.0;21.25;jaylen-brown-19961024;Jaylen Brown;GTD;37.0;0.0;2026-12-09T19:04:46Z;;
-2026-12-10;Game:af00d1fb-7f01-448c-8bf3-5f0d1f2fe702;2026-12-11T01:00:00Z;santi-aldama-20010110;Santi Aldama;dallas-mavericks;11.0;16.76;caleb-martin-19950928;Caleb Martin;GTD;24.0;11.5;2026-12-09T19:04:46Z;;
-2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;bones-hyland-20000914;Bones Hyland;minnesota-timberwolves;26.0;34.22;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-09T19:04:46Z;;
-2026-12-10;Game:025758f3-ae97-46a9-8f18-dc907a32b05b;2026-12-11T03:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;1.0;9.88;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-09T19:04:46Z;;
-2026-12-12;Game:e244c80a-2bd8-4d57-9e9e-c649194b50dd;2026-12-13T02:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;1.0;9.4;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-09T19:04:46Z;;
-2026-12-14;Game:0c2e6e97-1fb2-40c9-a54b-0fc94ee94908;2026-12-15T02:00:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;1.0;9.6;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-09T19:04:46Z;;
-2026-12-16;Game:dfbdb03f-f81a-4b92-8a60-7cabc8efbdf3;2026-12-17T02:30:00Z;cody-williams-20041120;Cody Williams;minnesota-timberwolves;1.0;9.23;lamelo-ball-20010822;LaMelo Ball;GTD;35.0;0.0;2026-12-09T19:04:46Z;;
+2026-12-10;Game:7cc9522f-b51a-4cb4-8b3e-fe047c7ea375;2026-12-11T00:00:00Z;miles-mcbride-20000908;Miles McBride;new-york-knicks;13.0;18.43;og-anunoby-19970717;OG Anunoby;GTD;33.0;0.0;2026-12-10T07:51:26Z;;
