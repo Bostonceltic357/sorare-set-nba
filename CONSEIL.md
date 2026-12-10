@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 10 décembre à 10:54** · 27 soirs de match avant la fin du set
+Mis à jour **jeudi 10 décembre à 19:35** · 27 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 28 soirs résolus, 934 passages annoncés pour 934 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **jeudi 10 décembre à 10:54** · 27 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 32 % | ⚪ tout est en jeu | 🟢 1 équipe · 51 % |
+| 🔥 Hot Streak | ⏳ garder · 6,8 % | ⚪ tout est en jeu | 🟢 1 équipe · 54 % |
 | 👥 Squad | 199 pts | 207 pts | 197 pts |
 | 🎯 Défi +7 | Williams · 53 % | Williams · 53 % | Williams · 53 % |
 
@@ -18,9 +18,9 @@ Mis à jour **jeudi 10 décembre à 10:54** · 27 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres + 1 en jeu | 36 | 4,1 € | 3,5 % |
-| Martin | P5 · 0 libre + 1 en jeu | 42 | 34,2 € | 22 % |
-| Marie | P3 · 1 libre + 2 en jeu | 34 | 2,5 € | 2,5 % |
+| William | P3 · 0 libre + 2 en jeu | 35 | 3,2 € | 3,2 % |
+| Martin | P5 · 0 libre + 1 en jeu | 43 | 31,9 € | 22 % |
+| Marie | P3 · 1 libre + 2 en jeu | 35 | 2,9 € | 2,6 % |
 
 Martin porte 84 % de l'espérance en euros des comptes.
 
@@ -30,24 +30,13 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**⏳ Le plan : rien de plus ce soir**
 
-**32 %** de passer le palier avec ce plan · plafond 61 % en jouant tout (3 équipes)
+**6,8 %** de passer le palier avec ce plan · plafond 6,8 % en jouant tout (1 équipe)
 
-⏳ 1 équipe déjà en jeu gardée : 6,7 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 27 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Donovan Clingan ✨ | ven. 02:00 | 3,5 | 42,6 |
-| Austin Reaves | ven. 04:00 | 3,5 | 42,3 |
-| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,1 |
-| Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
-| Brandin Podziemski ✨ | ven. 04:00 | 2,5 | 33,8 |
-| | | **16** | **198,4** |
+⏳ 1 équipe déjà en jeu gardée : 6,8 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -64,7 +53,7 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | ven. 01:00 | 4,5 | 57,6 |
+| Anthony Davis ✨ | ven. 01:00 | 4,5 | 57,7 |
 | Donovan Clingan ✨ | ven. 02:00 | 3,5 | 42,6 |
 | Austin Reaves | ven. 04:00 | 3,5 | 42,3 |
 | Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
@@ -85,7 +74,7 @@ Martin porte 84 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 18 146 essences, **4,1 €** espérés · palier 5 : 3,5 %
+📈 D'ici la fin du set : **35 💎**, 19 463 essences, **3,2 €** espérés · palier 5 : 3,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -118,12 +107,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | ven. 01:00 | 4,5 | 57,6 |
+| Anthony Davis ✨ | ven. 01:00 | 4,5 | 57,7 |
 | Donovan Mitchell ✨ | ven. 01:30 | 4 | 52,1 |
 | Jalen Brunson ✨ | ven. 01:00 | 3,5 | 44,2 |
 | Isaiah Joe ✨ | ven. 01:00 | 2,5 | 34,1 |
 | Danny Wolf ✨ | ven. 01:30 | 1,5 | 25,9 |
-| | | **16** | **206,7** |
+| | | **16** | **206,8** |
 
 ### 🎯 Défi +7 · Ziaire Williams
 
@@ -139,7 +128,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 14 656 essences, **34,2 €** espérés · palier 5 : 22 %
+📈 D'ici la fin du set : **43 💎**, 14 688 essences, **31,9 €** espérés · palier 5 : 22 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -164,9 +153,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**51 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
+**54 %** de passer le palier avec ce plan · plafond 60 % en jouant tout (3 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 35 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 38 % à elles seules, comprises dans le plan.
 
 Équipe 1 · 26 % · résultat cette nuit
 
@@ -176,17 +165,17 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Stephen Curry | ven. 04:00 | 4 | 43,6 |
 | Julius Randle ✨ | ven. 01:30 | 3,5 | 41,8 |
 | Walker Kessler | ven. 04:00 | 3 | 37,8 |
-| Ziaire Williams ✨ | ven. 04:00 | 1,5 | 26,2 |
-| | | **16** | **196,8** |
+| Ziaire Williams ✨ | ven. 04:00 | 1,5 | 26,1 |
+| | | **16** | **196,7** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 26 % |
-| 2 | 🟢 2 équipes | 39 % |
-| 3 | 🟢 2 équipes | 55 % |
-| 4 | 🟢 2 équipes | 66 % |
+| 2 | 🟢 2 équipes | 40 % |
+| 3 | 🟢 2 équipes | 56 % |
+| 4 | 🟢 2 équipes | 65 % |
 
 </details>
 
@@ -196,10 +185,10 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | :-- | :-- | --: | --: |
 | Alperen Şengün ✨ | ven. 04:30 | 4 | 47,3 |
 | Julius Randle ✨ | ven. 01:30 | 3,5 | 41,8 |
-| Kel'el Ware ✨ | ven. 02:00 | 3 | 41,1 |
+| Kel'el Ware ✨ | ven. 02:00 | 3 | 41,2 |
 | Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
 | Ajay Mitchell ✨ | ven. 03:00 | 2,5 | 35,1 |
-| | | **16** | **196,6** |
+| | | **16** | **196,5** |
 
 ### 🎯 Défi +7 · Ziaire Williams
 
@@ -215,7 +204,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 20 709 essences, **2,5 €** espérés · palier 5 : 2,5 %
+📈 D'ici la fin du set : **35 💎**, 20 677 essences, **2,9 €** espérés · palier 5 : 2,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -224,7 +213,6 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Luka Dončić | 5 | 50,2 | +8,24 € |
 | Donovan Clingan | 3 | 34,5 | +0,82 € |
 | Nikola Jokić | 5 | 55,2 | +0,32 € |
-| Jamal Murray | 4 | 41,4 | +0,14 € |
 | Deni Avdija | 4 | 40,6 | +0,11 € |
 | Bam Adebayo | 4 | 41,6 | +0,04 € |
 | Karl-Anthony Towns | 5 | 44,9 | +0,01 € |
