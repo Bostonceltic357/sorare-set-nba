@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 11 décembre à 10:24** · 27 soirs de match avant la fin du set
+Mis à jour **vendredi 11 décembre à 12:04** · 26 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 28 soirs résolus, 934 passages annoncés pour 934 réels · correction appliquée (+0.05 écart-type)
+🎯 Fiabilité des chances : 29 soirs résolus, 997 passages annoncés pour 991 réels · correction appliquée (+0.05 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟢 3 équipes · 78 % | 🟢 3 équipes · 71 % |
-| 👥 Squad | 149 pts | 170 pts | 163 pts |
-| 🎯 Défi +7 | Scheierman · 31 % | Scheierman · 31 % | Scheierman · 31 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟢 3 équipes · 77 % | 🟢 3 équipes · 71 % |
+| 👥 Squad | 148 pts | 169 pts | 163 pts |
+| 🎯 Défi +7 | Scheierman · 30 % | Scheierman · 30 % | Scheierman · 30 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 11 décembre à 10:24** · 27 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 3 libres + 1 en jeu | 36 | 7,4 € | 6,7 % |
-| Martin | P1 · 4 libres | 46 | 19,6 € | 15 % |
-| Marie | P1 · 4 libres | 41 | 18,0 € | 11 % |
+| William | P4 · 3 libres + 1 en jeu | 38 | 7,0 € | 6,4 % |
+| Martin | P1 · 4 libres | 45 | 26,6 € | 17 % |
+| Marie | P1 · 4 libres | 41 | 16,6 € | 12 % |
 
-Martin porte 44 % de l'espérance en euros des comptes.
+Martin porte 53 % de l'espérance en euros des comptes.
 
 ---
 
@@ -47,11 +47,11 @@ Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Spencer, 
 | 1 | 🟡 attendre | 13 % |
 | 2 | 🟡 attendre | 18 % |
 | 3 | 🟡 attendre | 29 % |
-| 4 | 🟡 attendre | 33 % |
+| 4 | 🟡 attendre | 34 % |
 
 </details>
 
-### 👥 Squad · vendredi 11 · 149 pts attendus
+### 👥 Squad · vendredi 11 · 148 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -60,23 +60,23 @@ Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Spencer, 
 | Devin Vassell | sam. 02:00 | 3 | 29,0 |
 | Derrick White | sam. 02:00 | 2,5 | 26,9 |
 | Payton Pritchard ✨ | sam. 02:00 | 2,5 | 25,6 |
-| | | **15** | **148,8** |
+| | | **15** | **148,4** |
 
 ### 🎯 Défi +7 · Baylor Scheierman
 
-**31 %** de réussir · objectif **20 pts** (L10 12) · projeté 15,8 · sam. 02:00 vs San Antonio Spurs
+**30 %** de réussir · objectif **20 pts** (L10 12) · projeté 15,8 · sam. 02:00 vs San Antonio Spurs
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Paul George | 40 | 34,2 | 29 % |
-| Mitchell Robinson | 23 | 18,4 | 29 % |
+| Mitchell Robinson | 23 | 18,4 | 28 % |
 | De'Aaron Fox | 30 | 23,3 | 26 % |
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 14 914 essences, **7,4 €** espérés · palier 5 : 6,7 %
+📈 D'ici la fin du set : **38 💎**, 18 112 essences, **7,0 €** espérés · palier 5 : 6,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -105,9 +105,9 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
 
-**78 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**77 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
 
-Équipe 1 · 7,5 % · résultat cette nuit
+Équipe 1 · 7,4 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -151,7 +151,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-### 👥 Squad · vendredi 11 · 170 pts attendus
+### 👥 Squad · vendredi 11 · 169 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -160,23 +160,23 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Paul George ✨ | sam. 02:00 | 3 | 37,6 |
 | Derrick White ✨ | sam. 02:00 | 2,5 | 28,2 |
 | De'Aaron Fox | sam. 02:00 | 2 | 23,3 |
-| | | **16** | **169,8** |
+| | | **16** | **169,4** |
 
 ### 🎯 Défi +7 · Baylor Scheierman
 
-**31 %** de réussir · objectif **20 pts** (L10 12) · projeté 15,8 · sam. 02:00 vs San Antonio Spurs
+**30 %** de réussir · objectif **20 pts** (L10 12) · projeté 15,8 · sam. 02:00 vs San Antonio Spurs
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Paul George | 40 | 34,2 | 29 % |
-| Mitchell Robinson | 23 | 18,4 | 29 % |
+| Mitchell Robinson | 23 | 18,4 | 28 % |
 | De'Aaron Fox | 30 | 23,3 | 26 % |
 
 </details>
 
-📈 D'ici la fin du set : **46 💎**, 17 374 essences, **19,6 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **45 💎**, 17 430 essences, **26,6 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -256,11 +256,11 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Paul George | sam. 02:00 | 3 | 34,2 |
 | Derrick White ✨ | sam. 02:00 | 2,5 | 28,2 |
 | De'Aaron Fox ✨ | sam. 02:00 | 2 | 24,5 |
-| | | **16** | **163,2** |
+| | | **16** | **162,8** |
 
 ### 🎯 Défi +7 · Baylor Scheierman
 
-**31 %** de réussir · objectif **20 pts** (L10 12) · projeté 15,8 · sam. 02:00 vs San Antonio Spurs
+**30 %** de réussir · objectif **20 pts** (L10 12) · projeté 15,8 · sam. 02:00 vs San Antonio Spurs
 
 <details><summary>Autres candidats</summary>
 
@@ -272,7 +272,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 17 840 essences, **18,0 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **41 💎**, 17 826 essences, **16,6 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
