@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 10 décembre à 21:05** · 27 soirs de match avant la fin du set
+Mis à jour **vendredi 11 décembre à 00:55** · 27 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 28 soirs résolus, 934 passages annoncés pour 934 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **jeudi 10 décembre à 21:05** · 27 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 32 % | ⚪ tout est en jeu | ⏳ garder · 38 % |
-| 👥 Squad | 199 pts | 208 pts | 197 pts |
+| 🔥 Hot Streak | ⏳ garder · 7,4 % | ⚪ tout est en jeu | ⏳ garder · 38 % |
+| 👥 Squad | 200 pts | 208 pts | 197 pts |
 | 🎯 Défi +7 | Williams · 53 % | Williams · 53 % | Williams · 53 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **jeudi 10 décembre à 21:05** · 27 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres | 36 | 3,3 € | 3,0 % |
+| William | P3 · 0 libre + 2 en jeu | 35 | 5,0 € | 3,7 % |
 | Martin | P5 · 0 libre + 1 en jeu | 43 | 33,2 € | 22 % |
 | Marie | P3 · 0 libre + 3 en jeu | 35 | 2,2 € | 2,2 % |
 
-Martin porte 86 % de l'espérance en euros des comptes.
+Martin porte 82 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,46 +30,35 @@ Martin porte 86 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 2 vies libres
+❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**⏳ Le plan : rien de plus ce soir**
 
-**32 %** de passer le palier avec ce plan · plafond 61 % en jouant tout (3 équipes)
+**7,4 %** de passer le palier avec ce plan · plafond 7,4 % en jouant tout (1 équipe)
 
-⏳ 1 équipe déjà en jeu gardée : 7,0 % à elles seules, comprises dans le plan.
-
-Équipe 1 · 27 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Donovan Clingan ✨ | ven. 02:00 | 3,5 | 42,6 |
-| Austin Reaves | ven. 04:00 | 3,5 | 42,3 |
-| Kyrie Irving ✨ | ven. 02:00 | 3,5 | 41,2 |
-| Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
-| Brandin Podziemski ✨ | ven. 04:00 | 2,5 | 33,8 |
-| | | **16** | **198,3** |
+⏳ 1 équipe déjà en jeu gardée : 7,4 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 27 % |
-| 2 | 🟢 1 équipe | 49 % |
+| 1 | 🟢 1 équipe | 28 % |
+| 2 | 🟢 2 équipes | 44 % |
 | 3 | 🟢 2 équipes | 61 % |
-| 4 | 🟢 2 équipes | 70 % |
+| 4 | 🔵 3 équipes | 69 % |
 
 </details>
 
-### 👥 Squad · jeudi 10 · 199 pts attendus
+### 👥 Squad · jeudi 10 · 200 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | ven. 01:00 | 4,5 | 57,7 |
 | Donovan Clingan ✨ | ven. 02:00 | 3,5 | 42,6 |
-| Austin Reaves | ven. 04:00 | 3,5 | 42,3 |
 | Michael Porter Jr. | ven. 01:30 | 3 | 38,5 |
-| Collin Sexton ✨ | ven. 04:00 | 1,5 | 24,9 |
-| | | **16** | **198,9** |
+| Walker Kessler | ven. 04:00 | 3 | 37,8 |
+| Terrence Shannon Jr. ✨ | ven. 04:00 | 2 | 30,7 |
+| | | **16** | **200,4** |
 
 ### 🎯 Défi +7 · Ziaire Williams
 
@@ -85,7 +74,7 @@ Martin porte 86 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 18 072 essences, **3,3 €** espérés · palier 5 : 3,0 %
+📈 D'ici la fin du set : **35 💎**, 19 708 essences, **5,0 €** espérés · palier 5 : 3,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
