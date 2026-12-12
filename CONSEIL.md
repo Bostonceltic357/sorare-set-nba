@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 12 décembre à 12:24** · 25 soirs de match avant la fin du set
+Mis à jour **samedi 12 décembre à 18:51** · 25 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 30 soirs résolus, 1 000 passages annoncés pour 993 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 12 décembre à 12:24** · 25 soirs de match avant la fin d
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 13 % | 🟢 3 équipes · 100 % | 🟢 4 équipes · 100 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 13 % | 🟢 3 équipes · 100 % | ⏳ garder · 93 % |
 | 👥 Squad | 203 pts | 208 pts | 204 pts |
 | 🎯 Défi +7 | Filipowski · 45 % | Filipowski · 45 % | Filipowski · 45 % |
 
@@ -20,9 +20,9 @@ Mis à jour **samedi 12 décembre à 12:24** · 25 soirs de match avant la fin d
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 2 libres + 2 en jeu | 35 | 8,8 € | 7,8 % |
 | Martin | P1 · 3 libres + 1 en jeu | 45 | 22,7 € | 17 % |
-| Marie | P1 · 4 libres | 41 | 23,8 € | 16 % |
+| Marie | P1 · 0 libre + 4 en jeu | 39 | 21,9 € | 14 % |
 
-Marie porte 43 % de l'espérance en euros des comptes.
+Martin porte 42 % de l'espérance en euros des comptes.
 
 ---
 
@@ -208,64 +208,22 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 4 vies libres
+❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
 
-**🟢 Le plan : 4 équipes ce soir**
+**⏳ Le plan : rien de plus ce soir**
 
-**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**93 %** de passer le palier avec ce plan · plafond 93 % en jouant tout (1 équipe)
 
-Équipe 1 · 96 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | dim. 02:30 | 5 | 53,6 |
-| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Cedric Coward ✨ | sam. 23:00 | 3 | 39,8 |
-| Cam Spencer ✨ | sam. 23:00 | 3 | 39,1 |
-| Goga Bitadze ✨ | dim. 01:30 | 1,5 | 24,0 |
-| | | **16** | **204,1** |
-
-Équipe 2 · 93 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Kel'el Ware ✨ | sam. 23:00 | 3 | 43,2 |
-| Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,3 |
-| Jalen Brunson | dim. 02:30 | 3,5 | 39,8 |
-| Cam Spencer ✨ | sam. 23:00 | 3 | 37,3 |
-| Desmond Bane ✨ | dim. 01:30 | 3 | 36,5 |
-| | | **16** | **198,0** |
-
-Équipe 3 · 83 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Franz Wagner | dim. 01:30 | 4,5 | 44,7 |
-| Jamal Murray | dim. 03:30 | 4 | 42,7 |
-| Ayo Dosunmu ✨ | dim. 03:00 | 2,5 | 33,7 |
-| Brandon Miller ✨ | dim. 01:00 | 2,5 | 32,3 |
-| Bones Hyland ✨ | dim. 03:00 | 2,5 | 32,3 |
-| | | **16** | **185,7** |
-
-Équipe 4 · 80 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Tyler Herro ✨ | sam. 23:00 | 3,5 | 39,6 |
-| Jaden McDaniels ✨ | dim. 03:00 | 3,5 | 38,7 |
-| AJ Dybantsa ✨ | dim. 01:00 | 3,5 | 36,3 |
-| Darryn Peterson ✨ | dim. 03:30 | 3 | 36,1 |
-| Brandin Podziemski | dim. 02:00 | 2,5 | 30,7 |
-| | | **16** | **181,4** |
+⏳ 1 équipe déjà en jeu gardée : 93 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 96 % |
-| 2 | 🟢 2 équipes | 100 % |
+| 2 | 🟢 2 équipes | 99 % |
 | 3 | 🟢 3 équipes | 100 % |
-| 4 | 🟢 3 équipes | 100 % |
+| 4 | 🟢 4 équipes | 100 % |
 
 </details>
 
@@ -294,7 +252,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 15 187 essences, **23,8 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **39 💎**, 15 093 essences, **21,9 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
