@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 11 décembre à 21:21** · 26 soirs de match avant la fin du set
+Mis à jour **samedi 12 décembre à 01:25** · 26 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 29 soirs résolus, 997 passages annoncés pour 991 réels · correction appliquée (+0.05 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 11 décembre à 21:21** · 26 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 4 libres | 35 | 9,1 € | 7,4 % |
-| Martin | P1 · 4 libres | 45 | 26,0 € | 16 % |
-| Marie | P1 · 4 libres | 41 | 18,2 € | 13 % |
+| William | P4 · 4 libres | 35 | 7,9 € | 7,3 % |
+| Martin | P1 · 4 libres | 45 | 23,7 € | 17 % |
+| Marie | P1 · 4 libres | 41 | 16,0 € | 12 % |
 
-Martin porte 49 % de l'espérance en euros des comptes.
+Martin porte 50 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,7 +34,7 @@ Martin porte 49 % de l'espérance en euros des comptes.
 
 **🟡 Le plan : rien de plus ce soir** · 3 vies gardées
 
-**13 %** de passer le palier avec ce plan · plafond 34 % en jouant tout (4 équipes)
+**13 %** de passer le palier avec ce plan · plafond 35 % en jouant tout (4 équipes)
 
 Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Spencer, Filipowski (15 %).
 
@@ -74,7 +74,7 @@ Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Spencer, 
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 13 743 essences, **9,1 €** espérés · palier 5 : 7,4 %
+📈 D'ici la fin du set : **35 💎**, 13 768 essences, **7,9 €** espérés · palier 5 : 7,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -103,7 +103,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
 
-**80 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
+**80 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
 Équipe 1 · 77 % · résultat cette nuit
 
@@ -174,7 +174,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 17 275 essences, **26,0 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **45 💎**, 17 156 essences, **23,7 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -239,8 +239,8 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 69 % |
-| 2 | 🟢 1 équipe | 99 % |
-| 3 | 🟢 2 équipes | 99 % |
+| 2 | 🟢 1 équipe | 98 % |
+| 3 | 🟢 1 équipe | 100 % |
 | 4 | 🟢 2 équipes | 100 % |
 
 </details>
@@ -270,7 +270,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 17 983 essences, **18,2 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **41 💎**, 17 719 essences, **16,0 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
