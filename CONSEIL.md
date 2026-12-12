@@ -1,8 +1,8 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 12 décembre à 10:52** · 26 soirs de match avant la fin du set
+Mis à jour **samedi 12 décembre à 12:24** · 25 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 29 soirs résolus, 997 passages annoncés pour 991 réels · correction appliquée (+0.05 écart-type)
+🎯 Fiabilité des chances : 30 soirs résolus, 1 000 passages annoncés pour 993 réels · correction appliquée (+0.05 écart-type)
 
 ## Ce soir en un coup d'œil
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 12 décembre à 10:52** · 26 soirs de match avant la fin d
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres + 2 en jeu | 35 | 9,2 € | 7,6 % |
-| Martin | P1 · 3 libres + 1 en jeu | 45 | 27,0 € | 17 % |
-| Marie | P1 · 4 libres | 41 | 27,0 € | 17 % |
+| William | P4 · 2 libres + 2 en jeu | 35 | 8,8 € | 7,8 % |
+| Martin | P1 · 3 libres + 1 en jeu | 45 | 22,7 € | 17 % |
+| Marie | P1 · 4 libres | 41 | 23,8 € | 16 % |
 
-Martin porte 43 % de l'espérance en euros des comptes.
+Marie porte 43 % de l'espérance en euros des comptes.
 
 ---
 
@@ -56,7 +56,7 @@ Martin porte 43 % de l'espérance en euros des comptes.
 | 1 | 🟢 1 équipe | 13 % |
 | 2 | 🔵 2 équipes | 19 % |
 | 3 | 🔵 2 équipes | 29 % |
-| 4 | 🔵 1 équipe | 30 % |
+| 4 | 🔵 2 équipes | 36 % |
 
 </details>
 
@@ -69,7 +69,7 @@ Martin porte 43 % de l'espérance en euros des comptes.
 | Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,4 |
 | Cam Spencer ✨ | sam. 23:00 | 3 | 39,1 |
 | Taylor Hendricks ✨ | sam. 23:00 | 1,5 | 24,6 |
-| | | **16** | **203,2** |
+| | | **16** | **203,1** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -85,7 +85,7 @@ Martin porte 43 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 15 279 essences, **9,2 €** espérés · palier 5 : 7,6 %
+📈 D'ici la fin du set : **35 💎**, 15 215 essences, **8,8 €** espérés · palier 5 : 7,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -116,7 +116,18 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
 
-Équipe 1 · 97 % · résultat cette nuit
+Équipe 1 · 94 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Anthony Davis ✨ | dim. 01:00 | 4,5 | 56,0 |
+| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
+| Onyeka Okongwu ✨ | dim. 04:00 | 3 | 38,1 |
+| Ayo Dosunmu ✨ | dim. 03:00 | 2,5 | 35,3 |
+| Miles Bridges ✨ | dim. 03:00 | 2,5 | 34,2 |
+| | | **16** | **211,3** |
+
+Équipe 2 · 97 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -127,27 +138,16 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Ja Morant ✨ | dim. 04:00 | 2,5 | 37,3 |
 | | | **16** | **207,7** |
 
-Équipe 2 · 91 % · résultat cette nuit
+Équipe 3 · 81 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | dim. 02:30 | 5 | 53,6 |
-| Donovan Clingan | dim. 04:00 | 3,5 | 41,3 |
-| VJ Edgecombe ✨ | dim. 01:30 | 3 | 36,9 |
-| Ayo Dosunmu ✨ | dim. 03:00 | 2,5 | 35,3 |
-| Jaime Jaquez Jr. | sam. 23:00 | 2 | 27,5 |
-| | | **16** | **194,6** |
-
-Équipe 3 · 94 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Anthony Davis ✨ | dim. 01:00 | 4,5 | 56,0 |
-| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Onyeka Okongwu ✨ | dim. 04:00 | 3 | 38,1 |
-| Miles Bridges ✨ | dim. 03:00 | 2,5 | 34,2 |
-| Ja Morant ✨ | dim. 04:00 | 2,5 | 34,2 |
-| | | **16** | **210,1** |
+| Jamal Murray | dim. 03:30 | 4 | 42,7 |
+| Tyler Herro ✨ | sam. 23:00 | 3,5 | 39,6 |
+| Darryn Peterson ✨ | dim. 03:30 | 3 | 36,1 |
+| Jarrett Allen ✨ | dim. 02:00 | 3 | 35,5 |
+| Brandin Podziemski | dim. 02:00 | 2,5 | 30,7 |
+| | | **16** | **184,6** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -171,7 +171,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
 | Ja Morant ✨ | dim. 04:00 | 2,5 | 37,3 |
 | Jordan Goodwin ✨ | dim. 03:00 | 1,5 | 23,8 |
-| | | **16** | **208,4** |
+| | | **16** | **208,3** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -187,7 +187,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 17 714 essences, **27,0 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **45 💎**, 17 748 essences, **22,7 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -214,18 +214,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 92 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Kel'el Ware ✨ | sam. 23:00 | 3 | 43,2 |
-| Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,3 |
-| Jalen Brunson | dim. 02:30 | 3,5 | 39,8 |
-| Yaxel Lendeborg | dim. 02:00 | 3 | 36,7 |
-| Desmond Bane ✨ | dim. 01:30 | 3 | 36,5 |
-| | | **16** | **197,4** |
-
-Équipe 2 · 96 % · résultat cette nuit
+Équipe 1 · 96 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -235,6 +224,17 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Cam Spencer ✨ | sam. 23:00 | 3 | 39,1 |
 | Goga Bitadze ✨ | dim. 01:30 | 1,5 | 24,0 |
 | | | **16** | **204,1** |
+
+Équipe 2 · 93 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Kel'el Ware ✨ | sam. 23:00 | 3 | 43,2 |
+| Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,3 |
+| Jalen Brunson | dim. 02:30 | 3,5 | 39,8 |
+| Cam Spencer ✨ | sam. 23:00 | 3 | 37,3 |
+| Desmond Bane ✨ | dim. 01:30 | 3 | 36,5 |
+| | | **16** | **198,0** |
 
 Équipe 3 · 83 % · résultat cette nuit
 
@@ -247,23 +247,23 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Bones Hyland ✨ | dim. 03:00 | 2,5 | 32,3 |
 | | | **16** | **185,7** |
 
-Équipe 4 · 71 % · résultat cette nuit
+Équipe 4 · 80 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Stephen Curry | dim. 02:00 | 4,5 | 42,8 |
-| Devin Booker | dim. 03:00 | 3,5 | 35,7 |
-| Nickeil Alexander-Walker | dim. 04:00 | 3 | 32,4 |
-| Ja Morant | dim. 04:00 | 2,5 | 31,1 |
-| Wendell Carter Jr. ✨ | dim. 01:30 | 2,5 | 30,1 |
-| | | **16** | **172,1** |
+| Tyler Herro ✨ | sam. 23:00 | 3,5 | 39,6 |
+| Jaden McDaniels ✨ | dim. 03:00 | 3,5 | 38,7 |
+| AJ Dybantsa ✨ | dim. 01:00 | 3,5 | 36,3 |
+| Darryn Peterson ✨ | dim. 03:30 | 3 | 36,1 |
+| Brandin Podziemski | dim. 02:00 | 2,5 | 30,7 |
+| | | **16** | **181,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 96 % |
-| 2 | 🟢 2 équipes | 99 % |
+| 2 | 🟢 2 équipes | 100 % |
 | 3 | 🟢 3 équipes | 100 % |
 | 4 | 🟢 3 équipes | 100 % |
 
@@ -294,7 +294,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 15 254 essences, **27,0 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **41 💎**, 15 187 essences, **23,8 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
