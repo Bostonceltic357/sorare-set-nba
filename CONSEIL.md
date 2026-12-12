@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 12 décembre à 01:25** · 26 soirs de match avant la fin du set
+Mis à jour **samedi 12 décembre à 10:52** · 26 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 29 soirs résolus, 997 passages annoncés pour 991 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 12 décembre à 01:25** · 26 soirs de match avant la fin d
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟢 3 équipes · 80 % | 🟢 3 équipes · 72 % |
-| 👥 Squad | 150 pts | 171 pts | 164 pts |
-| 🎯 Défi +7 | Robinson · 32 % | Robinson · 32 % | Scheierman · 31 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 13 % | 🟢 3 équipes · 100 % | 🟢 4 équipes · 100 % |
+| 👥 Squad | 203 pts | 208 pts | 204 pts |
+| 🎯 Défi +7 | Filipowski · 45 % | Filipowski · 45 % | Filipowski · 45 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 12 décembre à 01:25** · 26 soirs de match avant la fin d
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 4 libres | 35 | 7,9 € | 7,3 % |
-| Martin | P1 · 4 libres | 45 | 23,7 € | 17 % |
-| Marie | P1 · 4 libres | 41 | 16,0 € | 12 % |
+| William | P4 · 2 libres + 2 en jeu | 35 | 9,2 € | 7,6 % |
+| Martin | P1 · 3 libres + 1 en jeu | 45 | 27,0 € | 17 % |
+| Marie | P1 · 4 libres | 41 | 27,0 € | 17 % |
 
-Martin porte 50 % de l'espérance en euros des comptes.
+Martin porte 43 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,51 +30,62 @@ Martin porte 50 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 3 vies gardées
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**13 %** de passer le palier avec ce plan · plafond 35 % en jouant tout (4 équipes)
+**13 %** de passer le palier avec ce plan · plafond 25 % en jouant tout (2 équipes)
 
-Ensuite, si rien n'est passé : samedi 12 → Davis, Johnson, Clingan, Spencer, Filipowski (15 %).
+Équipe 1 · 13 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Anthony Davis ✨ | dim. 01:00 | 4,5 | 56,0 |
+| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
+| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,4 |
+| Jaden McDaniels ✨ | dim. 03:00 | 3,5 | 40,5 |
+| Kyle Filipowski ✨ | dim. 03:30 | 1 | 22,0 |
+| | | **16** | **209,6** |
+
+> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 13 % |
-| 2 | 🟡 attendre | 18 % |
-| 3 | 🟡 attendre | 29 % |
-| 4 | 🟡 attendre | 34 % |
+| 1 | 🟢 1 équipe | 13 % |
+| 2 | 🔵 2 équipes | 19 % |
+| 3 | 🔵 2 équipes | 29 % |
+| 4 | 🔵 1 équipe | 30 % |
 
 </details>
 
-### 👥 Squad · vendredi 11 · 150 pts attendus
+### 👥 Squad · samedi 12 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Stephon Castle | sam. 02:00 | 4 | 37,7 |
-| Paul George ✨ | sam. 02:00 | 3 | 36,0 |
-| Devin Vassell | sam. 02:00 | 3 | 29,0 |
-| Derrick White | sam. 02:00 | 2,5 | 27,0 |
-| Payton Pritchard ✨ | sam. 02:00 | 2,5 | 26,7 |
-| | | **15** | **149,8** |
+| Anthony Davis ✨ | dim. 01:00 | 4,5 | 56,0 |
+| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
+| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,4 |
+| Cam Spencer ✨ | sam. 23:00 | 3 | 39,1 |
+| Taylor Hendricks ✨ | sam. 23:00 | 1,5 | 24,6 |
+| | | **16** | **203,2** |
 
-### 🎯 Défi +7 · Mitchell Robinson
+### 🎯 Défi +7 · Kyle Filipowski
 
-**32 %** de réussir · objectif **23 pts** (L10 16) · projeté 19,5 · sam. 02:00 vs San Antonio Spurs
+**45 %** de réussir · objectif **21 pts** (L10 14) · projeté 21,0 · dim. 03:30 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baylor Scheierman | 20 | 15,8 | 31 % |
-| Paul George | 40 | 34,3 | 29 % |
-| De'Aaron Fox | 30 | 23,3 | 26 % |
+| Ousmane Dieng | 25 | 23,2 | 40 % |
+| Will Riley | 20 | 18,5 | 40 % |
+| Goga Bitadze | 24 | 22,8 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 13 768 essences, **7,9 €** espérés · palier 5 : 7,3 %
+📈 D'ici la fin du set : **35 💎**, 15 279 essences, **9,2 €** espérés · palier 5 : 7,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -99,82 +110,84 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
+**🟢 Le plan : 3 équipes ce soir**
 
-**80 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
 
-Équipe 1 · 77 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 50,7 |
-| Paul George ✨ | sam. 02:00 | 3 | 37,7 |
-| Stephon Castle | sam. 02:00 | 4 | 37,7 |
-| Derrick White ✨ | sam. 02:00 | 2,5 | 28,4 |
-| Neemias Queta ✨ | sam. 02:00 | 2 | 23,0 |
-| | | **16** | **177,5** |
-
-Équipe 2 · 25 % · résultat cette nuit
+Équipe 1 · 97 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Paul George | sam. 02:00 | 3 | 34,3 |
-| Devin Vassell | sam. 02:00 | 3 | 29,0 |
-| Payton Pritchard ✨ | sam. 02:00 | 2,5 | 26,7 |
-| Julian Champagnie | sam. 02:00 | 2,5 | 25,0 |
-| De'Aaron Fox | sam. 02:00 | 2 | 23,3 |
-| | | **13** | **138,4** |
+| Donovan Mitchell ✨ | dim. 02:00 | 4 | 51,5 |
+| Jalen Brunson ✨ | dim. 02:30 | 3,5 | 43,8 |
+| Cedric Coward | sam. 23:00 | 3 | 37,9 |
+| Cam Spencer ✨ | sam. 23:00 | 3 | 37,3 |
+| Ja Morant ✨ | dim. 04:00 | 2,5 | 37,3 |
+| | | **16** | **207,7** |
 
-Équipe 3 · 5,0 % · résultat cette nuit
+Équipe 2 · 91 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Payton Pritchard | sam. 02:00 | 2,5 | 25,5 |
-| Julian Champagnie | sam. 02:00 | 2,5 | 25,0 |
-| De'Aaron Fox | sam. 02:00 | 2 | 23,3 |
-| Neemias Queta | sam. 02:00 | 2 | 21,9 |
-| Mitchell Robinson | sam. 02:00 | 1,5 | 19,5 |
-| | | **10,5** | **115,2** |
+| Giannis Antetokounmpo | dim. 02:30 | 5 | 53,6 |
+| Donovan Clingan | dim. 04:00 | 3,5 | 41,3 |
+| VJ Edgecombe ✨ | dim. 01:30 | 3 | 36,9 |
+| Ayo Dosunmu ✨ | dim. 03:00 | 2,5 | 35,3 |
+| Jaime Jaquez Jr. | sam. 23:00 | 2 | 27,5 |
+| | | **16** | **194,6** |
+
+Équipe 3 · 94 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Anthony Davis ✨ | dim. 01:00 | 4,5 | 56,0 |
+| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
+| Onyeka Okongwu ✨ | dim. 04:00 | 3 | 38,1 |
+| Miles Bridges ✨ | dim. 03:00 | 2,5 | 34,2 |
+| Ja Morant ✨ | dim. 04:00 | 2,5 | 34,2 |
+| | | **16** | **210,1** |
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 76 % |
-| 2 | 🟢 1 équipe | 99 % |
-| 3 | 🟢 2 équipes | 99 % |
-| 4 | 🟢 2 équipes | 100 % |
+| 1 | 🟢 1 équipe | 97 % |
+| 2 | 🟢 2 équipes | 100 % |
+| 3 | 🟢 3 équipes | 100 % |
+| 4 | 🟢 3 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · vendredi 11 · 171 pts attendus
+### 👥 Squad · samedi 12 · 208 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | sam. 02:00 | 4,5 | 50,7 |
-| Paul George ✨ | sam. 02:00 | 3 | 37,7 |
-| Stephon Castle | sam. 02:00 | 4 | 37,7 |
-| Derrick White ✨ | sam. 02:00 | 2,5 | 28,4 |
-| De'Aaron Fox | sam. 02:00 | 2 | 23,3 |
-| | | **16** | **170,7** |
+| Anthony Davis ✨ | dim. 01:00 | 4,5 | 56,0 |
+| Donovan Mitchell ✨ | dim. 02:00 | 4 | 51,5 |
+| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
+| Ja Morant ✨ | dim. 04:00 | 2,5 | 37,3 |
+| Jordan Goodwin ✨ | dim. 03:00 | 1,5 | 23,8 |
+| | | **16** | **208,4** |
 
-### 🎯 Défi +7 · Mitchell Robinson
+### 🎯 Défi +7 · Kyle Filipowski
 
-**32 %** de réussir · objectif **23 pts** (L10 16) · projeté 19,5 · sam. 02:00 vs San Antonio Spurs
+**45 %** de réussir · objectif **21 pts** (L10 14) · projeté 21,0 · dim. 03:30 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baylor Scheierman | 20 | 15,8 | 31 % |
-| Paul George | 40 | 34,3 | 29 % |
-| De'Aaron Fox | 30 | 23,3 | 26 % |
+| Ousmane Dieng | 25 | 23,2 | 40 % |
+| Will Riley | 20 | 18,5 | 40 % |
+| Goga Bitadze | 24 | 22,8 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 17 156 essences, **23,7 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **45 💎**, 17 714 essences, **27,0 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -197,80 +210,91 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 4 vies libres
 
-**🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
+**🟢 Le plan : 4 équipes ce soir**
 
-**72 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 69 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jayson Tatum | sam. 02:00 | 4,5 | 46,1 |
-| Stephon Castle | sam. 02:00 | 4 | 37,7 |
-| Paul George | sam. 02:00 | 3 | 34,3 |
-| Derrick White ✨ | sam. 02:00 | 2,5 | 28,4 |
-| De'Aaron Fox ✨ | sam. 02:00 | 2 | 24,5 |
-| | | **16** | **171,0** |
-
-Équipe 2 · 14 % · résultat cette nuit
+Équipe 1 · 92 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Devin Vassell ✨ | sam. 02:00 | 3 | 30,4 |
-| Julian Champagnie ✨ | sam. 02:00 | 2,5 | 26,3 |
-| Payton Pritchard | sam. 02:00 | 2,5 | 25,5 |
-| De'Aaron Fox | sam. 02:00 | 2 | 23,3 |
-| Neemias Queta ✨ | sam. 02:00 | 2 | 23,0 |
-| | | **12** | **128,5** |
+| Kel'el Ware ✨ | sam. 23:00 | 3 | 43,2 |
+| Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,3 |
+| Jalen Brunson | dim. 02:30 | 3,5 | 39,8 |
+| Yaxel Lendeborg | dim. 02:00 | 3 | 36,7 |
+| Desmond Bane ✨ | dim. 01:30 | 3 | 36,5 |
+| | | **16** | **197,4** |
 
-Équipe 3 · 1,3 % · résultat cette nuit
+Équipe 2 · 96 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Payton Pritchard | sam. 02:00 | 2,5 | 25,5 |
-| Julian Champagnie | sam. 02:00 | 2,5 | 25,0 |
-| Neemias Queta | sam. 02:00 | 2 | 21,9 |
-| Baylor Scheierman | sam. 02:00 | 1 | 15,8 |
-| Sam Hauser ✨ | sam. 02:00 | 1,5 | 15,0 |
-| | | **9,5** | **103,2** |
+| Giannis Antetokounmpo | dim. 02:30 | 5 | 53,6 |
+| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
+| Cedric Coward ✨ | sam. 23:00 | 3 | 39,8 |
+| Cam Spencer ✨ | sam. 23:00 | 3 | 39,1 |
+| Goga Bitadze ✨ | dim. 01:30 | 1,5 | 24,0 |
+| | | **16** | **204,1** |
+
+Équipe 3 · 83 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Franz Wagner | dim. 01:30 | 4,5 | 44,7 |
+| Jamal Murray | dim. 03:30 | 4 | 42,7 |
+| Ayo Dosunmu ✨ | dim. 03:00 | 2,5 | 33,7 |
+| Brandon Miller ✨ | dim. 01:00 | 2,5 | 32,3 |
+| Bones Hyland ✨ | dim. 03:00 | 2,5 | 32,3 |
+| | | **16** | **185,7** |
+
+Équipe 4 · 71 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Stephen Curry | dim. 02:00 | 4,5 | 42,8 |
+| Devin Booker | dim. 03:00 | 3,5 | 35,7 |
+| Nickeil Alexander-Walker | dim. 04:00 | 3 | 32,4 |
+| Ja Morant | dim. 04:00 | 2,5 | 31,1 |
+| Wendell Carter Jr. ✨ | dim. 01:30 | 2,5 | 30,1 |
+| | | **16** | **172,1** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 69 % |
-| 2 | 🟢 1 équipe | 98 % |
-| 3 | 🟢 1 équipe | 100 % |
-| 4 | 🟢 2 équipes | 100 % |
+| 1 | 🟢 1 équipe | 96 % |
+| 2 | 🟢 2 équipes | 99 % |
+| 3 | 🟢 3 équipes | 100 % |
+| 4 | 🟢 3 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · vendredi 11 · 164 pts attendus
+### 👥 Squad · samedi 12 · 204 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum | sam. 02:00 | 4,5 | 46,1 |
-| Stephon Castle | sam. 02:00 | 4 | 37,7 |
-| Paul George | sam. 02:00 | 3 | 34,3 |
-| Derrick White ✨ | sam. 02:00 | 2,5 | 28,4 |
-| De'Aaron Fox ✨ | sam. 02:00 | 2 | 24,5 |
-| | | **16** | **164,0** |
+| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
+| Kel'el Ware ✨ | sam. 23:00 | 3 | 43,2 |
+| Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,3 |
+| Cedric Coward ✨ | sam. 23:00 | 3 | 39,8 |
+| Cam Spencer ✨ | sam. 23:00 | 3 | 39,1 |
+| | | **16** | **203,6** |
 
-### 🎯 Défi +7 · Baylor Scheierman
+### 🎯 Défi +7 · Kyle Filipowski
 
-**31 %** de réussir · objectif **20 pts** (L10 12) · projeté 15,8 · sam. 02:00 vs San Antonio Spurs
+**45 %** de réussir · objectif **21 pts** (L10 14) · projeté 21,0 · dim. 03:30 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Paul George | 40 | 34,3 | 29 % |
-| De'Aaron Fox | 30 | 23,3 | 26 % |
-| Jayson Tatum | 53 | 46,1 | 25 % |
+| Ousmane Dieng | 25 | 23,2 | 40 % |
+| Will Riley | 20 | 18,5 | 40 % |
+| Goga Bitadze | 24 | 22,8 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 17 719 essences, **16,0 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **41 💎**, 15 254 essences, **27,0 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -289,4 +313,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3711 cas (250 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3724 cas (251 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
