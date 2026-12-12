@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 12 décembre à 19:23** · 25 soirs de match avant la fin du set
+Mis à jour **samedi 12 décembre à 22:25** · 25 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 30 soirs résolus, 1 000 passages annoncés pour 993 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **samedi 12 décembre à 19:23** · 25 soirs de match avant la fin d
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 13 % | 🟢 3 équipes · 100 % | ⏳ garder · 100 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 13 % | 🟢 3 équipes · 100 % | 🟢 2 équipes · 100 % |
 | 👥 Squad | 203 pts | 208 pts | 204 pts |
 | 🎯 Défi +7 | Filipowski · 45 % | Filipowski · 45 % | Filipowski · 45 % |
 
@@ -19,10 +19,10 @@ Mis à jour **samedi 12 décembre à 19:23** · 25 soirs de match avant la fin d
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 2 libres + 2 en jeu | 35 | 9,4 € | 8,0 % |
-| Martin | P1 · 3 libres + 1 en jeu | 45 | 22,7 € | 17 % |
-| Marie | P1 · 0 libre + 4 en jeu | 34 | 8,9 € | 7,3 % |
+| Martin | P1 · 3 libres + 1 en jeu | 45 | 25,9 € | 18 % |
+| Marie | P1 · 3 libres + 1 en jeu | 33 | 6,6 € | 6,0 % |
 
-Martin porte 55 % de l'espérance en euros des comptes.
+Martin porte 62 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,7 +34,7 @@ Martin porte 55 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**13 %** de passer le palier avec ce plan · plafond 25 % en jouant tout (2 équipes)
+**13 %** de passer le palier avec ce plan · plafond 23 % en jouant tout (2 équipes)
 
 Équipe 1 · 13 % · résultat cette nuit
 
@@ -54,9 +54,9 @@ Martin porte 55 % de l'espérance en euros des comptes.
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 13 % |
-| 2 | 🔵 2 équipes | 19 % |
-| 3 | 🔵 2 équipes | 29 % |
-| 4 | 🔵 2 équipes | 36 % |
+| 2 | 🟢 2 équipes | 18 % |
+| 3 | 🟢 1 équipe | 30 % |
+| 4 | 🔵 2 équipes | 34 % |
 
 </details>
 
@@ -85,7 +85,7 @@ Martin porte 55 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 15 255 essences, **9,4 €** espérés · palier 5 : 8,0 %
+📈 D'ici la fin du set : **35 💎**, 15 305 essences, **9,4 €** espérés · palier 5 : 8,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -121,11 +121,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | dim. 01:00 | 4,5 | 56,0 |
+| Giannis Antetokounmpo | dim. 02:30 | 5 | 54,1 |
 | Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Onyeka Okongwu ✨ | dim. 04:00 | 3 | 38,1 |
-| Ayo Dosunmu ✨ | dim. 03:00 | 2,5 | 35,3 |
-| Miles Bridges ✨ | dim. 03:00 | 2,5 | 34,2 |
-| | | **16** | **211,3** |
+| Jordan Goodwin ✨ | dim. 03:00 | 1,5 | 23,8 |
+| Goga Bitadze | dim. 01:30 | 1,5 | 22,8 |
+| | | **16** | **204,4** |
 
 Équipe 2 · 97 % · résultat cette nuit
 
@@ -138,16 +138,16 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Ja Morant ✨ | dim. 04:00 | 2,5 | 37,3 |
 | | | **16** | **207,7** |
 
-Équipe 3 · 86 % · résultat cette nuit
+Équipe 3 · 90 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | dim. 03:30 | 5 | 52,0 |
-| Devin Booker ✨ | dim. 03:00 | 3,5 | 39,2 |
-| Yaxel Lendeborg | dim. 02:00 | 3 | 36,7 |
-| Davion Mitchell ✨ | dim. 02:30 | 3 | 36,1 |
-| Jordan Goodwin ✨ | dim. 03:00 | 1,5 | 23,8 |
-| | | **16** | **187,9** |
+| Deni Avdija ✨ | dim. 04:00 | 4 | 45,7 |
+| Donovan Clingan | dim. 04:00 | 3,5 | 41,3 |
+| Yaxel Lendeborg | dim. 02:00 | 3 | 37,0 |
+| VJ Edgecombe ✨ | dim. 01:30 | 3 | 36,9 |
+| Ayo Dosunmu ✨ | dim. 03:00 | 2,5 | 35,3 |
+| | | **16** | **196,2** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -187,7 +187,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **45 💎**, 17 748 essences, **22,7 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **45 💎**, 17 685 essences, **25,9 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -208,13 +208,35 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir**
+**🟢 Le plan : 2 équipes ce soir · 1 vie gardée**
 
-**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (5 équipes)
 
 ⏳ 4 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 86 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Joel Embiid ✨ | dim. 01:30 | 4 | 43,3 |
+| Keyonte George ✨ | dim. 03:30 | 3,5 | 40,1 |
+| Kel'el Ware | sam. 23:00 | 3 | 37,5 |
+| Yaxel Lendeborg | dim. 02:00 | 3 | 37,0 |
+| Miles Bridges ✨ | dim. 03:00 | 2,5 | 34,2 |
+| | | **16** | **192,2** |
+
+Équipe 2 · 76 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Coby White ✨ | dim. 01:00 | 3,5 | 37,8 |
+| Tyrese Maxey | dim. 01:30 | 3,5 | 37,4 |
+| James Harden ✨ | dim. 02:00 | 3,5 | 37,2 |
+| Davion Mitchell ✨ | dim. 02:30 | 3 | 34,7 |
+| Ayo Dosunmu | dim. 03:00 | 2,5 | 32,1 |
+| | | **16** | **179,3** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -232,8 +254,8 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Kel'el Ware ✨ | sam. 23:00 | 3 | 43,2 |
-| Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,3 |
+| Kel'el Ware ✨ | sam. 23:00 | 3 | 43,1 |
+| Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,2 |
 | Cedric Coward ✨ | sam. 23:00 | 3 | 39,8 |
 | Cam Spencer ✨ | sam. 23:00 | 3 | 39,1 |
 | | | **16** | **203,6** |
@@ -252,7 +274,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 15 857 essences, **8,9 €** espérés · palier 5 : 7,3 %
+📈 D'ici la fin du set : **33 💎**, 16 211 essences, **6,6 €** espérés · palier 5 : 6,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
