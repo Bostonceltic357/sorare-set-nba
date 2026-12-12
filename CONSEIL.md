@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 12 décembre à 18:57** · 25 soirs de match avant la fin du set
+Mis à jour **samedi 12 décembre à 19:23** · 25 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 30 soirs résolus, 1 000 passages annoncés pour 993 réels · correction appliquée (+0.05 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 12 décembre à 18:57** · 25 soirs de match avant la fin d
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres + 2 en jeu | 35 | 8,8 € | 7,8 % |
+| William | P4 · 2 libres + 2 en jeu | 35 | 9,4 € | 8,0 % |
 | Martin | P1 · 3 libres + 1 en jeu | 45 | 22,7 € | 17 % |
 | Marie | P1 · 0 libre + 4 en jeu | 34 | 8,9 € | 7,3 % |
 
-Martin porte 56 % de l'espérance en euros des comptes.
+Martin porte 55 % de l'espérance en euros des comptes.
 
 ---
 
@@ -85,7 +85,7 @@ Martin porte 56 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 15 215 essences, **8,8 €** espérés · palier 5 : 7,8 %
+📈 D'ici la fin du set : **35 💎**, 15 255 essences, **9,4 €** espérés · palier 5 : 8,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -138,16 +138,16 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Ja Morant ✨ | dim. 04:00 | 2,5 | 37,3 |
 | | | **16** | **207,7** |
 
-Équipe 3 · 81 % · résultat cette nuit
+Équipe 3 · 86 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray | dim. 03:30 | 4 | 42,7 |
-| Tyler Herro ✨ | sam. 23:00 | 3,5 | 39,6 |
-| Darryn Peterson ✨ | dim. 03:30 | 3 | 36,1 |
-| Jarrett Allen ✨ | dim. 02:00 | 3 | 35,5 |
-| Brandin Podziemski | dim. 02:00 | 2,5 | 30,7 |
-| | | **16** | **184,6** |
+| Nikola Jokić | dim. 03:30 | 5 | 52,0 |
+| Devin Booker ✨ | dim. 03:00 | 3,5 | 39,2 |
+| Yaxel Lendeborg | dim. 02:00 | 3 | 36,7 |
+| Davion Mitchell ✨ | dim. 02:30 | 3 | 36,1 |
+| Jordan Goodwin ✨ | dim. 03:00 | 1,5 | 23,8 |
+| | | **16** | **187,9** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -212,7 +212,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**93 %** de passer le palier avec ce plan · plafond 93 % en jouant tout (1 équipe)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
 ⏳ 4 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
 
