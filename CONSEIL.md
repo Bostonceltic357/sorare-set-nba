@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 13 décembre à 01:55** · 25 soirs de match avant la fin du set
+Mis à jour **dimanche 13 décembre à 08:41** · 25 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 30 soirs résolus, 1 002 passages annoncés pour 997 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 13 décembre à 01:55** · 25 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 8,1 % | ⚪ tout est en jeu | ⚪ tout est en jeu |
-| 👥 Squad | 196 pts | 208 pts | 196 pts |
-| 🎯 Défi +7 | Filipowski · 45 % | Filipowski · 45 % | Filipowski · 45 % |
+| 🔥 Hot Streak | 🟡 attendre | ⚪ tout est en jeu | ⚪ tout est en jeu |
+| 👥 Squad | 183 pts | 187 pts | 184 pts |
+| 🎯 Défi +7 | II · 46 % | II · 46 % | II · 46 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 13 décembre à 01:55** · 25 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres + 2 en jeu | 31 | 7,2 € | 6,2 % |
-| Martin | P2 · 0 libre + 4 en jeu | 41 | 21,0 € | 15 % |
-| Marie | P2 · 0 libre + 4 en jeu | 38 | 18,1 € | 13 % |
+| William | P4 · 2 libres | 33 | 8,5 € | 6,9 % |
+| Martin | P2 · 0 libre + 1 en jeu | 42 | 23,0 € | 15 % |
+| Marie | P2 · 0 libre | 39 | 21,0 € | 15 % |
 
-Martin porte 45 % de l'espérance en euros des comptes.
+Martin porte 44 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,62 +30,49 @@ Martin porte 45 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
+❤️ 2 vies libres
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**8,1 %** de passer le palier avec ce plan · plafond 20 % en jouant tout (2 équipes)
-
-Équipe 1 · 8,3 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Deni Avdija ✨ | dim. 04:00 | 4 | 45,7 |
-| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,4 |
-| Bam Adebayo ✨ | dim. 02:30 | 4 | 42,3 |
-| Kyle Filipowski ✨ | dim. 03:30 | 1 | 22,0 |
-| | | **16** | **201,1** |
-
-> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+**< 0,1 %** de passer le palier avec ce plan · plafond 16 % en jouant tout (2 équipes)
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 8,1 % |
-| 2 | 🔵 2 équipes | 15 % |
-| 3 | 🔵 2 équipes | 24 % |
-| 4 | 🔵 1 équipe | 28 % |
+| 1 | 🟡 attendre | 7,8 % |
+| 2 | 🟡 attendre | 16 % |
+| 3 | 🟡 attendre | 19 % |
+| 4 | 🟡 attendre | 26 % |
 
 </details>
 
-### 👥 Squad · samedi 12 · 196 pts attendus
+### 👥 Squad · dimanche 13 · 183 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Deni Avdija ✨ | dim. 04:00 | 4 | 45,7 |
-| Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,4 |
-| Brandin Podziemski ✨ | dim. 02:00 | 2,5 | 34,1 |
-| Ayo Dosunmu | dim. 03:00 | 2,5 | 32,1 |
-| | | **16** | **195,5** |
+| Zion Williamson ✨ | lun. 03:00 | 4 | 43,4 |
+| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,1 |
+| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
+| Kevin Durant ✨ | lun. 00:00 | 3 | 36,4 |
+| Darius Garland ✨ | lun. 01:00 | 2,5 | 32,8 |
+| | | **16** | **183,4** |
 
-### 🎯 Défi +7 · Kyle Filipowski
+### 🎯 Défi +7 · Ronald Holland II
 
-**45 %** de réussir · objectif **21 pts** (L10 14) · projeté 21,0 · dim. 03:30 vs Denver Nuggets
+**46 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,2 · dim. 23:00 @ Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Donovan Clingan | 44 | 41,3 | 37 % |
-| Bones Hyland | 34 | 30,8 | 35 % |
-| Ayo Dosunmu | 36 | 32,1 | 35 % |
+| Precious Achiuwa | 24 | 22,0 | 39 % |
+| Keaton Wagler | 22 | 20,6 | 39 % |
+| Michael Porter Jr. | 39 | 35,1 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 13 912 essences, **7,2 €** espérés · palier 5 : 6,2 %
+📈 D'ici la fin du set : **33 💎**, 14 459 essences, **8,5 €** espérés · palier 5 : 6,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -110,36 +97,36 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · samedi 12 · 208 pts attendus
+### 👥 Squad · dimanche 13 · 187 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | dim. 02:00 | 4 | 51,5 |
-| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Jalen Brunson ✨ | dim. 02:30 | 3,5 | 43,8 |
-| Ja Morant ✨ | dim. 04:00 | 2,5 | 37,3 |
-| Ayo Dosunmu ✨ | dim. 03:00 | 2,5 | 35,3 |
-| | | **16** | **207,8** |
+| Jayson Tatum ✨ | dim. 21:00 | 4,5 | 50,0 |
+| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,1 |
+| Isaiah Joe ✨ | dim. 23:00 | 3 | 37,2 |
+| Daniss Jenkins ✨ | dim. 23:00 | 2,5 | 33,0 |
+| Tre Jones ✨ | lun. 00:00 | 2,5 | 32,5 |
+| | | **16** | **186,8** |
 
-### 🎯 Défi +7 · Kyle Filipowski
+### 🎯 Défi +7 · Ronald Holland II
 
-**45 %** de réussir · objectif **21 pts** (L10 14) · projeté 21,0 · dim. 03:30 vs Denver Nuggets
+**46 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,2 · dim. 23:00 @ Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Donovan Clingan | 44 | 41,3 | 37 % |
-| Bones Hyland | 34 | 30,8 | 35 % |
-| Ayo Dosunmu | 36 | 32,1 | 35 % |
+| Precious Achiuwa | 24 | 22,0 | 39 % |
+| Keaton Wagler | 22 | 20,6 | 39 % |
+| Michael Porter Jr. | 39 | 35,1 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 14 690 essences, **21,0 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **42 💎**, 15 509 essences, **23,0 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -160,36 +147,36 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
+❤️ 0 vie libre
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · samedi 12 · 196 pts attendus
+### 👥 Squad · dimanche 13 · 184 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | dim. 02:30 | 5 | 54,1 |
-| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,2 |
-| Yaxel Lendeborg | dim. 02:00 | 3 | 37,0 |
-| Kyle Filipowski ✨ | dim. 03:30 | 1 | 23,1 |
-| | | **16** | **195,5** |
+| Alperen Şengün ✨ | lun. 00:00 | 4 | 45,6 |
+| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 43,1 |
+| Isaiah Joe | dim. 23:00 | 3 | 35,4 |
+| Michael Porter Jr. | lun. 03:00 | 3 | 35,1 |
+| Ajay Mitchell ✨ | dim. 21:30 | 2,5 | 31,8 |
+| | | **16** | **183,7** |
 
-### 🎯 Défi +7 · Kyle Filipowski
+### 🎯 Défi +7 · Ronald Holland II
 
-**45 %** de réussir · objectif **21 pts** (L10 14) · projeté 21,0 · dim. 03:30 vs Denver Nuggets
+**46 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,2 · dim. 23:00 @ Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Bones Hyland | 34 | 30,8 | 35 % |
-| Ayo Dosunmu | 36 | 32,1 | 35 % |
-| Yaxel Lendeborg | 41 | 37,0 | 33 % |
+| Precious Achiuwa | 24 | 22,0 | 39 % |
+| Keaton Wagler | 22 | 20,6 | 39 % |
+| Michael Porter Jr. | 39 | 35,1 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 14 335 essences, **18,1 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **39 💎**, 14 905 essences, **21,0 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -208,4 +195,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3739 cas (252 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3826 cas (256 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
