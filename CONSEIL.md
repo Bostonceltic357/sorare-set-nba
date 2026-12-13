@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 13 décembre à 01:25** · 25 soirs de match avant la fin du set
+Mis à jour **dimanche 13 décembre à 01:55** · 25 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 30 soirs résolus, 1 000 passages annoncés pour 993 réels · correction appliquée (+0.05 écart-type)
+🎯 Fiabilité des chances : 30 soirs résolus, 1 002 passages annoncés pour 997 réels · correction appliquée (+0.05 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 8,0 % | 🔵 2 équipes · 93 % | 🟢 1 équipe · 69 % |
-| 👥 Squad | 195 pts | 208 pts | 195 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 8,1 % | ⚪ tout est en jeu | ⚪ tout est en jeu |
+| 👥 Squad | 196 pts | 208 pts | 196 pts |
 | 🎯 Défi +7 | Filipowski · 45 % | Filipowski · 45 % | Filipowski · 45 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,9 +18,9 @@ Mis à jour **dimanche 13 décembre à 01:25** · 25 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres + 2 en jeu | 31 | 9,1 € | 6,7 % |
-| Martin | P2 · 3 libres + 1 en jeu | 41 | 19,3 € | 14 % |
-| Marie | P2 · 3 libres + 1 en jeu | 38 | 14,4 € | 12 % |
+| William | P4 · 2 libres + 2 en jeu | 31 | 7,2 € | 6,2 % |
+| Martin | P2 · 0 libre + 4 en jeu | 41 | 21,0 € | 15 % |
+| Marie | P2 · 0 libre + 4 en jeu | 38 | 18,1 € | 13 % |
 
 Martin porte 45 % de l'espérance en euros des comptes.
 
@@ -34,7 +34,7 @@ Martin porte 45 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**8,0 %** de passer le palier avec ce plan · plafond 20 % en jouant tout (2 équipes)
+**8,1 %** de passer le palier avec ce plan · plafond 20 % en jouant tout (2 équipes)
 
 Équipe 1 · 8,3 % · résultat cette nuit
 
@@ -53,14 +53,14 @@ Martin porte 45 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 8,0 % |
+| 1 | 🟢 1 équipe | 8,1 % |
 | 2 | 🔵 2 équipes | 15 % |
 | 3 | 🔵 2 équipes | 24 % |
 | 4 | 🔵 1 équipe | 28 % |
 
 </details>
 
-### 👥 Squad · samedi 12 · 195 pts attendus
+### 👥 Squad · samedi 12 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -69,7 +69,7 @@ Martin porte 45 % de l'espérance en euros des comptes.
 | Donovan Clingan ✨ | dim. 04:00 | 3,5 | 43,4 |
 | Brandin Podziemski ✨ | dim. 02:00 | 2,5 | 34,1 |
 | Ayo Dosunmu | dim. 03:00 | 2,5 | 32,1 |
-| | | **16** | **195,4** |
+| | | **16** | **195,5** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -79,13 +79,13 @@ Martin porte 45 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Goga Bitadze | 24 | 22,8 | 40 % |
 | Donovan Clingan | 44 | 41,3 | 37 % |
 | Bones Hyland | 34 | 30,8 | 35 % |
+| Ayo Dosunmu | 36 | 32,1 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 13 943 essences, **9,1 €** espérés · palier 5 : 6,7 %
+📈 D'ici la fin du set : **31 💎**, 13 912 essences, **7,2 €** espérés · palier 5 : 6,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -110,48 +110,9 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
 
-**🔵 Le plan : 2 équipes ce soir · 1 vie gardée**
-
-**93 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (3 équipes)
-
-Équipe 1 · 81 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | dim. 02:00 | 4 | 51,5 |
-| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Jalen Brunson ✨ | dim. 02:30 | 3,5 | 43,8 |
-| Ja Morant ✨ | dim. 04:00 | 2,5 | 37,3 |
-| Miles Bridges ✨ | dim. 03:00 | 2,5 | 34,2 |
-| | | **16** | **214,5** |
-
-Équipe 2 · 63 % · résultat dimanche 13
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | dim. 21:00 | 4,5 | 51,4 |
-| Deni Avdija ✨ | dim. 04:00 | 4 | 45,7 |
-| Isaiah Joe ✨ | dim. 23:00 | 3 | 38,4 |
-| Onyeka Okongwu ✨ | dim. 04:00 | 3 | 38,1 |
-| Ronald Holland II | dim. 23:00 | 1,5 | 26,2 |
-| | | **16** | **199,6** |
-
-⚡ Option rapide, tout résolu cette nuit : 95 % avec 3 équipes.
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 81 % |
-| 2 | 🟢 2 équipes | 89 % |
-| 3 | 🟢 2 équipes | 96 % |
-| 4 | 🟢 2 équipes | 99 % |
-
-</details>
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
 ### 👥 Squad · samedi 12 · 208 pts attendus
 
@@ -162,7 +123,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Jalen Brunson ✨ | dim. 02:30 | 3,5 | 43,8 |
 | Ja Morant ✨ | dim. 04:00 | 2,5 | 37,3 |
 | Ayo Dosunmu ✨ | dim. 03:00 | 2,5 | 35,3 |
-| | | **16** | **207,7** |
+| | | **16** | **207,8** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -172,13 +133,13 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Goga Bitadze | 24 | 22,8 | 40 % |
 | Donovan Clingan | 44 | 41,3 | 37 % |
 | Bones Hyland | 34 | 30,8 | 35 % |
+| Ayo Dosunmu | 36 | 32,1 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 14 946 essences, **19,3 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **41 💎**, 14 690 essences, **21,0 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -199,37 +160,11 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
-**69 %** de passer le palier avec ce plan · plafond 98 % en jouant tout (3 équipes)
-
-Équipe 1 · 69 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | dim. 02:30 | 5 | 54,1 |
-| Jalen Johnson ✨ | dim. 04:00 | 3,5 | 47,7 |
-| Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,2 |
-| Miles Bridges ✨ | dim. 03:00 | 2,5 | 34,2 |
-| Goga Bitadze ✨ | dim. 01:30 | 1,5 | 24,0 |
-| | | **16** | **201,3** |
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 69 % |
-| 2 | 🟢 2 équipes | 86 % |
-| 3 | 🔵 3 équipes | 94 % |
-| 4 | 🔵 3 équipes | 98 % |
-
-</details>
-
-### 👥 Squad · samedi 12 · 195 pts attendus
+### 👥 Squad · samedi 12 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -238,7 +173,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Dyson Daniels ✨ | dim. 04:00 | 3,5 | 41,2 |
 | Yaxel Lendeborg | dim. 02:00 | 3 | 37,0 |
 | Kyle Filipowski ✨ | dim. 03:30 | 1 | 23,1 |
-| | | **16** | **195,4** |
+| | | **16** | **195,5** |
 
 ### 🎯 Défi +7 · Kyle Filipowski
 
@@ -248,13 +183,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Goga Bitadze | 24 | 22,8 | 40 % |
 | Bones Hyland | 34 | 30,8 | 35 % |
-| Ayo Dosunmu | 36 | 32,1 | 34 % |
+| Ayo Dosunmu | 36 | 32,1 | 35 % |
+| Yaxel Lendeborg | 41 | 37,0 | 33 % |
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 14 314 essences, **14,4 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **38 💎**, 14 335 essences, **18,1 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
