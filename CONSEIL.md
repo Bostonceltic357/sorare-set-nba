@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 13 décembre à 20:45** · 24 soirs de match avant la fin du set
+Mis à jour **dimanche 13 décembre à 22:25** · 24 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 31 soirs résolus, 1 049 passages annoncés pour 1035 réels · correction appliquée (+0.04 écart-type)
 
@@ -9,7 +9,7 @@ Mis à jour **dimanche 13 décembre à 20:45** · 24 soirs de match avant la fin
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 1 équipe · 44 % |
-| 👥 Squad | 181 pts | 185 pts | 184 pts |
+| 👥 Squad | 181 pts | 180 pts | 184 pts |
 | 🎯 Défi +7 | II · 45 % | II · 45 % | II · 45 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **dimanche 13 décembre à 20:45** · 24 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres | 32 | 6,7 € | 6,4 % |
-| Martin | P3 · 4 libres | 43 | 19,6 € | 14 % |
-| Marie | P3 · 3 libres + 1 en jeu | 39 | 20,6 € | 14 % |
+| William | P4 · 2 libres | 32 | 7,5 € | 6,5 % |
+| Martin | P3 · 3 libres + 1 en jeu | 43 | 24,5 € | 16 % |
+| Marie | P3 · 3 libres + 1 en jeu | 39 | 19,6 € | 14 % |
 
-Marie porte 44 % de l'espérance en euros des comptes.
+Martin porte 47 % de l'espérance en euros des comptes.
 
 ---
 
@@ -42,7 +42,7 @@ Marie porte 44 % de l'espérance en euros des comptes.
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 7,5 % |
 | 2 | 🟡 attendre | 19 % |
-| 3 | 🟡 attendre | 26 % |
+| 3 | 🟡 attendre | 25 % |
 | 4 | 🟡 attendre | 31 % |
 
 </details>
@@ -53,8 +53,8 @@ Marie porte 44 % de l'espérance en euros des comptes.
 | :-- | :-- | --: | --: |
 | Zion Williamson ✨ | lun. 03:00 | 4 | 43,5 |
 | Ausar Thompson ✨ | dim. 23:00 | 3,5 | 39,4 |
-| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,5 |
 | Kevin Durant ✨ | lun. 00:00 | 3 | 36,5 |
+| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
 | Darius Garland ✨ | lun. 01:00 | 2,5 | 32,9 |
 | | | **16** | **181,4** |
 
@@ -66,13 +66,13 @@ Marie porte 44 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baylor Scheierman | 20 | 19,4 | 43 % |
 | Precious Achiuwa | 24 | 22,0 | 39 % |
 | Tolu Smith | 20 | 17,4 | 37 % |
+| Michael Porter Jr. | 39 | 35,2 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 14 661 essences, **6,7 €** espérés · palier 5 : 6,4 %
+📈 D'ici la fin du set : **32 💎**, 14 538 essences, **7,5 €** espérés · palier 5 : 6,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -97,35 +97,37 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir**
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**85 %** de passer le palier avec ce plan · plafond 86 % en jouant tout (4 équipes)
+**60 %** de passer le palier avec ce plan · plafond 80 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : lundi 14 → Tatum, Davis, Bridges, Dosunmu, Bassey (43 %) ; mardi 15 → Mitchell, Brunson, Coward, Anunoby, Nurkić (39 %) ; mercredi 16 → Davis, Tatum, Bridges, Dosunmu, Bassey (41 %) ; vendredi 18 → Davis, Tatum, Bridges, Dosunmu, Bassey (43 %).
+Ensuite, si rien n'est passé : lundi 14 → Antetokounmpo, Brunson, Coward, Kessler, Edey (31 %) ; lundi 14 → Tatum, Davis, Bridges, Dosunmu, Bassey (46 %).
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 38 % |
-| 2 | 🟡 attendre | 53 % |
-| 3 | 🟡 attendre | 74 % |
-| 4 | 🟢 1 équipe | 79 % |
+| 1 | 🟡 attendre | 43 % |
+| 2 | 🟡 attendre | 57 % |
+| 3 | 🟡 attendre | 76 % |
+| 4 | 🟡 attendre | 82 % |
 
 </details>
 
-### 👥 Squad · dimanche 13 · 185 pts attendus
+### 👥 Squad · dimanche 13 · 180 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Scottie Barnes ✨ | dim. 21:30 | 5 | 51,7 |
-| Jayson Tatum ✨ | dim. 21:00 | 4,5 | 51,4 |
-| Tre Jones ✨ | lun. 00:00 | 2,5 | 32,6 |
-| Daniss Jenkins ✨ | dim. 23:00 | 2,5 | 32,2 |
-| Ronald Holland II | dim. 23:00 | 1,5 | 24,1 |
-| | | **16** | **184,9** |
+| Darius Acuff Jr. | lun. 03:00 | 4 | 41,5 |
+| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 39,4 |
+| Kevin Durant ✨ | lun. 00:00 | 3 | 36,5 |
+| Isaiah Joe ✨ | dim. 23:00 | 3 | 35,9 |
+| Tre Jones ✨ | lun. 00:00 | 2,5 | 33,2 |
+| | | **16** | **179,5** |
 
 ### 🎯 Défi +7 · Ronald Holland II
 
@@ -135,13 +137,13 @@ Ensuite, si rien n'est passé : lundi 14 → Tatum, Davis, Bridges, Dosunmu, Bas
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baylor Scheierman | 20 | 19,4 | 43 % |
 | Precious Achiuwa | 24 | 22,0 | 39 % |
 | Tolu Smith | 20 | 17,4 | 37 % |
+| Michael Porter Jr. | 39 | 35,2 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 10 362 essences, **19,6 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **43 💎**, 10 825 essences, **24,5 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -179,16 +181,16 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,3 |
 | Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
 | Precious Achiuwa ✨ | lun. 03:00 | 1,5 | 23,1 |
-| | | **16** | **188,0** |
+| | | **16** | **187,9** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 42 % |
-| 2 | 🟡 attendre | 54 % |
+| 2 | 🔵 1 équipe | 56 % |
 | 3 | 🟡 attendre | 74 % |
-| 4 | 🟢 1 équipe | 78 % |
+| 4 | 🟡 attendre | 83 % |
 
 </details>
 
@@ -211,13 +213,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baylor Scheierman | 20 | 19,5 | 43 % |
 | Precious Achiuwa | 24 | 22,0 | 39 % |
 | Tolu Smith | 20 | 17,4 | 37 % |
+| Michael Porter Jr. | 39 | 35,2 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 10 262 essences, **20,6 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **39 💎**, 10 059 essences, **19,6 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
