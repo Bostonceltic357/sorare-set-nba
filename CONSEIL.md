@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 13 décembre à 00:25** · 25 soirs de match avant la fin du set
+Mis à jour **dimanche 13 décembre à 00:55** · 25 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 30 soirs résolus, 1 000 passages annoncés pour 993 réels · correction appliquée (+0.05 écart-type)
 
@@ -18,9 +18,9 @@ Mis à jour **dimanche 13 décembre à 00:25** · 25 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres + 2 en jeu | 34 | 9,9 € | 7,5 % |
-| Martin | P1 · 3 libres + 1 en jeu | 44 | 23,5 € | 16 % |
-| Marie | P1 · 3 libres + 1 en jeu | 34 | 8,8 € | 7,2 % |
+| William | P4 · 2 libres + 2 en jeu | 34 | 10,0 € | 7,7 % |
+| Martin | P1 · 3 libres + 1 en jeu | 44 | 22,9 € | 16 % |
+| Marie | P1 · 3 libres + 1 en jeu | 35 | 7,8 € | 7,1 % |
 
 Martin porte 56 % de l'espérance en euros des comptes.
 
@@ -85,7 +85,7 @@ Martin porte 56 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 15 279 essences, **9,9 €** espérés · palier 5 : 7,5 %
+📈 D'ici la fin du set : **34 💎**, 15 281 essences, **10,0 €** espérés · palier 5 : 7,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -187,7 +187,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 17 498 essences, **23,5 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **44 💎**, 17 594 essences, **22,9 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -263,7 +263,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 16 067 essences, **8,8 €** espérés · palier 5 : 7,2 %
+📈 D'ici la fin du set : **35 💎**, 15 839 essences, **7,8 €** espérés · palier 5 : 7,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
