@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 13 décembre à 22:25** · 24 soirs de match avant la fin du set
+Mis à jour **dimanche 13 décembre à 23:25** · 24 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 31 soirs résolus, 1 049 passages annoncés pour 1035 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 13 décembre à 22:25** · 24 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 1 équipe · 44 % |
-| 👥 Squad | 181 pts | 180 pts | 184 pts |
-| 🎯 Défi +7 | II · 45 % | II · 45 % | II · 45 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 1 équipe · 42 % |
+| 👥 Squad | 178 pts | 176 pts | 179 pts |
+| 🎯 Défi +7 | Achiuwa · 39 % | Achiuwa · 39 % | Achiuwa · 39 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 13 décembre à 22:25** · 24 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres | 32 | 7,5 € | 6,5 % |
-| Martin | P3 · 3 libres + 1 en jeu | 43 | 24,5 € | 16 % |
-| Marie | P3 · 3 libres + 1 en jeu | 39 | 19,6 € | 14 % |
+| William | P4 · 2 libres | 32 | 8,3 € | 6,3 % |
+| Martin | P3 · 3 libres + 1 en jeu | 43 | 24,4 € | 15 % |
+| Marie | P3 · 3 libres + 1 en jeu | 39 | 22,8 € | 14 % |
 
-Martin porte 47 % de l'espérance en euros des comptes.
+Martin porte 44 % de l'espérance en euros des comptes.
 
 ---
 
@@ -47,32 +47,32 @@ Martin porte 47 % de l'espérance en euros des comptes.
 
 </details>
 
-### 👥 Squad · dimanche 13 · 181 pts attendus
+### 👥 Squad · dimanche 13 · 178 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Zion Williamson ✨ | lun. 03:00 | 4 | 43,5 |
-| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 39,4 |
 | Kevin Durant ✨ | lun. 00:00 | 3 | 36,5 |
 | Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
-| Darius Garland ✨ | lun. 01:00 | 2,5 | 32,9 |
-| | | **16** | **181,4** |
+| Michael Porter Jr. | lun. 03:00 | 3 | 35,2 |
+| Jeremiah Fears ✨ | lun. 03:00 | 3 | 34,2 |
+| | | **16** | **178,1** |
 
-### 🎯 Défi +7 · Ronald Holland II
+### 🎯 Défi +7 · Precious Achiuwa
 
-**45 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,1 · dim. 23:00 @ Indiana Pacers
+**39 %** de réussir · objectif **24 pts** (L10 17) · projeté 22,0 · lun. 03:00 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Precious Achiuwa | 24 | 22,0 | 39 % |
-| Tolu Smith | 20 | 17,4 | 37 % |
 | Michael Porter Jr. | 39 | 35,2 | 34 % |
+| Domantas Sabonis | 39 | 34,7 | 32 % |
+| Tre Jones | 34 | 30,2 | 30 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 14 538 essences, **7,5 €** espérés · palier 5 : 6,5 %
+📈 D'ici la fin du set : **32 💎**, 14 640 essences, **8,3 €** espérés · palier 5 : 6,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -101,7 +101,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**60 %** de passer le palier avec ce plan · plafond 80 % en jouant tout (3 équipes)
+**59 %** de passer le palier avec ce plan · plafond 80 % en jouant tout (3 équipes)
 
 Ensuite, si rien n'est passé : lundi 14 → Antetokounmpo, Brunson, Coward, Kessler, Edey (31 %) ; lundi 14 → Tatum, Davis, Bridges, Dosunmu, Bassey (46 %).
 
@@ -118,32 +118,32 @@ Ensuite, si rien n'est passé : lundi 14 → Antetokounmpo, Brunson, Coward, Kes
 
 </details>
 
-### 👥 Squad · dimanche 13 · 180 pts attendus
+### 👥 Squad · dimanche 13 · 176 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Darius Acuff Jr. | lun. 03:00 | 4 | 41,5 |
-| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 39,4 |
 | Kevin Durant ✨ | lun. 00:00 | 3 | 36,5 |
-| Isaiah Joe ✨ | dim. 23:00 | 3 | 35,9 |
-| Tre Jones ✨ | lun. 00:00 | 2,5 | 33,2 |
-| | | **16** | **179,5** |
+| Amen Thompson ✨ | lun. 00:00 | 3 | 35,5 |
+| Michael Porter Jr. | lun. 03:00 | 3 | 35,2 |
+| Jalen Smith ✨ | lun. 00:00 | 3 | 35,0 |
+| | | **16** | **176,5** |
 
-### 🎯 Défi +7 · Ronald Holland II
+### 🎯 Défi +7 · Precious Achiuwa
 
-**45 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,1 · dim. 23:00 @ Indiana Pacers
+**39 %** de réussir · objectif **24 pts** (L10 17) · projeté 22,0 · lun. 03:00 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Precious Achiuwa | 24 | 22,0 | 39 % |
-| Tolu Smith | 20 | 17,4 | 37 % |
 | Michael Porter Jr. | 39 | 35,2 | 34 % |
+| Tre Jones | 34 | 30,2 | 30 % |
+| Patrick Williams | 20 | 16,1 | 30 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 10 825 essences, **24,5 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **43 💎**, 10 655 essences, **24,4 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -168,58 +168,58 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**44 %** de passer le palier avec ce plan · plafond 86 % en jouant tout (4 équipes)
+**42 %** de passer le palier avec ce plan · plafond 86 % en jouant tout (4 équipes)
 
 ⏳ 1 équipe déjà en jeu gardée : 33 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 17 % · résultat cette nuit
+Équipe 1 · 14 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Darius Acuff Jr. ✨ | lun. 03:00 | 4 | 43,6 |
 | Alperen Şengün | lun. 00:00 | 4 | 43,5 |
-| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,3 |
 | Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
-| Precious Achiuwa ✨ | lun. 03:00 | 1,5 | 23,1 |
-| | | **16** | **187,9** |
+| Michael Porter Jr. | lun. 03:00 | 3 | 35,2 |
+| Kevin Durant | lun. 00:00 | 3 | 34,7 |
+| Josh Giddey ✨ | lun. 00:00 | 3 | 32,6 |
+| | | **16** | **182,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 42 % |
-| 2 | 🔵 1 équipe | 56 % |
+| 2 | 🟡 attendre | 56 % |
 | 3 | 🟡 attendre | 74 % |
-| 4 | 🟡 attendre | 83 % |
+| 4 | 🟡 attendre | 80 % |
 
 </details>
 
-### 👥 Squad · dimanche 13 · 184 pts attendus
+### 👥 Squad · dimanche 13 · 179 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Alperen Şengün ✨ | lun. 00:00 | 4 | 45,7 |
 | Darius Acuff Jr. ✨ | lun. 03:00 | 4 | 43,6 |
-| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,3 |
 | Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
-| Ronald Holland II | dim. 23:00 | 1,5 | 24,1 |
-| | | **16** | **183,8** |
+| Jabari Smith Jr. ✨ | lun. 00:00 | 2,5 | 30,5 |
+| Tre Jones | lun. 00:00 | 2,5 | 30,2 |
+| | | **16** | **179,4** |
 
-### 🎯 Défi +7 · Ronald Holland II
+### 🎯 Défi +7 · Precious Achiuwa
 
-**45 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,1 · dim. 23:00 @ Indiana Pacers
+**39 %** de réussir · objectif **24 pts** (L10 17) · projeté 22,0 · lun. 03:00 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Precious Achiuwa | 24 | 22,0 | 39 % |
-| Tolu Smith | 20 | 17,4 | 37 % |
 | Michael Porter Jr. | 39 | 35,2 | 34 % |
+| Alperen Şengün | 49 | 43,5 | 32 % |
+| Domantas Sabonis | 39 | 34,7 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 10 059 essences, **19,6 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **39 💎**, 10 301 essences, **22,8 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
