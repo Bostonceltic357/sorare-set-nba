@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 13 décembre à 19:07** · 24 soirs de match avant la fin du set
+Mis à jour **dimanche 13 décembre à 20:45** · 24 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 31 soirs résolus, 1 049 passages annoncés pour 1035 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 13 décembre à 19:07** · 24 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🔵 1 équipe · 83 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 1 équipe · 44 % |
 | 👥 Squad | 181 pts | 185 pts | 184 pts |
 | 🎯 Défi +7 | II · 45 % | II · 45 % | II · 45 % |
 
@@ -20,9 +20,9 @@ Mis à jour **dimanche 13 décembre à 19:07** · 24 soirs de match avant la fin
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 2 libres | 32 | 6,7 € | 6,4 % |
 | Martin | P3 · 4 libres | 43 | 19,6 € | 14 % |
-| Marie | P3 · 4 libres | 40 | 22,0 € | 14 % |
+| Marie | P3 · 3 libres + 1 en jeu | 39 | 20,6 € | 14 % |
 
-Marie porte 46 % de l'espérance en euros des comptes.
+Marie porte 44 % de l'espérance en euros des comptes.
 
 ---
 
@@ -162,35 +162,33 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**83 %** de passer le palier avec ce plan · plafond 88 % en jouant tout (4 équipes)
+**44 %** de passer le palier avec ce plan · plafond 86 % en jouant tout (4 équipes)
 
-Équipe 1 · 35 % · résultat lundi 14
+⏳ 1 équipe déjà en jeu gardée : 33 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 17 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | mar. 02:00 | 5 | 55,1 |
-| Alperen Şengün ✨ | lun. 00:00 | 4 | 45,7 |
-| Miles Bridges ✨ | mar. 03:00 | 2,5 | 37,3 |
-| Bones Hyland ✨ | mar. 03:00 | 2,5 | 37,0 |
-| Charles Bassey | mar. 02:00 | 2 | 32,6 |
-| | | **16** | **207,8** |
-
-Ensuite, si rien n'est passé : lundi 14 → Antetokounmpo, Ware, Coward, Kessler, Bassey (44 %) ; mercredi 16 → Antetokounmpo, Coward, Ware, Anunoby, Bassey (44 %) ; mercredi 16 → Flagg, Şengün, Nurkić, Hyland, Bassey (38 %).
-
-⚡ Option rapide, tout résolu cette nuit : 37 % avec 4 équipes.
+| Darius Acuff Jr. ✨ | lun. 03:00 | 4 | 43,6 |
+| Alperen Şengün | lun. 00:00 | 4 | 43,5 |
+| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,3 |
+| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
+| Precious Achiuwa ✨ | lun. 03:00 | 1,5 | 23,1 |
+| | | **16** | **188,0** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 43 % |
-| 2 | 🔵 1 équipe | 58 % |
-| 3 | 🔵 1 équipe | 75 % |
-| 4 | 🟢 1 équipe | 80 % |
+| 1 | 🟡 attendre | 42 % |
+| 2 | 🟡 attendre | 54 % |
+| 3 | 🟡 attendre | 74 % |
+| 4 | 🟢 1 équipe | 78 % |
 
 </details>
 
@@ -199,11 +197,11 @@ Ensuite, si rien n'est passé : lundi 14 → Antetokounmpo, Ware, Coward, Kessle
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Alperen Şengün ✨ | lun. 00:00 | 4 | 45,7 |
-| Darius Acuff Jr. ✨ | lun. 03:00 | 4 | 43,7 |
+| Darius Acuff Jr. ✨ | lun. 03:00 | 4 | 43,6 |
 | Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,3 |
-| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,5 |
+| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
 | Ronald Holland II | dim. 23:00 | 1,5 | 24,1 |
-| | | **16** | **183,9** |
+| | | **16** | **183,8** |
 
 ### 🎯 Défi +7 · Ronald Holland II
 
@@ -213,13 +211,13 @@ Ensuite, si rien n'est passé : lundi 14 → Antetokounmpo, Ware, Coward, Kessle
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baylor Scheierman | 20 | 19,4 | 43 % |
+| Baylor Scheierman | 20 | 19,5 | 43 % |
 | Precious Achiuwa | 24 | 22,0 | 39 % |
 | Tolu Smith | 20 | 17,4 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **40 💎**, 9 705 essences, **22,0 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **39 💎**, 10 262 essences, **20,6 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
