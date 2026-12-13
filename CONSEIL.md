@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 13 décembre à 08:41** · 25 soirs de match avant la fin du set
+Mis à jour **dimanche 13 décembre à 10:15** · 25 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 30 soirs résolus, 1 002 passages annoncés pour 997 réels · correction appliquée (+0.05 écart-type)
+🎯 Fiabilité des chances : 31 soirs résolus, 1 049 passages annoncés pour 1035 réels · correction appliquée (+0.04 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | ⚪ tout est en jeu | ⚪ tout est en jeu |
-| 👥 Squad | 183 pts | 187 pts | 184 pts |
+| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 66 % | 🔵 1 équipe · 61 % |
+| 👥 Squad | 183 pts | 186 pts | 186 pts |
 | 🎯 Défi +7 | II · 46 % | II · 46 % | II · 46 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **dimanche 13 décembre à 08:41** · 25 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres | 33 | 8,5 € | 6,9 % |
-| Martin | P2 · 0 libre + 1 en jeu | 42 | 23,0 € | 15 % |
-| Marie | P2 · 0 libre | 39 | 21,0 € | 15 % |
+| William | P4 · 1 libre + 1 en jeu | 32 | 8,2 € | 6,5 % |
+| Martin | P3 · 3 libres + 1 en jeu | 42 | 20,5 € | 15 % |
+| Marie | P3 · 4 libres | 40 | 20,2 € | 14 % |
 
-Martin porte 44 % de l'espérance en euros des comptes.
+Martin porte 42 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,20 +30,22 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 2 vies libres
+❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 16 % en jouant tout (2 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 8,3 % en jouant tout (1 équipe)
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 7,8 % |
-| 2 | 🟡 attendre | 16 % |
+| 1 | 🟡 attendre | 7,5 % |
+| 2 | 🟡 attendre | 15 % |
 | 3 | 🟡 attendre | 19 % |
-| 4 | 🟡 attendre | 26 % |
+| 4 | 🟡 attendre | 25 % |
 
 </details>
 
@@ -51,12 +53,12 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Zion Williamson ✨ | lun. 03:00 | 4 | 43,4 |
+| Zion Williamson ✨ | lun. 03:00 | 4 | 43,5 |
 | Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,1 |
-| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
+| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,5 |
 | Kevin Durant ✨ | lun. 00:00 | 3 | 36,4 |
 | Darius Garland ✨ | lun. 01:00 | 2,5 | 32,8 |
-| | | **16** | **183,4** |
+| | | **16** | **183,1** |
 
 ### 🎯 Défi +7 · Ronald Holland II
 
@@ -66,13 +68,13 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Precious Achiuwa | 24 | 22,0 | 39 % |
+| Precious Achiuwa | 24 | 22,1 | 39 % |
 | Keaton Wagler | 22 | 20,6 | 39 % |
-| Michael Porter Jr. | 39 | 35,1 | 34 % |
+| Michael Porter Jr. | 39 | 35,2 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **33 💎**, 14 459 essences, **8,5 €** espérés · palier 5 : 6,9 %
+📈 D'ici la fin du set : **32 💎**, 15 185 essences, **8,2 €** espérés · palier 5 : 6,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -95,13 +97,15 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ## 👤 Martin
 
-### 🔥 Hot Streak · palier 2 (180 pts)
+### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**🟢 Le plan : 1 équipe ce soir**
 
-### 👥 Squad · dimanche 13 · 187 pts attendus
+**66 %** de passer le palier avec ce plan · plafond 74 % en jouant tout (3 équipes)
+
+Équipe 1 · 21 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -109,8 +113,34 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,1 |
 | Isaiah Joe ✨ | dim. 23:00 | 3 | 37,2 |
 | Daniss Jenkins ✨ | dim. 23:00 | 2,5 | 33,0 |
-| Tre Jones ✨ | lun. 00:00 | 2,5 | 32,5 |
-| | | **16** | **186,8** |
+| Tre Jones ✨ | lun. 00:00 | 2,5 | 32,6 |
+| | | **16** | **193,9** |
+
+Ensuite, si rien n'est passé : lundi 14 → Davis, Tatum, Bridges, Dosunmu, Bassey (42 %) ; lundi 14 → Antetokounmpo, Mitchell, Coward, Hyland, Edey (34 %).
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🟡 attendre | 37 % |
+| 2 | 🟢 1 équipe | 50 % |
+| 3 | 🟡 attendre | 72 % |
+| 4 | 🟢 1 équipe | 78 % |
+
+</details>
+
+### 👥 Squad · dimanche 13 · 186 pts attendus
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Jayson Tatum ✨ | dim. 21:00 | 4,5 | 50,0 |
+| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 41,1 |
+| Isaiah Joe ✨ | dim. 23:00 | 3 | 37,2 |
+| Daniss Jenkins ✨ | dim. 23:00 | 2,5 | 33,0 |
+| Tre Jones ✨ | lun. 00:00 | 2,5 | 32,6 |
+| | | **16** | **186,3** |
 
 ### 🎯 Défi +7 · Ronald Holland II
 
@@ -120,13 +150,13 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Precious Achiuwa | 24 | 22,0 | 39 % |
+| Precious Achiuwa | 24 | 22,1 | 39 % |
 | Keaton Wagler | 22 | 20,6 | 39 % |
-| Michael Porter Jr. | 39 | 35,1 | 34 % |
+| Michael Porter Jr. | 39 | 35,2 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 15 509 essences, **23,0 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **42 💎**, 10 956 essences, **20,5 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -145,22 +175,50 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ## 👤 Marie
 
-### 🔥 Hot Streak · palier 2 (180 pts)
+### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 0 vie libre
+❤️ 4 vies libres
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**🔵 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-### 👥 Squad · dimanche 13 · 184 pts attendus
+**61 %** de passer le palier avec ce plan · plafond 84 % en jouant tout (4 équipes)
+
+Équipe 1 · 33 % · résultat lundi 14
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Alperen Şengün ✨ | lun. 00:00 | 4 | 45,6 |
+| Cooper Flagg ✨ | mar. 02:00 | 5 | 55,1 |
 | Ausar Thompson ✨ | dim. 23:00 | 3,5 | 43,1 |
-| Isaiah Joe | dim. 23:00 | 3 | 35,4 |
-| Michael Porter Jr. | lun. 03:00 | 3 | 35,1 |
-| Ajay Mitchell ✨ | dim. 21:30 | 2,5 | 31,8 |
-| | | **16** | **183,7** |
+| Walker Kessler | mar. 04:00 | 3 | 38,9 |
+| Ayo Dosunmu ✨ | mar. 03:00 | 2,5 | 34,9 |
+| Charles Bassey ✨ | mar. 02:00 | 2 | 34,3 |
+| | | **16** | **206,3** |
+
+Ensuite, si rien n'est passé : lundi 14 → Antetokounmpo, Ware, Coward, Bridges, Hyland (45 %).
+
+⚡ Option rapide, tout résolu cette nuit : 40 % avec 4 équipes.
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🟡 attendre | 43 % |
+| 2 | 🔵 1 équipe | 58 % |
+| 3 | 🔵 1 équipe | 74 % |
+| 4 | 🔵 2 équipes | 78 % |
+
+</details>
+
+### 👥 Squad · dimanche 13 · 186 pts attendus
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Alperen Şengün ✨ | lun. 00:00 | 4 | 45,7 |
+| Darius Acuff Jr. ✨ | lun. 03:00 | 4 | 43,7 |
+| Ausar Thompson ✨ | dim. 23:00 | 3,5 | 43,1 |
+| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,5 |
+| Ronald Holland II | dim. 23:00 | 1,5 | 24,2 |
+| | | **16** | **185,9** |
 
 ### 🎯 Défi +7 · Ronald Holland II
 
@@ -170,13 +228,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Precious Achiuwa | 24 | 22,0 | 39 % |
+| Precious Achiuwa | 24 | 22,1 | 39 % |
 | Keaton Wagler | 22 | 20,6 | 39 % |
-| Michael Porter Jr. | 39 | 35,1 | 34 % |
+| Michael Porter Jr. | 39 | 35,2 | 34 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 14 905 essences, **21,0 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **40 💎**, 9 762 essences, **20,2 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
