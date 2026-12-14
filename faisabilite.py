@@ -39,7 +39,7 @@ PAUSE = 0.6            # secondes entre deux requêtes : au plus ~85 appels par 
 TAILLE_PAGE = 50       # maximum accepté par l'API pour la galerie
 LOT_JOUEURS = 40       # joueurs par requête (complexité ≈ 10 par joueur)
 HORIZON_JOURS = 4
-CIBLES = {1: 150, 2: 180, 3: 210, 4: 240, 5: 270, 6: 290}
+CIBLES = {1: 150, 2: 180, 3: 210, 4: 230, 5: 260, 6: 290}   # paliers 4 et 5 baissés de 10 par Sorare le 14/12/2026
 ETOILES_MAX = 16
 PLANCHER_SIGMA = 6.0
 
