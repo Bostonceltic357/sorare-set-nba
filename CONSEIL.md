@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 13 décembre à 23:25** · 24 soirs de match avant la fin du set
+Mis à jour **lundi 14 décembre à 09:11** · 24 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 31 soirs résolus, 1 049 passages annoncés pour 1035 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 13 décembre à 23:25** · 24 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 1 équipe · 42 % |
-| 👥 Squad | 178 pts | 176 pts | 179 pts |
-| 🎯 Défi +7 | Achiuwa · 39 % | Achiuwa · 39 % | Achiuwa · 39 % |
+| 🔥 Hot Streak | 🟡 attendre | 🔵 2 équipes · 77 % | 🔵 2 équipes · 88 % |
+| 👥 Squad | 194 pts | 206 pts | 203 pts |
+| 🎯 Défi +7 | Sexton · 56 % | Sexton · 56 % | Sexton · 56 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 13 décembre à 23:25** · 24 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 2 libres | 32 | 8,3 € | 6,3 % |
-| Martin | P3 · 3 libres + 1 en jeu | 43 | 24,4 € | 15 % |
-| Marie | P3 · 3 libres + 1 en jeu | 39 | 22,8 € | 14 % |
+| William | P4 · 1 libre + 1 en jeu | 30 | 6,2 € | 5,5 % |
+| Martin | P3 · 3 libres | 42 | 17,2 € | 14 % |
+| Marie | P3 · 3 libres + 1 en jeu | 41 | 27,8 € | 18 % |
 
-Martin porte 44 % de l'espérance en euros des comptes.
+Marie porte 54 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,49 +30,51 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (240 pts)
 
-❤️ 2 vies libres
+❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 19 % en jouant tout (2 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (1 équipe)
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 7,5 % |
+| 1 | 🟢 1 équipe | 6,2 % |
 | 2 | 🟡 attendre | 19 % |
-| 3 | 🟡 attendre | 25 % |
-| 4 | 🟡 attendre | 31 % |
+| 3 | 🟡 attendre | 26 % |
+| 4 | 🟢 1 équipe | 31 % |
 
 </details>
 
-### 👥 Squad · dimanche 13 · 178 pts attendus
+### 👥 Squad · lundi 14 · 194 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Zion Williamson ✨ | lun. 03:00 | 4 | 43,5 |
-| Kevin Durant ✨ | lun. 00:00 | 3 | 36,5 |
-| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
-| Michael Porter Jr. | lun. 03:00 | 3 | 35,2 |
-| Jeremiah Fears ✨ | lun. 03:00 | 3 | 34,2 |
-| | | **16** | **178,1** |
+| Anthony Davis ✨ | mar. 01:30 | 4,5 | 50,4 |
+| Austin Reaves | mar. 04:00 | 3,5 | 41,6 |
+| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Davion Mitchell ✨ | mar. 02:00 | 3 | 37,5 |
+| Charles Bassey | mar. 02:00 | 2 | 31,1 |
+| | | **16** | **193,8** |
 
-### 🎯 Défi +7 · Precious Achiuwa
+### 🎯 Défi +7 · Collin Sexton
 
-**39 %** de réussir · objectif **24 pts** (L10 17) · projeté 22,0 · lun. 03:00 vs New Orleans Pelicans
+**56 %** de réussir · objectif **22 pts** (L10 15) · projeté 24,8 · mar. 04:00 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Michael Porter Jr. | 39 | 35,2 | 34 % |
-| Domantas Sabonis | 39 | 34,7 | 32 % |
-| Tre Jones | 34 | 30,2 | 30 % |
+| Baylor Scheierman | 20 | 21,0 | 48 % |
+| Kingston Flemings | 22 | 22,8 | 47 % |
+| Charles Bassey | 31 | 31,1 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 14 640 essences, **8,3 €** espérés · palier 5 : 6,3 %
+📈 D'ici la fin du set : **30 💎**, 14 939 essences, **6,2 €** espérés · palier 5 : 5,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -97,53 +99,75 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 3 vies libres
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
+**🔵 Le plan : 2 équipes ce soir**
 
-**59 %** de passer le palier avec ce plan · plafond 80 % en jouant tout (3 équipes)
+**77 %** de passer le palier avec ce plan · plafond 82 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : lundi 14 → Antetokounmpo, Brunson, Coward, Kessler, Edey (31 %) ; lundi 14 → Tatum, Davis, Bridges, Dosunmu, Bassey (46 %).
+Équipe 1 · 45 % · résultat cette nuit
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Jayson Tatum ✨ | mar. 01:30 | 4,5 | 57,2 |
+| Giannis Antetokounmpo | mar. 02:00 | 5 | 56,8 |
+| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 37,7 |
+| Ziaire Williams | mar. 04:00 | 1 | 21,0 |
+| | | **16** | **213,4** |
+
+Équipe 2 · 34 % · résultat mardi 15
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Anthony Davis ✨ | mar. 01:30 | 4,5 | 50,4 |
+| Donovan Mitchell ✨ | mer. 02:00 | 4 | 49,0 |
+| Cedric Coward | mar. 02:00 | 3 | 38,4 |
+| Ayo Dosunmu ✨ | mar. 03:00 | 2,5 | 36,4 |
+| Charles Bassey | mar. 02:00 | 2 | 31,1 |
+| | | **16** | **205,3** |
+
+Ensuite, si rien n'est passé : mercredi 16 → Davis, Tatum, Nurkić, Bridges, Bassey (44 %).
+
+⚡ Option rapide, tout résolu cette nuit : 69 % avec 3 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 43 % |
-| 2 | 🟡 attendre | 57 % |
-| 3 | 🟡 attendre | 76 % |
-| 4 | 🟡 attendre | 82 % |
+| 1 | 🟢 1 équipe | 45 % |
+| 2 | 🟢 2 équipes | 61 % |
+| 3 | 🔵 2 équipes | 77 % |
+| 4 | 🔵 2 équipes | 82 % |
 
 </details>
 
-### 👥 Squad · dimanche 13 · 176 pts attendus
+### 👥 Squad · lundi 14 · 206 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Darius Acuff Jr. | lun. 03:00 | 4 | 41,5 |
-| Kevin Durant ✨ | lun. 00:00 | 3 | 36,5 |
-| Amen Thompson ✨ | lun. 00:00 | 3 | 35,5 |
-| Michael Porter Jr. | lun. 03:00 | 3 | 35,2 |
-| Jalen Smith ✨ | lun. 00:00 | 3 | 35,0 |
-| | | **16** | **176,5** |
+| Jayson Tatum ✨ | mar. 01:30 | 4,5 | 57,2 |
+| Giannis Antetokounmpo | mar. 02:00 | 5 | 56,8 |
+| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 37,7 |
+| Ziaire Williams | mar. 04:00 | 1 | 21,0 |
+| | | **16** | **206,5** |
 
-### 🎯 Défi +7 · Precious Achiuwa
+### 🎯 Défi +7 · Collin Sexton
 
-**39 %** de réussir · objectif **24 pts** (L10 17) · projeté 22,0 · lun. 03:00 vs New Orleans Pelicans
+**56 %** de réussir · objectif **22 pts** (L10 15) · projeté 24,8 · mar. 04:00 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Michael Porter Jr. | 39 | 35,2 | 34 % |
-| Tre Jones | 34 | 30,2 | 30 % |
-| Patrick Williams | 20 | 16,1 | 30 % |
+| Baylor Scheierman | 20 | 21,0 | 48 % |
+| Kingston Flemings | 22 | 22,8 | 47 % |
+| Charles Bassey | 31 | 31,1 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 10 655 essences, **24,4 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **42 💎**, 10 144 essences, **17,2 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -166,60 +190,75 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🔵 Le plan : 2 équipes ce soir**
 
-**42 %** de passer le palier avec ce plan · plafond 86 % en jouant tout (4 équipes)
+**88 %** de passer le palier avec ce plan · plafond 93 % en jouant tout (4 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 33 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 24 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 14 % · résultat cette nuit
+Équipe 1 · 32 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Alperen Şengün | lun. 00:00 | 4 | 43,5 |
-| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
-| Michael Porter Jr. | lun. 03:00 | 3 | 35,2 |
-| Kevin Durant | lun. 00:00 | 3 | 34,7 |
-| Josh Giddey ✨ | lun. 00:00 | 3 | 32,6 |
-| | | **16** | **182,4** |
+| Jayson Tatum | mar. 01:30 | 4,5 | 52,0 |
+| Cedric Coward ✨ | mar. 02:00 | 3 | 40,3 |
+| Kel'el Ware ✨ | mar. 02:00 | 3 | 40,2 |
+| Yaxel Lendeborg | mar. 02:00 | 3 | 36,6 |
+| Ayo Dosunmu ✨ | mar. 03:00 | 2,5 | 34,7 |
+| | | **16** | **203,8** |
+
+Équipe 2 · 54 % · résultat mardi 15
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Victor Wembanyama | mer. 02:00 | 5 | 68,0 |
+| Giannis Antetokounmpo | mar. 02:00 | 5 | 56,8 |
+| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Charles Bassey ✨ | mar. 02:00 | 2 | 32,7 |
+| Ziaire Williams ✨ | mar. 04:00 | 1 | 23,1 |
+| | | **16** | **221,3** |
+
+Ensuite, si rien n'est passé : mercredi 16 → Wembanyama, Coward, Ware, Anunoby, Bassey (55 %).
+
+⚡ Option rapide, tout résolu cette nuit : 68 % avec 3 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 42 % |
-| 2 | 🟡 attendre | 56 % |
-| 3 | 🟡 attendre | 74 % |
-| 4 | 🟡 attendre | 80 % |
+| 1 | 🔵 1 équipe | 53 % |
+| 2 | 🔵 2 équipes | 68 % |
+| 3 | 🔵 2 équipes | 84 % |
+| 4 | 🔵 2 équipes | 88 % |
 
 </details>
 
-### 👥 Squad · dimanche 13 · 179 pts attendus
+### 👥 Squad · lundi 14 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Alperen Şengün ✨ | lun. 00:00 | 4 | 45,7 |
-| Darius Acuff Jr. ✨ | lun. 03:00 | 4 | 43,6 |
-| Domantas Sabonis ✨ | lun. 03:00 | 3 | 36,4 |
-| Jabari Smith Jr. ✨ | lun. 00:00 | 2,5 | 30,5 |
-| Tre Jones | lun. 00:00 | 2,5 | 30,2 |
-| | | **16** | **179,4** |
+| Giannis Antetokounmpo | mar. 02:00 | 5 | 56,8 |
+| Jayson Tatum | mar. 01:30 | 4,5 | 52,0 |
+| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 37,7 |
+| Ziaire Williams ✨ | mar. 04:00 | 1 | 23,1 |
+| | | **16** | **203,4** |
 
-### 🎯 Défi +7 · Precious Achiuwa
+### 🎯 Défi +7 · Collin Sexton
 
-**39 %** de réussir · objectif **24 pts** (L10 17) · projeté 22,0 · lun. 03:00 vs New Orleans Pelicans
+**56 %** de réussir · objectif **22 pts** (L10 15) · projeté 24,8 · mar. 04:00 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Michael Porter Jr. | 39 | 35,2 | 34 % |
-| Alperen Şengün | 49 | 43,5 | 32 % |
-| Domantas Sabonis | 39 | 34,7 | 32 % |
+| Baylor Scheierman | 20 | 21,0 | 48 % |
+| Kingston Flemings | 22 | 22,8 | 47 % |
+| Charles Bassey | 31 | 31,1 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 10 301 essences, **22,8 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **41 💎**, 7 125 essences, **27,8 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -238,4 +277,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3826 cas (256 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 3913 cas (266 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
