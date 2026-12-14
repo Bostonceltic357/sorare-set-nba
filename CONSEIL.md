@@ -1,8 +1,8 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 14 décembre à 09:11** · 24 soirs de match avant la fin du set
+Mis à jour **lundi 14 décembre à 10:39** · 24 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 31 soirs résolus, 1 049 passages annoncés pour 1035 réels · correction appliquée (+0.04 écart-type)
+🎯 Fiabilité des chances : 32 soirs résolus, 1 078 passages annoncés pour 1058 réels · correction appliquée (+0.04 écart-type)
 
 ## Ce soir en un coup d'œil
 
@@ -18,11 +18,11 @@ Mis à jour **lundi 14 décembre à 09:11** · 24 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 30 | 6,2 € | 5,5 % |
-| Martin | P3 · 3 libres | 42 | 17,2 € | 14 % |
-| Marie | P3 · 3 libres + 1 en jeu | 41 | 27,8 € | 18 % |
+| William | P4 · 1 libre + 1 en jeu | 30 | 7,2 € | 5,5 % |
+| Martin | P3 · 3 libres | 42 | 16,7 € | 13 % |
+| Marie | P3 · 3 libres + 1 en jeu | 41 | 25,7 € | 18 % |
 
-Marie porte 54 % de l'espérance en euros des comptes.
+Marie porte 52 % de l'espérance en euros des comptes.
 
 ---
 
@@ -42,7 +42,7 @@ Marie porte 54 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 6,2 % |
+| 1 | 🟢 1 équipe | 6,1 % |
 | 2 | 🟡 attendre | 19 % |
 | 3 | 🟡 attendre | 26 % |
 | 4 | 🟢 1 équipe | 31 % |
@@ -54,11 +54,11 @@ Marie porte 54 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mar. 01:30 | 4,5 | 50,4 |
-| Austin Reaves | mar. 04:00 | 3,5 | 41,6 |
-| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Austin Reaves | mar. 04:00 | 3,5 | 41,5 |
+| Walker Kessler | mar. 04:00 | 3 | 40,5 |
 | Davion Mitchell ✨ | mar. 02:00 | 3 | 37,5 |
 | Charles Bassey | mar. 02:00 | 2 | 31,1 |
-| | | **16** | **193,8** |
+| | | **16** | **193,5** |
 
 ### 🎯 Défi +7 · Collin Sexton
 
@@ -74,7 +74,7 @@ Marie porte 54 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **30 💎**, 14 939 essences, **6,2 €** espérés · palier 5 : 5,5 %
+📈 D'ici la fin du set : **30 💎**, 15 144 essences, **7,2 €** espérés · palier 5 : 5,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -105,29 +105,29 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **77 %** de passer le palier avec ce plan · plafond 82 % en jouant tout (3 équipes)
 
-Équipe 1 · 45 % · résultat cette nuit
+Équipe 1 · 44 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jayson Tatum ✨ | mar. 01:30 | 4,5 | 57,2 |
 | Giannis Antetokounmpo | mar. 02:00 | 5 | 56,8 |
-| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Walker Kessler | mar. 04:00 | 3 | 40,5 |
 | Miles Bridges ✨ | mar. 03:00 | 2,5 | 37,7 |
 | Ziaire Williams | mar. 04:00 | 1 | 21,0 |
-| | | **16** | **213,4** |
+| | | **16** | **213,3** |
 
-Équipe 2 · 34 % · résultat mardi 15
+Équipe 2 · 33 % · résultat mardi 15
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mar. 01:30 | 4,5 | 50,4 |
 | Donovan Mitchell ✨ | mer. 02:00 | 4 | 49,0 |
 | Cedric Coward | mar. 02:00 | 3 | 38,4 |
-| Ayo Dosunmu ✨ | mar. 03:00 | 2,5 | 36,4 |
+| Ayo Dosunmu ✨ | mar. 03:00 | 2,5 | 36,3 |
 | Charles Bassey | mar. 02:00 | 2 | 31,1 |
 | | | **16** | **205,3** |
 
-Ensuite, si rien n'est passé : mercredi 16 → Davis, Tatum, Nurkić, Bridges, Bassey (44 %).
+Ensuite, si rien n'est passé : mercredi 16 → Tatum, Davis, Nurkić, Bridges, Bassey (44 %).
 
 ⚡ Option rapide, tout résolu cette nuit : 69 % avec 3 équipes.
 
@@ -135,10 +135,10 @@ Ensuite, si rien n'est passé : mercredi 16 → Davis, Tatum, Nurkić, Bridges, 
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 45 % |
+| 1 | 🟢 1 équipe | 44 % |
 | 2 | 🟢 2 équipes | 61 % |
 | 3 | 🔵 2 équipes | 77 % |
-| 4 | 🔵 2 équipes | 82 % |
+| 4 | 🔵 2 équipes | 84 % |
 
 </details>
 
@@ -148,10 +148,10 @@ Ensuite, si rien n'est passé : mercredi 16 → Davis, Tatum, Nurkić, Bridges, 
 | :-- | :-- | --: | --: |
 | Jayson Tatum ✨ | mar. 01:30 | 4,5 | 57,2 |
 | Giannis Antetokounmpo | mar. 02:00 | 5 | 56,8 |
-| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Walker Kessler | mar. 04:00 | 3 | 40,5 |
 | Miles Bridges ✨ | mar. 03:00 | 2,5 | 37,7 |
 | Ziaire Williams | mar. 04:00 | 1 | 21,0 |
-| | | **16** | **206,5** |
+| | | **16** | **206,3** |
 
 ### 🎯 Défi +7 · Collin Sexton
 
@@ -167,7 +167,7 @@ Ensuite, si rien n'est passé : mercredi 16 → Davis, Tatum, Nurkić, Bridges, 
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 10 144 essences, **17,2 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **42 💎**, 10 337 essences, **16,7 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -213,14 +213,14 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | mer. 02:00 | 5 | 68,0 |
 | Giannis Antetokounmpo | mar. 02:00 | 5 | 56,8 |
-| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Walker Kessler | mar. 04:00 | 3 | 40,5 |
 | Charles Bassey ✨ | mar. 02:00 | 2 | 32,7 |
 | Ziaire Williams ✨ | mar. 04:00 | 1 | 23,1 |
-| | | **16** | **221,3** |
+| | | **16** | **221,2** |
 
 Ensuite, si rien n'est passé : mercredi 16 → Wembanyama, Coward, Ware, Anunoby, Bassey (55 %).
 
-⚡ Option rapide, tout résolu cette nuit : 68 % avec 3 équipes.
+⚡ Option rapide, tout résolu cette nuit : 69 % avec 3 équipes.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -239,10 +239,10 @@ Ensuite, si rien n'est passé : mercredi 16 → Wembanyama, Coward, Ware, Anunob
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | mar. 02:00 | 5 | 56,8 |
 | Jayson Tatum | mar. 01:30 | 4,5 | 52,0 |
-| Walker Kessler | mar. 04:00 | 3 | 40,6 |
+| Walker Kessler | mar. 04:00 | 3 | 40,5 |
 | Miles Bridges ✨ | mar. 03:00 | 2,5 | 37,7 |
 | Ziaire Williams ✨ | mar. 04:00 | 1 | 23,1 |
-| | | **16** | **203,4** |
+| | | **16** | **203,2** |
 
 ### 🎯 Défi +7 · Collin Sexton
 
@@ -258,7 +258,7 @@ Ensuite, si rien n'est passé : mercredi 16 → Wembanyama, Coward, Ware, Anunob
 
 </details>
 
-📈 D'ici la fin du set : **41 💎**, 7 125 essences, **27,8 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **41 💎**, 7 194 essences, **25,7 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
