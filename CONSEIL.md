@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 15 décembre à 19:04** · 22 soirs de match avant la fin du set
+Mis à jour **mardi 15 décembre à 21:57** · 22 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 33 soirs résolus, 1 126 passages annoncés pour 1108 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mardi 15 décembre à 19:04** · 22 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 15 % | 🟢 1 équipe · 36 % | 🟢 1 équipe · 37 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 15 % | ⏳ garder · 36 % | 🟢 1 équipe · 37 % |
 | 👥 Squad | 187 pts | 199 pts | 200 pts |
-| 🎯 Défi +7 | Morant · 36 % | Morant · 36 % | Wembanyama · 42 % |
+| 🎯 Défi +7 | Morant · 36 % | Morant · 37 % | Wembanyama · 42 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -19,10 +19,10 @@ Mis à jour **mardi 15 décembre à 19:04** · 22 soirs de match avant la fin du
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 1 libre + 1 en jeu | 34 | 16,0 € | 12 % |
-| Martin | P3 · 1 libre | 43 | 21,2 € | 19 % |
+| Martin | P3 · 0 libre + 1 en jeu | 38 | 16,9 € | 15 % |
 | Marie | P3 · 1 libre + 2 en jeu | 46 | 58,2 € | 32 % |
 
-Marie porte 61 % de l'espérance en euros des comptes.
+Marie porte 64 % de l'espérance en euros des comptes.
 
 ---
 
@@ -112,31 +112,22 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 1 vie libre
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**⏳ Le plan : rien de plus ce soir**
 
-**36 %** de passer le palier avec ce plan · plafond 39 % en jouant tout (1 équipe)
+**36 %** de passer le palier avec ce plan · plafond 36 % en jouant tout (1 équipe)
 
-Équipe 1 · 36 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Nikola Jokić | mer. 05:00 | 4,5 | 51,6 |
-| Donovan Mitchell ✨ | mer. 02:00 | 4 | 49,6 |
-| Deni Avdija ✨ | mer. 05:00 | 4 | 48,6 |
-| Ja Morant ✨ | mer. 05:00 | 2,5 | 37,6 |
-| Trevon Brazile ✨ | mer. 05:00 | 1 | 19,3 |
-| | | **16** | **206,8** |
+⏳ 1 équipe déjà en jeu gardée : 36 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 36 % |
+| 1 | 🔵 1 équipe | 32 % |
 | 2 | 🔵 1 équipe | 57 % |
-| 3 | 🔵 1 équipe | 74 % |
-| 4 | 🔵 1 équipe | 82 % |
+| 3 | 🔵 1 équipe | 70 % |
+| 4 | 🔵 1 équipe | 78 % |
 
 </details>
 
@@ -144,28 +135,28 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | mer. 05:00 | 4,5 | 51,6 |
-| Donovan Mitchell ✨ | mer. 02:00 | 4 | 49,6 |
+| Nikola Jokić | mer. 05:00 | 4,5 | 51,7 |
+| Donovan Mitchell ✨ | mer. 02:00 | 4 | 49,5 |
 | Deni Avdija ✨ | mer. 05:00 | 4 | 48,6 |
-| Ja Morant ✨ | mer. 05:00 | 2,5 | 37,6 |
-| Trevon Brazile ✨ | mer. 05:00 | 1 | 19,3 |
-| | | **16** | **199,0** |
+| Ja Morant ✨ | mer. 05:00 | 2,5 | 37,7 |
+| Trevon Brazile ✨ | mer. 05:00 | 1 | 19,4 |
+| | | **16** | **199,2** |
 
 ### 🎯 Défi +7 · Ja Morant
 
-**36 %** de réussir · objectif **34 pts** (L10 27) · projeté 31,4 · mer. 05:00 vs Denver Nuggets
+**37 %** de réussir · objectif **34 pts** (L10 27) · projeté 31,4 · mer. 05:00 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Trevon Brazile | 21 | 18,4 | 35 % |
-| Nikola Jokić | 56 | 51,6 | 34 % |
-| Deni Avdija | 51 | 46,2 | 32 % |
+| Nikola Jokić | 56 | 51,7 | 34 % |
+| Deni Avdija | 51 | 46,3 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 12 153 essences, **21,2 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **38 💎**, 11 466 essences, **16,9 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
