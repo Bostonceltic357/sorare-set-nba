@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 15 décembre à 16:36** · 22 soirs de match avant la fin du set
+Mis à jour **mardi 15 décembre à 19:04** · 22 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 33 soirs résolus, 1 126 passages annoncés pour 1108 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **mardi 15 décembre à 16:36** · 22 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 1 équipe · 36 % | 🟢 1 équipe · 37 % |
+| 🔥 Hot Streak | 🔵 1 équipe · 15 % | 🟢 1 équipe · 36 % | 🟢 1 équipe · 37 % |
 | 👥 Squad | 187 pts | 199 pts | 200 pts |
 | 🎯 Défi +7 | Morant · 36 % | Morant · 36 % | Wembanyama · 42 % |
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 15 décembre à 16:36** · 22 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 34 | 14,8 € | 12 % |
-| Martin | P3 · 1 libre | 43 | 24,0 € | 18 % |
-| Marie | P3 · 1 libre + 2 en jeu | 46 | 51,8 € | 33 % |
+| William | P4 · 1 libre + 1 en jeu | 34 | 16,0 € | 12 % |
+| Martin | P3 · 1 libre | 43 | 21,2 € | 19 % |
+| Marie | P3 · 1 libre + 2 en jeu | 46 | 58,2 € | 32 % |
 
-Marie porte 57 % de l'espérance en euros des comptes.
+Marie porte 61 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,9 +30,37 @@ Marie porte 57 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**🔵 Le plan : 1 équipe ce soir**
+
+**15 %** de passer le palier avec ce plan · plafond 15 % en jouant tout (1 équipe)
+
+Équipe 1 · 16 % · résultat mercredi 16
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Deni Avdija ✨ | mer. 05:00 | 4 | 48,6 |
+| Jamal Murray ✨ | mer. 05:00 | 4 | 48,2 |
+| Kevin Durant ✨ | jeu. 02:30 | 3 | 40,2 |
+| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,8 |
+| Ace Bailey ✨ | jeu. 02:00 | 2,5 | 34,7 |
+| | | **16** | **207,4** |
+
+⚡ Option rapide, tout résolu cette nuit : 7,8 % avec 1 équipe.
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🔵 1 équipe | 15 % |
+| 2 | 🔵 2 équipes | 23 % |
+| 3 | 🔵 2 équipes | 34 % |
+| 4 | 🔵 2 équipes | 44 % |
+
+</details>
 
 ### 👥 Squad · mardi 15 · 187 pts attendus
 
@@ -47,19 +75,19 @@ Marie porte 57 % de l'espérance en euros des comptes.
 
 ### 🎯 Défi +7 · Ja Morant
 
-**36 %** de réussir · objectif **34 pts** (L10 27) · projeté 31,3 · mer. 05:00 vs Denver Nuggets
+**36 %** de réussir · objectif **34 pts** (L10 27) · projeté 31,4 · mer. 05:00 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Trevon Brazile | 21 | 18,4 | 34 % |
-| Deni Avdija | 51 | 46,3 | 32 % |
+| Trevon Brazile | 21 | 18,4 | 35 % |
+| Deni Avdija | 51 | 46,2 | 32 % |
 | Evan Mobley | 38 | 33,3 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 13 311 essences, **14,8 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **34 💎**, 13 267 essences, **16,0 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -88,26 +116,26 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**36 %** de passer le palier avec ce plan · plafond 40 % en jouant tout (1 équipe)
+**36 %** de passer le palier avec ce plan · plafond 39 % en jouant tout (1 équipe)
 
 Équipe 1 · 36 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | mer. 05:00 | 4,5 | 51,5 |
+| Nikola Jokić | mer. 05:00 | 4,5 | 51,6 |
 | Donovan Mitchell ✨ | mer. 02:00 | 4 | 49,6 |
 | Deni Avdija ✨ | mer. 05:00 | 4 | 48,6 |
 | Ja Morant ✨ | mer. 05:00 | 2,5 | 37,6 |
 | Trevon Brazile ✨ | mer. 05:00 | 1 | 19,3 |
-| | | **16** | **206,7** |
+| | | **16** | **206,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 36 % |
-| 2 | 🔵 1 équipe | 59 % |
-| 3 | 🔵 1 équipe | 75 % |
+| 2 | 🔵 1 équipe | 57 % |
+| 3 | 🔵 1 équipe | 74 % |
 | 4 | 🔵 1 équipe | 82 % |
 
 </details>
@@ -116,7 +144,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | mer. 05:00 | 4,5 | 51,5 |
+| Nikola Jokić | mer. 05:00 | 4,5 | 51,6 |
 | Donovan Mitchell ✨ | mer. 02:00 | 4 | 49,6 |
 | Deni Avdija ✨ | mer. 05:00 | 4 | 48,6 |
 | Ja Morant ✨ | mer. 05:00 | 2,5 | 37,6 |
@@ -125,19 +153,19 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🎯 Défi +7 · Ja Morant
 
-**36 %** de réussir · objectif **34 pts** (L10 27) · projeté 31,3 · mer. 05:00 vs Denver Nuggets
+**36 %** de réussir · objectif **34 pts** (L10 27) · projeté 31,4 · mer. 05:00 vs Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Trevon Brazile | 21 | 18,4 | 34 % |
-| Nikola Jokić | 56 | 51,5 | 34 % |
-| Deni Avdija | 51 | 46,3 | 32 % |
+| Trevon Brazile | 21 | 18,4 | 35 % |
+| Nikola Jokić | 56 | 51,6 | 34 % |
+| Deni Avdija | 51 | 46,2 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **43 💎**, 12 022 essences, **24,0 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **43 💎**, 12 153 essences, **21,2 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -173,7 +201,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Stephon Castle | mer. 02:00 | 4 | 42,0 |
 | Aaron Gordon ✨ | mer. 05:00 | 2 | 26,3 |
 | Trevon Brazile ✨ | mer. 05:00 | 1 | 19,3 |
-| | | **16** | **207,1** |
+| | | **16** | **207,2** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -184,7 +212,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | 1 | 🟢 1 équipe | 37 % |
 | 2 | 🔵 1 équipe | 68 % |
 | 3 | 🔵 1 équipe | 87 % |
-| 4 | 🔵 1 équipe | 94 % |
+| 4 | 🔵 1 équipe | 95 % |
 
 </details>
 
@@ -197,7 +225,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Stephon Castle | mer. 02:00 | 4 | 42,0 |
 | Julian Champagnie ✨ | mer. 02:00 | 2 | 26,3 |
 | Trevon Brazile ✨ | mer. 05:00 | 1 | 19,3 |
-| | | **16** | **199,6** |
+| | | **16** | **199,7** |
 
 ### 🎯 Défi +7 · Victor Wembanyama
 
@@ -207,13 +235,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ja Morant | 34 | 31,3 | 36 % |
-| Trevon Brazile | 21 | 18,4 | 34 % |
-| Evan Mobley | 38 | 33,3 | 32 % |
+| Ja Morant | 34 | 31,4 | 36 % |
+| Trevon Brazile | 21 | 18,4 | 35 % |
+| Marvin Bagley III | 20 | 15,8 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **46 💎**, 10 628 essences, **51,8 €** espérés · palier 5 : 33 %
+📈 D'ici la fin du set : **46 💎**, 10 724 essences, **58,2 €** espérés · palier 5 : 32 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
