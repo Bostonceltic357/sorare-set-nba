@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 15 décembre à 00:55** · 23 soirs de match avant la fin du set
+Mis à jour **mardi 15 décembre à 01:05** · 23 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 32 soirs résolus, 1 078 passages annoncés pour 1058 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mardi 15 décembre à 00:55** · 23 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 16 % | 🟢 1 équipe · 44 % | 🔵 1 équipe · 68 % |
-| 👥 Squad | 200 pts | 206 pts | 204 pts |
-| 🎯 Défi +7 | Scheierman · 56 % | Scheierman · 56 % | Scheierman · 56 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 14 % | 🟢 1 équipe · 44 % | 🔵 1 équipe · 68 % |
+| 👥 Squad | 197 pts | 206 pts | 204 pts |
+| 🎯 Défi +7 | Sexton · 55 % | Sexton · 55 % | Sexton · 55 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 15 décembre à 00:55** · 23 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 1 libre + 1 en jeu | 35 | 17,8 € | 14 % |
-| Martin | P3 · 1 libre + 2 en jeu | 47 | 29,6 € | 23 % |
-| Marie | P3 · 1 libre + 3 en jeu | 44 | 42,5 € | 28 % |
+| William | P4 · 1 libre + 1 en jeu | 34 | 13,4 € | 12 % |
+| Martin | P3 · 1 libre + 2 en jeu | 44 | 30,9 € | 23 % |
+| Marie | P3 · 1 libre + 3 en jeu | 44 | 46,9 € | 30 % |
 
-Marie porte 47 % de l'espérance en euros des comptes.
+Marie porte 51 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,18 +34,18 @@ Marie porte 47 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**16 %** de passer le palier avec ce plan · plafond 17 % en jouant tout (1 équipe)
+**14 %** de passer le palier avec ce plan · plafond 16 % en jouant tout (1 équipe)
 
-Équipe 1 · 16 % · résultat cette nuit
+Équipe 1 · 14 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | mar. 01:30 | 4,5 | 51,1 |
+| Bam Adebayo ✨ | mar. 02:00 | 4 | 43,7 |
 | Paul George ✨ | mar. 01:30 | 3 | 43,2 |
+| Tyler Herro ✨ | mar. 02:00 | 3,5 | 40,7 |
 | Walker Kessler | mar. 04:00 | 3 | 40,2 |
-| Kel'el Ware | mar. 02:00 | 3 | 37,8 |
-| Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 35,4 |
-| | | **16** | **207,8** |
+| Davion Mitchell ✨ | mar. 02:00 | 2,5 | 37,0 |
+| | | **16** | **204,8** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -53,39 +53,39 @@ Marie porte 47 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 16 % |
-| 2 | 🔵 2 équipes | 25 % |
-| 3 | 🔵 2 équipes | 36 % |
-| 4 | 🔵 1 équipe | 47 % |
+| 1 | 🟢 1 équipe | 14 % |
+| 2 | 🔵 2 équipes | 24 % |
+| 3 | 🔵 1 équipe | 34 % |
+| 4 | 🔵 1 équipe | 41 % |
 
 </details>
 
-### 👥 Squad · lundi 14 · 200 pts attendus
+### 👥 Squad · lundi 14 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | mar. 01:30 | 4,5 | 51,1 |
+| Bam Adebayo ✨ | mar. 02:00 | 4 | 43,7 |
 | Paul George ✨ | mar. 01:30 | 3 | 43,2 |
+| Austin Reaves | mar. 04:00 | 3,5 | 41,1 |
 | Walker Kessler | mar. 04:00 | 3 | 40,2 |
-| Kel'el Ware | mar. 02:00 | 3 | 37,8 |
-| Brandin Podziemski ✨ | mar. 02:00 | 2,5 | 35,4 |
-| | | **16** | **199,7** |
+| Davion Mitchell ✨ | mar. 02:00 | 2,5 | 37,0 |
+| | | **16** | **197,3** |
 
-### 🎯 Défi +7 · Baylor Scheierman
+### 🎯 Défi +7 · Collin Sexton
 
-**56 %** de réussir · objectif **20 pts** (L10 12) · projeté 23,3 · mar. 01:30 vs Washington Wizards
+**55 %** de réussir · objectif **22 pts** (L10 15) · projeté 24,5 · mar. 04:00 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Collin Sexton | 22 | 24,5 | 55 % |
-| Paul George | 38 | 41,2 | 55 % |
-| Kingston Flemings | 22 | 22,6 | 47 % |
+| Paul George | 39 | 41,2 | 51 % |
+| Santi Aldama | 20 | 20,3 | 46 % |
+| Baylor Scheierman | 23 | 23,3 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 13 060 essences, **17,8 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **34 💎**, 14 162 essences, **13,4 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -123,9 +123,9 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Giannis Antetokounmpo | mar. 02:00 | 5 | 56,0 |
 | Paul George ✨ | mar. 01:30 | 3 | 45,3 |
 | Walker Kessler | mar. 04:00 | 3 | 40,2 |
-| Derrick White ✨ | mar. 01:30 | 2,5 | 36,4 |
-| Ayo Dosunmu ✨ | mar. 03:00 | 2,5 | 35,9 |
-| | | **16** | **213,8** |
+| Davion Mitchell ✨ | mar. 02:00 | 2,5 | 37,0 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 35,0 |
+| | | **16** | **213,5** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -134,9 +134,9 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 44 % |
-| 2 | 🔵 2 équipes | 62 % |
-| 3 | 🔵 3 équipes | 73 % |
-| 4 | 🟢 2 équipes | 82 % |
+| 2 | 🟢 2 équipes | 57 % |
+| 3 | 🟢 1 équipe | 74 % |
+| 4 | 🟢 1 équipe | 84 % |
 
 </details>
 
@@ -147,25 +147,25 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Giannis Antetokounmpo | mar. 02:00 | 5 | 56,0 |
 | Paul George ✨ | mar. 01:30 | 3 | 45,3 |
 | Walker Kessler | mar. 04:00 | 3 | 40,2 |
-| Derrick White ✨ | mar. 01:30 | 2,5 | 36,4 |
-| Ayo Dosunmu ✨ | mar. 03:00 | 2,5 | 35,9 |
-| | | **16** | **206,1** |
+| Davion Mitchell ✨ | mar. 02:00 | 2,5 | 37,0 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 35,0 |
+| | | **16** | **206,0** |
 
-### 🎯 Défi +7 · Baylor Scheierman
+### 🎯 Défi +7 · Collin Sexton
 
-**56 %** de réussir · objectif **20 pts** (L10 12) · projeté 23,3 · mar. 01:30 vs Washington Wizards
+**55 %** de réussir · objectif **22 pts** (L10 15) · projeté 24,5 · mar. 04:00 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Collin Sexton | 22 | 24,5 | 55 % |
-| Paul George | 38 | 41,2 | 55 % |
-| Kingston Flemings | 22 | 22,6 | 47 % |
+| Paul George | 39 | 41,2 | 51 % |
+| Santi Aldama | 20 | 20,3 | 46 % |
+| Baylor Scheierman | 23 | 23,3 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **47 💎**, 12 183 essences, **29,6 €** espérés · palier 5 : 23 %
+📈 D'ici la fin du set : **44 💎**, 11 159 essences, **30,9 €** espérés · palier 5 : 23 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -205,7 +205,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Jordan Goodwin ✨ | mar. 03:00 | 1,5 | 25,3 |
 | | | **16** | **227,1** |
 
-⚡ Option rapide, tout résolu cette nuit : 49 % avec 1 équipe.
+⚡ Option rapide, tout résolu cette nuit : 48 % avec 1 équipe.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -229,21 +229,21 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Miles Bridges ✨ | mar. 03:00 | 2,5 | 35,0 |
 | | | **16** | **204,3** |
 
-### 🎯 Défi +7 · Baylor Scheierman
+### 🎯 Défi +7 · Collin Sexton
 
-**56 %** de réussir · objectif **20 pts** (L10 12) · projeté 23,3 · mar. 01:30 vs Washington Wizards
+**55 %** de réussir · objectif **22 pts** (L10 15) · projeté 24,5 · mar. 04:00 vs New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Collin Sexton | 22 | 24,5 | 55 % |
 | Paul George | 39 | 41,2 | 51 % |
 | Santi Aldama | 20 | 20,3 | 46 % |
+| Baylor Scheierman | 23 | 23,3 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **44 💎**, 8 289 essences, **42,5 €** espérés · palier 5 : 28 %
+📈 D'ici la fin du set : **44 💎**, 8 306 essences, **46,9 €** espérés · palier 5 : 30 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
