@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 16 décembre à 21:24** · 21 soirs de match avant la fin du set
+Mis à jour **mercredi 16 décembre à 22:13** · 21 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 34 soirs résolus, 1 149 passages annoncés pour 1126 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **mercredi 16 décembre à 21:24** · 21 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 3 équipes · 100 % | 🟢 1 équipe · 17 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 3 équipes · 100 % | 🟢 1 équipe · 27 % |
 | 👥 Squad | 193 pts | 203 pts | 201 pts |
 | 🎯 Défi +7 | Robinson · 45 % | Robinson · 45 % | Bitadze · 43 % |
 
@@ -20,9 +20,9 @@ Mis à jour **mercredi 16 décembre à 21:24** · 21 soirs de match avant la fin
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 0 libre + 1 en jeu | 32 | 11,4 € | 11 % |
 | Martin | P1 · 4 libres | 39 | 16,3 € | 15 % |
-| Marie | P4 · 4 libres | 36 | 40,9 € | 28 % |
+| Marie | P4 · 3 libres + 1 en jeu | 34 | 28,5 € | 21 % |
 
-Marie porte 60 % de l'espérance en euros des comptes.
+Marie porte 51 % de l'espérance en euros des comptes.
 
 ---
 
@@ -180,31 +180,33 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**17 %** de passer le palier avec ce plan · plafond 70 % en jouant tout (4 équipes)
+**27 %** de passer le palier avec ce plan · plafond 67 % en jouant tout (4 équipes)
 
-Équipe 1 · 17 % · résultat cette nuit
+⏳ 1 équipe déjà en jeu gardée : 17 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 11 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | jeu. 01:30 | 5 | 54,7 |
-| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
-| Keyonte George ✨ | jeu. 02:00 | 3 | 40,1 |
-| Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,0 |
-| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,7 |
-| | | **16** | **208,0** |
+| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,4 |
+| Kel'el Ware ✨ | jeu. 02:30 | 3,5 | 41,3 |
+| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,7 |
+| Desmond Bane ✨ | jeu. 01:00 | 3 | 38,3 |
+| Ryan Rollins ✨ | jeu. 02:30 | 2 | 30,7 |
+| | | **16** | **201,3** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 17 % |
-| 2 | 🟡 attendre | 48 % |
-| 3 | 🟢 1 équipe | 57 % |
-| 4 | 🟢 1 équipe | 67 % |
+| 1 | 🟡 attendre | 21 % |
+| 2 | 🟡 attendre | 40 % |
+| 3 | 🟡 attendre | 54 % |
+| 4 | 🟢 1 équipe | 59 % |
 
 </details>
 
@@ -215,9 +217,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,4 |
 | Cedric Coward ✨ | jeu. 02:00 | 3 | 40,7 |
 | OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
-| Keyonte George ✨ | jeu. 02:00 | 3 | 40,1 |
+| Keyonte George ✨ | jeu. 02:00 | 3 | 40,0 |
 | Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,0 |
-| | | **16** | **200,8** |
+| | | **16** | **200,7** |
 
 ### 🎯 Défi +7 · Goga Bitadze
 
@@ -228,12 +230,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Ryan Rollins | 31 | 29,2 | 39 % |
-| Paul George | 39 | 37,0 | 39 % |
+| Paul George | 39 | 36,9 | 39 % |
 | Cedric Coward | 41 | 38,8 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 9 317 essences, **40,9 €** espérés · palier 5 : 28 %
+📈 D'ici la fin du set : **34 💎**, 10 362 essences, **28,5 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
