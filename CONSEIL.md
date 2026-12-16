@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 16 décembre à 22:45** · 21 soirs de match avant la fin du set
+Mis à jour **jeudi 17 décembre à 00:25** · 21 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 34 soirs résolus, 1 149 passages annoncés pour 1126 réels · correction appliquée (+0.04 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 16 décembre à 22:45** · 21 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 1 en jeu | 32 | 11,4 € | 11 % |
-| Martin | P1 · 1 libre + 3 en jeu | 33 | 11,0 € | 9,3 % |
-| Marie | P4 · 3 libres + 1 en jeu | 34 | 28,5 € | 21 % |
+| William | P4 · 0 libre + 1 en jeu | 32 | 11,8 € | 10 % |
+| Martin | P1 · 1 libre + 3 en jeu | 33 | 9,0 € | 9,0 % |
+| Marie | P4 · 3 libres + 1 en jeu | 34 | 31,3 € | 22 % |
 
-Marie porte 56 % de l'espérance en euros des comptes.
+Marie porte 60 % de l'espérance en euros des comptes.
 
 ---
 
@@ -42,8 +42,8 @@ Marie porte 56 % de l'espérance en euros des comptes.
 | Kevin Durant ✨ | jeu. 02:30 | 3 | 39,7 |
 | Cedric Coward | jeu. 02:00 | 3 | 38,8 |
 | Ace Bailey ✨ | jeu. 02:00 | 2,5 | 35,7 |
-| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,4 |
-| | | **16** | **192,8** |
+| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,1 |
+| | | **16** | **192,5** |
 
 ### 🎯 Défi +7 · Mitchell Robinson
 
@@ -55,11 +55,11 @@ Marie porte 56 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Goga Bitadze | 25 | 24,7 | 43 % |
 | Ryan Rollins | 31 | 29,2 | 39 % |
-| Paul George | 39 | 37,0 | 39 % |
+| Paul George | 39 | 36,9 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 12 933 essences, **11,4 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **32 💎**, 13 134 essences, **11,8 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -96,18 +96,18 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Scottie Barnes ✨ | jeu. 01:30 | 5 | 55,7 |
+| Scottie Barnes ✨ | jeu. 01:30 | 5 | 55,4 |
 | Paul George ✨ | jeu. 01:00 | 3 | 40,6 |
 | Cedric Coward | jeu. 02:00 | 3 | 38,8 |
-| Walker Kessler ✨ | jeu. 03:30 | 3 | 38,2 |
+| Walker Kessler ✨ | jeu. 03:30 | 3 | 38,1 |
 | Alex Caruso ✨ | jeu. 02:00 | 2 | 28,4 |
-| | | **16** | **201,7** |
+| | | **16** | **201,5** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 94 % |
+| 1 | 🟢 1 équipe | 93 % |
 | 2 | 🟢 2 équipes | 99 % |
 | 3 | 🟢 3 équipes | 100 % |
 | 4 | 🟢 3 équipes | 100 % |
@@ -122,8 +122,8 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Paul George ✨ | jeu. 01:00 | 3 | 40,6 |
 | OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
 | Kevin Durant ✨ | jeu. 02:30 | 3 | 39,7 |
-| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,7 |
-| | | **16** | **203,0** |
+| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,6 |
+| | | **16** | **202,9** |
 
 ### 🎯 Défi +7 · Mitchell Robinson
 
@@ -139,7 +139,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **33 💎**, 17 222 essences, **11,0 €** espérés · palier 5 : 9,3 %
+📈 D'ici la fin du set : **33 💎**, 17 517 essences, **9,0 €** espérés · palier 5 : 9,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -168,16 +168,16 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ⏳ 1 équipe déjà en jeu gardée : 17 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 11 % · résultat cette nuit
+Équipe 1 · 12 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,4 |
-| Kel'el Ware ✨ | jeu. 02:30 | 3,5 | 41,3 |
-| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,7 |
+| Kel'el Ware ✨ | jeu. 02:30 | 3,5 | 41,4 |
+| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,8 |
 | Desmond Bane ✨ | jeu. 01:00 | 3 | 38,3 |
 | Ryan Rollins ✨ | jeu. 02:30 | 2 | 30,7 |
-| | | **16** | **201,3** |
+| | | **16** | **201,5** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -195,11 +195,11 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,4 |
-| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,7 |
+| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,8 |
 | OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
 | Keyonte George ✨ | jeu. 02:00 | 3 | 40,0 |
 | Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,0 |
-| | | **16** | **200,7** |
+| | | **16** | **200,8** |
 
 ### 🎯 Défi +7 · Goga Bitadze
 
@@ -215,7 +215,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 10 362 essences, **28,5 €** espérés · palier 5 : 21 %
+📈 D'ici la fin du set : **34 💎**, 10 439 essences, **31,3 €** espérés · palier 5 : 22 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
