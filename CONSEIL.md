@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 16 décembre à 09:46** · 22 soirs de match avant la fin du set
+Mis à jour **mercredi 16 décembre à 10:35** · 22 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 33 soirs résolus, 1 126 passages annoncés pour 1108 réels · correction appliquée (+0.04 écart-type)
+🎯 Fiabilité des chances : 34 soirs résolus, 1 149 passages annoncés pour 1126 réels · correction appliquée (+0.04 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 3 équipes · 100 % | 🟢 1 équipe · 86 % |
-| 👥 Squad | 193 pts | 204 pts | 221 pts |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 4 équipes · 100 % | 🟢 1 équipe · 86 % |
+| 👥 Squad | 193 pts | 203 pts | 221 pts |
 | 🎯 Défi +7 | Robinson · 45 % | Robinson · 45 % | Bitadze · 43 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mercredi 16 décembre à 09:46** · 22 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 1 en jeu | 32 | 12,0 € | 11 % |
-| Martin | P1 · 4 libres | 39 | 18,1 € | 16 % |
-| Marie | P4 · 4 libres | 42 | 56,5 € | 34 % |
+| William | P4 · 0 libre + 1 en jeu | 31 | 10,4 € | 10 % |
+| Martin | P1 · 4 libres | 39 | 17,2 € | 15 % |
+| Marie | P4 · 4 libres | 42 | 60,0 € | 35 % |
 
-Marie porte 65 % de l'espérance en euros des comptes.
+Marie porte 69 % de l'espérance en euros des comptes.
 
 ---
 
@@ -41,9 +41,9 @@ Marie porte 65 % de l'espérance en euros des comptes.
 | Anthony Davis ✨ | jeu. 01:00 | 5 | 51,4 |
 | Kevin Durant ✨ | jeu. 02:30 | 3 | 39,6 |
 | Cedric Coward | jeu. 02:00 | 3 | 39,0 |
-| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
 | Ace Bailey ✨ | jeu. 02:00 | 2,5 | 35,6 |
-| | | **16** | **193,3** |
+| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
+| | | **16** | **192,9** |
 
 ### 🎯 Défi +7 · Mitchell Robinson
 
@@ -55,11 +55,11 @@ Marie porte 65 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Goga Bitadze | 25 | 24,6 | 43 % |
 | Paul George | 39 | 37,1 | 39 % |
-| Cedric Coward | 41 | 39,0 | 39 % |
+| Cedric Coward | 41 | 39,0 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 12 734 essences, **12,0 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **31 💎**, 13 050 essences, **10,4 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -86,7 +86,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 4 vies libres
 
-**🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
+**🟢 Le plan : 4 équipes ce soir**
 
 **100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
 
@@ -99,29 +99,40 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Devin Booker ✨ | jeu. 01:00 | 3 | 38,8 |
 | Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
 | Ajay Mitchell | jeu. 02:00 | 2,5 | 33,7 |
-| | | **16** | **207,3** |
+| | | **16** | **207,2** |
 
-Équipe 2 · 94 % · résultat cette nuit
+Équipe 2 · 93 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | jeu. 02:00 | 5 | 54,2 |
-| Paul George ✨ | jeu. 01:00 | 3 | 40,8 |
+| Giannis Antetokounmpo | jeu. 02:00 | 5 | 54,1 |
 | OG Anunoby ✨ | jeu. 02:00 | 3 | 40,4 |
+| Walker Kessler ✨ | jeu. 03:30 | 3 | 38,2 |
 | Desmond Bane ✨ | jeu. 01:00 | 3 | 36,4 |
 | Duncan Robinson | jeu. 01:00 | 2 | 27,0 |
-| | | **16** | **198,7** |
+| | | **16** | **196,2** |
 
 Équipe 3 · 95 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,6 |
+| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,5 |
+| Paul George ✨ | jeu. 01:00 | 3 | 40,8 |
 | Kevin Durant ✨ | jeu. 02:30 | 3 | 39,6 |
 | Cedric Coward | jeu. 02:00 | 3 | 39,0 |
-| Walker Kessler ✨ | jeu. 03:30 | 3 | 38,2 |
 | Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
-| | | **16** | **203,0** |
+| | | **16** | **205,4** |
+
+Équipe 4 · 93 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Scottie Barnes ✨ | jeu. 01:30 | 5 | 55,5 |
+| Donovan Mitchell ✨ | jeu. 01:00 | 4 | 46,7 |
+| Cedric Coward | jeu. 02:00 | 3 | 39,0 |
+| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 32,7 |
+| Goga Bitadze | jeu. 01:00 | 1,5 | 24,6 |
+| | | **16** | **198,5** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -134,7 +145,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-### 👥 Squad · mercredi 16 · 204 pts attendus
+### 👥 Squad · mercredi 16 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -143,7 +154,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Paul George ✨ | jeu. 01:00 | 3 | 40,8 |
 | Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
 | Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
-| | | **16** | **203,5** |
+| | | **16** | **203,2** |
 
 ### 🎯 Défi +7 · Mitchell Robinson
 
@@ -155,11 +166,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | --: | --: | --: |
 | Goga Bitadze | 25 | 24,6 | 43 % |
 | Paul George | 39 | 37,1 | 39 % |
-| Cedric Coward | 41 | 39,0 | 39 % |
+| Cedric Coward | 41 | 39,0 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 15 221 essences, **18,1 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **39 💎**, 15 314 essences, **17,2 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -195,15 +206,15 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | OG Anunoby ✨ | jeu. 02:00 | 3 | 40,4 |
 | Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,1 |
 | Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
-| | | **16** | **229,5** |
+| | | **16** | **229,4** |
 
-Ensuite, si rien n'est passé : vendredi 18 → Wembanyama, Coward, Anunoby, Bridges, Mitchell (40 %) ; dimanche 20 → Wembanyama, George, Coward, Mitchell, Mitchell (47 %) ; lundi 21 → Wembanyama, Coward, Anunoby, Mitchell, Bridges (39 %).
+Ensuite, si rien n'est passé : vendredi 18 → Wembanyama, Coward, Anunoby, Bridges, Mitchell (40 %) ; dimanche 20 → Wembanyama, George, Coward, Mitchell, Mitchell (46 %) ; lundi 21 → Wembanyama, Coward, Anunoby, Mitchell, Bridges (39 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 39 % |
+| 1 | 🟢 1 équipe | 38 % |
 | 2 | 🟢 1 équipe | 61 % |
 | 3 | 🟢 1 équipe | 78 % |
 | 4 | 🟢 1 équipe | 86 % |
@@ -219,7 +230,7 @@ Ensuite, si rien n'est passé : vendredi 18 → Wembanyama, Coward, Anunoby, Bri
 | OG Anunoby ✨ | jeu. 02:00 | 3 | 40,4 |
 | Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,1 |
 | Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
-| | | **16** | **221,4** |
+| | | **16** | **221,1** |
 
 ### 🎯 Défi +7 · Goga Bitadze
 
@@ -231,11 +242,11 @@ Ensuite, si rien n'est passé : vendredi 18 → Wembanyama, Coward, Anunoby, Bri
 | :-- | --: | --: | --: |
 | Victor Wembanyama | 77 | 75,2 | 41 % |
 | Paul George | 39 | 37,1 | 39 % |
-| Cedric Coward | 41 | 39,0 | 39 % |
+| Cedric Coward | 41 | 39,0 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 7 645 essences, **56,5 €** espérés · palier 5 : 34 %
+📈 D'ici la fin du set : **42 💎**, 7 591 essences, **60,0 €** espérés · palier 5 : 35 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
