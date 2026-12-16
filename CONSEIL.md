@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 16 décembre à 01:25** · 22 soirs de match avant la fin du set
+Mis à jour **mercredi 16 décembre à 09:46** · 22 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 33 soirs résolus, 1 126 passages annoncés pour 1108 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mercredi 16 décembre à 01:25** · 22 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | ⏳ garder · 36 % | 🟡 attendre |
-| 👥 Squad | 186 pts | 199 pts | 200 pts |
-| 🎯 Défi +7 | Morant · 36 % | Morant · 36 % | Wembanyama · 42 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 3 équipes · 100 % | 🟢 1 équipe · 86 % |
+| 👥 Squad | 193 pts | 204 pts | 221 pts |
+| 🎯 Défi +7 | Robinson · 45 % | Robinson · 45 % | Bitadze · 43 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 16 décembre à 01:25** · 22 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 2 en jeu | 34 | 14,1 € | 12 % |
-| Martin | P3 · 0 libre + 1 en jeu | 39 | 17,7 € | 14 % |
-| Marie | P3 · 1 libre + 2 en jeu | 48 | 51,1 € | 33 % |
+| William | P4 · 0 libre + 1 en jeu | 32 | 12,0 € | 11 % |
+| Martin | P1 · 4 libres | 39 | 18,1 € | 16 % |
+| Marie | P4 · 4 libres | 42 | 56,5 € | 34 % |
 
-Marie porte 62 % de l'espérance en euros des comptes.
+Marie porte 65 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,36 +30,36 @@ Marie porte 62 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mardi 15 · 186 pts attendus
+### 👥 Squad · mercredi 16 · 193 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | mer. 05:00 | 4 | 48,5 |
-| Jamal Murray ✨ | mer. 05:00 | 4 | 48,3 |
-| Donovan Clingan ✨ | mer. 05:00 | 3,5 | 40,6 |
-| Ja Morant | mer. 05:00 | 2,5 | 31,3 |
-| Julian Champagnie | mer. 02:00 | 2 | 25,0 |
-| | | **16** | **186,3** |
+| Anthony Davis ✨ | jeu. 01:00 | 5 | 51,4 |
+| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,6 |
+| Cedric Coward | jeu. 02:00 | 3 | 39,0 |
+| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
+| Ace Bailey ✨ | jeu. 02:00 | 2,5 | 35,6 |
+| | | **16** | **193,3** |
 
-### 🎯 Défi +7 · Ja Morant
+### 🎯 Défi +7 · Mitchell Robinson
 
-**36 %** de réussir · objectif **34 pts** (L10 27) · projeté 31,3 · mer. 05:00 vs Denver Nuggets
+**45 %** de réussir · objectif **22 pts** (L10 15) · projeté 22,1 · jeu. 01:00 vs Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Trevon Brazile | 21 | 18,4 | 35 % |
-| Deni Avdija | 51 | 46,2 | 32 % |
-| Donovan Clingan | 44 | 38,7 | 29 % |
+| Goga Bitadze | 25 | 24,6 | 43 % |
+| Paul George | 39 | 37,1 | 39 % |
+| Cedric Coward | 41 | 39,0 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 13 017 essences, **14,1 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **32 💎**, 12 734 essences, **12,0 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -82,53 +82,84 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ## 👤 Martin
 
-### 🔥 Hot Streak · palier 3 (210 pts)
+### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
+❤️ 4 vies libres
 
-**⏳ Le plan : rien de plus ce soir**
+**🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
 
-**36 %** de passer le palier avec ce plan · plafond 36 % en jouant tout (1 équipe)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 36 % à elles seules, comprises dans le plan.
+Équipe 1 · 97 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Jayson Tatum ✨ | jeu. 01:00 | 4,5 | 54,7 |
+| Jalen Brunson ✨ | jeu. 02:00 | 3,5 | 44,2 |
+| Devin Booker ✨ | jeu. 01:00 | 3 | 38,8 |
+| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
+| Ajay Mitchell | jeu. 02:00 | 2,5 | 33,7 |
+| | | **16** | **207,3** |
+
+Équipe 2 · 94 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Giannis Antetokounmpo | jeu. 02:00 | 5 | 54,2 |
+| Paul George ✨ | jeu. 01:00 | 3 | 40,8 |
+| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,4 |
+| Desmond Bane ✨ | jeu. 01:00 | 3 | 36,4 |
+| Duncan Robinson | jeu. 01:00 | 2 | 27,0 |
+| | | **16** | **198,7** |
+
+Équipe 3 · 95 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,6 |
+| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,6 |
+| Cedric Coward | jeu. 02:00 | 3 | 39,0 |
+| Walker Kessler ✨ | jeu. 03:30 | 3 | 38,2 |
+| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
+| | | **16** | **203,0** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 43 % |
-| 2 | 🔵 1 équipe | 60 % |
-| 3 | 🔵 1 équipe | 75 % |
-| 4 | 🔵 1 équipe | 82 % |
+| 1 | 🟢 1 équipe | 97 % |
+| 2 | 🟢 2 équipes | 100 % |
+| 3 | 🟢 3 équipes | 100 % |
+| 4 | 🟢 4 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · mardi 15 · 199 pts attendus
+### 👥 Squad · mercredi 16 · 204 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | mer. 05:00 | 4,5 | 51,7 |
-| Donovan Mitchell ✨ | mer. 02:00 | 4 | 49,5 |
-| Deni Avdija ✨ | mer. 05:00 | 4 | 48,5 |
-| Ja Morant ✨ | mer. 05:00 | 2,5 | 37,6 |
-| Trevon Brazile ✨ | mer. 05:00 | 1 | 19,4 |
-| | | **16** | **198,9** |
+| Jayson Tatum ✨ | jeu. 01:00 | 4,5 | 54,7 |
+| Jalen Brunson ✨ | jeu. 02:00 | 3,5 | 44,2 |
+| Paul George ✨ | jeu. 01:00 | 3 | 40,8 |
+| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
+| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
+| | | **16** | **203,5** |
 
-### 🎯 Défi +7 · Ja Morant
+### 🎯 Défi +7 · Mitchell Robinson
 
-**36 %** de réussir · objectif **34 pts** (L10 27) · projeté 31,3 · mer. 05:00 vs Denver Nuggets
+**45 %** de réussir · objectif **22 pts** (L10 15) · projeté 22,1 · jeu. 01:00 vs Washington Wizards
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Trevon Brazile | 21 | 18,4 | 35 % |
-| Nikola Jokić | 56 | 51,7 | 34 % |
-| Deni Avdija | 51 | 46,2 | 32 % |
+| Goga Bitadze | 25 | 24,6 | 43 % |
+| Paul George | 39 | 37,1 | 39 % |
+| Cedric Coward | 41 | 39,0 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 11 086 essences, **17,7 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **39 💎**, 15 221 essences, **18,1 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -147,55 +178,64 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ## 👤 Marie
 
-### 🔥 Hot Streak · palier 3 (210 pts)
+### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 4 vies libres
 
-**🟡 Le plan : rien de plus ce soir**
+**🟢 Le plan : 1 équipe ce soir**
 
-**60 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (1 équipe)
+**86 %** de passer le palier avec ce plan · plafond 86 % en jouant tout (4 équipes)
 
-Ensuite, si rien n'est passé : mercredi 16 → Wembanyama, Coward, Anunoby, Mitchell, Bridges (66 %).
+Équipe 1 · 39 % · résultat cette nuit
 
-> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Victor Wembanyama | jeu. 01:30 | 5 | 75,2 |
+| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,9 |
+| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,4 |
+| Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,1 |
+| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
+| | | **16** | **229,5** |
+
+Ensuite, si rien n'est passé : vendredi 18 → Wembanyama, Coward, Anunoby, Bridges, Mitchell (40 %) ; dimanche 20 → Wembanyama, George, Coward, Mitchell, Mitchell (47 %) ; lundi 21 → Wembanyama, Coward, Anunoby, Mitchell, Bridges (39 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 37 % |
-| 2 | 🟢 1 équipe | 75 % |
-| 3 | 🟢 1 équipe | 83 % |
-| 4 | 🟢 1 équipe | 93 % |
+| 1 | 🟢 1 équipe | 39 % |
+| 2 | 🟢 1 équipe | 61 % |
+| 3 | 🟢 1 équipe | 78 % |
+| 4 | 🟢 1 équipe | 86 % |
 
 </details>
 
-### 👥 Squad · mardi 15 · 200 pts attendus
+### 👥 Squad · mercredi 16 · 221 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | mer. 02:00 | 5 | 75,7 |
-| Jamal Murray | mer. 05:00 | 4 | 43,9 |
-| Stephon Castle | mer. 02:00 | 4 | 42,0 |
-| Julian Champagnie ✨ | mer. 02:00 | 2 | 26,3 |
-| Trevon Brazile ✨ | mer. 05:00 | 1 | 19,4 |
-| | | **16** | **199,8** |
+| Victor Wembanyama | jeu. 01:30 | 5 | 75,2 |
+| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,9 |
+| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,4 |
+| Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,1 |
+| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
+| | | **16** | **221,4** |
 
-### 🎯 Défi +7 · Victor Wembanyama
+### 🎯 Défi +7 · Goga Bitadze
 
-**42 %** de réussir · objectif **77 pts** (L10 70) · projeté 75,7 · mer. 02:00 @ Cleveland Cavaliers
+**43 %** de réussir · objectif **25 pts** (L10 18) · projeté 24,6 · jeu. 01:00 vs Cleveland Cavaliers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ja Morant | 34 | 31,3 | 36 % |
-| Trevon Brazile | 21 | 18,4 | 35 % |
-| Marvin Bagley III | 20 | 15,9 | 29 % |
+| Victor Wembanyama | 77 | 75,2 | 41 % |
+| Paul George | 39 | 37,1 | 39 % |
+| Cedric Coward | 41 | 39,0 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **48 💎**, 10 659 essences, **51,1 €** espérés · palier 5 : 33 %
+📈 D'ici la fin du set : **42 💎**, 7 645 essences, **56,5 €** espérés · palier 5 : 34 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -214,4 +254,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 4067 cas (276 absences au match suivant, hors 2.1 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,2 % par jour et par joueur (mesuré sur 4091 cas (276 absences au match suivant, hors 2.1 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
