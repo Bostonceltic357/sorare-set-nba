@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 16 décembre à 22:13** · 21 soirs de match avant la fin du set
+Mis à jour **mercredi 16 décembre à 22:39** · 21 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 34 soirs résolus, 1 149 passages annoncés pour 1126 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **mercredi 16 décembre à 22:13** · 21 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 3 équipes · 100 % | 🟢 1 équipe · 27 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 1 équipe · 100 % | 🟢 1 équipe · 27 % |
 | 👥 Squad | 193 pts | 203 pts | 201 pts |
 | 🎯 Défi +7 | Robinson · 45 % | Robinson · 45 % | Bitadze · 43 % |
 
@@ -19,10 +19,10 @@ Mis à jour **mercredi 16 décembre à 22:13** · 21 soirs de match avant la fin
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 0 libre + 1 en jeu | 32 | 11,4 € | 11 % |
-| Martin | P1 · 4 libres | 39 | 16,3 € | 15 % |
+| Martin | P1 · 1 libre + 3 en jeu | 33 | 11,0 € | 9,3 % |
 | Marie | P4 · 3 libres + 1 en jeu | 34 | 28,5 € | 21 % |
 
-Marie porte 51 % de l'espérance en euros des comptes.
+Marie porte 56 % de l'espérance en euros des comptes.
 
 ---
 
@@ -84,51 +84,31 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 4 vies libres
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
+**🟢 Le plan : 1 équipe ce soir**
 
-**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 95 % · résultat cette nuit
+⏳ 3 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 94 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,4 |
-| Donovan Mitchell ✨ | jeu. 01:00 | 4 | 46,9 |
+| Scottie Barnes ✨ | jeu. 01:30 | 5 | 55,7 |
+| Paul George ✨ | jeu. 01:00 | 3 | 40,6 |
 | Cedric Coward | jeu. 02:00 | 3 | 38,8 |
-| Devin Booker ✨ | jeu. 01:00 | 3 | 38,7 |
-| Goga Bitadze ✨ | jeu. 01:00 | 1,5 | 25,9 |
-| | | **16** | **200,7** |
-
-Équipe 2 · 93 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | jeu. 02:00 | 5 | 53,9 |
-| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
-| Desmond Bane ✨ | jeu. 01:00 | 3 | 36,6 |
-| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,4 |
-| Jabari Smith Jr. | jeu. 02:30 | 2,5 | 30,0 |
-| | | **16** | **196,5** |
-
-Équipe 3 · 97 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | jeu. 01:00 | 4,5 | 54,6 |
-| Jalen Brunson ✨ | jeu. 02:00 | 3,5 | 44,3 |
-| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,7 |
-| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,7 |
-| Ajay Mitchell | jeu. 02:00 | 2,5 | 33,6 |
-| | | **16** | **207,9** |
+| Walker Kessler ✨ | jeu. 03:30 | 3 | 38,2 |
+| Alex Caruso ✨ | jeu. 02:00 | 2 | 28,4 |
+| | | **16** | **201,7** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 97 % |
-| 2 | 🟢 2 équipes | 100 % |
+| 1 | 🟢 1 équipe | 94 % |
+| 2 | 🟢 2 équipes | 99 % |
 | 3 | 🟢 3 équipes | 100 % |
 | 4 | 🟢 3 équipes | 100 % |
 
@@ -155,11 +135,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | --: | --: | --: |
 | Goga Bitadze | 25 | 24,7 | 43 % |
 | Ryan Rollins | 31 | 29,2 | 39 % |
-| Paul George | 39 | 37,0 | 39 % |
+| Paul George | 39 | 36,9 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 15 187 essences, **16,3 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **33 💎**, 17 222 essences, **11,0 €** espérés · palier 5 : 9,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
