@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 16 décembre à 10:35** · 22 soirs de match avant la fin du set
+Mis à jour **mercredi 16 décembre à 21:24** · 21 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 34 soirs résolus, 1 149 passages annoncés pour 1126 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **mercredi 16 décembre à 10:35** · 22 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 4 équipes · 100 % | 🟢 1 équipe · 86 % |
-| 👥 Squad | 193 pts | 203 pts | 221 pts |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 3 équipes · 100 % | 🟢 1 équipe · 17 % |
+| 👥 Squad | 193 pts | 203 pts | 201 pts |
 | 🎯 Défi +7 | Robinson · 45 % | Robinson · 45 % | Bitadze · 43 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **mercredi 16 décembre à 10:35** · 22 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 1 en jeu | 31 | 10,4 € | 10 % |
-| Martin | P1 · 4 libres | 39 | 17,2 € | 15 % |
-| Marie | P4 · 4 libres | 42 | 60,0 € | 35 % |
+| William | P4 · 0 libre + 1 en jeu | 32 | 11,4 € | 11 % |
+| Martin | P1 · 4 libres | 39 | 16,3 € | 15 % |
+| Marie | P4 · 4 libres | 36 | 40,9 € | 28 % |
 
-Marie porte 69 % de l'espérance en euros des comptes.
+Marie porte 60 % de l'espérance en euros des comptes.
 
 ---
 
@@ -39,11 +39,11 @@ Marie porte 69 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | jeu. 01:00 | 5 | 51,4 |
-| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,6 |
-| Cedric Coward | jeu. 02:00 | 3 | 39,0 |
-| Ace Bailey ✨ | jeu. 02:00 | 2,5 | 35,6 |
-| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
-| | | **16** | **192,9** |
+| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,7 |
+| Cedric Coward | jeu. 02:00 | 3 | 38,8 |
+| Ace Bailey ✨ | jeu. 02:00 | 2,5 | 35,7 |
+| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,4 |
+| | | **16** | **192,8** |
 
 ### 🎯 Défi +7 · Mitchell Robinson
 
@@ -53,13 +53,13 @@ Marie porte 69 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Goga Bitadze | 25 | 24,6 | 43 % |
-| Paul George | 39 | 37,1 | 39 % |
-| Cedric Coward | 41 | 39,0 | 38 % |
+| Goga Bitadze | 25 | 24,7 | 43 % |
+| Ryan Rollins | 31 | 29,2 | 39 % |
+| Paul George | 39 | 37,0 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 13 050 essences, **10,4 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **32 💎**, 12 933 essences, **11,4 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -86,53 +86,42 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 4 vies libres
 
-**🟢 Le plan : 4 équipes ce soir**
+**🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
 
 **100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
 
-Équipe 1 · 97 % · résultat cette nuit
+Équipe 1 · 95 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | jeu. 01:00 | 4,5 | 54,7 |
-| Jalen Brunson ✨ | jeu. 02:00 | 3,5 | 44,2 |
-| Devin Booker ✨ | jeu. 01:00 | 3 | 38,8 |
-| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
-| Ajay Mitchell | jeu. 02:00 | 2,5 | 33,7 |
-| | | **16** | **207,2** |
+| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,4 |
+| Donovan Mitchell ✨ | jeu. 01:00 | 4 | 46,9 |
+| Cedric Coward | jeu. 02:00 | 3 | 38,8 |
+| Devin Booker ✨ | jeu. 01:00 | 3 | 38,7 |
+| Goga Bitadze ✨ | jeu. 01:00 | 1,5 | 25,9 |
+| | | **16** | **200,7** |
 
 Équipe 2 · 93 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | jeu. 02:00 | 5 | 54,1 |
-| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,4 |
-| Walker Kessler ✨ | jeu. 03:30 | 3 | 38,2 |
-| Desmond Bane ✨ | jeu. 01:00 | 3 | 36,4 |
-| Duncan Robinson | jeu. 01:00 | 2 | 27,0 |
-| | | **16** | **196,2** |
+| Giannis Antetokounmpo | jeu. 02:00 | 5 | 53,9 |
+| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
+| Desmond Bane ✨ | jeu. 01:00 | 3 | 36,6 |
+| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,4 |
+| Jabari Smith Jr. | jeu. 02:30 | 2,5 | 30,0 |
+| | | **16** | **196,5** |
 
-Équipe 3 · 95 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,5 |
-| Paul George ✨ | jeu. 01:00 | 3 | 40,8 |
-| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,6 |
-| Cedric Coward | jeu. 02:00 | 3 | 39,0 |
-| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
-| | | **16** | **205,4** |
-
-Équipe 4 · 93 % · résultat cette nuit
+Équipe 3 · 97 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Scottie Barnes ✨ | jeu. 01:30 | 5 | 55,5 |
-| Donovan Mitchell ✨ | jeu. 01:00 | 4 | 46,7 |
-| Cedric Coward | jeu. 02:00 | 3 | 39,0 |
-| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 32,7 |
-| Goga Bitadze | jeu. 01:00 | 1,5 | 24,6 |
-| | | **16** | **198,5** |
+| Jayson Tatum ✨ | jeu. 01:00 | 4,5 | 54,6 |
+| Jalen Brunson ✨ | jeu. 02:00 | 3,5 | 44,3 |
+| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,7 |
+| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,7 |
+| Ajay Mitchell | jeu. 02:00 | 2,5 | 33,6 |
+| | | **16** | **207,9** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -141,7 +130,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | 1 | 🟢 1 équipe | 97 % |
 | 2 | 🟢 2 équipes | 100 % |
 | 3 | 🟢 3 équipes | 100 % |
-| 4 | 🟢 4 équipes | 100 % |
+| 4 | 🟢 3 équipes | 100 % |
 
 </details>
 
@@ -149,12 +138,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | jeu. 01:00 | 4,5 | 54,7 |
-| Jalen Brunson ✨ | jeu. 02:00 | 3,5 | 44,2 |
-| Paul George ✨ | jeu. 01:00 | 3 | 40,8 |
-| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
-| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,6 |
-| | | **16** | **203,2** |
+| Jayson Tatum ✨ | jeu. 01:00 | 4,5 | 54,6 |
+| Paul George ✨ | jeu. 01:00 | 3 | 40,6 |
+| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
+| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,7 |
+| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,7 |
+| | | **16** | **203,0** |
 
 ### 🎯 Défi +7 · Mitchell Robinson
 
@@ -164,13 +153,13 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Goga Bitadze | 25 | 24,6 | 43 % |
-| Paul George | 39 | 37,1 | 39 % |
-| Cedric Coward | 41 | 39,0 | 38 % |
+| Goga Bitadze | 25 | 24,7 | 43 % |
+| Ryan Rollins | 31 | 29,2 | 39 % |
+| Paul George | 39 | 37,0 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 15 314 essences, **17,2 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **39 💎**, 15 187 essences, **16,3 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -193,60 +182,58 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 4 vies libres
 
-**🟢 Le plan : 1 équipe ce soir**
+**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
 
-**86 %** de passer le palier avec ce plan · plafond 86 % en jouant tout (4 équipes)
+**17 %** de passer le palier avec ce plan · plafond 70 % en jouant tout (4 équipes)
 
-Équipe 1 · 39 % · résultat cette nuit
+Équipe 1 · 17 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | jeu. 01:30 | 5 | 75,2 |
-| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,9 |
-| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,4 |
-| Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,1 |
-| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
-| | | **16** | **229,4** |
-
-Ensuite, si rien n'est passé : vendredi 18 → Wembanyama, Coward, Anunoby, Bridges, Mitchell (40 %) ; dimanche 20 → Wembanyama, George, Coward, Mitchell, Mitchell (46 %) ; lundi 21 → Wembanyama, Coward, Anunoby, Mitchell, Bridges (39 %).
+| Cooper Flagg ✨ | jeu. 01:30 | 5 | 54,7 |
+| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
+| Keyonte George ✨ | jeu. 02:00 | 3 | 40,1 |
+| Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,0 |
+| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,7 |
+| | | **16** | **208,0** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 38 % |
-| 2 | 🟢 1 équipe | 61 % |
-| 3 | 🟢 1 équipe | 78 % |
-| 4 | 🟢 1 équipe | 86 % |
+| 1 | 🟢 1 équipe | 17 % |
+| 2 | 🟡 attendre | 48 % |
+| 3 | 🟢 1 équipe | 57 % |
+| 4 | 🟢 1 équipe | 67 % |
 
 </details>
 
-### 👥 Squad · mercredi 16 · 221 pts attendus
+### 👥 Squad · mercredi 16 · 201 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | jeu. 01:30 | 5 | 75,2 |
-| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,9 |
-| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,4 |
-| Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,1 |
-| Miles Bridges ✨ | jeu. 01:00 | 2,5 | 35,8 |
-| | | **16** | **221,1** |
+| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,4 |
+| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,7 |
+| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
+| Keyonte George ✨ | jeu. 02:00 | 3 | 40,1 |
+| Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,0 |
+| | | **16** | **200,8** |
 
 ### 🎯 Défi +7 · Goga Bitadze
 
-**43 %** de réussir · objectif **25 pts** (L10 18) · projeté 24,6 · jeu. 01:00 vs Cleveland Cavaliers
+**43 %** de réussir · objectif **25 pts** (L10 18) · projeté 24,7 · jeu. 01:00 vs Cleveland Cavaliers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Victor Wembanyama | 77 | 75,2 | 41 % |
-| Paul George | 39 | 37,1 | 39 % |
-| Cedric Coward | 41 | 39,0 | 38 % |
+| Ryan Rollins | 31 | 29,2 | 39 % |
+| Paul George | 39 | 37,0 | 39 % |
+| Cedric Coward | 41 | 38,8 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **42 💎**, 7 591 essences, **60,0 €** espérés · palier 5 : 35 %
+📈 D'ici la fin du set : **36 💎**, 9 317 essences, **40,9 €** espérés · palier 5 : 28 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
