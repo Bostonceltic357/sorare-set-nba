@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 17 décembre à 02:53** · 21 soirs de match avant la fin du set
+Mis à jour **jeudi 17 décembre à 03:10** · 21 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 34 soirs résolus, 1 149 passages annoncés pour 1126 réels · correction appliquée (+0.04 écart-type)
 
@@ -19,7 +19,7 @@ Mis à jour **jeudi 17 décembre à 02:53** · 21 soirs de match avant la fin du
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 0 libre + 1 en jeu | 30 | 9,9 € | 9,6 % |
-| Martin | P1 · 1 libre + 3 en jeu | 34 | 9,9 € | 8,9 % |
+| Martin | P1 · 1 libre + 3 en jeu | 33 | 9,8 € | 8,8 % |
 | Marie | P4 · 3 libres + 1 en jeu | 32 | 43,4 € | 28 % |
 
 Marie porte 69 % de l'espérance en euros des comptes.
@@ -92,16 +92,16 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ⏳ 3 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 77 % · résultat cette nuit
+Équipe 1 · 13 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | jeu. 03:30 | 3,5 | 39,9 |
-| Walker Kessler ✨ | jeu. 03:30 | 3 | 38,1 |
-| Jaden McDaniels ✨ | jeu. 03:30 | 3,5 | 36,4 |
-| Austin Reaves | jeu. 03:30 | 3,5 | 34,6 |
-| Jonathan Kuminga ✨ | jeu. 03:30 | 2,5 | 29,8 |
-| | | **16** | **178,8** |
+| Ayo Dosunmu ✨ | jeu. 03:30 | 3 | 34,1 |
+| Rudy Gobert ✨ | jeu. 03:30 | 3 | 31,2 |
+| Matisse Thybulle ✨ | jeu. 03:30 | 2 | 21,6 |
+| Quentin Grimes ✨ | jeu. 03:30 | 2,5 | 21,3 |
+| Jake LaRavia | jeu. 03:30 | 2 | 17,6 |
+| | | **12,5** | **125,7** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -139,7 +139,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 16 658 essences, **9,9 €** espérés · palier 5 : 8,9 %
+📈 D'ici la fin du set : **33 💎**, 16 411 essences, **9,8 €** espérés · palier 5 : 8,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
