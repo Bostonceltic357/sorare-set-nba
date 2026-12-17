@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 17 décembre à 01:32** · 21 soirs de match avant la fin du set
+Mis à jour **jeudi 17 décembre à 02:53** · 21 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 34 soirs résolus, 1 149 passages annoncés pour 1126 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **jeudi 17 décembre à 01:32** · 21 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 1 équipe · 100 % | ⏳ garder · 77 % |
-| 👥 Squad | 190 pts | 197 pts | 201 pts |
-| 🎯 Défi +7 | Rollins · 39 % | Rollins · 39 % | Rollins · 39 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 1 équipe · 100 % | ⏳ garder · 78 % |
+| 👥 Squad | 167 pts | 172 pts | 162 pts |
+| 🎯 Défi +7 | Sexton · 26 % | Sexton · 26 % | Sexton · 26 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **jeudi 17 décembre à 01:32** · 21 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 0 libre + 1 en jeu | 31 | 13,0 € | 12 % |
-| Martin | P1 · 1 libre + 3 en jeu | 34 | 10,5 € | 9,1 % |
-| Marie | P4 · 3 libres + 1 en jeu | 33 | 33,7 € | 24 % |
+| William | P4 · 0 libre + 1 en jeu | 30 | 9,9 € | 9,6 % |
+| Martin | P1 · 1 libre + 3 en jeu | 34 | 9,9 € | 8,9 % |
+| Marie | P4 · 3 libres + 1 en jeu | 32 | 43,4 € | 28 % |
 
-Marie porte 59 % de l'espérance en euros des comptes.
+Marie porte 69 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,32 +34,32 @@ Marie porte 59 % de l'espérance en euros des comptes.
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · mercredi 16 · 190 pts attendus
+### 👥 Squad · mercredi 16 · 167 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Karl-Anthony Towns | jeu. 02:00 | 4,5 | 45,9 |
-| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,7 |
-| Cedric Coward | jeu. 02:00 | 3 | 38,8 |
-| Cam Spencer ✨ | jeu. 02:00 | 3 | 37,4 |
-| Ace Bailey ✨ | jeu. 02:00 | 2,5 | 35,7 |
-| | | **16** | **190,2** |
+| LaMelo Ball ✨ | jeu. 03:30 | 3,5 | 38,1 |
+| Jaden McDaniels ✨ | jeu. 03:30 | 3,5 | 38,1 |
+| Walker Kessler | jeu. 03:30 | 3 | 34,7 |
+| Austin Reaves | jeu. 03:30 | 3,5 | 34,6 |
+| Jonathan Kuminga | jeu. 03:30 | 2,5 | 28,4 |
+| | | **16** | **166,5** |
 
-### 🎯 Défi +7 · Ryan Rollins
+### 🎯 Défi +7 · Collin Sexton
 
-**39 %** de réussir · objectif **31 pts** (L10 24) · projeté 29,2 · jeu. 02:30 @ Houston Rockets
+**26 %** de réussir · objectif **22 pts** (L10 15) · projeté 17,1 · jeu. 03:30 @ Minnesota Timberwolves
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Cedric Coward | 41 | 38,8 | 38 % |
-| Keyonte George | 39 | 36,4 | 37 % |
-| Ajay Mitchell | 36 | 33,6 | 35 % |
+| Sandro Mamukelashvili | 23 | 16,6 | 24 % |
+| Ayo Dosunmu | 39 | 31,0 | 24 % |
+| Walker Kessler | 41 | 34,7 | 23 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 12 652 essences, **13,0 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **30 💎**, 12 097 essences, **9,9 €** espérés · palier 5 : 9,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -92,54 +92,54 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ⏳ 3 équipes déjà en jeu gardées : 100 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 91 % · résultat cette nuit
+Équipe 1 · 77 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Karl-Anthony Towns | jeu. 02:00 | 4,5 | 45,9 |
-| Cedric Coward | jeu. 02:00 | 3 | 38,8 |
+| LaMelo Ball ✨ | jeu. 03:30 | 3,5 | 39,9 |
 | Walker Kessler ✨ | jeu. 03:30 | 3 | 38,1 |
-| Kevin Durant | jeu. 02:30 | 3 | 37,8 |
-| Jabari Smith Jr. | jeu. 02:30 | 2,5 | 30,1 |
-| | | **16** | **190,7** |
+| Jaden McDaniels ✨ | jeu. 03:30 | 3,5 | 36,4 |
+| Austin Reaves | jeu. 03:30 | 3,5 | 34,6 |
+| Jonathan Kuminga ✨ | jeu. 03:30 | 2,5 | 29,8 |
+| | | **16** | **178,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 91 % |
-| 2 | 🟢 2 équipes | 98 % |
-| 3 | 🔵 3 équipes | 100 % |
-| 4 | 🔵 4 équipes | 100 % |
+| 1 | 🟢 1 équipe | 77 % |
+| 2 | 🔵 2 équipes | 97 % |
+| 3 | 🔵 3 équipes | 98 % |
+| 4 | 🔵 3 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · mercredi 16 · 197 pts attendus
+### 👥 Squad · mercredi 16 · 172 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,4 |
-| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
-| Kevin Durant ✨ | jeu. 02:30 | 3 | 39,7 |
-| Cedric Coward | jeu. 02:00 | 3 | 38,8 |
-| Davion Mitchell ✨ | jeu. 02:00 | 2,5 | 35,1 |
-| | | **16** | **196,9** |
+| LaMelo Ball ✨ | jeu. 03:30 | 3,5 | 39,9 |
+| Walker Kessler ✨ | jeu. 03:30 | 3 | 38,1 |
+| Jaden McDaniels ✨ | jeu. 03:30 | 3,5 | 36,4 |
+| Ayo Dosunmu ✨ | jeu. 03:30 | 3 | 34,1 |
+| Rudy Gobert ✨ | jeu. 03:30 | 3 | 31,2 |
+| | | **16** | **171,8** |
 
-### 🎯 Défi +7 · Ryan Rollins
+### 🎯 Défi +7 · Collin Sexton
 
-**39 %** de réussir · objectif **31 pts** (L10 24) · projeté 29,2 · jeu. 02:30 @ Houston Rockets
+**26 %** de réussir · objectif **22 pts** (L10 15) · projeté 17,1 · jeu. 03:30 @ Minnesota Timberwolves
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Cedric Coward | 41 | 38,8 | 38 % |
-| Keyonte George | 39 | 36,4 | 37 % |
-| Ajay Mitchell | 36 | 33,6 | 35 % |
+| Sandro Mamukelashvili | 23 | 16,6 | 24 % |
+| Ayo Dosunmu | 39 | 31,0 | 24 % |
+| Walker Kessler | 41 | 34,7 | 23 % |
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 17 723 essences, **10,5 €** espérés · palier 5 : 9,1 %
+📈 D'ici la fin du set : **34 💎**, 16 658 essences, **9,9 €** espérés · palier 5 : 8,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -164,49 +164,49 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**77 %** de passer le palier avec ce plan · plafond 78 % en jouant tout (4 équipes)
+**78 %** de passer le palier avec ce plan · plafond 78 % en jouant tout (4 équipes)
 
 ⏳ 1 équipe déjà en jeu gardée : 17 % à elles seules, comprises dans le plan.
 
-Ensuite, si rien n'est passé : vendredi 18 → Wembanyama, Coward, Anunoby, Bridges, Mitchell (38 %) ; dimanche 20 → Wembanyama, George, Coward, Mitchell, Mitchell (45 %) ; lundi 21 → Wembanyama, Ware, Coward, Anunoby, Bitadze (38 %).
+Ensuite, si rien n'est passé : vendredi 18 → Wembanyama, Coward, Anunoby, Bridges, Mitchell (38 %) ; dimanche 20 → Wembanyama, George, Coward, Mitchell, Mitchell (44 %) ; lundi 21 → Wembanyama, Ware, Coward, Anunoby, Bitadze (38 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 31 % |
-| 2 | 🔵 1 équipe | 54 % |
-| 3 | 🔵 1 équipe | 69 % |
-| 4 | 🔵 1 équipe | 77 % |
+| 1 | 🟡 attendre | 28 % |
+| 2 | 🟡 attendre | 52 % |
+| 3 | 🟡 attendre | 68 % |
+| 4 | 🟡 attendre | 76 % |
 
 </details>
 
-### 👥 Squad · mercredi 16 · 201 pts attendus
+### 👥 Squad · mercredi 16 · 162 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 50,4 |
-| Cedric Coward ✨ | jeu. 02:00 | 3 | 40,8 |
-| OG Anunoby ✨ | jeu. 02:00 | 3 | 40,5 |
-| Keyonte George ✨ | jeu. 02:00 | 3 | 40,0 |
-| Ajay Mitchell ✨ | jeu. 02:00 | 2,5 | 37,0 |
-| | | **16** | **200,9** |
+| Jaden McDaniels ✨ | jeu. 03:30 | 3,5 | 36,4 |
+| Walker Kessler | jeu. 03:30 | 3 | 34,7 |
+| LaMelo Ball | jeu. 03:30 | 3,5 | 34,7 |
+| Ayo Dosunmu ✨ | jeu. 03:30 | 3 | 32,5 |
+| Rudy Gobert ✨ | jeu. 03:30 | 3 | 31,2 |
+| | | **16** | **162,0** |
 
-### 🎯 Défi +7 · Ryan Rollins
+### 🎯 Défi +7 · Collin Sexton
 
-**39 %** de réussir · objectif **31 pts** (L10 24) · projeté 29,2 · jeu. 02:30 @ Houston Rockets
+**26 %** de réussir · objectif **22 pts** (L10 15) · projeté 17,1 · jeu. 03:30 @ Minnesota Timberwolves
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Cedric Coward | 41 | 38,8 | 38 % |
-| Keyonte George | 39 | 36,4 | 37 % |
-| Ajay Mitchell | 36 | 33,6 | 35 % |
+| Sandro Mamukelashvili | 23 | 16,6 | 24 % |
+| Ayo Dosunmu | 39 | 31,0 | 24 % |
+| Walker Kessler | 41 | 34,7 | 23 % |
 
 </details>
 
-📈 D'ici la fin du set : **33 💎**, 5 701 essences, **33,7 €** espérés · palier 5 : 24 %
+📈 D'ici la fin du set : **32 💎**, 5 649 essences, **43,4 €** espérés · palier 5 : 28 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
