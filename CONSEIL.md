@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 17 décembre à 23:24** · 20 soirs de match avant la fin du set
+Mis à jour **vendredi 18 décembre à 00:26** · 20 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 35 soirs résolus, 1 207 passages annoncés pour 1163 réels · correction appliquée (+0.02 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **jeudi 17 décembre à 23:24** · 20 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 31 | 9,3 € | 7,9 % |
-| Martin | P2 · 2 libres + 2 en jeu | 38 | 16,6 € | 15 % |
-| Marie | P4 · 2 libres + 1 en jeu | 30 | 7,9 € | 7,2 % |
+| William | P1 · 1 libre + 3 en jeu | 31 | 8,1 € | 7,4 % |
+| Martin | P2 · 2 libres + 2 en jeu | 38 | 17,1 € | 15 % |
+| Marie | P4 · 2 libres + 1 en jeu | 30 | 7,6 € | 7,3 % |
 
-Martin porte 49 % de l'espérance en euros des comptes.
+Martin porte 52 % de l'espérance en euros des comptes.
 
 ---
 
@@ -41,11 +41,11 @@ Martin porte 49 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jamal Murray ✨ | ven. 03:00 | 4 | 48,9 |
-| Deni Avdija ✨ | ven. 01:00 | 4 | 47,4 |
-| LeBron James ✨ | ven. 01:00 | 3,5 | 37,6 |
+| Deni Avdija ✨ | ven. 01:00 | 4 | 47,3 |
+| LeBron James ✨ | ven. 01:00 | 3,5 | 37,5 |
 | Nickeil Alexander-Walker ✨ | ven. 03:00 | 3 | 36,2 |
 | Kingston Flemings | ven. 03:00 | 1,5 | 25,3 |
-| | | **16** | **195,3** |
+| | | **16** | **195,2** |
 
 > ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -65,11 +65,11 @@ Martin porte 49 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jamal Murray ✨ | ven. 03:00 | 4 | 48,9 |
-| Deni Avdija ✨ | ven. 01:00 | 4 | 47,4 |
-| Donovan Clingan ✨ | ven. 01:00 | 3,5 | 38,3 |
+| Deni Avdija ✨ | ven. 01:00 | 4 | 47,3 |
+| Donovan Clingan ✨ | ven. 01:00 | 3,5 | 38,1 |
 | Nickeil Alexander-Walker ✨ | ven. 03:00 | 3 | 36,2 |
 | Kingston Flemings | ven. 03:00 | 1,5 | 25,3 |
-| | | **16** | **187,1** |
+| | | **16** | **186,8** |
 
 ### 🎯 Défi +7 · Kingston Flemings
 
@@ -79,13 +79,13 @@ Martin porte 49 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Santi Aldama | 20 | 18,7 | 40 % |
+| Santi Aldama | 20 | 19,0 | 41 % |
 | Marvin Bagley III | 20 | 18,7 | 39 % |
 | Trevon Brazile | 21 | 19,7 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 14 774 essences, **9,3 €** espérés · palier 5 : 7,9 %
+📈 D'ici la fin du set : **31 💎**, 14 663 essences, **8,1 €** espérés · palier 5 : 7,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -121,13 +121,13 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Nikola Jokić | ven. 03:00 | 4,5 | 53,0 |
-| Deni Avdija ✨ | ven. 01:00 | 4 | 47,4 |
+| Deni Avdija ✨ | ven. 01:00 | 4 | 47,3 |
 | Jamal Murray | ven. 03:00 | 4 | 44,4 |
-| Ja Morant ✨ | ven. 01:00 | 2,5 | 36,6 |
+| Ja Morant ✨ | ven. 01:00 | 2,5 | 36,5 |
 | Trevon Brazile ✨ | ven. 03:00 | 1 | 20,7 |
-| | | **16** | **202,1** |
+| | | **16** | **201,8** |
 
-Ensuite, si rien n'est passé : vendredi 18 → Tatum, Mitchell, Booker, Kessler, Bitadze (85 %).
+Ensuite, si rien n'est passé : vendredi 18 → Tatum, Mitchell, Booker, Kessler, Bitadze (84 %).
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -135,7 +135,7 @@ Ensuite, si rien n'est passé : vendredi 18 → Tatum, Mitchell, Booker, Kessler
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 67 % |
+| 1 | 🟢 1 équipe | 66 % |
 | 2 | 🟢 2 équipes | 77 % |
 | 3 | 🟢 2 équipes | 95 % |
 | 4 | 🟢 3 équipes | 96 % |
@@ -147,11 +147,11 @@ Ensuite, si rien n'est passé : vendredi 18 → Tatum, Mitchell, Booker, Kessler
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Nikola Jokić | ven. 03:00 | 4,5 | 53,0 |
-| Deni Avdija ✨ | ven. 01:00 | 4 | 47,4 |
+| Deni Avdija ✨ | ven. 01:00 | 4 | 47,3 |
 | Jamal Murray | ven. 03:00 | 4 | 44,4 |
-| Ja Morant ✨ | ven. 01:00 | 2,5 | 36,6 |
+| Ja Morant ✨ | ven. 01:00 | 2,5 | 36,5 |
 | Trevon Brazile ✨ | ven. 03:00 | 1 | 20,7 |
-| | | **16** | **193,0** |
+| | | **16** | **192,7** |
 
 ### 🎯 Défi +7 · Kingston Flemings
 
@@ -161,13 +161,13 @@ Ensuite, si rien n'est passé : vendredi 18 → Tatum, Mitchell, Booker, Kessler
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Santi Aldama | 20 | 18,7 | 40 % |
+| Santi Aldama | 20 | 19,0 | 41 % |
 | Marvin Bagley III | 20 | 18,7 | 39 % |
 | Trevon Brazile | 21 | 19,7 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 12 849 essences, **16,6 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **38 💎**, 12 951 essences, **17,1 €** espérés · palier 5 : 15 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -192,7 +192,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 2 vies gardées
 
-**34 %** de passer le palier avec ce plan · plafond 73 % en jouant tout (3 équipes)
+**34 %** de passer le palier avec ce plan · plafond 72 % en jouant tout (3 équipes)
 
 ⏳ 1 équipe déjà en jeu gardée : 34 % à elles seules, comprises dans le plan.
 
@@ -211,12 +211,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | ven. 01:00 | 5 | 60,3 |
+| Cooper Flagg ✨ | ven. 01:00 | 5 | 60,7 |
 | Jamal Murray | ven. 03:00 | 4 | 44,4 |
 | Dyson Daniels ✨ | ven. 03:00 | 3,5 | 40,7 |
 | Aaron Wiggins ✨ | ven. 03:00 | 2,5 | 30,9 |
 | Trevon Brazile ✨ | ven. 03:00 | 1 | 20,7 |
-| | | **16** | **188,1** |
+| | | **16** | **188,4** |
 
 ### 🎯 Défi +7 · Kingston Flemings
 
@@ -226,13 +226,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Cooper Flagg | 58 | 57,4 | 43 % |
-| Santi Aldama | 20 | 18,7 | 40 % |
+| Cooper Flagg | 58 | 57,8 | 43 % |
+| Santi Aldama | 20 | 19,0 | 41 % |
 | Marvin Bagley III | 20 | 18,7 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **30 💎**, 13 441 essences, **7,9 €** espérés · palier 5 : 7,2 %
+📈 D'ici la fin du set : **30 💎**, 13 471 essences, **7,6 €** espérés · palier 5 : 7,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
