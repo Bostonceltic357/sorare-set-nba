@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 19 décembre à 00:25** · 19 soirs de match avant la fin du set
+Mis à jour **samedi 19 décembre à 00:36** · 19 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 36 soirs résolus, 1 230 passages annoncés pour 1186 réels · correction appliquée (+0.02 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 19 décembre à 00:25** · 19 soirs de match avant la fin d
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 2 libres + 2 en jeu | 31 | 8,8 € | 8,1 % |
+| William | P2 · 4 libres | 31 | 7,8 € | 7,8 % |
 | Martin | P3 · 3 libres + 1 en jeu | 35 | 10,4 € | 9,4 % |
 | Marie | P4 · 2 libres + 1 en jeu | 30 | 8,2 € | 7,2 % |
 
-Martin porte 38 % de l'espérance en euros des comptes.
+Martin porte 39 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,11 +30,11 @@ Martin porte 38 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
+❤️ 4 vies libres
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
 
-**67 %** de passer le palier avec ce plan · plafond 90 % en jouant tout (3 équipes)
+**67 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (5 équipes)
 
 ⏳ 1 équipe déjà en jeu gardée : 6,3 % à elles seules, comprises dans le plan.
 
@@ -85,7 +85,7 @@ Martin porte 38 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 14 083 essences, **8,8 €** espérés · palier 5 : 8,1 %
+📈 D'ici la fin du set : **31 💎**, 14 164 essences, **7,8 €** espérés · palier 5 : 7,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
