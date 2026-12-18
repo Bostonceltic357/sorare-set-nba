@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 18 décembre à 19:56** · 19 soirs de match avant la fin du set
+Mis à jour **vendredi 18 décembre à 20:01** · 19 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 36 soirs résolus, 1 230 passages annoncés pour 1186 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **vendredi 18 décembre à 19:56** · 19 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 89 % | 🟢 2 équipes · 86 % | ⏳ garder · 69 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 71 % | 🟢 1 équipe · 74 % | ⏳ garder · 69 % |
 | 👥 Squad | 196 pts | 206 pts | 214 pts |
 | 🎯 Défi +7 | Goodwin · 49 % | Goodwin · 49 % | Goodwin · 49 % |
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 18 décembre à 19:56** · 19 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 2 libres + 2 en jeu | 31 | 8,1 € | 7,7 % |
-| Martin | P3 · 4 libres | 39 | 19,2 € | 16 % |
+| William | P2 · 4 libres | 33 | 11,0 € | 9,6 % |
+| Martin | P3 · 2 libres + 2 en jeu | 35 | 10,0 € | 9,0 % |
 | Marie | P4 · 2 libres + 1 en jeu | 30 | 9,1 € | 7,4 % |
 
-Martin porte 53 % de l'espérance en euros des comptes.
+William porte 36 % de l'espérance en euros des comptes.
 
 ---
 
@@ -110,44 +110,33 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 2 équipes ce soir**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**86 %** de passer le palier avec ce plan · plafond 88 % en jouant tout (4 équipes)
+**74 %** de passer le palier avec ce plan · plafond 88 % en jouant tout (4 équipes)
 
-Équipe 1 · 45 % · résultat cette nuit
+⏳ 2 équipes déjà en jeu gardées : 64 % à elles seules, comprises dans le plan.
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | sam. 01:30 | 4,5 | 53,3 |
-| Donovan Mitchell ✨ | sam. 01:30 | 4 | 48,3 |
-| Devin Booker ✨ | sam. 02:00 | 3 | 43,9 |
-| Walker Kessler ✨ | sam. 02:00 | 3 | 40,4 |
-| Jordan Goodwin ✨ | sam. 02:00 | 1,5 | 28,6 |
-| | | **16** | **214,6** |
-
-Équipe 2 · 35 % · résultat cette nuit
+Équipe 1 · 27 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 01:00 | 5 | 54,7 |
-| LaMelo Ball ✨ | sam. 02:00 | 3,5 | 44,3 |
-| Devin Booker ✨ | sam. 02:00 | 3 | 41,9 |
+| Giannis Antetokounmpo | sam. 02:00 | 5 | 53,0 |
+| Jalen Brunson ✨ | sam. 01:00 | 3,5 | 43,5 |
 | Cedric Coward | sam. 02:00 | 3 | 38,8 |
-| Goga Bitadze ✨ | sam. 01:30 | 1,5 | 27,4 |
-| | | **16** | **207,1** |
-
-Ensuite, si rien n'est passé : samedi 19 → Antetokounmpo, Mitchell, Kessler, Morant, Bitadze (45 %) ; lundi 21 → Mitchell, Brunson, Booker, Anunoby, Morant (44 %).
+| OG Anunoby ✨ | sam. 01:00 | 3 | 38,7 |
+| Jordan Goodwin | sam. 02:00 | 1,5 | 27,3 |
+| | | **16** | **201,2** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 45 % |
-| 2 | 🟢 2 équipes | 61 % |
-| 3 | 🟢 2 équipes | 78 % |
-| 4 | 🟢 2 équipes | 86 % |
+| 1 | 🟢 1 équipe | 27 % |
+| 2 | 🔵 1 équipe | 52 % |
+| 3 | 🔵 2 équipes | 63 % |
+| 4 | 🔵 3 équipes | 69 % |
 
 </details>
 
@@ -176,7 +165,7 @@ Ensuite, si rien n'est passé : samedi 19 → Antetokounmpo, Mitchell, Kessler, 
 
 </details>
 
-📈 D'ici la fin du set : **39 💎**, 7 749 essences, **19,2 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **35 💎**, 12 135 essences, **10,0 €** espérés · palier 5 : 9,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
