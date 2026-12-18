@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 18 décembre à 20:01** · 19 soirs de match avant la fin du set
+Mis à jour **vendredi 18 décembre à 23:21** · 19 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 36 soirs résolus, 1 230 passages annoncés pour 1186 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **vendredi 18 décembre à 20:01** · 19 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 71 % | 🟢 1 équipe · 74 % | ⏳ garder · 69 % |
-| 👥 Squad | 196 pts | 206 pts | 214 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 89 % | 🟢 1 équipe · 75 % | ⏳ garder · 69 % |
+| 👥 Squad | 196 pts | 207 pts | 216 pts |
 | 🎯 Défi +7 | Goodwin · 49 % | Goodwin · 49 % | Goodwin · 49 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **vendredi 18 décembre à 20:01** · 19 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 4 libres | 33 | 11,0 € | 9,6 % |
-| Martin | P3 · 2 libres + 2 en jeu | 35 | 10,0 € | 9,0 % |
-| Marie | P4 · 2 libres + 1 en jeu | 30 | 9,1 € | 7,4 % |
+| William | P2 · 2 libres + 2 en jeu | 30 | 8,2 € | 7,9 % |
+| Martin | P3 · 2 libres + 2 en jeu | 34 | 9,5 € | 8,9 % |
+| Marie | P4 · 2 libres + 1 en jeu | 30 | 7,1 € | 6,7 % |
 
-William porte 36 % de l'espérance en euros des comptes.
+Martin porte 38 % de l'espérance en euros des comptes.
 
 ---
 
@@ -38,25 +38,25 @@ William porte 36 % de l'espérance en euros des comptes.
 
 ⏳ 1 équipe déjà en jeu gardée : 71 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 63 % · résultat cette nuit
+Équipe 1 · 64 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Zion Williamson ✨ | sam. 02:00 | 4 | 45,5 |
+| Zion Williamson ✨ | sam. 02:00 | 4 | 45,8 |
 | LaMelo Ball ✨ | sam. 02:00 | 3,5 | 40,4 |
-| Cedric Coward | sam. 02:00 | 3 | 38,8 |
-| Walker Kessler | sam. 02:00 | 3 | 36,7 |
-| Darius Garland ✨ | sam. 02:00 | 2,5 | 35,1 |
-| | | **16** | **196,6** |
+| Cedric Coward | sam. 02:00 | 3 | 38,9 |
+| Walker Kessler | sam. 02:00 | 3 | 36,8 |
+| Darius Garland ✨ | sam. 02:00 | 2,5 | 35,4 |
+| | | **16** | **197,2** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 63 % |
-| 2 | 🟢 2 équipes | 82 % |
-| 3 | 🟢 2 équipes | 93 % |
-| 4 | 🟢 3 équipes | 96 % |
+| 1 | 🟢 1 équipe | 64 % |
+| 2 | 🟢 2 équipes | 84 % |
+| 3 | 🔵 3 équipes | 92 % |
+| 4 | 🔵 4 équipes | 95 % |
 
 </details>
 
@@ -65,11 +65,11 @@ William porte 36 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | sam. 01:00 | 5 | 54,7 |
-| LaMelo Ball ✨ | sam. 02:00 | 3,5 | 42,4 |
+| Zion Williamson ✨ | sam. 02:00 | 4 | 45,8 |
 | Devin Booker | sam. 02:00 | 3 | 39,9 |
-| Cam Spencer ✨ | sam. 02:00 | 3 | 38,9 |
+| Darius Garland ✨ | sam. 02:00 | 2,5 | 35,4 |
 | Jordan Goodwin ✨ | sam. 02:00 | 1,5 | 28,6 |
-| | | **16** | **196,0** |
+| | | **16** | **196,1** |
 
 ### 🎯 Défi +7 · Jordan Goodwin
 
@@ -80,12 +80,12 @@ William porte 36 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Goga Bitadze | 25 | 26,1 | 49 % |
+| Keaton Wagler | 22 | 22,0 | 44 % |
 | Devin Booker | 40 | 39,9 | 44 % |
-| Keaton Wagler | 22 | 21,9 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 13 526 essences, **8,1 €** espérés · palier 5 : 7,7 %
+📈 D'ici la fin du set : **30 💎**, 13 604 essences, **8,2 €** espérés · palier 5 : 7,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,42 +114,42 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**74 %** de passer le palier avec ce plan · plafond 88 % en jouant tout (4 équipes)
+**75 %** de passer le palier avec ce plan · plafond 87 % en jouant tout (4 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 64 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 27 % · résultat cette nuit
+Équipe 1 · 30 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | sam. 02:00 | 5 | 53,0 |
-| Jalen Brunson ✨ | sam. 01:00 | 3,5 | 43,5 |
-| Cedric Coward | sam. 02:00 | 3 | 38,8 |
+| Giannis Antetokounmpo | sam. 02:00 | 5 | 55,7 |
+| Jalen Brunson ✨ | sam. 01:00 | 3,5 | 43,4 |
+| Cedric Coward | sam. 02:00 | 3 | 38,9 |
 | OG Anunoby ✨ | sam. 01:00 | 3 | 38,7 |
 | Jordan Goodwin | sam. 02:00 | 1,5 | 27,3 |
-| | | **16** | **201,2** |
+| | | **16** | **203,9** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 27 % |
-| 2 | 🔵 1 équipe | 52 % |
-| 3 | 🔵 2 équipes | 63 % |
-| 4 | 🔵 3 équipes | 69 % |
+| 1 | 🟢 1 équipe | 30 % |
+| 2 | 🔵 2 équipes | 48 % |
+| 3 | 🔵 2 équipes | 65 % |
+| 4 | 🔵 2 équipes | 73 % |
 
 </details>
 
-### 👥 Squad · vendredi 18 · 206 pts attendus
+### 👥 Squad · vendredi 18 · 207 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | sam. 01:30 | 4,5 | 53,3 |
+| Jayson Tatum ✨ | sam. 01:30 | 4,5 | 53,4 |
 | Donovan Mitchell ✨ | sam. 01:30 | 4 | 48,3 |
 | Devin Booker ✨ | sam. 02:00 | 3 | 43,9 |
-| Walker Kessler ✨ | sam. 02:00 | 3 | 40,4 |
+| Walker Kessler ✨ | sam. 02:00 | 3 | 40,5 |
 | Jordan Goodwin ✨ | sam. 02:00 | 1,5 | 28,6 |
-| | | **16** | **206,4** |
+| | | **16** | **206,6** |
 
 ### 🎯 Défi +7 · Jordan Goodwin
 
@@ -160,12 +160,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Goga Bitadze | 25 | 26,1 | 49 % |
+| Keaton Wagler | 22 | 22,0 | 44 % |
 | Devin Booker | 40 | 39,9 | 44 % |
-| Keaton Wagler | 22 | 21,9 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **35 💎**, 12 135 essences, **10,0 €** espérés · palier 5 : 9,0 %
+📈 D'ici la fin du set : **34 💎**, 11 560 essences, **9,5 €** espérés · palier 5 : 8,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -201,22 +201,22 @@ Ensuite, si rien n'est passé : samedi 19 → Wembanyama, Flagg, Coward, Bitadze
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 12 % |
-| 2 | 🟢 1 équipe | 22 % |
-| 3 | 🟢 1 équipe | 30 % |
+| 2 | 🟢 2 équipes | 21 % |
+| 3 | 🟢 1 équipe | 31 % |
 | 4 | 🟢 1 équipe | 38 % |
 
 </details>
 
-### 👥 Squad · vendredi 18 · 214 pts attendus
+### 👥 Squad · vendredi 18 · 216 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | sam. 02:00 | 5 | 72,3 |
-| Giannis Antetokounmpo | sam. 02:00 | 5 | 53,0 |
-| Cedric Coward ✨ | sam. 02:00 | 3 | 40,8 |
+| Giannis Antetokounmpo | sam. 02:00 | 5 | 55,7 |
+| Cedric Coward ✨ | sam. 02:00 | 3 | 40,9 |
 | Jordan Goodwin ✨ | sam. 02:00 | 1,5 | 28,6 |
 | Goga Bitadze ✨ | sam. 01:30 | 1,5 | 27,4 |
-| | | **16** | **213,6** |
+| | | **16** | **216,3** |
 
 ### 🎯 Défi +7 · Jordan Goodwin
 
@@ -227,12 +227,12 @@ Ensuite, si rien n'est passé : samedi 19 → Wembanyama, Flagg, Coward, Bitadze
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Goga Bitadze | 25 | 26,1 | 49 % |
+| Keaton Wagler | 22 | 22,0 | 44 % |
 | Devin Booker | 40 | 39,9 | 44 % |
-| Keaton Wagler | 22 | 21,9 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **30 💎**, 13 704 essences, **9,1 €** espérés · palier 5 : 7,4 %
+📈 D'ici la fin du set : **30 💎**, 13 666 essences, **7,1 €** espérés · palier 5 : 6,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
