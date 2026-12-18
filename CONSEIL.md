@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 18 décembre à 00:26** · 20 soirs de match avant la fin du set
+Mis à jour **vendredi 18 décembre à 01:55** · 20 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 35 soirs résolus, 1 207 passages annoncés pour 1163 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **vendredi 18 décembre à 00:26** · 20 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 89 % | 🟢 1 équipe · 93 % | ⏳ garder · 34 % |
-| 👥 Squad | 187 pts | 193 pts | 188 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 82 % | 🟢 1 équipe · 60 % | ⏳ garder · 34 % |
+| 👥 Squad | 175 pts | 188 pts | 175 pts |
 | 🎯 Défi +7 | Flemings · 45 % | Flemings · 45 % | Flemings · 45 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **vendredi 18 décembre à 00:26** · 20 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P1 · 1 libre + 3 en jeu | 31 | 8,1 € | 7,4 % |
-| Martin | P2 · 2 libres + 2 en jeu | 38 | 17,1 € | 15 % |
-| Marie | P4 · 2 libres + 1 en jeu | 30 | 7,6 € | 7,3 % |
+| William | P1 · 1 libre + 3 en jeu | 31 | 8,1 € | 7,1 % |
+| Martin | P2 · 2 libres + 2 en jeu | 38 | 15,8 € | 14 % |
+| Marie | P4 · 2 libres + 1 en jeu | 30 | 8,7 € | 7,4 % |
 
-Martin porte 52 % de l'espérance en euros des comptes.
+Martin porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,18 +34,18 @@ Martin porte 52 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**89 %** de passer le palier avec ce plan · plafond 93 % en jouant tout (1 équipe)
+**82 %** de passer le palier avec ce plan · plafond 92 % en jouant tout (1 équipe)
 
-Équipe 1 · 89 % · résultat cette nuit
+Équipe 1 · 82 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jamal Murray ✨ | ven. 03:00 | 4 | 48,9 |
-| Deni Avdija ✨ | ven. 01:00 | 4 | 47,3 |
-| LeBron James ✨ | ven. 01:00 | 3,5 | 37,5 |
+| Dyson Daniels | ven. 03:00 | 3,5 | 37,0 |
 | Nickeil Alexander-Walker ✨ | ven. 03:00 | 3 | 36,2 |
-| Kingston Flemings | ven. 03:00 | 1,5 | 25,3 |
-| | | **16** | **195,2** |
+| Onyeka Okongwu | ven. 03:00 | 3 | 32,6 |
+| Christian Braun | ven. 03:00 | 2,5 | 28,2 |
+| | | **16** | **182,9** |
 
 > ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -53,23 +53,23 @@ Martin porte 52 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 89 % |
-| 2 | 🟢 2 équipes | 97 % |
-| 3 | 🟢 2 équipes | 100 % |
-| 4 | 🟢 3 équipes | 100 % |
+| 1 | 🟢 1 équipe | 82 % |
+| 2 | 🟢 2 équipes | 84 % |
+| 3 | 🟢 2 équipes | 99 % |
+| 4 | 🟢 2 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · jeudi 17 · 187 pts attendus
+### 👥 Squad · jeudi 17 · 175 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jamal Murray ✨ | ven. 03:00 | 4 | 48,9 |
-| Deni Avdija ✨ | ven. 01:00 | 4 | 47,3 |
-| Donovan Clingan ✨ | ven. 01:00 | 3,5 | 38,1 |
+| Dyson Daniels | ven. 03:00 | 3,5 | 37,0 |
 | Nickeil Alexander-Walker ✨ | ven. 03:00 | 3 | 36,2 |
-| Kingston Flemings | ven. 03:00 | 1,5 | 25,3 |
-| | | **16** | **186,8** |
+| Onyeka Okongwu | ven. 03:00 | 3 | 32,6 |
+| Cameron Johnson ✨ | ven. 03:00 | 2,5 | 28,7 |
+| | | **16** | **175,2** |
 
 ### 🎯 Défi +7 · Kingston Flemings
 
@@ -79,13 +79,13 @@ Martin porte 52 % de l'espérance en euros des comptes.
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Santi Aldama | 20 | 19,0 | 41 % |
 | Marvin Bagley III | 20 | 18,7 | 39 % |
 | Trevon Brazile | 21 | 19,7 | 39 % |
+| Aaron Wiggins | 32 | 28,1 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 14 663 essences, **8,1 €** espérés · palier 5 : 7,4 %
+📈 D'ici la fin du set : **31 💎**, 14 605 essences, **8,1 €** espérés · palier 5 : 7,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -112,22 +112,20 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**93 %** de passer le palier avec ce plan · plafond 95 % en jouant tout (2 équipes)
+**60 %** de passer le palier avec ce plan · plafond 95 % en jouant tout (2 équipes)
 
-Équipe 1 · 66 % · résultat cette nuit
+Équipe 1 · 60 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Nikola Jokić | ven. 03:00 | 4,5 | 53,0 |
-| Deni Avdija ✨ | ven. 01:00 | 4 | 47,3 |
 | Jamal Murray | ven. 03:00 | 4 | 44,4 |
-| Ja Morant ✨ | ven. 01:00 | 2,5 | 36,5 |
-| Trevon Brazile ✨ | ven. 03:00 | 1 | 20,7 |
-| | | **16** | **201,8** |
-
-Ensuite, si rien n'est passé : vendredi 18 → Tatum, Mitchell, Booker, Kessler, Bitadze (84 %).
+| Onyeka Okongwu ✨ | ven. 03:00 | 3 | 39,2 |
+| Nickeil Alexander-Walker | ven. 03:00 | 3 | 34,5 |
+| Kingston Flemings | ven. 03:00 | 1,5 | 25,3 |
+| | | **16** | **196,3** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -135,23 +133,23 @@ Ensuite, si rien n'est passé : vendredi 18 → Tatum, Mitchell, Booker, Kessler
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 66 % |
-| 2 | 🟢 2 équipes | 77 % |
-| 3 | 🟢 2 équipes | 95 % |
-| 4 | 🟢 3 équipes | 96 % |
+| 1 | 🟢 1 équipe | 60 % |
+| 2 | 🟢 1 équipe | 92 % |
+| 3 | 🟢 1 équipe | 97 % |
+| 4 | 🟢 1 équipe | 99 % |
 
 </details>
 
-### 👥 Squad · jeudi 17 · 193 pts attendus
+### 👥 Squad · jeudi 17 · 188 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Nikola Jokić | ven. 03:00 | 4,5 | 53,0 |
-| Deni Avdija ✨ | ven. 01:00 | 4 | 47,3 |
 | Jamal Murray | ven. 03:00 | 4 | 44,4 |
-| Ja Morant ✨ | ven. 01:00 | 2,5 | 36,5 |
-| Trevon Brazile ✨ | ven. 03:00 | 1 | 20,7 |
-| | | **16** | **192,7** |
+| Onyeka Okongwu ✨ | ven. 03:00 | 3 | 39,2 |
+| Nickeil Alexander-Walker | ven. 03:00 | 3 | 34,5 |
+| Kingston Flemings | ven. 03:00 | 1,5 | 25,3 |
+| | | **16** | **187,5** |
 
 ### 🎯 Défi +7 · Kingston Flemings
 
@@ -161,13 +159,13 @@ Ensuite, si rien n'est passé : vendredi 18 → Tatum, Mitchell, Booker, Kessler
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Santi Aldama | 20 | 19,0 | 41 % |
 | Marvin Bagley III | 20 | 18,7 | 39 % |
 | Trevon Brazile | 21 | 19,7 | 39 % |
+| Nikola Jokić | 56 | 53,0 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **38 💎**, 12 951 essences, **17,1 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **38 💎**, 12 185 essences, **15,8 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -200,23 +198,23 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 11 % |
-| 2 | 🟡 attendre | 23 % |
-| 3 | 🟡 attendre | 30 % |
-| 4 | 🟡 attendre | 38 % |
+| 1 | 🟡 attendre | 13 % |
+| 2 | 🟡 attendre | 24 % |
+| 3 | 🟡 attendre | 31 % |
+| 4 | 🟡 attendre | 39 % |
 
 </details>
 
-### 👥 Squad · jeudi 17 · 188 pts attendus
+### 👥 Squad · jeudi 17 · 175 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | ven. 01:00 | 5 | 60,7 |
 | Jamal Murray | ven. 03:00 | 4 | 44,4 |
 | Dyson Daniels ✨ | ven. 03:00 | 3,5 | 40,7 |
+| Nickeil Alexander-Walker | ven. 03:00 | 3 | 34,5 |
+| Onyeka Okongwu | ven. 03:00 | 3 | 32,6 |
 | Aaron Wiggins ✨ | ven. 03:00 | 2,5 | 30,9 |
-| Trevon Brazile ✨ | ven. 03:00 | 1 | 20,7 |
-| | | **16** | **188,4** |
+| | | **16** | **175,0** |
 
 ### 🎯 Défi +7 · Kingston Flemings
 
@@ -226,13 +224,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Cooper Flagg | 58 | 57,8 | 43 % |
-| Santi Aldama | 20 | 19,0 | 41 % |
 | Marvin Bagley III | 20 | 18,7 | 39 % |
+| Trevon Brazile | 21 | 19,7 | 39 % |
+| Aaron Wiggins | 32 | 28,1 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **30 💎**, 13 471 essences, **7,6 €** espérés · palier 5 : 7,3 %
+📈 D'ici la fin du set : **30 💎**, 13 095 essences, **8,7 €** espérés · palier 5 : 7,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
