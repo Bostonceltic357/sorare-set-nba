@@ -1,14 +1,14 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 18 décembre à 19:20** · 19 soirs de match avant la fin du set
+Mis à jour **vendredi 18 décembre à 19:56** · 19 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 35 soirs résolus, 1 207 passages annoncés pour 1163 réels · correction appliquée (+0.02 écart-type)
+🎯 Fiabilité des chances : 36 soirs résolus, 1 230 passages annoncés pour 1186 réels · correction appliquée (+0.02 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 71 % | 🟢 2 équipes · 86 % | ⏳ garder · 69 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 89 % | 🟢 2 équipes · 86 % | ⏳ garder · 69 % |
 | 👥 Squad | 196 pts | 206 pts | 214 pts |
 | 🎯 Défi +7 | Goodwin · 49 % | Goodwin · 49 % | Goodwin · 49 % |
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 18 décembre à 19:20** · 19 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 4 libres | 33 | 11,0 € | 9,6 % |
+| William | P2 · 2 libres + 2 en jeu | 31 | 8,1 € | 7,7 % |
 | Martin | P3 · 4 libres | 39 | 19,2 € | 16 % |
 | Marie | P4 · 2 libres + 1 en jeu | 30 | 9,1 € | 7,4 % |
 
-Martin porte 49 % de l'espérance en euros des comptes.
+Martin porte 53 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,31 +30,33 @@ Martin porte 49 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**71 %** de passer le palier avec ce plan · plafond 99 % en jouant tout (4 équipes)
+**89 %** de passer le palier avec ce plan · plafond 97 % en jouant tout (3 équipes)
 
-Équipe 1 · 71 % · résultat cette nuit
+⏳ 1 équipe déjà en jeu gardée : 71 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 63 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | sam. 01:00 | 5 | 54,7 |
-| LaMelo Ball ✨ | sam. 02:00 | 3,5 | 42,4 |
-| Devin Booker | sam. 02:00 | 3 | 39,9 |
-| Cam Spencer ✨ | sam. 02:00 | 3 | 38,9 |
-| Jordan Goodwin ✨ | sam. 02:00 | 1,5 | 28,6 |
-| | | **16** | **204,5** |
+| Zion Williamson ✨ | sam. 02:00 | 4 | 45,5 |
+| LaMelo Ball ✨ | sam. 02:00 | 3,5 | 40,4 |
+| Cedric Coward | sam. 02:00 | 3 | 38,8 |
+| Walker Kessler | sam. 02:00 | 3 | 36,7 |
+| Darius Garland ✨ | sam. 02:00 | 2,5 | 35,1 |
+| | | **16** | **196,6** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 71 % |
-| 2 | 🟢 2 équipes | 86 % |
-| 3 | 🔵 3 équipes | 95 % |
-| 4 | 🔵 4 équipes | 97 % |
+| 1 | 🟢 1 équipe | 63 % |
+| 2 | 🟢 2 équipes | 82 % |
+| 3 | 🟢 2 équipes | 93 % |
+| 4 | 🟢 3 équipes | 96 % |
 
 </details>
 
@@ -83,7 +85,7 @@ Martin porte 49 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **33 💎**, 14 231 essences, **11,0 €** espérés · palier 5 : 9,6 %
+📈 D'ici la fin du set : **31 💎**, 13 526 essences, **8,1 €** espérés · palier 5 : 7,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
