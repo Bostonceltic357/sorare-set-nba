@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 19 décembre à 21:03** · 18 soirs de match avant la fin du set
+Mis à jour **samedi 19 décembre à 22:37** · 18 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 37 soirs résolus, 1 279 passages annoncés pour 1235 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 19 décembre à 21:03** · 18 soirs de match avant la fin d
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 22 % | ⏳ garder · 20 % | 🔵 1 équipe · 58 % |
-| 👥 Squad | 184 pts | 188 pts | 192 pts |
-| 🎯 Défi +7 | Aldama · 45 % | Aldama · 45 % | Aldama · 45 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 24 % | ⏳ garder · 20 % | ⏳ garder · 37 % |
+| 👥 Squad | 188 pts | 190 pts | 193 pts |
+| 🎯 Défi +7 | Sexton · 51 % | Sexton · 51 % | Sexton · 51 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 19 décembre à 21:03** · 18 soirs de match avant la fin d
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 4 libres | 32 | 10,1 € | 9,4 % |
-| Martin | P4 · 2 libres + 2 en jeu | 28 | 8,1 € | 7,1 % |
-| Marie | P4 · 2 libres | 36 | 43,7 € | 30 % |
+| William | P3 · 3 libres + 1 en jeu | 32 | 10,2 € | 9,5 % |
+| Martin | P4 · 2 libres + 2 en jeu | 28 | 8,8 € | 7,8 % |
+| Marie | P4 · 1 libre + 1 en jeu | 26 | 4,8 € | 4,4 % |
 
-Marie porte 71 % de l'espérance en euros des comptes.
+William porte 43 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,60 +30,62 @@ Marie porte 71 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**22 %** de passer le palier avec ce plan · plafond 74 % en jouant tout (4 équipes)
+**24 %** de passer le palier avec ce plan · plafond 66 % en jouant tout (3 équipes)
 
-Équipe 1 · 21 % · résultat cette nuit
+Équipe 1 · 24 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jamal Murray ✨ | dim. 03:00 | 4,5 | 49,2 |
 | Deni Avdija ✨ | dim. 00:00 | 4 | 45,3 |
+| Austin Reaves | dim. 03:00 | 4 | 44,1 |
 | Anthony Black ✨ | dim. 01:00 | 2,5 | 33,8 |
-| Jalen Suggs ✨ | dim. 01:00 | 2,5 | 33,4 |
-| Naz Reid ✨ | dim. 00:00 | 2,5 | 32,7 |
-| | | **16** | **194,3** |
+| Collin Sexton ✨ | dim. 03:00 | 1 | 24,8 |
+| | | **16** | **197,3** |
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 22 % |
-| 2 | 🟢 1 équipe | 47 % |
-| 3 | 🟢 1 équipe | 63 % |
-| 4 | 🟢 1 équipe | 71 % |
+| 1 | 🟢 1 équipe | 24 % |
+| 2 | 🟢 1 équipe | 49 % |
+| 3 | 🟢 1 équipe | 60 % |
+| 4 | 🟢 1 équipe | 73 % |
 
 </details>
 
-### 👥 Squad · samedi 19 · 184 pts attendus
+### 👥 Squad · samedi 19 · 188 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jamal Murray ✨ | dim. 03:00 | 4,5 | 49,2 |
 | Deni Avdija ✨ | dim. 00:00 | 4 | 45,3 |
+| Austin Reaves | dim. 03:00 | 4 | 44,1 |
 | Anthony Black ✨ | dim. 01:00 | 2,5 | 33,8 |
-| Jalen Suggs ✨ | dim. 01:00 | 2,5 | 33,4 |
-| Naz Reid ✨ | dim. 00:00 | 2,5 | 32,7 |
-| | | **16** | **184,3** |
+| Collin Sexton ✨ | dim. 03:00 | 1 | 24,8 |
+| | | **16** | **188,1** |
 
-### 🎯 Défi +7 · Santi Aldama
+### 🎯 Défi +7 · Collin Sexton
 
-**45 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,2 · dim. 02:00 vs Chicago Bulls
+**51 %** de réussir · objectif **21 pts** (L10 14) · projeté 22,6 · dim. 03:00 @ Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Anthony Black | 33 | 30,7 | 38 % |
-| Jalen Suggs | 33 | 30,3 | 37 % |
-| Kingston Flemings | 28 | 25,6 | 37 % |
+| Santi Aldama | 24 | 24,2 | 45 % |
+| Anthony Black | 33 | 30,8 | 38 % |
+| Jalen Suggs | 33 | 30,4 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **32 💎**, 7 984 essences, **10,1 €** espérés · palier 5 : 9,4 %
+📈 D'ici la fin du set : **32 💎**, 8 549 essences, **10,2 €** espérés · palier 5 : 9,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -122,37 +124,37 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 13 % |
 | 2 | 🟡 attendre | 20 % |
-| 3 | 🟡 attendre | 29 % |
+| 3 | 🟡 attendre | 30 % |
 | 4 | 🟡 attendre | 38 % |
 
 </details>
 
-### 👥 Squad · samedi 19 · 188 pts attendus
+### 👥 Squad · samedi 19 · 190 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | dim. 03:00 | 4,5 | 48,7 |
-| Walker Kessler ✨ | dim. 03:00 | 3,5 | 40,2 |
-| Onyeka Okongwu ✨ | dim. 01:00 | 3 | 38,8 |
+| Nikola Jokić | dim. 03:00 | 4,5 | 48,8 |
+| Walker Kessler ✨ | dim. 03:00 | 3,5 | 42,3 |
+| Onyeka Okongwu ✨ | dim. 01:00 | 3 | 38,7 |
 | Ja Morant ✨ | dim. 00:00 | 2,5 | 35,5 |
 | Anthony Black ✨ | dim. 01:00 | 2,5 | 33,8 |
-| | | **16** | **187,9** |
+| | | **16** | **189,9** |
 
-### 🎯 Défi +7 · Santi Aldama
+### 🎯 Défi +7 · Collin Sexton
 
-**45 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,2 · dim. 02:00 vs Chicago Bulls
+**51 %** de réussir · objectif **21 pts** (L10 14) · projeté 22,6 · dim. 03:00 @ Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Anthony Black | 33 | 30,7 | 38 % |
-| Jalen Suggs | 33 | 30,3 | 37 % |
-| Kingston Flemings | 28 | 25,6 | 37 % |
+| Santi Aldama | 24 | 24,2 | 45 % |
+| Anthony Black | 33 | 30,8 | 38 % |
+| Jalen Suggs | 33 | 30,4 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 11 349 essences, **8,1 €** espérés · palier 5 : 7,1 %
+📈 D'ici la fin du set : **28 💎**, 12 143 essences, **8,8 €** espérés · palier 5 : 7,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -177,9 +179,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**38 %** de passer le palier avec ce plan · plafond 57 % en jouant tout (2 équipes)
+**37 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (2 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 38 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 37 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -187,7 +189,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 13 % |
 | 2 | 🟡 attendre | 23 % |
-| 3 | 🟡 attendre | 31 % |
+| 3 | 🟡 attendre | 28 % |
 | 4 | 🟡 attendre | 36 % |
 
 </details>
@@ -196,28 +198,28 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | dim. 02:00 | 5 | 62,2 |
+| Cooper Flagg ✨ | dim. 02:00 | 5 | 62,0 |
 | Dyson Daniels ✨ | dim. 01:00 | 3,5 | 40,8 |
+| Walker Kessler | dim. 03:00 | 3,5 | 38,4 |
 | Desmond Bane ✨ | dim. 01:00 | 3 | 36,7 |
-| Nickeil Alexander-Walker | dim. 01:00 | 3 | 36,1 |
-| Santi Aldama ✨ | dim. 02:00 | 1,5 | 25,4 |
+| Collin Sexton | dim. 03:00 | 1 | 22,6 |
 | | | **16** | **192,6** |
 
-### 🎯 Défi +7 · Santi Aldama
+### 🎯 Défi +7 · Collin Sexton
 
-**45 %** de réussir · objectif **24 pts** (L10 17) · projeté 24,2 · dim. 02:00 vs Chicago Bulls
+**51 %** de réussir · objectif **21 pts** (L10 14) · projeté 22,6 · dim. 03:00 @ Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Anthony Black | 33 | 30,7 | 38 % |
-| Jalen Suggs | 33 | 30,3 | 37 % |
-| Kingston Flemings | 28 | 25,6 | 37 % |
+| Santi Aldama | 24 | 24,2 | 45 % |
+| Anthony Black | 33 | 30,8 | 38 % |
+| Jalen Suggs | 33 | 30,4 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **26 💎**, 13 170 essences, **5,3 €** espérés · palier 5 : 5,0 %
+📈 D'ici la fin du set : **26 💎**, 13 288 essences, **4,8 €** espérés · palier 5 : 4,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
