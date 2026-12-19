@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 19 décembre à 01:26** · 19 soirs de match avant la fin du set
+Mis à jour **samedi 19 décembre à 01:50** · 19 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 36 soirs résolus, 1 230 passages annoncés pour 1186 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **samedi 19 décembre à 01:26** · 19 soirs de match avant la fin d
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 70 % | 🟢 1 équipe · 62 % | ⏳ garder · 65 % |
-| 👥 Squad | 196 pts | 199 pts | 211 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 70 % | 🟠 changer les équipes en jeu · 63 % | ⏳ garder · 66 % |
+| 👥 Squad | 196 pts | 197 pts | 211 pts |
 | 🎯 Défi +7 | Conwell · 50 % | Conwell · 50 % | Conwell · 50 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **samedi 19 décembre à 01:26** · 19 soirs de match avant la fin d
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 2 libres + 2 en jeu | 31 | 9,0 € | 7,4 % |
-| Martin | P3 · 3 libres + 1 en jeu | 36 | 12,3 € | 10,0 % |
-| Marie | P4 · 2 libres + 1 en jeu | 29 | 6,5 € | 6,1 % |
+| William | P2 · 2 libres + 2 en jeu | 31 | 7,3 € | 6,9 % |
+| Martin | P3 · 3 libres + 1 en jeu | 36 | 12,9 € | 11 % |
+| Marie | P4 · 2 libres + 1 en jeu | 29 | 6,6 € | 5,6 % |
 
-Martin porte 44 % de l'espérance en euros des comptes.
+Martin porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -36,9 +36,9 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 **70 %** de passer le palier avec ce plan · plafond 89 % en jouant tout (3 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 6,3 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 5,8 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 67 % · résultat cette nuit
+Équipe 1 · 68 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -54,9 +54,9 @@ Martin porte 44 % de l'espérance en euros des comptes.
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 68 % |
-| 2 | 🟢 2 équipes | 82 % |
-| 3 | 🟢 2 équipes | 92 % |
-| 4 | 🟢 2 équipes | 97 % |
+| 2 | 🟢 2 équipes | 78 % |
+| 3 | 🟢 2 équipes | 91 % |
+| 4 | 🟢 2 équipes | 96 % |
 
 </details>
 
@@ -69,7 +69,7 @@ Martin porte 44 % de l'espérance en euros des comptes.
 | LaMelo Ball ✨ | sam. 02:00 | 3,5 | 42,4 |
 | Darius Garland ✨ | sam. 02:00 | 2,5 | 35,4 |
 | Jeremiah Fears ✨ | sam. 02:00 | 2,5 | 35,3 |
-| | | **16** | **195,7** |
+| | | **16** | **195,8** |
 
 ### 🎯 Défi +7 · Ryan Conwell
 
@@ -80,12 +80,12 @@ Martin porte 44 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Jordan Goodwin | 27 | 27,2 | 45 % |
-| Goga Bitadze | 28 | 27,4 | 41 % |
 | Dru Smith | 20 | 18,9 | 40 % |
+| Keaton Wagler | 23 | 22,0 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 15 037 essences, **9,0 €** espérés · palier 5 : 7,4 %
+📈 D'ici la fin du set : **31 💎**, 14 796 essences, **7,3 €** espérés · palier 5 : 6,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -112,44 +112,48 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
+**🟠 Change tes équipes en jeu** : 61 % → **63 %** de passer le palier
+
+- Annule l'équipe en cours Davis, Ball, Booker, Coward, Bitadze (sa vie reste perdue, ses cartes se libèrent).
+
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**62 %** de passer le palier avec ce plan · plafond 87 % en jouant tout (5 équipes)
+**63 %** de passer le palier avec ce plan · plafond 87 % en jouant tout (4 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 45 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 45 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 31 % · résultat cette nuit
+Équipe 1 · 33 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | sam. 02:00 | 5 | 55,7 |
+| LaMelo Ball ✨ | sam. 02:00 | 3,5 | 44,3 |
 | Bam Adebayo ✨ | sam. 02:00 | 3,5 | 44,1 |
 | Miles Bridges ✨ | sam. 02:00 | 2,5 | 35,1 |
-| Dylan Harper ✨ | sam. 02:00 | 2,5 | 34,5 |
-| Anthony Black ✨ | sam. 01:30 | 2,5 | 33,9 |
-| | | **16** | **203,4** |
+| Ryan Conwell | sam. 02:00 | 1,5 | 26,2 |
+| | | **16** | **205,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 30 % |
-| 2 | 🔵 2 équipes | 48 % |
+| 2 | 🔵 2 équipes | 46 % |
 | 3 | 🔵 1 équipe | 69 % |
-| 4 | 🔵 2 équipes | 76 % |
+| 4 | 🔵 2 équipes | 74 % |
 
 </details>
 
-### 👥 Squad · vendredi 18 · 199 pts attendus
+### 👥 Squad · vendredi 18 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum ✨ | sam. 01:30 | 4,5 | 53,5 |
-| Donovan Mitchell ✨ | sam. 01:30 | 4 | 48,3 |
+| Giannis Antetokounmpo | sam. 02:00 | 5 | 55,7 |
 | LaMelo Ball ✨ | sam. 02:00 | 3,5 | 44,3 |
+| Devin Booker ✨ | sam. 02:00 | 3,5 | 43,9 |
 | Miles Bridges ✨ | sam. 02:00 | 2,5 | 35,1 |
 | Ryan Conwell | sam. 02:00 | 1,5 | 26,2 |
-| | | **16** | **199,0** |
+| | | **16** | **197,3** |
 
 ### 🎯 Défi +7 · Ryan Conwell
 
@@ -161,11 +165,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | --: | --: | --: |
 | Jordan Goodwin | 27 | 27,2 | 45 % |
 | Dejounte Murray | 26 | 25,5 | 43 % |
-| Goga Bitadze | 28 | 27,4 | 41 % |
+| Dru Smith | 20 | 18,9 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 11 229 essences, **12,3 €** espérés · palier 5 : 10,0 %
+📈 D'ici la fin du set : **36 💎**, 11 707 essences, **12,9 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -190,7 +194,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**65 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
+**66 %** de passer le palier avec ce plan · plafond 66 % en jouant tout (3 équipes)
 
 ⏳ 1 équipe déjà en jeu gardée : 22 % à elles seules, comprises dans le plan.
 
@@ -201,9 +205,9 @@ Ensuite, si rien n'est passé : samedi 19 → Wembanyama, Flagg, Spencer, Aldama
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 11 % |
-| 2 | 🟢 1 équipe | 22 % |
-| 3 | 🟢 1 équipe | 30 % |
-| 4 | 🔵 2 équipes | 35 % |
+| 2 | 🟢 1 équipe | 21 % |
+| 3 | 🟢 1 équipe | 28 % |
+| 4 | 🟢 1 équipe | 34 % |
 
 </details>
 
@@ -228,11 +232,11 @@ Ensuite, si rien n'est passé : samedi 19 → Wembanyama, Flagg, Spencer, Aldama
 | :-- | --: | --: | --: |
 | Jordan Goodwin | 27 | 27,2 | 45 % |
 | Dejounte Murray | 26 | 25,5 | 43 % |
-| Goga Bitadze | 28 | 27,4 | 41 % |
+| Dru Smith | 20 | 18,9 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **29 💎**, 13 884 essences, **6,5 €** espérés · palier 5 : 6,1 %
+📈 D'ici la fin du set : **29 💎**, 14 081 essences, **6,6 €** espérés · palier 5 : 5,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
