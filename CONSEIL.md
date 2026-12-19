@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 20 décembre à 00:26** · 18 soirs de match avant la fin du set
+Mis à jour **dimanche 20 décembre à 00:40** · 18 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 37 soirs résolus, 1 279 passages annoncés pour 1235 réels · correction appliquée (+0.02 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 20 décembre à 00:26** · 18 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 31 | 9,8 € | 8,8 % |
+| William | P3 · 3 libres + 1 en jeu | 31 | 10,2 € | 8,5 % |
 | Martin | P4 · 2 libres + 2 en jeu | 28 | 9,4 € | 8,1 % |
 | Marie | P4 · 1 libre + 1 en jeu | 26 | 4,6 € | 4,6 % |
 
-William porte 41 % de l'espérance en euros des comptes.
+William porte 42 % de l'espérance en euros des comptes.
 
 ---
 
@@ -69,7 +69,7 @@ William porte 41 % de l'espérance en euros des comptes.
 | Walker Kessler | dim. 03:00 | 3,5 | 38,4 |
 | Nickeil Alexander-Walker ✨ | dim. 01:00 | 3 | 37,9 |
 | Collin Sexton ✨ | dim. 03:00 | 1 | 24,8 |
-| | | **16** | **186,3** |
+| | | **16** | **186,4** |
 
 ### 🎯 Défi +7 · Collin Sexton
 
@@ -85,7 +85,7 @@ William porte 41 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 8 497 essences, **9,8 €** espérés · palier 5 : 8,8 %
+📈 D'ici la fin du set : **31 💎**, 8 443 essences, **10,2 €** espérés · palier 5 : 8,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
