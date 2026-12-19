@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 19 décembre à 20:56** · 18 soirs de match avant la fin du set
+Mis à jour **samedi 19 décembre à 21:03** · 18 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 37 soirs résolus, 1 279 passages annoncés pour 1235 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **samedi 19 décembre à 20:56** · 18 soirs de match avant la fin d
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 22 % | 🔵 1 équipe · 41 % | ⏳ garder · 38 % |
-| 👥 Squad | 184 pts | 188 pts | 193 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 22 % | ⏳ garder · 20 % | 🔵 1 équipe · 58 % |
+| 👥 Squad | 184 pts | 188 pts | 192 pts |
 | 🎯 Défi +7 | Aldama · 45 % | Aldama · 45 % | Aldama · 45 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -19,10 +19,10 @@ Mis à jour **samedi 19 décembre à 20:56** · 18 soirs de match avant la fin d
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 4 libres | 32 | 10,1 € | 9,4 % |
-| Martin | P4 · 4 libres | 34 | 22,1 € | 17 % |
-| Marie | P4 · 1 libre + 1 en jeu | 26 | 5,3 € | 5,0 % |
+| Martin | P4 · 2 libres + 2 en jeu | 28 | 8,1 € | 7,1 % |
+| Marie | P4 · 2 libres | 36 | 43,7 € | 30 % |
 
-Martin porte 59 % de l'espérance en euros des comptes.
+Marie porte 71 % de l'espérance en euros des comptes.
 
 ---
 
@@ -108,35 +108,22 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
+**⏳ Le plan : rien de plus ce soir** · 2 vies gardées
 
-**41 %** de passer le palier avec ce plan · plafond 54 % en jouant tout (4 équipes)
+**20 %** de passer le palier avec ce plan · plafond 46 % en jouant tout (4 équipes)
 
-Équipe 1 · 17 % · résultat dimanche 20
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | lun. 00:00 | 4 | 52,2 |
-| Bam Adebayo ✨ | lun. 00:00 | 3,5 | 43,1 |
-| Devin Booker ✨ | dim. 22:00 | 3,5 | 42,9 |
-| Dylan Harper ✨ | lun. 01:00 | 2,5 | 37,5 |
-| Ja Morant ✨ | dim. 00:00 | 2,5 | 35,5 |
-| | | **16** | **211,2** |
-
-Ensuite, si rien n'est passé : dimanche 20 → Antetokounmpo, Tatum, Mobley, Bridges, Edwards (16 %) ; lundi 21 → Mitchell, Brunson, Ball, Harper, Morant (21 %).
-
-⚡ Option rapide, tout résolu cette nuit : 14 % avec 4 équipes.
+⏳ 2 équipes déjà en jeu gardées : 20 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 16 % |
-| 2 | 🔵 1 équipe | 31 % |
-| 3 | 🟡 attendre | 44 % |
-| 4 | 🔵 1 équipe | 51 % |
+| 1 | 🟡 attendre | 13 % |
+| 2 | 🟡 attendre | 20 % |
+| 3 | 🟡 attendre | 29 % |
+| 4 | 🟡 attendre | 38 % |
 
 </details>
 
@@ -149,7 +136,7 @@ Ensuite, si rien n'est passé : dimanche 20 → Antetokounmpo, Tatum, Mobley, Br
 | Onyeka Okongwu ✨ | dim. 01:00 | 3 | 38,8 |
 | Ja Morant ✨ | dim. 00:00 | 2,5 | 35,5 |
 | Anthony Black ✨ | dim. 01:00 | 2,5 | 33,8 |
-| | | **16** | **187,7** |
+| | | **16** | **187,9** |
 
 ### 🎯 Défi +7 · Santi Aldama
 
@@ -165,7 +152,7 @@ Ensuite, si rien n'est passé : dimanche 20 → Antetokounmpo, Tatum, Mobley, Br
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 8 826 essences, **22,1 €** espérés · palier 5 : 17 %
+📈 D'ici la fin du set : **28 💎**, 11 349 essences, **8,1 €** espérés · palier 5 : 7,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
