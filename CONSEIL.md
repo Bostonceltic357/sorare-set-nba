@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 19 décembre à 00:55** · 19 soirs de match avant la fin du set
+Mis à jour **samedi 19 décembre à 01:26** · 19 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 36 soirs résolus, 1 230 passages annoncés pour 1186 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 19 décembre à 00:55** · 19 soirs de match avant la fin d
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 69 % | 🟢 1 équipe · 64 % | ⏳ garder · 66 % |
-| 👥 Squad | 196 pts | 203 pts | 212 pts |
-| 🎯 Défi +7 | Riley · 55 % | Riley · 55 % | Riley · 55 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 70 % | 🟢 1 équipe · 62 % | ⏳ garder · 65 % |
+| 👥 Squad | 196 pts | 199 pts | 211 pts |
+| 🎯 Défi +7 | Conwell · 50 % | Conwell · 50 % | Conwell · 50 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 19 décembre à 00:55** · 19 soirs de match avant la fin d
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P2 · 2 libres + 2 en jeu | 31 | 8,5 € | 7,5 % |
-| Martin | P3 · 3 libres + 1 en jeu | 36 | 10,6 € | 10 % |
-| Marie | P4 · 2 libres + 1 en jeu | 29 | 7,4 € | 6,8 % |
+| William | P2 · 2 libres + 2 en jeu | 31 | 9,0 € | 7,4 % |
+| Martin | P3 · 3 libres + 1 en jeu | 36 | 12,3 € | 10,0 % |
+| Marie | P4 · 2 libres + 1 en jeu | 29 | 6,5 € | 6,1 % |
 
-Martin porte 40 % de l'espérance en euros des comptes.
+Martin porte 44 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,7 +34,7 @@ Martin porte 40 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**69 %** de passer le palier avec ce plan · plafond 89 % en jouant tout (3 équipes)
+**70 %** de passer le palier avec ce plan · plafond 89 % en jouant tout (3 équipes)
 
 ⏳ 1 équipe déjà en jeu gardée : 6,3 % à elles seules, comprises dans le plan.
 
@@ -53,10 +53,10 @@ Martin porte 40 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 67 % |
-| 2 | 🟢 2 équipes | 83 % |
-| 3 | 🟢 2 équipes | 93 % |
-| 4 | 🟢 3 équipes | 96 % |
+| 1 | 🟢 1 équipe | 68 % |
+| 2 | 🟢 2 équipes | 82 % |
+| 3 | 🟢 2 équipes | 92 % |
+| 4 | 🟢 2 équipes | 97 % |
 
 </details>
 
@@ -71,9 +71,9 @@ Martin porte 40 % de l'espérance en euros des comptes.
 | Jeremiah Fears ✨ | sam. 02:00 | 2,5 | 35,3 |
 | | | **16** | **195,7** |
 
-### 🎯 Défi +7 · Will Riley
+### 🎯 Défi +7 · Ryan Conwell
 
-**55 %** de réussir · objectif **20 pts** (L10 12) · projeté 23,2 · sam. 01:00 vs New York Knicks
+**50 %** de réussir · objectif **25 pts** (L10 18) · projeté 26,2 · sam. 02:00 vs LA Clippers
 
 <details><summary>Autres candidats</summary>
 
@@ -81,11 +81,11 @@ Martin porte 40 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Jordan Goodwin | 27 | 27,2 | 45 % |
 | Goga Bitadze | 28 | 27,4 | 41 % |
-| Keaton Wagler | 23 | 22,0 | 40 % |
+| Dru Smith | 20 | 18,9 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 14 872 essences, **8,5 €** espérés · palier 5 : 7,5 %
+📈 D'ici la fin du set : **31 💎**, 15 037 essences, **9,0 €** espérés · palier 5 : 7,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,46 +114,46 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**64 %** de passer le palier avec ce plan · plafond 87 % en jouant tout (5 équipes)
+**62 %** de passer le palier avec ce plan · plafond 87 % en jouant tout (5 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 45 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 35 % · résultat cette nuit
+Équipe 1 · 31 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | sam. 02:00 | 5 | 55,7 |
-| Jalen Brunson ✨ | sam. 01:00 | 3,5 | 45,6 |
 | Bam Adebayo ✨ | sam. 02:00 | 3,5 | 44,1 |
-| Evan Mobley ✨ | sam. 01:30 | 3 | 37,3 |
-| Will Riley ✨ | sam. 01:00 | 1 | 24,4 |
-| | | **16** | **207,2** |
+| Miles Bridges ✨ | sam. 02:00 | 2,5 | 35,1 |
+| Dylan Harper ✨ | sam. 02:00 | 2,5 | 34,5 |
+| Anthony Black ✨ | sam. 01:30 | 2,5 | 33,9 |
+| | | **16** | **203,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 35 % |
-| 2 | 🟢 2 équipes | 47 % |
-| 3 | 🟢 1 équipe | 71 % |
-| 4 | 🟢 2 équipes | 77 % |
+| 1 | 🟢 1 équipe | 30 % |
+| 2 | 🔵 2 équipes | 48 % |
+| 3 | 🔵 1 équipe | 69 % |
+| 4 | 🔵 2 équipes | 76 % |
 
 </details>
 
-### 👥 Squad · vendredi 18 · 203 pts attendus
+### 👥 Squad · vendredi 18 · 199 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jayson Tatum ✨ | sam. 01:30 | 4,5 | 53,5 |
-| Jalen Brunson ✨ | sam. 01:00 | 3,5 | 45,6 |
+| Donovan Mitchell ✨ | sam. 01:30 | 4 | 48,3 |
 | LaMelo Ball ✨ | sam. 02:00 | 3,5 | 44,3 |
-| Devin Booker ✨ | sam. 02:00 | 3,5 | 43,9 |
-| Will Riley ✨ | sam. 01:00 | 1 | 24,4 |
-| | | **16** | **203,2** |
+| Miles Bridges ✨ | sam. 02:00 | 2,5 | 35,1 |
+| Ryan Conwell | sam. 02:00 | 1,5 | 26,2 |
+| | | **16** | **199,0** |
 
-### 🎯 Défi +7 · Will Riley
+### 🎯 Défi +7 · Ryan Conwell
 
-**55 %** de réussir · objectif **20 pts** (L10 12) · projeté 23,2 · sam. 01:00 vs New York Knicks
+**50 %** de réussir · objectif **25 pts** (L10 18) · projeté 26,2 · sam. 02:00 vs LA Clippers
 
 <details><summary>Autres candidats</summary>
 
@@ -165,7 +165,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **36 💎**, 10 927 essences, **10,6 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **36 💎**, 11 229 essences, **12,3 €** espérés · palier 5 : 10,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -190,7 +190,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir**
 
-**66 %** de passer le palier avec ce plan · plafond 66 % en jouant tout (3 équipes)
+**65 %** de passer le palier avec ce plan · plafond 65 % en jouant tout (3 équipes)
 
 ⏳ 1 équipe déjà en jeu gardée : 22 % à elles seules, comprises dans le plan.
 
@@ -203,24 +203,24 @@ Ensuite, si rien n'est passé : samedi 19 → Wembanyama, Flagg, Spencer, Aldama
 | 1 | 🟢 1 équipe | 11 % |
 | 2 | 🟢 1 équipe | 22 % |
 | 3 | 🟢 1 équipe | 30 % |
-| 4 | 🟢 1 équipe | 37 % |
+| 4 | 🔵 2 équipes | 35 % |
 
 </details>
 
-### 👥 Squad · vendredi 18 · 212 pts attendus
+### 👥 Squad · vendredi 18 · 211 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | sam. 02:00 | 5 | 72,4 |
 | Giannis Antetokounmpo | sam. 02:00 | 5 | 55,7 |
-| Darius Acuff Jr. ✨ | sam. 02:00 | 3,5 | 42,2 |
+| Cam Spencer ✨ | sam. 02:00 | 3 | 39,0 |
 | Dejounte Murray ✨ | sam. 02:00 | 1,5 | 26,7 |
-| Will Riley ✨ | sam. 01:00 | 1 | 24,4 |
-| | | **16** | **212,0** |
+| Ryan Conwell | sam. 02:00 | 1,5 | 26,2 |
+| | | **16** | **211,4** |
 
-### 🎯 Défi +7 · Will Riley
+### 🎯 Défi +7 · Ryan Conwell
 
-**55 %** de réussir · objectif **20 pts** (L10 12) · projeté 23,2 · sam. 01:00 vs New York Knicks
+**50 %** de réussir · objectif **25 pts** (L10 18) · projeté 26,2 · sam. 02:00 vs LA Clippers
 
 <details><summary>Autres candidats</summary>
 
@@ -232,7 +232,7 @@ Ensuite, si rien n'est passé : samedi 19 → Wembanyama, Flagg, Spencer, Aldama
 
 </details>
 
-📈 D'ici la fin du set : **29 💎**, 13 947 essences, **7,4 €** espérés · palier 5 : 6,8 %
+📈 D'ici la fin du set : **29 💎**, 13 884 essences, **6,5 €** espérés · palier 5 : 6,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
