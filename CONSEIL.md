@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 20 décembre à 22:52** · 17 soirs de match avant la fin du set
+Mis à jour **dimanche 20 décembre à 23:25** · 17 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 38 soirs résolus, 1 301 passages annoncés pour 1256 réels · correction appliquée (+0.02 écart-type)
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 20 décembre à 22:52** · 17 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 1 libre + 2 en jeu | 29 | 7,3 € | 6,6 % |
+| William | P3 · 1 libre + 2 en jeu | 29 | 7,0 € | 6,7 % |
 | Martin | P4 · 2 libres + 2 en jeu | 28 | 6,6 € | 6,3 % |
 | Marie | P4 · 1 libre + 1 en jeu | 25 | 3,9 € | 3,9 % |
 
-William porte 41 % de l'espérance en euros des comptes.
+William porte 40 % de l'espérance en euros des comptes.
 
 ---
 
@@ -41,11 +41,11 @@ William porte 41 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Bam Adebayo ✨ | lun. 00:00 | 3,5 | 44,3 |
-| Donovan Mitchell | lun. 00:00 | 4 | 43,5 |
+| Donovan Mitchell | lun. 00:00 | 4 | 43,6 |
 | Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
-| Nickeil Alexander-Walker ✨ | lun. 01:00 | 3 | 38,4 |
+| Nickeil Alexander-Walker ✨ | lun. 01:00 | 3 | 38,3 |
 | Darius Garland ✨ | lun. 04:00 | 2,5 | 35,4 |
-| | | **16** | **200,6** |
+| | | **16** | **200,7** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -55,7 +55,7 @@ William porte 41 % de l'espérance en euros des comptes.
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 27 % |
 | 2 | 🔵 2 équipes | 46 % |
-| 3 | 🔵 2 équipes | 62 % |
+| 3 | 🟢 1 équipe | 61 % |
 | 4 | 🟢 1 équipe | 72 % |
 
 </details>
@@ -65,11 +65,11 @@ William porte 41 % de l'espérance en euros des comptes.
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Bam Adebayo ✨ | lun. 00:00 | 3,5 | 44,3 |
-| Donovan Mitchell | lun. 00:00 | 4 | 43,5 |
+| Donovan Mitchell | lun. 00:00 | 4 | 43,6 |
 | Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
-| Nickeil Alexander-Walker ✨ | lun. 01:00 | 3 | 38,4 |
+| Nickeil Alexander-Walker ✨ | lun. 01:00 | 3 | 38,3 |
 | Darius Garland ✨ | lun. 04:00 | 2,5 | 35,4 |
-| | | **16** | **191,8** |
+| | | **16** | **191,9** |
 
 ### 🎯 Défi +7 · Kobe Sanders
 
@@ -85,7 +85,7 @@ William porte 41 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **29 💎**, 12 324 essences, **7,3 €** espérés · palier 5 : 6,6 %
+📈 D'ici la fin du set : **29 💎**, 12 230 essences, **7,0 €** espérés · palier 5 : 6,7 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
