@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 20 décembre à 02:26** · 18 soirs de match avant la fin du set
+Mis à jour **dimanche 20 décembre à 18:26** · 17 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 37 soirs résolus, 1 279 passages annoncés pour 1235 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 20 décembre à 02:26** · 18 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 31 % | ⏳ garder · 22 % | ⏳ garder · 39 % |
-| 👥 Squad | 176 pts | 179 pts | 152 pts |
-| 🎯 Défi +7 | Sexton · 51 % | Sexton · 51 % | Sexton · 51 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 29 % | 🟢 1 équipe · 44 % | ⏳ garder · 80 % |
+| 👥 Squad | 193 pts | 202 pts | 217 pts |
+| 🎯 Défi +7 | Sanders · 42 % | Sanders · 42 % | Wembanyama · 49 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,9 +18,9 @@ Mis à jour **dimanche 20 décembre à 02:26** · 18 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 2 libres + 2 en jeu | 30 | 8,5 € | 7,5 % |
-| Martin | P4 · 2 libres + 2 en jeu | 28 | 9,7 € | 8,0 % |
-| Marie | P4 · 1 libre + 1 en jeu | 26 | 5,5 € | 5,2 % |
+| William | P3 · 1 libre + 2 en jeu | 29 | 6,8 € | 6,2 % |
+| Martin | P4 · 2 libres + 2 en jeu | 27 | 8,4 € | 7,4 % |
+| Marie | P4 · 1 libre + 1 en jeu | 26 | 5,1 € | 4,8 % |
 
 Martin porte 41 % de l'espérance en euros des comptes.
 
@@ -30,24 +30,22 @@ Martin porte 41 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
+❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟢 Le plan : 1 équipe ce soir**
 
-**31 %** de passer le palier avec ce plan · plafond 54 % en jouant tout (2 équipes)
+**29 %** de passer le palier avec ce plan · plafond 32 % en jouant tout (1 équipe)
 
-Équipe 1 · 33 % · résultat dimanche 20
+Équipe 1 · 29 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray ✨ | dim. 03:00 | 4,5 | 49,2 |
-| Bam Adebayo ✨ | lun. 00:00 | 3,5 | 45,1 |
-| Cam Spencer ✨ | dim. 22:00 | 3 | 40,9 |
-| Domantas Sabonis ✨ | lun. 00:00 | 2,5 | 36,8 |
-| Ace Bailey ✨ | lun. 00:00 | 2,5 | 35,9 |
-| | | **16** | **207,9** |
-
-⚡ Option rapide, tout résolu cette nuit : 13 % avec 1 équipe.
+| Bam Adebayo ✨ | lun. 00:00 | 3,5 | 44,3 |
+| Donovan Mitchell | lun. 00:00 | 4 | 43,5 |
+| Cam Spencer ✨ | dim. 22:00 | 3 | 39,7 |
+| Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
+| Ace Bailey ✨ | lun. 00:00 | 2,5 | 35,0 |
+| | | **16** | **201,6** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -55,39 +53,39 @@ Martin porte 41 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 31 % |
-| 2 | 🟡 attendre | 48 % |
-| 3 | 🟡 attendre | 64 % |
-| 4 | 🔵 1 équipe | 71 % |
+| 1 | 🟢 1 équipe | 29 % |
+| 2 | 🔵 1 équipe | 49 % |
+| 3 | 🔵 1 équipe | 64 % |
+| 4 | 🔵 2 équipes | 69 % |
 
 </details>
 
-### 👥 Squad · samedi 19 · 176 pts attendus
+### 👥 Squad · dimanche 20 · 193 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray ✨ | dim. 03:00 | 4,5 | 49,2 |
-| Austin Reaves | dim. 03:00 | 4 | 44,1 |
-| Walker Kessler | dim. 03:00 | 3,5 | 38,4 |
-| Quentin Grimes ✨ | dim. 03:00 | 2 | 27,2 |
-| Jake LaRavia ✨ | dim. 03:00 | 2 | 25,9 |
-| | | **16** | **176,2** |
+| Bam Adebayo ✨ | lun. 00:00 | 3,5 | 44,3 |
+| Donovan Mitchell | lun. 00:00 | 4 | 43,5 |
+| Cam Spencer ✨ | dim. 22:00 | 3 | 39,7 |
+| Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
+| Darius Garland ✨ | lun. 04:00 | 2,5 | 34,9 |
+| | | **16** | **192,6** |
 
-### 🎯 Défi +7 · Collin Sexton
+### 🎯 Défi +7 · Kobe Sanders
 
-**51 %** de réussir · objectif **21 pts** (L10 14) · projeté 22,6 · dim. 03:00 @ Denver Nuggets
+**42 %** de réussir · objectif **20 pts** (L10 10) · projeté 19,6 · lun. 04:00 vs Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Quentin Grimes | 29 | 25,9 | 36 % |
-| Ziaire Williams | 22 | 19,4 | 34 % |
-| Austin Reaves | 48 | 44,1 | 34 % |
+| Keaton Wagler | 23 | 22,1 | 40 % |
+| Dylan Harper | 35 | 33,7 | 40 % |
+| Ja'Kobe Walter | 27 | 25,3 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **30 💎**, 9 241 essences, **8,5 €** espérés · palier 5 : 7,5 %
+📈 D'ici la fin du set : **29 💎**, 11 705 essences, **6,8 €** espérés · palier 5 : 6,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,49 +112,60 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir** · 2 vies gardées
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**22 %** de passer le palier avec ce plan · plafond 47 % en jouant tout (4 équipes)
+**44 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (4 équipes)
 
-⏳ 2 équipes déjà en jeu gardées : 22 % à elles seules, comprises dans le plan.
+⏳ 2 équipes déjà en jeu gardées : 37 % à elles seules, comprises dans le plan.
+
+Équipe 1 · 12 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Giannis Antetokounmpo | lun. 00:00 | 5 | 54,5 |
+| Onyeka Okongwu ✨ | lun. 01:00 | 3 | 39,4 |
+| Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
+| Collin Murray-Boyles ✨ | dim. 21:30 | 2,5 | 35,7 |
+| Miles Bridges ✨ | dim. 22:00 | 2,5 | 34,3 |
+| | | **16** | **202,9** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 15 % |
-| 2 | 🟡 attendre | 27 % |
-| 3 | 🔵 1 équipe | 32 % |
-| 4 | 🔵 1 équipe | 40 % |
+| 1 | 🟢 1 équipe | 12 % |
+| 2 | 🔵 2 équipes | 20 % |
+| 3 | 🔵 2 équipes | 30 % |
+| 4 | 🔵 2 équipes | 38 % |
 
 </details>
 
-### 👥 Squad · samedi 19 · 179 pts attendus
+### 👥 Squad · dimanche 20 · 202 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | dim. 03:00 | 4,5 | 48,7 |
-| Austin Reaves | dim. 03:00 | 4 | 44,1 |
-| Walker Kessler ✨ | dim. 03:00 | 3,5 | 42,3 |
-| Quentin Grimes ✨ | dim. 03:00 | 2 | 27,2 |
-| Christian Braun | dim. 03:00 | 2 | 25,7 |
-| | | **16** | **179,2** |
+| Donovan Mitchell ✨ | lun. 00:00 | 4 | 52,3 |
+| Devin Booker ✨ | dim. 22:00 | 3,5 | 43,5 |
+| Onyeka Okongwu ✨ | lun. 01:00 | 3 | 39,4 |
+| Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
+| Dylan Harper ✨ | lun. 01:00 | 2,5 | 37,1 |
+| | | **16** | **202,5** |
 
-### 🎯 Défi +7 · Collin Sexton
+### 🎯 Défi +7 · Kobe Sanders
 
-**51 %** de réussir · objectif **21 pts** (L10 14) · projeté 22,6 · dim. 03:00 @ Denver Nuggets
+**42 %** de réussir · objectif **20 pts** (L10 10) · projeté 19,6 · lun. 04:00 vs Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Quentin Grimes | 29 | 25,9 | 36 % |
-| Ziaire Williams | 22 | 19,4 | 34 % |
-| Austin Reaves | 48 | 44,1 | 34 % |
+| Keaton Wagler | 23 | 22,1 | 40 % |
+| Dylan Harper | 35 | 33,7 | 40 % |
+| Ja'Kobe Walter | 27 | 25,3 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 10 157 essences, **9,7 €** espérés · palier 5 : 8,0 %
+📈 D'ici la fin du set : **27 💎**, 11 257 essences, **8,4 €** espérés · palier 5 : 7,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -179,49 +188,51 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**⏳ Le plan : rien de plus ce soir** · 1 vie gardée
+**⏳ Le plan : rien de plus ce soir**
 
-**39 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (2 équipes)
+**80 %** de passer le palier avec ce plan · plafond 80 % en jouant tout (2 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 39 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 70 % à elles seules, comprises dans le plan.
+
+Ensuite, si rien n'est passé : lundi 21 → Wembanyama, Antetokounmpo, Sabonis, Suggs, Edwards (35 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 14 % |
-| 2 | 🟡 attendre | 24 % |
-| 3 | 🟡 attendre | 29 % |
-| 4 | 🟡 attendre | 37 % |
+| 1 | 🔵 1 équipe | 13 % |
+| 2 | 🔵 2 équipes | 20 % |
+| 3 | 🔵 2 équipes | 28 % |
+| 4 | 🔵 2 équipes | 36 % |
 
 </details>
 
-### 👥 Squad · samedi 19 · 152 pts attendus
+### 👥 Squad · dimanche 20 · 217 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray | dim. 03:00 | 4,5 | 44,8 |
-| Walker Kessler | dim. 03:00 | 3,5 | 38,4 |
-| Quentin Grimes | dim. 03:00 | 2 | 25,9 |
-| Christian Braun | dim. 03:00 | 2 | 25,7 |
-| Jake LaRavia ✨ | dim. 03:00 | 2 | 24,7 |
-| | | **14** | **151,5** |
+| Victor Wembanyama | lun. 01:00 | 5 | 78,2 |
+| Darius Acuff Jr. ✨ | lun. 00:00 | 3,5 | 41,5 |
+| Cam Spencer ✨ | dim. 22:00 | 3 | 39,7 |
+| Domantas Sabonis ✨ | lun. 00:00 | 2,5 | 34,9 |
+| Jared McCain ✨ | lun. 01:00 | 2 | 31,2 |
+| | | **16** | **216,5** |
 
-### 🎯 Défi +7 · Collin Sexton
+### 🎯 Défi +7 · Victor Wembanyama
 
-**51 %** de réussir · objectif **21 pts** (L10 14) · projeté 22,6 · dim. 03:00 @ Denver Nuggets
+**49 %** de réussir · objectif **76 pts** (L10 69) · projeté 78,2 · lun. 01:00 @ New Orleans Pelicans
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Quentin Grimes | 29 | 25,9 | 36 % |
-| Ziaire Williams | 22 | 19,4 | 34 % |
-| Sandro Mamukelashvili | 23 | 19,8 | 33 % |
+| Kobe Sanders | 20 | 19,6 | 42 % |
+| Keaton Wagler | 23 | 22,1 | 40 % |
+| Dylan Harper | 35 | 33,7 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **26 💎**, 12 875 essences, **5,5 €** espérés · palier 5 : 5,2 %
+📈 D'ici la fin du set : **26 💎**, 13 748 essences, **5,1 €** espérés · palier 5 : 4,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -239,4 +250,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 4476 cas (311 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 4536 cas (316 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
