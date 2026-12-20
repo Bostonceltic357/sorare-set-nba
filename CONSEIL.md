@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 20 décembre à 21:26** · 17 soirs de match avant la fin du set
+Mis à jour **dimanche 20 décembre à 22:52** · 17 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 38 soirs résolus, 1 301 passages annoncés pour 1256 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **dimanche 20 décembre à 21:26** · 17 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 30 % | ⏳ garder · 49 % | ⏳ garder · 80 % |
-| 👥 Squad | 194 pts | 204 pts | 221 pts |
-| 🎯 Défi +7 | Dunn · 44 % | Murray · 45 % | Wembanyama · 49 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 27 % | ⏳ garder · 48 % | ⏳ garder · 80 % |
+| 👥 Squad | 192 pts | 201 pts | 215 pts |
+| 🎯 Défi +7 | Sanders · 43 % | Sanders · 43 % | Wembanyama · 49 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 20 décembre à 21:26** · 17 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 1 libre + 2 en jeu | 29 | 8,7 € | 7,4 % |
-| Martin | P4 · 2 libres + 2 en jeu | 28 | 10,0 € | 9,0 % |
-| Marie | P4 · 1 libre + 1 en jeu | 26 | 5,4 € | 5,0 % |
+| William | P3 · 1 libre + 2 en jeu | 29 | 7,3 € | 6,6 % |
+| Martin | P4 · 2 libres + 2 en jeu | 28 | 6,6 € | 6,3 % |
+| Marie | P4 · 1 libre + 1 en jeu | 25 | 3,9 € | 3,9 % |
 
-Martin porte 41 % de l'espérance en euros des comptes.
+William porte 41 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,18 +34,18 @@ Martin porte 41 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**30 %** de passer le palier avec ce plan · plafond 32 % en jouant tout (1 équipe)
+**27 %** de passer le palier avec ce plan · plafond 31 % en jouant tout (1 équipe)
 
-Équipe 1 · 30 % · résultat cette nuit
+Équipe 1 · 27 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Bam Adebayo ✨ | lun. 00:00 | 3,5 | 44,3 |
 | Donovan Mitchell | lun. 00:00 | 4 | 43,5 |
-| Cam Spencer ✨ | dim. 22:00 | 3 | 39,7 |
 | Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
-| Miles Bridges ✨ | dim. 22:00 | 2,5 | 36,0 |
-| | | **16** | **202,5** |
+| Nickeil Alexander-Walker ✨ | lun. 01:00 | 3 | 38,4 |
+| Darius Garland ✨ | lun. 04:00 | 2,5 | 35,4 |
+| | | **16** | **200,6** |
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -53,39 +53,39 @@ Martin porte 41 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 30 % |
-| 2 | 🟢 1 équipe | 51 % |
-| 3 | 🟢 1 équipe | 63 % |
-| 4 | 🟢 1 équipe | 74 % |
+| 1 | 🟢 1 équipe | 27 % |
+| 2 | 🔵 2 équipes | 46 % |
+| 3 | 🔵 2 équipes | 62 % |
+| 4 | 🟢 1 équipe | 72 % |
 
 </details>
 
-### 👥 Squad · dimanche 20 · 194 pts attendus
+### 👥 Squad · dimanche 20 · 192 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Bam Adebayo ✨ | lun. 00:00 | 3,5 | 44,3 |
 | Donovan Mitchell | lun. 00:00 | 4 | 43,5 |
-| Cam Spencer ✨ | dim. 22:00 | 3 | 39,7 |
 | Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
-| Miles Bridges ✨ | dim. 22:00 | 2,5 | 36,0 |
-| | | **16** | **193,6** |
+| Nickeil Alexander-Walker ✨ | lun. 01:00 | 3 | 38,4 |
+| Darius Garland ✨ | lun. 04:00 | 2,5 | 35,4 |
+| | | **16** | **191,8** |
 
-### 🎯 Défi +7 · Ryan Dunn
+### 🎯 Défi +7 · Kobe Sanders
 
-**44 %** de réussir · objectif **20 pts** (L10 12) · projeté 20,1 · dim. 22:00 @ Memphis Grizzlies
+**43 %** de réussir · objectif **20 pts** (L10 10) · projeté 19,7 · lun. 04:00 vs Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Miles Bridges | 33 | 32,7 | 43 % |
-| Kobe Sanders | 20 | 19,6 | 42 % |
-| Keaton Wagler | 23 | 22,1 | 40 % |
+| Keaton Wagler | 23 | 22,4 | 41 % |
+| Dylan Harper | 35 | 33,7 | 40 % |
+| Jock Landale | 23 | 21,2 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **29 💎**, 12 205 essences, **8,7 €** espérés · palier 5 : 7,4 %
+📈 D'ici la fin du set : **29 💎**, 12 324 essences, **7,3 €** espérés · palier 5 : 6,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -114,7 +114,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⏳ Le plan : rien de plus ce soir** · 1 vie gardée
 
-**49 %** de passer le palier avec ce plan · plafond 59 % en jouant tout (4 équipes)
+**48 %** de passer le palier avec ce plan · plafond 59 % en jouant tout (4 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 37 % à elles seules, comprises dans le plan.
 
@@ -124,39 +124,39 @@ Ensuite, si rien n'est passé : lundi 21 → Mitchell, Brunson, Ball, Morant, Ha
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 12 % |
-| 2 | 🔵 2 équipes | 26 % |
-| 3 | 🔵 2 équipes | 37 % |
-| 4 | 🔵 2 équipes | 42 % |
+| 1 | 🔵 1 équipe | 13 % |
+| 2 | 🔵 1 équipe | 25 % |
+| 3 | 🔵 2 équipes | 32 % |
+| 4 | 🔵 2 équipes | 41 % |
 
 </details>
 
-### 👥 Squad · dimanche 20 · 204 pts attendus
+### 👥 Squad · dimanche 20 · 201 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | lun. 00:00 | 4 | 52,2 |
-| Devin Booker ✨ | dim. 22:00 | 3,5 | 43,5 |
+| Donovan Mitchell ✨ | lun. 00:00 | 4 | 52,3 |
 | Bam Adebayo ✨ | lun. 00:00 | 3,5 | 42,3 |
-| Miles Bridges ✨ | dim. 22:00 | 2,5 | 37,6 |
+| Onyeka Okongwu ✨ | lun. 01:00 | 3 | 39,6 |
+| Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
 | Dylan Harper ✨ | lun. 01:00 | 2,5 | 37,0 |
-| | | **16** | **203,7** |
+| | | **16** | **200,8** |
 
-### 🎯 Défi +7 · Dejounte Murray
+### 🎯 Défi +7 · Kobe Sanders
 
-**45 %** de réussir · objectif **26 pts** (L10 19) · projeté 26,2 · dim. 22:00 @ Memphis Grizzlies
+**43 %** de réussir · objectif **20 pts** (L10 10) · projeté 19,7 · lun. 04:00 vs Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ryan Dunn | 20 | 20,1 | 44 % |
-| Miles Bridges | 33 | 32,7 | 43 % |
-| Kobe Sanders | 20 | 19,6 | 42 % |
+| Keaton Wagler | 23 | 22,4 | 41 % |
+| Dylan Harper | 35 | 33,7 | 40 % |
+| Jock Landale | 23 | 21,2 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 10 778 essences, **10,0 €** espérés · palier 5 : 9,0 %
+📈 D'ici la fin du set : **28 💎**, 11 499 essences, **6,6 €** espérés · palier 5 : 6,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -183,7 +183,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **80 %** de passer le palier avec ce plan · plafond 80 % en jouant tout (2 équipes)
 
-⏳ 1 équipe déjà en jeu gardée : 70 % à elles seules, comprises dans le plan.
+⏳ 1 équipe déjà en jeu gardée : 69 % à elles seules, comprises dans le plan.
 
 Ensuite, si rien n'est passé : lundi 21 → Wembanyama, Antetokounmpo, Suggs, Sabonis, Edwards (35 %).
 
@@ -191,23 +191,23 @@ Ensuite, si rien n'est passé : lundi 21 → Wembanyama, Antetokounmpo, Suggs, S
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 14 % |
-| 2 | 🔵 2 équipes | 22 % |
-| 3 | 🔵 2 équipes | 30 % |
-| 4 | 🔵 2 équipes | 35 % |
+| 1 | 🔵 1 équipe | 14 % |
+| 2 | 🔵 2 équipes | 21 % |
+| 3 | 🔵 2 équipes | 29 % |
+| 4 | 🔵 2 équipes | 36 % |
 
 </details>
 
-### 👥 Squad · dimanche 20 · 221 pts attendus
+### 👥 Squad · dimanche 20 · 215 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | lun. 01:00 | 5 | 78,1 |
 | Kel'el Ware ✨ | lun. 02:00 | 3,5 | 43,5 |
-| Cam Spencer ✨ | dim. 22:00 | 3 | 39,7 |
-| Miles Bridges ✨ | dim. 22:00 | 2,5 | 37,6 |
+| Keyonte George ✨ | lun. 00:00 | 3 | 37,5 |
+| Domantas Sabonis ✨ | lun. 00:00 | 2,5 | 34,9 |
 | Jared McCain ✨ | lun. 01:00 | 2 | 31,4 |
-| | | **16** | **220,6** |
+| | | **16** | **215,1** |
 
 ### 🎯 Défi +7 · Victor Wembanyama
 
@@ -217,13 +217,13 @@ Ensuite, si rien n'est passé : lundi 21 → Wembanyama, Antetokounmpo, Suggs, S
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Dejounte Murray | 26 | 26,2 | 45 % |
-| Ryan Dunn | 20 | 20,1 | 44 % |
-| Miles Bridges | 33 | 32,7 | 43 % |
+| Kobe Sanders | 20 | 19,7 | 43 % |
+| Keaton Wagler | 23 | 22,4 | 41 % |
+| Dylan Harper | 35 | 33,7 | 40 % |
 
 </details>
 
-📈 D'ici la fin du set : **26 💎**, 13 476 essences, **5,4 €** espérés · palier 5 : 5,0 %
+📈 D'ici la fin du set : **25 💎**, 13 914 essences, **3,9 €** espérés · palier 5 : 3,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
