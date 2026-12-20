@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 20 décembre à 18:26** · 17 soirs de match avant la fin du set
+Mis à jour **dimanche 20 décembre à 20:55** · 17 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 37 soirs résolus, 1 279 passages annoncés pour 1235 réels · correction appliquée (+0.02 écart-type)
+🎯 Fiabilité des chances : 38 soirs résolus, 1 301 passages annoncés pour 1256 réels · correction appliquée (+0.02 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 29 % | 🟢 1 équipe · 44 % | ⏳ garder · 80 % |
-| 👥 Squad | 193 pts | 202 pts | 217 pts |
+| 🔥 Hot Streak | 🟢 1 équipe · 29 % | 🟢 1 équipe · 45 % | ⏳ garder · 80 % |
+| 👥 Squad | 193 pts | 203 pts | 217 pts |
 | 🎯 Défi +7 | Sanders · 42 % | Sanders · 42 % | Wembanyama · 49 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -19,10 +19,10 @@ Mis à jour **dimanche 20 décembre à 18:26** · 17 soirs de match avant la fin
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P3 · 1 libre + 2 en jeu | 29 | 6,8 € | 6,2 % |
-| Martin | P4 · 2 libres + 2 en jeu | 27 | 8,4 € | 7,4 % |
+| Martin | P4 · 2 libres + 2 en jeu | 27 | 7,7 € | 7,4 % |
 | Marie | P4 · 1 libre + 1 en jeu | 26 | 5,1 € | 4,8 % |
 
-Martin porte 41 % de l'espérance en euros des comptes.
+Martin porte 39 % de l'espérance en euros des comptes.
 
 ---
 
@@ -114,46 +114,46 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**44 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (4 équipes)
+**45 %** de passer le palier avec ce plan · plafond 59 % en jouant tout (4 équipes)
 
 ⏳ 2 équipes déjà en jeu gardées : 37 % à elles seules, comprises dans le plan.
 
-Équipe 1 · 12 % · résultat cette nuit
+Équipe 1 · 13 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Giannis Antetokounmpo | lun. 00:00 | 5 | 54,5 |
-| Onyeka Okongwu ✨ | lun. 01:00 | 3 | 39,4 |
+| Onyeka Okongwu ✨ | lun. 01:00 | 3 | 39,6 |
 | Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
-| Collin Murray-Boyles ✨ | dim. 21:30 | 2,5 | 35,7 |
+| Collin Murray-Boyles ✨ | dim. 21:30 | 2,5 | 36,1 |
 | Miles Bridges ✨ | dim. 22:00 | 2,5 | 34,3 |
-| | | **16** | **202,9** |
+| | | **16** | **203,4** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 12 % |
-| 2 | 🔵 2 équipes | 20 % |
+| 2 | 🔵 2 équipes | 21 % |
 | 3 | 🔵 2 équipes | 30 % |
-| 4 | 🔵 2 équipes | 38 % |
+| 4 | 🔵 2 équipes | 39 % |
 
 </details>
 
-### 👥 Squad · dimanche 20 · 202 pts attendus
+### 👥 Squad · dimanche 20 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | lun. 00:00 | 4 | 52,3 |
+| Donovan Mitchell ✨ | lun. 00:00 | 4 | 52,2 |
 | Devin Booker ✨ | dim. 22:00 | 3,5 | 43,5 |
-| Onyeka Okongwu ✨ | lun. 01:00 | 3 | 39,4 |
+| Onyeka Okongwu ✨ | lun. 01:00 | 3 | 39,6 |
 | Evan Mobley ✨ | lun. 00:00 | 3 | 39,0 |
 | Dylan Harper ✨ | lun. 01:00 | 2,5 | 37,1 |
 | | | **16** | **202,5** |
 
 ### 🎯 Défi +7 · Kobe Sanders
 
-**42 %** de réussir · objectif **20 pts** (L10 10) · projeté 19,6 · lun. 04:00 vs Indiana Pacers
+**42 %** de réussir · objectif **20 pts** (L10 10) · projeté 19,5 · lun. 04:00 vs Indiana Pacers
 
 <details><summary>Autres candidats</summary>
 
@@ -161,11 +161,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | --: | --: | --: |
 | Keaton Wagler | 23 | 22,1 | 40 % |
 | Dylan Harper | 35 | 33,7 | 40 % |
-| Ja'Kobe Walter | 27 | 25,3 | 38 % |
+| Jock Landale | 23 | 21,1 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **27 💎**, 11 257 essences, **8,4 €** espérés · palier 5 : 7,4 %
+📈 D'ici la fin du set : **27 💎**, 11 035 essences, **7,7 €** espérés · palier 5 : 7,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
