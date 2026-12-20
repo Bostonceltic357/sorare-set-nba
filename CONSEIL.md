@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 20 décembre à 00:40** · 18 soirs de match avant la fin du set
+Mis à jour **dimanche 20 décembre à 00:58** · 18 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 37 soirs résolus, 1 279 passages annoncés pour 1235 réels · correction appliquée (+0.02 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **dimanche 20 décembre à 00:40** · 18 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 1 équipe · 20 % | 🟠 changer les équipes en jeu · 42 % | ⏳ garder · 38 % |
+| 🔥 Hot Streak | 🟢 1 équipe · 19 % | 🟠 changer les équipes en jeu · 42 % | ⏳ garder · 38 % |
 | 👥 Squad | 186 pts | 188 pts | 194 pts |
 | 🎯 Défi +7 | Sexton · 51 % | Sexton · 51 % | Sexton · 51 % |
 
@@ -18,11 +18,11 @@ Mis à jour **dimanche 20 décembre à 00:40** · 18 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 3 libres + 1 en jeu | 31 | 10,2 € | 8,5 % |
-| Martin | P4 · 2 libres + 2 en jeu | 28 | 9,4 € | 8,1 % |
-| Marie | P4 · 1 libre + 1 en jeu | 26 | 4,6 € | 4,6 % |
+| William | P3 · 3 libres + 1 en jeu | 31 | 9,4 € | 8,8 % |
+| Martin | P4 · 2 libres + 2 en jeu | 29 | 9,6 € | 8,6 % |
+| Marie | P4 · 1 libre + 1 en jeu | 27 | 5,7 € | 5,4 % |
 
-William porte 42 % de l'espérance en euros des comptes.
+Martin porte 39 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,7 +34,7 @@ William porte 42 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**20 %** de passer le palier avec ce plan · plafond 67 % en jouant tout (3 équipes)
+**19 %** de passer le palier avec ce plan · plafond 67 % en jouant tout (3 équipes)
 
 Équipe 1 · 20 % · résultat cette nuit
 
@@ -53,7 +53,7 @@ William porte 42 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 20 % |
+| 1 | 🟢 1 équipe | 19 % |
 | 2 | 🟢 1 équipe | 46 % |
 | 3 | 🟢 1 équipe | 63 % |
 | 4 | 🟢 1 équipe | 71 % |
@@ -85,7 +85,7 @@ William porte 42 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 8 443 essences, **10,2 €** espérés · palier 5 : 8,5 %
+📈 D'ici la fin du set : **31 💎**, 8 580 essences, **9,4 €** espérés · palier 5 : 8,8 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -160,7 +160,7 @@ Ensuite, si rien n'est passé : dimanche 20 → Antetokounmpo, Tatum, Mobley, Mu
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 11 358 essences, **9,4 €** espérés · palier 5 : 8,1 %
+📈 D'ici la fin du set : **29 💎**, 11 310 essences, **9,6 €** espérés · palier 5 : 8,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -225,7 +225,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **26 💎**, 13 090 essences, **4,6 €** espérés · palier 5 : 4,6 %
+📈 D'ici la fin du set : **27 💎**, 13 196 essences, **5,7 €** espérés · palier 5 : 5,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
