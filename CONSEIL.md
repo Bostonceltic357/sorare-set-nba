@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 22 décembre à 03:49** · 16 soirs de match avant la fin du set
+Mis à jour **mardi 22 décembre à 20:41** · 15 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 39 soirs résolus, 1 344 passages annoncés pour 1323 réels · correction appliquée (+0.04 écart-type)
+🎯 Fiabilité des chances : 39 soirs résolus, 1 351 passages annoncés pour 1331 réels · correction appliquée (+0.04 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟡 attendre | ⚪ tout est en jeu |
-| 👥 Squad | 180 pts | 185 pts | 177 pts |
-| 🎯 Défi +7 | Wagler · 48 % | Wagler · 48 % | Wagler · 48 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 4 équipes · 99 % |
+| 👥 Squad | 179 pts | 181 pts | 185 pts |
+| 🎯 Défi +7 | Williams · 38 % | Williams · 38 % | Williams · 38 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,48 +18,63 @@ Mis à jour **mardi 22 décembre à 03:49** · 16 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 0 libre + 1 en jeu | 28 | 7,4 € | 6,4 % |
-| Martin | P5 · 3 libres + 1 en jeu | 13 | 16,8 € | 14 % |
-| Marie | P4 · 0 libre + 1 en jeu | 31 | 23,4 € | 19 % |
+| William | P4 · 4 libres | 25 | 11,4 € | 10 % |
+| Martin | P5 · 3 libres + 1 en jeu | 12 | 17,8 € | 14 % |
+| Marie | P1 · 4 libres | 32 | 20,9 € | 17 % |
 
-Marie porte 49 % de l'espérance en euros des comptes.
+Marie porte 42 % de l'espérance en euros des comptes.
 
 ---
 
 ## 👤 William
 
-### 🔥 Hot Streak · palier 3 (210 pts)
+### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
+❤️ 4 vies libres
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-### 👥 Squad · lundi 21 · 180 pts attendus
+**27 %** de passer le palier avec ce plan · plafond 54 % en jouant tout (4 équipes)
+
+Ensuite, si rien n'est passé : mercredi 23 → Davis, Adebayo, Ball, Mobley, Vučević (21 %) ; mercredi 23 → Murray, Maxey, Markkanen, Brown, Giddey (12 %).
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🟡 attendre | 18 % |
+| 2 | 🟡 attendre | 36 % |
+| 3 | 🟡 attendre | 48 % |
+| 4 | 🟡 attendre | 53 % |
+
+</details>
+
+### 👥 Squad · mardi 22 · 179 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray ✨ | mar. 04:30 | 4 | 49,6 |
-| Austin Reaves | mar. 04:00 | 4 | 39,4 |
-| Walker Kessler | mar. 04:00 | 3,5 | 36,1 |
-| Brandon Ingram ✨ | mar. 04:30 | 3 | 35,3 |
-| Keaton Wagler | mar. 04:30 | 1,5 | 26,7 |
-| | | **16** | **179,7** |
+| Anthony Davis ✨ | mer. 01:00 | 5 | 55,1 |
+| Ausar Thompson ✨ | mer. 02:00 | 3,5 | 37,2 |
+| RJ Barrett | mer. 01:00 | 3 | 34,2 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 32,3 |
+| Kenrich Williams ✨ | mer. 02:00 | 2 | 27,4 |
+| | | **16** | **179,4** |
 
-### 🎯 Défi +7 · Keaton Wagler
+### 🎯 Défi +7 · Kenrich Williams
 
-**48 %** de réussir · objectif **26 pts** (L10 19) · projeté 26,7 · mar. 04:30 vs Denver Nuggets
+**38 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,1 · mer. 02:00 vs Detroit Pistons
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baba Miller | 20 | 17,7 | 36 % |
-| Brook Lopez | 31 | 27,8 | 35 % |
-| Max Strus | 25 | 22,4 | 35 % |
+| Allen Graves | 24 | 21,0 | 36 % |
+| Duncan Robinson | 29 | 26,1 | 32 % |
+| Zaccharie Risacher | 27 | 23,7 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 12 121 essences, **7,4 €** espérés · palier 5 : 6,4 %
+📈 D'ici la fin du set : **25 💎**, 5 555 essences, **11,4 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -88,7 +103,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 3 vies gardées
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 9,8 % en jouant tout (3 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 12 % en jouant tout (3 équipes)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -96,39 +111,39 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 3,5 % |
-| 2 | 🔵 1 équipe | 5,3 % |
-| 3 | 🟡 attendre | 9,8 % |
-| 4 | 🟡 attendre | 6,9 % |
+| 1 | 🟡 attendre | 4,0 % |
+| 2 | 🟡 attendre | 8,4 % |
+| 3 | 🟡 attendre | 12 % |
+| 4 | 🟡 attendre | 8,4 % |
 
 </details>
 
-### 👥 Squad · lundi 21 · 185 pts attendus
+### 👥 Squad · mardi 22 · 181 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | mar. 04:30 | 4,5 | 49,4 |
-| Jamal Murray | mar. 04:30 | 4 | 45,1 |
-| Brandon Ingram ✨ | mar. 04:30 | 3 | 35,3 |
-| Pascal Siakam | mar. 04:00 | 3 | 35,0 |
-| Keaton Wagler ✨ | mar. 04:30 | 1,5 | 28,0 |
-| | | **16** | **185,3** |
+| Anthony Davis ✨ | mer. 01:00 | 5 | 55,1 |
+| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 46,9 |
+| Collin Murray-Boyles ✨ | mer. 01:00 | 3 | 35,9 |
+| Alex Sarr ✨ | mer. 01:00 | 2 | 28,0 |
+| Bennett Stirtz ✨ | mer. 02:00 | 1,5 | 22,8 |
+| | | **16** | **180,7** |
 
-### 🎯 Défi +7 · Keaton Wagler
+### 🎯 Défi +7 · Kenrich Williams
 
-**48 %** de réussir · objectif **26 pts** (L10 19) · projeté 26,7 · mar. 04:30 vs Denver Nuggets
+**38 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,1 · mer. 02:00 vs Detroit Pistons
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baba Miller | 20 | 17,7 | 36 % |
-| Nikola Jokić | 53 | 49,4 | 36 % |
-| Brook Lopez | 31 | 27,8 | 35 % |
+| Allen Graves | 24 | 21,0 | 36 % |
+| Duncan Robinson | 29 | 26,1 | 32 % |
+| Zaccharie Risacher | 27 | 23,7 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **13 💎**, 6 763 essences, **16,8 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **12 💎**, 6 517 essences, **17,8 €** espérés · palier 5 : 14 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -147,38 +162,95 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ## 👤 Marie
 
-### 🔥 Hot Streak · palier 4 (230 pts)
+### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
+❤️ 4 vies libres
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**🟢 Le plan : 4 équipes ce soir**
 
-### 👥 Squad · lundi 21 · 177 pts attendus
+**99 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+
+Équipe 1 · 90 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray | mar. 04:30 | 4 | 45,1 |
-| Austin Reaves | mar. 04:00 | 4 | 39,4 |
-| Walker Kessler | mar. 04:00 | 3,5 | 36,1 |
-| Pascal Siakam | mar. 04:00 | 3 | 35,0 |
-| Keaton Wagler ✨ | mar. 04:30 | 1,5 | 28,0 |
-| | | **16** | **176,6** |
+| Cooper Flagg ✨ | mer. 04:30 | 5 | 57,6 |
+| Ausar Thompson ✨ | mer. 02:00 | 3,5 | 39,0 |
+| RJ Barrett ✨ | mer. 01:00 | 3 | 37,7 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 30,8 |
+| Duncan Robinson | mer. 02:00 | 2 | 26,1 |
+| | | **16** | **191,2** |
 
-### 🎯 Défi +7 · Keaton Wagler
+Équipe 2 · 81 % · résultat cette nuit
 
-**48 %** de réussir · objectif **26 pts** (L10 19) · projeté 26,7 · mar. 04:30 vs Denver Nuggets
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 46,9 |
+| Immanuel Quickley ✨ | mer. 01:00 | 3,5 | 38,3 |
+| Aday Mara ✨ | mer. 02:00 | 3 | 34,2 |
+| AJ Dybantsa ✨ | mer. 01:00 | 3 | 32,6 |
+| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 27,2 |
+| | | **16** | **179,1** |
+
+Équipe 3 · 32 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Daniel Gafford | mer. 04:30 | 3 | 30,3 |
+| Brandin Podziemski | mer. 04:30 | 3 | 30,1 |
+| Daniss Jenkins ✨ | mer. 02:00 | 2,5 | 29,1 |
+| Isaiah Joe | mer. 02:00 | 3 | 28,0 |
+| Alex Sarr ✨ | mer. 01:00 | 2 | 26,7 |
+| | | **13,5** | **144,1** |
+
+Équipe 4 · 55 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Yaxel Lendeborg | mer. 04:30 | 3 | 33,9 |
+| Trae Young | mer. 01:00 | 3,5 | 33,4 |
+| Kyshawn George | mer. 01:00 | 3 | 32,0 |
+| Collin Murray-Boyles ✨ | mer. 01:00 | 3 | 31,4 |
+| Jared McCain ✨ | mer. 02:00 | 2,5 | 30,8 |
+| | | **15** | **161,5** |
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🟢 1 équipe | 90 % |
+| 2 | 🟢 2 équipes | 98 % |
+| 3 | 🟢 2 équipes | 100 % |
+| 4 | 🟢 3 équipes | 100 % |
+
+</details>
+
+### 👥 Squad · mardi 22 · 185 pts attendus
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Cooper Flagg ✨ | mer. 04:30 | 5 | 57,6 |
+| Ausar Thompson ✨ | mer. 02:00 | 3,5 | 39,0 |
+| RJ Barrett ✨ | mer. 01:00 | 3 | 37,7 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 30,8 |
+| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 27,2 |
+| | | **16** | **185,2** |
+
+### 🎯 Défi +7 · Kenrich Williams
+
+**38 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,1 · mer. 02:00 vs Detroit Pistons
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Baba Miller | 20 | 17,7 | 36 % |
-| Brook Lopez | 31 | 27,8 | 35 % |
-| Max Strus | 25 | 22,4 | 35 % |
+| Allen Graves | 24 | 21,0 | 36 % |
+| Duncan Robinson | 29 | 26,1 | 32 % |
+| Zaccharie Risacher | 27 | 23,7 | 32 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 9 540 essences, **23,4 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **32 💎**, 10 974 essences, **20,9 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -195,4 +267,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,3 % par jour et par joueur (mesuré sur 4716 cas (327 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 4819 cas (338 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
