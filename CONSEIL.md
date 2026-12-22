@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 22 décembre à 00:55** · 16 soirs de match avant la fin du set
+Mis à jour **mardi 22 décembre à 01:57** · 16 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 39 soirs résolus, 1 344 passages annoncés pour 1323 réels · correction appliquée (+0.03 écart-type)
+🎯 Fiabilité des chances : 39 soirs résolus, 1 344 passages annoncés pour 1323 réels · correction appliquée (+0.04 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🔵 1 équipe · 5,9 % | ⚪ tout est en jeu |
-| 👥 Squad | 199 pts | 208 pts | 200 pts |
-| 🎯 Défi +7 | Bryant · 57 % | Wagler · 61 % | Bryant · 57 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟡 attendre | ⚪ tout est en jeu |
+| 👥 Squad | 202 pts | 204 pts | 197 pts |
+| 🎯 Défi +7 | Bryant · 59 % | Bryant · 59 % | Bryant · 59 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 22 décembre à 00:55** · 16 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P3 · 0 libre + 2 en jeu | 31 | 9,1 € | 8,7 % |
-| Martin | P5 · 3 libres + 1 en jeu | 23 | 29,2 € | 22 % |
-| Marie | P4 · 0 libre + 1 en jeu | 33 | 28,7 € | 21 % |
+| William | P3 · 0 libre + 2 en jeu | 31 | 7,0 € | 7,0 % |
+| Martin | P5 · 3 libres + 1 en jeu | 14 | 20,7 € | 16 % |
+| Marie | P4 · 0 libre + 1 en jeu | 32 | 27,6 € | 19 % |
 
-Martin porte 44 % de l'espérance en euros des comptes.
+Marie porte 50 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,32 +34,32 @@ Martin porte 44 % de l'espérance en euros des comptes.
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · lundi 21 · 199 pts attendus
+### 👥 Squad · lundi 21 · 202 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
+| Jamal Murray ✨ | mar. 04:30 | 4 | 49,6 |
 | Stephon Castle | mar. 02:00 | 4 | 47,3 |
-| Deni Avdija ✨ | mar. 01:30 | 4 | 45,2 |
-| Bam Adebayo ✨ | mar. 01:30 | 3,5 | 45,1 |
+| LaMelo Ball ✨ | mar. 02:00 | 3,5 | 42,2 |
 | Dylan Harper | mar. 02:00 | 2,5 | 38,2 |
 | Julian Champagnie ✨ | mar. 02:00 | 2 | 31,5 |
-| | | **16** | **199,5** |
+| | | **16** | **201,6** |
 
 ### 🎯 Défi +7 · Carter Bryant
 
-**57 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,8 · mar. 02:00 vs Milwaukee Bucks
+**59 %** de réussir · objectif **23 pts** (L10 16) · projeté 26,0 · mar. 02:00 vs Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Dylan Harper | 35 | 38,2 | 56 % |
-| Luke Kornet | 20 | 22,5 | 56 % |
-| Julian Champagnie | 29 | 30,0 | 49 % |
+| Luke Kornet | 20 | 22,0 | 53 % |
+| Keaton Wagler | 26 | 26,7 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **31 💎**, 10 518 essences, **9,1 €** espérés · palier 5 : 8,7 %
+📈 D'ici la fin du set : **31 💎**, 10 388 essences, **7,0 €** espérés · palier 5 : 7,0 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -86,22 +86,9 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🟡 Le plan : rien de plus ce soir** · 3 vies gardées
 
-**5,9 %** de passer le palier avec ce plan · plafond 17 % en jouant tout (3 équipes)
-
-Équipe 1 · 6,4 % · résultat mardi 22
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Anthony Davis ✨ | mer. 01:00 | 5 | 56,0 |
-| Bam Adebayo ✨ | mar. 01:30 | 3,5 | 43,2 |
-| Dylan Harper ✨ | mar. 02:00 | 2,5 | 42,0 |
-| Collin Murray-Boyles ✨ | mer. 01:00 | 2,5 | 37,5 |
-| Ja Morant ✨ | mar. 01:30 | 2,5 | 37,4 |
-| | | **16** | **216,2** |
-
-⚡ Option rapide, tout résolu cette nuit : 7,6 % avec 3 équipes.
+**< 0,1 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (3 équipes)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -109,39 +96,39 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 5,9 % |
-| 2 | 🔵 1 équipe | 12 % |
-| 3 | 🔵 1 équipe | 16 % |
-| 4 | 🔵 1 équipe | 20 % |
+| 1 | 🔵 1 équipe | 4,1 % |
+| 2 | 🔵 1 équipe | 5,8 % |
+| 3 | 🔵 1 équipe | 11 % |
+| 4 | 🔵 1 équipe | 7,8 % |
 
 </details>
 
-### 👥 Squad · lundi 21 · 208 pts attendus
+### 👥 Squad · lundi 21 · 204 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | mar. 01:30 | 5 | 55,6 |
+| Nikola Jokić | mar. 04:30 | 4,5 | 49,4 |
+| Stephon Castle | mar. 02:00 | 4 | 47,3 |
 | LaMelo Ball ✨ | mar. 02:00 | 3,5 | 44,2 |
 | Dylan Harper ✨ | mar. 02:00 | 2,5 | 42,0 |
-| Ja Morant ✨ | mar. 01:30 | 2,5 | 37,4 |
-| Miles Bridges ✨ | mar. 02:00 | 2,5 | 37,1 |
-| | | **16** | **208,5** |
+| Keaton Wagler ✨ | mar. 04:30 | 1,5 | 28,0 |
+| | | **16** | **203,8** |
 
-### 🎯 Défi +7 · Keaton Wagler
+### 🎯 Défi +7 · Carter Bryant
 
-**61 %** de réussir · objectif **23 pts** (L10 16) · projeté 26,7 · mar. 04:30 vs Denver Nuggets
+**59 %** de réussir · objectif **23 pts** (L10 16) · projeté 26,0 · mar. 02:00 vs Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Carter Bryant | 23 | 26,0 | 59 % |
 | Dylan Harper | 35 | 38,2 | 56 % |
 | Luke Kornet | 20 | 22,0 | 53 % |
+| Keaton Wagler | 26 | 26,7 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **23 💎**, 8 520 essences, **29,2 €** espérés · palier 5 : 22 %
+📈 D'ici la fin du set : **14 💎**, 7 101 essences, **20,7 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -166,32 +153,32 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · lundi 21 · 200 pts attendus
+### 👥 Squad · lundi 21 · 197 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | mar. 01:30 | 5 | 55,5 |
 | Stephon Castle | mar. 02:00 | 4 | 47,3 |
+| Jamal Murray | mar. 04:30 | 4 | 45,1 |
+| Kel'el Ware ✨ | mar. 02:00 | 3,5 | 42,0 |
 | Dylan Harper | mar. 02:00 | 2,5 | 38,2 |
-| Jalen Suggs ✨ | mar. 01:00 | 2,5 | 35,0 |
 | Julian Champagnie ✨ | mar. 02:00 | 2 | 31,5 |
-| | | **16** | **200,1** |
+| | | **16** | **196,6** |
 
 ### 🎯 Défi +7 · Carter Bryant
 
-**57 %** de réussir · objectif **23 pts** (L10 16) · projeté 25,8 · mar. 02:00 vs Milwaukee Bucks
+**59 %** de réussir · objectif **23 pts** (L10 16) · projeté 26,0 · mar. 02:00 vs Milwaukee Bucks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Dylan Harper | 35 | 38,2 | 56 % |
-| Luke Kornet | 20 | 22,5 | 56 % |
-| Julian Champagnie | 29 | 30,0 | 49 % |
+| Luke Kornet | 20 | 22,0 | 53 % |
+| Keaton Wagler | 26 | 26,7 | 48 % |
 
 </details>
 
-📈 D'ici la fin du set : **33 💎**, 9 677 essences, **28,7 €** espérés · palier 5 : 21 %
+📈 D'ici la fin du set : **32 💎**, 9 032 essences, **27,6 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
