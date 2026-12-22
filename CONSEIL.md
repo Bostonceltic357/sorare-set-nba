@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 23 décembre à 00:25** · 15 soirs de match avant la fin du set
+Mis à jour **mercredi 23 décembre à 00:36** · 15 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 40 soirs résolus, 1 398 passages annoncés pour 1386 réels · correction appliquée (+0.04 écart-type)
 
@@ -9,8 +9,8 @@ Mis à jour **mercredi 23 décembre à 00:25** · 15 soirs de match avant la fin
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 4 équipes · 100 % |
-| 👥 Squad | 179 pts | 181 pts | 189 pts |
-| 🎯 Défi +7 | Williams · 38 % | Williams · 38 % | Williams · 39 % |
+| 👥 Squad | 187 pts | 187 pts | 189 pts |
+| 🎯 Défi +7 | Williams · 39 % | Williams · 39 % | Williams · 39 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 23 décembre à 00:25** · 15 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 4 libres | 25 | 11,4 € | 10 % |
-| Martin | P5 · 3 libres + 1 en jeu | 12 | 17,8 € | 14 % |
+| William | P4 · 4 libres | 30 | 13,2 € | 11 % |
+| Martin | P5 · 3 libres + 1 en jeu | 15 | 19,1 € | 16 % |
 | Marie | P1 · 4 libres | 34 | 28,3 € | 21 % |
 
-Marie porte 49 % de l'espérance en euros des comptes.
+Marie porte 47 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,47 +34,47 @@ Marie porte 49 % de l'espérance en euros des comptes.
 
 **🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**27 %** de passer le palier avec ce plan · plafond 54 % en jouant tout (4 équipes)
+**31 %** de passer le palier avec ce plan · plafond 56 % en jouant tout (4 équipes)
 
-Ensuite, si rien n'est passé : mercredi 23 → Davis, Adebayo, Ball, Mobley, Vučević (21 %) ; mercredi 23 → Murray, Maxey, Markkanen, Brown, Giddey (12 %).
+Ensuite, si rien n'est passé : mercredi 23 → Davis, Ball, Maxey, Lendeborg, Vučević (22 %) ; mercredi 23 → Avdija, Adebayo, Brown, Giddey, Mobley (16 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 18 % |
-| 2 | 🟡 attendre | 36 % |
-| 3 | 🟡 attendre | 48 % |
-| 4 | 🟡 attendre | 53 % |
+| 1 | 🟡 attendre | 19 % |
+| 2 | 🟡 attendre | 37 % |
+| 3 | 🟡 attendre | 49 % |
+| 4 | 🟡 attendre | 56 % |
 
 </details>
 
-### 👥 Squad · mardi 22 · 179 pts attendus
+### 👥 Squad · mardi 22 · 187 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mer. 01:00 | 5 | 55,1 |
-| Ausar Thompson ✨ | mer. 02:00 | 3,5 | 37,2 |
+| Yaxel Lendeborg | mer. 04:30 | 3 | 38,9 |
+| Brandin Podziemski ✨ | mer. 04:30 | 3 | 37,9 |
 | RJ Barrett | mer. 01:00 | 3 | 34,2 |
-| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 32,3 |
-| Kenrich Williams ✨ | mer. 02:00 | 2 | 27,4 |
-| | | **16** | **179,4** |
+| Kenrich Williams ✨ | mer. 02:00 | 2 | 27,8 |
+| | | **16** | **187,0** |
 
 ### 🎯 Défi +7 · Kenrich Williams
 
-**38 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,1 · mer. 02:00 vs Detroit Pistons
+**39 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,5 · mer. 02:00 vs Detroit Pistons
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Allen Graves | 24 | 21,0 | 36 % |
-| Duncan Robinson | 29 | 26,1 | 32 % |
-| Zaccharie Risacher | 27 | 23,7 | 32 % |
+| Yaxel Lendeborg | 41 | 38,9 | 39 % |
+| Allen Graves | 24 | 21,3 | 37 % |
+| Will Riley | 20 | 17,1 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **25 💎**, 5 555 essences, **11,4 €** espérés · palier 5 : 10 %
+📈 D'ici la fin du set : **30 💎**, 9 064 essences, **13,2 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -101,9 +101,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 3 vies gardées
+**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 12 % en jouant tout (3 équipes)
+**4,4 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (3 équipes)
+
+Ensuite, si rien n'est passé : mercredi 23 → Davis, Ball, Harper, Giddey, Mobley (5,8 %).
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -111,39 +113,39 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 4,0 % |
-| 2 | 🟡 attendre | 8,4 % |
-| 3 | 🟡 attendre | 12 % |
-| 4 | 🟡 attendre | 8,4 % |
+| 1 | 🟡 attendre | 4,4 % |
+| 2 | 🟡 attendre | 6,7 % |
+| 3 | 🟡 attendre | 11 % |
+| 4 | 🟡 attendre | 8,5 % |
 
 </details>
 
-### 👥 Squad · mardi 22 · 181 pts attendus
+### 👥 Squad · mardi 22 · 187 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Anthony Davis ✨ | mer. 01:00 | 5 | 55,1 |
-| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 46,9 |
-| Collin Murray-Boyles ✨ | mer. 01:00 | 3 | 35,9 |
-| Alex Sarr ✨ | mer. 01:00 | 2 | 28,0 |
-| Bennett Stirtz ✨ | mer. 02:00 | 1,5 | 22,8 |
-| | | **16** | **180,7** |
+| Immanuel Quickley ✨ | mer. 01:00 | 3,5 | 39,1 |
+| Yaxel Lendeborg | mer. 04:30 | 3 | 38,9 |
+| Collin Murray-Boyles ✨ | mer. 01:00 | 3 | 38,5 |
+| Bennett Stirtz ✨ | mer. 02:00 | 1,5 | 23,3 |
+| | | **16** | **187,1** |
 
 ### 🎯 Défi +7 · Kenrich Williams
 
-**38 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,1 · mer. 02:00 vs Detroit Pistons
+**39 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,5 · mer. 02:00 vs Detroit Pistons
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Allen Graves | 24 | 21,0 | 36 % |
-| Duncan Robinson | 29 | 26,1 | 32 % |
-| Zaccharie Risacher | 27 | 23,7 | 32 % |
+| Yaxel Lendeborg | 41 | 38,9 | 39 % |
+| Allen Graves | 24 | 21,3 | 37 % |
+| Will Riley | 20 | 17,1 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **12 💎**, 6 517 essences, **17,8 €** espérés · palier 5 : 14 %
+📈 D'ici la fin du set : **15 💎**, 6 973 essences, **19,1 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
