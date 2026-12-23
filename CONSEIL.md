@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 23 décembre à 19:35** · 14 soirs de match avant la fin du set
+Mis à jour **mercredi 23 décembre à 21:51** · 14 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 40 soirs résolus, 1 400 passages annoncés pour 1390 réels · correction appliquée (+0.04 écart-type)
+🎯 Fiabilité des chances : 41 soirs résolus, 1 415 passages annoncés pour 1416 réels · correction appliquée (+0.05 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 2 équipes · 30 % | 🟢 1 équipe · 4,3 % | 🟢 4 équipes · 100 % |
-| 👥 Squad | 200 pts | 208 pts | 212 pts |
+| 🔥 Hot Streak | 🟢 2 équipes · 31 % | 🟢 1 équipe · 4,8 % | ⚪ tout est en jeu |
+| 👥 Squad | 201 pts | 208 pts | 213 pts |
 | 🎯 Défi +7 | Miller · 54 % | Miller · 54 % | Miller · 54 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,9 +18,9 @@ Mis à jour **mercredi 23 décembre à 19:35** · 14 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 3 libres + 1 en jeu | 26 | 10,1 € | 8,7 % |
-| Martin | P5 · 3 libres + 1 en jeu | 9 | 16,3 € | 15 % |
-| Marie | P1 · 4 libres | 33 | 22,6 € | 20 % |
+| William | P4 · 3 libres + 1 en jeu | 28 | 10,8 € | 9,5 % |
+| Martin | P5 · 3 libres + 1 en jeu | 10 | 21,0 € | 16 % |
+| Marie | P1 · 0 libre + 4 en jeu | 33 | 26,8 € | 22 % |
 
 Marie porte 46 % de l'espérance en euros des comptes.
 
@@ -34,27 +34,27 @@ Marie porte 46 % de l'espérance en euros des comptes.
 
 **🟢 Le plan : 2 équipes ce soir · 1 vie gardée**
 
-**30 %** de passer le palier avec ce plan · plafond 43 % en jouant tout (3 équipes)
+**31 %** de passer le palier avec ce plan · plafond 43 % en jouant tout (3 équipes)
 
-Équipe 1 · 19 % · résultat cette nuit
+Équipe 1 · 20 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 48,0 |
-| Bam Adebayo ✨ | jeu. 01:30 | 4 | 46,6 |
-| Tyrese Maxey ✨ | jeu. 01:30 | 3,5 | 43,3 |
+| LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 47,9 |
+| Bam Adebayo ✨ | jeu. 01:30 | 4 | 46,5 |
+| Tyrese Maxey ✨ | jeu. 01:30 | 3,5 | 43,4 |
 | Josh Giddey | jeu. 01:30 | 2,5 | 35,4 |
-| Evan Mobley ✨ | jeu. 01:00 | 2,5 | 35,1 |
-| | | **16** | **208,3** |
+| Evan Mobley ✨ | jeu. 01:00 | 2,5 | 35,0 |
+| | | **16** | **208,2** |
 
 Équipe 2 · 14 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Deni Avdija ✨ | jeu. 01:30 | 4 | 46,4 |
-| Karl-Anthony Towns | jeu. 01:30 | 4 | 46,2 |
+| Deni Avdija ✨ | jeu. 01:30 | 4 | 46,3 |
+| Karl-Anthony Towns | jeu. 01:30 | 4 | 46,1 |
 | Jamal Murray ✨ | jeu. 04:00 | 4 | 45,5 |
-| Jaylen Brown ✨ | jeu. 01:30 | 3 | 38,4 |
+| Jaylen Brown ✨ | jeu. 01:30 | 3 | 38,5 |
 | Nikola Vučević ✨ | jeu. 01:00 | 1 | 23,9 |
 | | | **16** | **200,4** |
 
@@ -64,39 +64,39 @@ Marie porte 46 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 19 % |
-| 2 | 🟢 2 équipes | 30 % |
+| 1 | 🟢 1 équipe | 20 % |
+| 2 | 🟢 2 équipes | 31 % |
 | 3 | 🟢 2 équipes | 43 % |
-| 4 | 🟢 2 équipes | 50 % |
+| 4 | 🟢 2 équipes | 51 % |
 
 </details>
 
-### 👥 Squad · mercredi 23 · 200 pts attendus
+### 👥 Squad · mercredi 23 · 201 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 48,0 |
-| Karl-Anthony Towns | jeu. 01:30 | 4 | 46,2 |
-| Tyrese Maxey ✨ | jeu. 01:30 | 3,5 | 43,3 |
+| LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 47,9 |
+| Karl-Anthony Towns | jeu. 01:30 | 4 | 46,1 |
+| Tyrese Maxey ✨ | jeu. 01:30 | 3,5 | 43,4 |
 | Josh Giddey | jeu. 01:30 | 2,5 | 35,4 |
 | Darius Garland ✨ | jeu. 04:30 | 2,5 | 35,3 |
-| | | **16** | **200,5** |
+| | | **16** | **201,1** |
 
 ### 🎯 Défi +7 · Baba Miller
 
-**54 %** de réussir · objectif **20 pts** (L10 12) · projeté 22,1 · jeu. 04:30 vs Golden State Warriors
+**54 %** de réussir · objectif **20 pts** (L10 12) · projeté 22,2 · jeu. 04:30 vs Golden State Warriors
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nikola Vučević | 21 | 20,8 | 44 % |
+| Kenrich Williams | 28 | 28,0 | 45 % |
+| Nikola Vučević | 21 | 20,8 | 45 % |
 | Josh Giddey | 36 | 35,4 | 44 % |
-| LaMelo Ball | 45 | 43,6 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **26 💎**, 7 341 essences, **10,1 €** espérés · palier 5 : 8,7 %
+📈 D'ici la fin du set : **28 💎**, 7 197 essences, **10,8 €** espérés · palier 5 : 9,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -125,18 +125,18 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**4,3 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (3 équipes)
+**4,8 %** de passer le palier avec ce plan · plafond 12 % en jouant tout (3 équipes)
 
-Équipe 1 · 4,6 % · résultat cette nuit
+Équipe 1 · 5,0 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | jeu. 01:30 | 5 | 56,6 |
-| LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 50,2 |
+| LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 50,1 |
+| Donovan Mitchell ✨ | jeu. 01:00 | 4 | 49,1 |
+| Aday Mara ✨ | jeu. 02:00 | 3 | 38,8 |
+| Collin Murray-Boyles ✨ | jeu. 02:00 | 3 | 38,4 |
 | Josh Giddey | jeu. 01:30 | 2,5 | 35,4 |
-| Dylan Harper ✨ | jeu. 01:30 | 2,5 | 35,3 |
-| Evan Mobley ✨ | jeu. 01:00 | 2,5 | 35,1 |
-| | | **16** | **212,6** |
+| | | **16** | **211,8** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -144,10 +144,10 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 4,3 % |
-| 2 | 🟢 2 équipes | 6,1 % |
-| 3 | 🟢 1 équipe | 4,3 % |
-| 4 | 🟢 1 équipe | 7,9 % |
+| 1 | 🟢 1 équipe | 4,8 % |
+| 2 | 🟢 1 équipe | 7,2 % |
+| 3 | 🟢 1 équipe | 4,8 % |
+| 4 | 🟢 1 équipe | 8,6 % |
 
 </details>
 
@@ -155,28 +155,28 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo | jeu. 01:30 | 5 | 56,6 |
-| LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 50,2 |
-| Donovan Mitchell ✨ | jeu. 01:00 | 4 | 49,3 |
+| Giannis Antetokounmpo | jeu. 01:30 | 5 | 56,5 |
+| LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 50,1 |
+| Donovan Mitchell ✨ | jeu. 01:00 | 4 | 49,1 |
 | Dylan Harper ✨ | jeu. 01:30 | 2,5 | 35,3 |
-| Baba Miller ✨ | jeu. 04:30 | 1 | 23,2 |
-| | | **16** | **207,6** |
+| Baba Miller ✨ | jeu. 04:30 | 1 | 23,3 |
+| | | **16** | **207,8** |
 
 ### 🎯 Défi +7 · Baba Miller
 
-**54 %** de réussir · objectif **20 pts** (L10 12) · projeté 22,1 · jeu. 04:30 vs Golden State Warriors
+**54 %** de réussir · objectif **20 pts** (L10 12) · projeté 22,2 · jeu. 04:30 vs Golden State Warriors
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nikola Vučević | 21 | 20,8 | 44 % |
+| Kenrich Williams | 28 | 28,0 | 45 % |
+| Nikola Vučević | 21 | 20,8 | 45 % |
 | Josh Giddey | 36 | 35,4 | 44 % |
-| Dejounte Murray | 24 | 22,6 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **9 💎**, 5 162 essences, **16,3 €** espérés · palier 5 : 15 %
+📈 D'ici la fin du set : **10 💎**, 5 219 essences, **21,0 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -197,93 +197,36 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 4 vies libres
+❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
 
-**🟢 Le plan : 4 équipes ce soir**
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
-**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
-
-Équipe 1 · 97 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Victor Wembanyama | jeu. 01:30 | 5 | 67,7 |
-| Giannis Antetokounmpo | jeu. 01:30 | 5 | 56,6 |
-| LaMelo Ball | jeu. 02:00 | 3,5 | 43,6 |
-| Pelle Larsson ✨ | jeu. 01:30 | 1,5 | 23,0 |
-| Baba Miller | jeu. 04:30 | 1 | 22,1 |
-| | | **16** | **213,1** |
-
-Équipe 2 · 89 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 48,7 |
-| Ausar Thompson ✨ | jeu. 01:00 | 3,5 | 40,1 |
-| Pascal Siakam | jeu. 03:00 | 3 | 35,7 |
-| Davion Mitchell ✨ | jeu. 01:30 | 3 | 35,4 |
-| Zaccharie Risacher ✨ | jeu. 04:00 | 2 | 29,2 |
-| | | **16** | **189,0** |
-
-Équipe 3 · 92 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | jeu. 04:00 | 5 | 59,4 |
-| Josh Giddey ✨ | jeu. 01:30 | 2,5 | 37,1 |
-| Cam Spencer ✨ | jeu. 02:00 | 3 | 36,9 |
-| Desmond Bane ✨ | jeu. 01:00 | 3 | 36,0 |
-| Matas Buzelis ✨ | jeu. 01:30 | 2,5 | 33,5 |
-| | | **16** | **202,9** |
-
-Équipe 4 · 82 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Devin Booker | jeu. 03:00 | 4 | 42,2 |
-| VJ Edgecombe ✨ | jeu. 01:30 | 3 | 34,8 |
-| RJ Barrett ✨ | jeu. 02:00 | 3 | 34,3 |
-| AJ Dybantsa ✨ | jeu. 01:00 | 3 | 34,1 |
-| Fred VanVleet ✨ | jeu. 01:30 | 3 | 34,0 |
-| | | **16** | **179,4** |
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 97 % |
-| 2 | 🟢 2 équipes | 100 % |
-| 3 | 🟢 3 équipes | 100 % |
-| 4 | 🟢 4 équipes | 100 % |
-
-</details>
-
-### 👥 Squad · mercredi 23 · 212 pts attendus
+### 👥 Squad · mercredi 23 · 213 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama | jeu. 01:30 | 5 | 67,7 |
 | Cooper Flagg ✨ | jeu. 04:00 | 5 | 59,4 |
 | Josh Giddey ✨ | jeu. 01:30 | 2,5 | 37,1 |
-| Matas Buzelis ✨ | jeu. 01:30 | 2,5 | 33,5 |
-| Baba Miller | jeu. 04:30 | 1 | 22,1 |
-| | | **16** | **211,6** |
+| Jared McCain ✨ | jeu. 02:00 | 2,5 | 34,4 |
+| Baba Miller | jeu. 04:30 | 1 | 22,2 |
+| | | **16** | **213,2** |
 
 ### 🎯 Défi +7 · Baba Miller
 
-**54 %** de réussir · objectif **20 pts** (L10 12) · projeté 22,1 · jeu. 04:30 vs Golden State Warriors
+**54 %** de réussir · objectif **20 pts** (L10 12) · projeté 22,2 · jeu. 04:30 vs Golden State Warriors
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nikola Vučević | 21 | 20,8 | 44 % |
+| Kenrich Williams | 28 | 28,0 | 45 % |
+| Nikola Vučević | 21 | 20,8 | 45 % |
 | Josh Giddey | 36 | 35,4 | 44 % |
-| Dejounte Murray | 24 | 22,6 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **33 💎**, 10 553 essences, **22,6 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **33 💎**, 10 502 essences, **26,8 €** espérés · palier 5 : 22 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
