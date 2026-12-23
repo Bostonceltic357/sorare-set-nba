@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 23 décembre à 21:51** · 14 soirs de match avant la fin du set
+Mis à jour **mercredi 23 décembre à 22:12** · 14 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 41 soirs résolus, 1 415 passages annoncés pour 1416 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **mercredi 23 décembre à 21:51** · 14 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 2 équipes · 31 % | 🟢 1 équipe · 4,8 % | ⚪ tout est en jeu |
+| 🔥 Hot Streak | 🟢 2 équipes · 31 % | 🟢 1 équipe · 4,8 % | 🟢 4 équipes · 100 % |
 | 👥 Squad | 201 pts | 208 pts | 213 pts |
 | 🎯 Défi +7 | Miller · 54 % | Miller · 54 % | Miller · 54 % |
 
@@ -18,9 +18,9 @@ Mis à jour **mercredi 23 décembre à 21:51** · 14 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 3 libres + 1 en jeu | 28 | 10,8 € | 9,5 % |
-| Martin | P5 · 3 libres + 1 en jeu | 10 | 21,0 € | 16 % |
-| Marie | P1 · 0 libre + 4 en jeu | 33 | 26,8 € | 22 % |
+| William | P4 · 4 libres | 27 | 12,2 € | 11 % |
+| Martin | P5 · 3 libres + 1 en jeu | 17 | 19,7 € | 16 % |
+| Marie | P1 · 4 libres | 33 | 27,5 € | 21 % |
 
 Marie porte 46 % de l'espérance en euros des comptes.
 
@@ -30,11 +30,11 @@ Marie porte 46 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 4 vies libres
 
-**🟢 Le plan : 2 équipes ce soir · 1 vie gardée**
+**🟢 Le plan : 2 équipes ce soir · 2 vies gardées**
 
-**31 %** de passer le palier avec ce plan · plafond 43 % en jouant tout (3 équipes)
+**31 %** de passer le palier avec ce plan · plafond 51 % en jouant tout (4 équipes)
 
 Équipe 1 · 20 % · résultat cette nuit
 
@@ -42,10 +42,10 @@ Marie porte 46 % de l'espérance en euros des comptes.
 | :-- | :-- | --: | --: |
 | LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 47,9 |
 | Bam Adebayo ✨ | jeu. 01:30 | 4 | 46,5 |
-| Tyrese Maxey ✨ | jeu. 01:30 | 3,5 | 43,4 |
+| Tyrese Maxey ✨ | jeu. 01:30 | 3,5 | 43,5 |
 | Josh Giddey | jeu. 01:30 | 2,5 | 35,4 |
 | Evan Mobley ✨ | jeu. 01:00 | 2,5 | 35,0 |
-| | | **16** | **208,2** |
+| | | **16** | **208,3** |
 
 Équipe 2 · 14 % · résultat cette nuit
 
@@ -54,11 +54,9 @@ Marie porte 46 % de l'espérance en euros des comptes.
 | Deni Avdija ✨ | jeu. 01:30 | 4 | 46,3 |
 | Karl-Anthony Towns | jeu. 01:30 | 4 | 46,1 |
 | Jamal Murray ✨ | jeu. 04:00 | 4 | 45,5 |
-| Jaylen Brown ✨ | jeu. 01:30 | 3 | 38,5 |
-| Nikola Vučević ✨ | jeu. 01:00 | 1 | 23,9 |
-| | | **16** | **200,4** |
-
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+| Jaylen Brown ✨ | jeu. 01:30 | 3 | 38,6 |
+| Nikola Vučević ✨ | jeu. 01:00 | 1 | 24,0 |
+| | | **16** | **200,6** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -66,7 +64,7 @@ Marie porte 46 % de l'espérance en euros des comptes.
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 20 % |
 | 2 | 🟢 2 équipes | 31 % |
-| 3 | 🟢 2 équipes | 43 % |
+| 3 | 🟢 2 équipes | 44 % |
 | 4 | 🟢 2 équipes | 51 % |
 
 </details>
@@ -77,7 +75,7 @@ Marie porte 46 % de l'espérance en euros des comptes.
 | :-- | :-- | --: | --: |
 | LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 47,9 |
 | Karl-Anthony Towns | jeu. 01:30 | 4 | 46,1 |
-| Tyrese Maxey ✨ | jeu. 01:30 | 3,5 | 43,4 |
+| Tyrese Maxey ✨ | jeu. 01:30 | 3,5 | 43,5 |
 | Josh Giddey | jeu. 01:30 | 2,5 | 35,4 |
 | Darius Garland ✨ | jeu. 04:30 | 2,5 | 35,3 |
 | | | **16** | **201,1** |
@@ -91,12 +89,12 @@ Marie porte 46 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Kenrich Williams | 28 | 28,0 | 45 % |
-| Nikola Vučević | 21 | 20,8 | 45 % |
+| Nikola Vučević | 21 | 20,9 | 45 % |
 | Josh Giddey | 36 | 35,4 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **28 💎**, 7 197 essences, **10,8 €** espérés · palier 5 : 9,5 %
+📈 D'ici la fin du set : **27 💎**, 6 401 essences, **12,2 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -146,8 +144,8 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 4,8 % |
 | 2 | 🟢 1 équipe | 7,2 % |
-| 3 | 🟢 1 équipe | 4,8 % |
-| 4 | 🟢 1 équipe | 8,6 % |
+| 3 | 🟢 1 équipe | 12 % |
+| 4 | 🟢 1 équipe | 8,8 % |
 
 </details>
 
@@ -160,7 +158,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Donovan Mitchell ✨ | jeu. 01:00 | 4 | 49,1 |
 | Dylan Harper ✨ | jeu. 01:30 | 2,5 | 35,3 |
 | Baba Miller ✨ | jeu. 04:30 | 1 | 23,3 |
-| | | **16** | **207,8** |
+| | | **16** | **207,7** |
 
 ### 🎯 Défi +7 · Baba Miller
 
@@ -171,12 +169,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Kenrich Williams | 28 | 28,0 | 45 % |
-| Nikola Vučević | 21 | 20,8 | 45 % |
+| Nikola Vučević | 21 | 20,9 | 45 % |
 | Josh Giddey | 36 | 35,4 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **10 💎**, 5 219 essences, **21,0 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **17 💎**, 7 429 essences, **19,7 €** espérés · palier 5 : 16 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -197,9 +195,66 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 0 vie libre · ⏳ 4 équipes déjà en jeu
+❤️ 4 vies libres
 
-**⚪ Rien à engager : toutes les vies sont en jeu**
+**🟢 Le plan : 4 équipes ce soir**
+
+**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
+
+Équipe 1 · 98 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Victor Wembanyama | jeu. 01:30 | 5 | 67,7 |
+| Shai Gilgeous-Alexander | jeu. 02:00 | 4,5 | 52,8 |
+| LaMelo Ball | jeu. 02:00 | 3,5 | 43,5 |
+| Duncan Robinson | jeu. 01:00 | 2 | 26,8 |
+| Baba Miller | jeu. 04:30 | 1 | 22,2 |
+| | | **16** | **213,1** |
+
+Équipe 2 · 93 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Cooper Flagg ✨ | jeu. 04:00 | 5 | 59,4 |
+| Giannis Antetokounmpo | jeu. 01:30 | 5 | 56,5 |
+| Jared McCain ✨ | jeu. 02:00 | 2,5 | 34,4 |
+| Matas Buzelis ✨ | jeu. 01:30 | 2,5 | 33,5 |
+| Kobe Sanders ✨ | jeu. 04:30 | 1 | 18,7 |
+| | | **16** | **202,5** |
+
+Équipe 3 · 90 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Ausar Thompson ✨ | jeu. 01:00 | 3,5 | 41,1 |
+| Tyrese Maxey | jeu. 01:30 | 3,5 | 39,5 |
+| Aday Mara ✨ | jeu. 02:00 | 3 | 38,8 |
+| Cam Spencer ✨ | jeu. 02:00 | 3 | 36,8 |
+| Desmond Bane ✨ | jeu. 01:00 | 3 | 36,1 |
+| | | **16** | **192,4** |
+
+Équipe 4 · 87 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Alperen Şengün ✨ | jeu. 01:30 | 4,5 | 48,1 |
+| Josh Giddey ✨ | jeu. 01:30 | 2,5 | 37,1 |
+| Pascal Siakam | jeu. 03:00 | 3 | 35,6 |
+| RJ Barrett ✨ | jeu. 02:00 | 3 | 35,5 |
+| Davion Mitchell ✨ | jeu. 01:30 | 3 | 35,3 |
+| | | **16** | **191,6** |
+
+<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
+
+| Vies | Plan | Chance |
+| :-- | :-- | --: |
+| 1 | 🟢 1 équipe | 98 % |
+| 2 | 🟢 2 équipes | 100 % |
+| 3 | 🟢 3 équipes | 100 % |
+| 4 | 🟢 4 équipes | 100 % |
+
+</details>
 
 ### 👥 Squad · mercredi 23 · 213 pts attendus
 
@@ -210,7 +265,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Josh Giddey ✨ | jeu. 01:30 | 2,5 | 37,1 |
 | Jared McCain ✨ | jeu. 02:00 | 2,5 | 34,4 |
 | Baba Miller | jeu. 04:30 | 1 | 22,2 |
-| | | **16** | **213,2** |
+| | | **16** | **213,1** |
 
 ### 🎯 Défi +7 · Baba Miller
 
@@ -221,12 +276,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Kenrich Williams | 28 | 28,0 | 45 % |
-| Nikola Vučević | 21 | 20,8 | 45 % |
+| Nikola Vučević | 21 | 20,9 | 45 % |
 | Josh Giddey | 36 | 35,4 | 44 % |
 
 </details>
 
-📈 D'ici la fin du set : **33 💎**, 10 502 essences, **26,8 €** espérés · palier 5 : 22 %
+📈 D'ici la fin du set : **33 💎**, 10 446 essences, **27,5 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
