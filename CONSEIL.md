@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 23 décembre à 00:36** · 15 soirs de match avant la fin du set
+Mis à jour **mercredi 23 décembre à 02:37** · 15 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 40 soirs résolus, 1 398 passages annoncés pour 1386 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mercredi 23 décembre à 00:36** · 15 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 4 équipes · 100 % |
-| 👥 Squad | 187 pts | 187 pts | 189 pts |
-| 🎯 Défi +7 | Williams · 39 % | Williams · 39 % | Williams · 39 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 3 équipes · 85 % |
+| 👥 Squad | 148 pts | 147 pts | 180 pts |
+| 🎯 Défi +7 | Lendeborg · 39 % | Lendeborg · 39 % | Lendeborg · 39 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 23 décembre à 00:36** · 15 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 4 libres | 30 | 13,2 € | 11 % |
-| Martin | P5 · 3 libres + 1 en jeu | 15 | 19,1 € | 16 % |
-| Marie | P1 · 4 libres | 34 | 28,3 € | 21 % |
+| William | P4 · 4 libres | 26 | 13,9 € | 10 % |
+| Martin | P5 · 3 libres + 1 en jeu | 14 | 21,9 € | 17 % |
+| Marie | P1 · 4 libres | 33 | 26,0 € | 20 % |
 
-Marie porte 47 % de l'espérance en euros des comptes.
+Marie porte 42 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,47 +34,47 @@ Marie porte 47 % de l'espérance en euros des comptes.
 
 **🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**31 %** de passer le palier avec ce plan · plafond 56 % en jouant tout (4 équipes)
+**32 %** de passer le palier avec ce plan · plafond 57 % en jouant tout (4 équipes)
 
-Ensuite, si rien n'est passé : mercredi 23 → Davis, Ball, Maxey, Lendeborg, Vučević (22 %) ; mercredi 23 → Avdija, Adebayo, Brown, Giddey, Mobley (16 %).
+Ensuite, si rien n'est passé : mercredi 23 → Davis, Ball, Maxey, Lendeborg, Vučević (23 %) ; mercredi 23 → Avdija, Adebayo, Brown, Garland, Giddey (17 %).
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 19 % |
-| 2 | 🟡 attendre | 37 % |
-| 3 | 🟡 attendre | 49 % |
-| 4 | 🟡 attendre | 56 % |
+| 1 | 🟡 attendre | 20 % |
+| 2 | 🟡 attendre | 32 % |
+| 3 | 🟡 attendre | 50 % |
+| 4 | 🟡 attendre | 57 % |
 
 </details>
 
-### 👥 Squad · mardi 22 · 187 pts attendus
+### 👥 Squad · mardi 22 · 148 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | mer. 01:00 | 5 | 55,1 |
 | Yaxel Lendeborg | mer. 04:30 | 3 | 38,9 |
 | Brandin Podziemski ✨ | mer. 04:30 | 3 | 37,9 |
-| RJ Barrett | mer. 01:00 | 3 | 34,2 |
-| Kenrich Williams ✨ | mer. 02:00 | 2 | 27,8 |
-| | | **16** | **187,0** |
+| Daniel Gafford | mer. 04:30 | 3 | 30,2 |
+| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 24,7 |
+| Caleb Martin | mer. 04:30 | 2 | 22,9 |
+| | | **13** | **147,7** |
 
-### 🎯 Défi +7 · Kenrich Williams
+### 🎯 Défi +7 · Yaxel Lendeborg
 
-**39 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,5 · mer. 02:00 vs Detroit Pistons
+**39 %** de réussir · objectif **41 pts** (L10 34) · projeté 38,9 · mer. 04:30 vs Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Yaxel Lendeborg | 41 | 38,9 | 39 % |
-| Allen Graves | 24 | 21,3 | 37 % |
-| Will Riley | 20 | 17,1 | 36 % |
+| Gui Santos | 24 | 20,8 | 35 % |
+| Zaccharie Risacher | 27 | 23,6 | 32 % |
+| Brandin Podziemski | 39 | 34,5 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **30 💎**, 9 064 essences, **13,2 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **26 💎**, 5 928 essences, **13,9 €** espérés · palier 5 : 10 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -103,9 +103,9 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**4,4 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (3 équipes)
+**4,8 %** de passer le palier avec ce plan · plafond 12 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : mercredi 23 → Davis, Ball, Harper, Giddey, Mobley (5,8 %).
+Ensuite, si rien n'est passé : mercredi 23 → Davis, Ball, Harper, Giddey, Mobley (5,9 %).
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -113,39 +113,39 @@ Ensuite, si rien n'est passé : mercredi 23 → Davis, Ball, Harper, Giddey, Mob
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 4,4 % |
-| 2 | 🟡 attendre | 6,7 % |
-| 3 | 🟡 attendre | 11 % |
-| 4 | 🟡 attendre | 8,5 % |
+| 1 | 🟡 attendre | 4,8 % |
+| 2 | 🟡 attendre | 7,0 % |
+| 3 | 🟡 attendre | 12 % |
+| 4 | 🟡 attendre | 9,1 % |
 
 </details>
 
-### 👥 Squad · mardi 22 · 187 pts attendus
+### 👥 Squad · mardi 22 · 147 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Anthony Davis ✨ | mer. 01:00 | 5 | 55,1 |
-| Immanuel Quickley ✨ | mer. 01:00 | 3,5 | 39,1 |
 | Yaxel Lendeborg | mer. 04:30 | 3 | 38,9 |
-| Collin Murray-Boyles ✨ | mer. 01:00 | 3 | 38,5 |
-| Bennett Stirtz ✨ | mer. 02:00 | 1,5 | 23,3 |
-| | | **16** | **187,1** |
+| Brandin Podziemski | mer. 04:30 | 3 | 34,5 |
+| Daniel Gafford ✨ | mer. 04:30 | 3 | 31,7 |
+| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 25,9 |
+| Caleb Martin | mer. 04:30 | 2 | 22,9 |
+| | | **13** | **147,0** |
 
-### 🎯 Défi +7 · Kenrich Williams
+### 🎯 Défi +7 · Yaxel Lendeborg
 
-**39 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,5 · mer. 02:00 vs Detroit Pistons
+**39 %** de réussir · objectif **41 pts** (L10 34) · projeté 38,9 · mer. 04:30 vs Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Yaxel Lendeborg | 41 | 38,9 | 39 % |
-| Allen Graves | 24 | 21,3 | 37 % |
-| Will Riley | 20 | 17,1 | 36 % |
+| Gui Santos | 24 | 20,8 | 35 % |
+| Zaccharie Risacher | 27 | 23,6 | 32 % |
+| Brandin Podziemski | 39 | 34,5 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **15 💎**, 6 973 essences, **19,1 €** espérés · palier 5 : 16 %
+📈 D'ici la fin du set : **14 💎**, 6 720 essences, **21,9 €** espérés · palier 5 : 17 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -168,91 +168,80 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 4 vies libres
 
-**🟢 Le plan : 4 équipes ce soir**
+**🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
 
-**100 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
+**85 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
 
-Équipe 1 · 91 % · résultat cette nuit
+Équipe 1 · 84 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Cooper Flagg ✨ | mer. 04:30 | 5 | 57,3 |
 | Yaxel Lendeborg | mer. 04:30 | 3 | 38,9 |
-| RJ Barrett ✨ | mer. 01:00 | 3 | 37,6 |
 | Brandin Podziemski | mer. 04:30 | 3 | 34,5 |
-| Duncan Robinson | mer. 02:00 | 2 | 26,1 |
-| | | **16** | **194,4** |
-
-Équipe 2 · 87 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 47,7 |
-| Immanuel Quickley ✨ | mer. 01:00 | 3,5 | 39,1 |
-| Ausar Thompson ✨ | mer. 02:00 | 3,5 | 39,0 |
-| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 31,4 |
-| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 27,1 |
-| | | **16** | **184,3** |
-
-Équipe 3 · 34 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jared McCain ✨ | mer. 02:00 | 2,5 | 31,3 |
 | Daniel Gafford | mer. 04:30 | 3 | 30,2 |
-| Daniss Jenkins ✨ | mer. 02:00 | 2,5 | 29,1 |
-| Isaiah Joe | mer. 02:00 | 3 | 28,0 |
-| Alex Sarr ✨ | mer. 01:00 | 2 | 26,7 |
-| | | **13** | **145,3** |
+| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 27,1 |
+| | | **16** | **187,9** |
 
-Équipe 4 · 63 % · résultat cette nuit
+Équipe 2 · 4,5 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Aday Mara ✨ | mer. 02:00 | 3 | 34,9 |
-| Collin Murray-Boyles ✨ | mer. 01:00 | 3 | 33,7 |
-| Trae Young | mer. 01:00 | 3,5 | 33,4 |
-| AJ Dybantsa ✨ | mer. 01:00 | 3 | 32,6 |
-| Kyshawn George | mer. 01:00 | 3 | 32,0 |
-| | | **15,5** | **166,6** |
+| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 24,7 |
+| Caleb Martin ✨ | mer. 04:30 | 2 | 24,1 |
+| Gui Santos ✨ | mer. 04:30 | 1,5 | 21,8 |
+| Santi Aldama ✨ | mer. 04:30 | 1,5 | 20,4 |
+| Morez Johnson Jr. | mer. 04:30 | 1,5 | 19,5 |
+| | | **8,5** | **110,4** |
+
+Équipe 3 · 2,3 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Zaccharie Risacher | mer. 04:30 | 2 | 23,6 |
+| Caleb Martin | mer. 04:30 | 2 | 22,9 |
+| Gui Santos | mer. 04:30 | 1,5 | 20,8 |
+| Santi Aldama | mer. 04:30 | 1,5 | 19,4 |
+| Brandon Williams | mer. 04:30 | 1,5 | 19,0 |
+| | | **8,5** | **105,6** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 91 % |
-| 2 | 🟢 2 équipes | 99 % |
-| 3 | 🟢 3 équipes | 100 % |
-| 4 | 🟢 3 équipes | 100 % |
+| 1 | 🟢 1 équipe | 84 % |
+| 2 | 🟢 2 équipes | 85 % |
+| 3 | 🟢 1 équipe | 100 % |
+| 4 | 🟢 2 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · mardi 22 · 189 pts attendus
+### 👥 Squad · mardi 22 · 180 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Cooper Flagg ✨ | mer. 04:30 | 5 | 57,3 |
 | Yaxel Lendeborg | mer. 04:30 | 3 | 38,9 |
-| RJ Barrett ✨ | mer. 01:00 | 3 | 37,6 |
-| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 31,4 |
-| Jared McCain ✨ | mer. 02:00 | 2,5 | 31,3 |
-| | | **16** | **189,4** |
+| Brandin Podziemski | mer. 04:30 | 3 | 34,5 |
+| Daniel Gafford | mer. 04:30 | 3 | 30,2 |
+| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 27,1 |
+| | | **16** | **180,4** |
 
-### 🎯 Défi +7 · Kenrich Williams
+### 🎯 Défi +7 · Yaxel Lendeborg
 
-**39 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,5 · mer. 02:00 vs Detroit Pistons
+**39 %** de réussir · objectif **41 pts** (L10 34) · projeté 38,9 · mer. 04:30 vs Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Yaxel Lendeborg | 41 | 38,9 | 39 % |
-| Allen Graves | 24 | 21,3 | 37 % |
-| Will Riley | 20 | 17,1 | 36 % |
+| Gui Santos | 24 | 20,8 | 35 % |
+| Zaccharie Risacher | 27 | 23,6 | 32 % |
+| Brandin Podziemski | 39 | 34,5 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **34 💎**, 10 507 essences, **28,3 €** espérés · palier 5 : 21 %
+📈 D'ici la fin du set : **33 💎**, 10 485 essences, **26,0 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
