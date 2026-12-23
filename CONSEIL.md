@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 23 décembre à 22:12** · 14 soirs de match avant la fin du set
+Mis à jour **mercredi 23 décembre à 22:41** · 14 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 41 soirs résolus, 1 415 passages annoncés pour 1416 réels · correction appliquée (+0.05 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **mercredi 23 décembre à 22:12** · 14 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟢 2 équipes · 31 % | 🟢 1 équipe · 4,8 % | 🟢 4 équipes · 100 % |
+| 🔥 Hot Streak | ⏳ garder · 31 % | 🟢 1 équipe · 4,8 % | 🟢 4 équipes · 100 % |
 | 👥 Squad | 201 pts | 208 pts | 213 pts |
 | 🎯 Défi +7 | Miller · 54 % | Miller · 54 % | Miller · 54 % |
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 23 décembre à 22:12** · 14 soirs de match avant la fin
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P4 · 4 libres | 27 | 12,2 € | 11 % |
+| William | P4 · 2 libres + 2 en jeu | 20 | 3,1 € | 3,1 % |
 | Martin | P5 · 3 libres + 1 en jeu | 17 | 19,7 € | 16 % |
 | Marie | P1 · 4 libres | 33 | 27,5 € | 21 % |
 
-Marie porte 46 % de l'espérance en euros des comptes.
+Marie porte 55 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,42 +30,22 @@ Marie porte 46 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 4 vies libres
+❤️ 2 vies libres · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 2 équipes ce soir · 2 vies gardées**
+**⏳ Le plan : rien de plus ce soir** · 2 vies gardées
 
 **31 %** de passer le palier avec ce plan · plafond 51 % en jouant tout (4 équipes)
 
-Équipe 1 · 20 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| LaMelo Ball ✨ | jeu. 02:00 | 3,5 | 47,9 |
-| Bam Adebayo ✨ | jeu. 01:30 | 4 | 46,5 |
-| Tyrese Maxey ✨ | jeu. 01:30 | 3,5 | 43,5 |
-| Josh Giddey | jeu. 01:30 | 2,5 | 35,4 |
-| Evan Mobley ✨ | jeu. 01:00 | 2,5 | 35,0 |
-| | | **16** | **208,3** |
-
-Équipe 2 · 14 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Deni Avdija ✨ | jeu. 01:30 | 4 | 46,3 |
-| Karl-Anthony Towns | jeu. 01:30 | 4 | 46,1 |
-| Jamal Murray ✨ | jeu. 04:00 | 4 | 45,5 |
-| Jaylen Brown ✨ | jeu. 01:30 | 3 | 38,6 |
-| Nikola Vučević ✨ | jeu. 01:00 | 1 | 24,0 |
-| | | **16** | **200,6** |
+⏳ 2 équipes déjà en jeu gardées : 31 % à elles seules, comprises dans le plan.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 20 % |
-| 2 | 🟢 2 équipes | 31 % |
-| 3 | 🟢 2 équipes | 44 % |
-| 4 | 🟢 2 équipes | 51 % |
+| 1 | 🟢 1 équipe | 6,3 % |
+| 2 | 🟡 attendre | 18 % |
+| 3 | 🟡 attendre | 24 % |
+| 4 | 🟢 1 équipe | 28 % |
 
 </details>
 
@@ -94,7 +74,7 @@ Marie porte 46 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **27 💎**, 6 401 essences, **12,2 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **20 💎**, 12 013 essences, **3,1 €** espérés · palier 5 : 3,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
