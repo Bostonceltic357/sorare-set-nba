@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 23 décembre à 02:37** · 15 soirs de match avant la fin du set
+Mis à jour **mercredi 23 décembre à 03:55** · 15 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 40 soirs résolus, 1 398 passages annoncés pour 1386 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **mercredi 23 décembre à 02:37** · 15 soirs de match avant la fin
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 3 équipes · 85 % |
-| 👥 Squad | 148 pts | 147 pts | 180 pts |
+| 🔥 Hot Streak | 🟡 attendre | 🟡 attendre | 🟢 4 équipes · 86 % |
+| 👥 Squad | 148 pts | 147 pts | 181 pts |
 | 🎯 Défi +7 | Lendeborg · 39 % | Lendeborg · 39 % | Lendeborg · 39 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -20,9 +20,9 @@ Mis à jour **mercredi 23 décembre à 02:37** · 15 soirs de match avant la fin
 | :-- | :-- | --: | --: | --: |
 | William | P4 · 4 libres | 26 | 13,9 € | 10 % |
 | Martin | P5 · 3 libres + 1 en jeu | 14 | 21,9 € | 17 % |
-| Marie | P1 · 4 libres | 33 | 26,0 € | 20 % |
+| Marie | P1 · 4 libres | 33 | 27,2 € | 20 % |
 
-Marie porte 42 % de l'espérance en euros des comptes.
+Marie porte 43 % de l'espérance en euros des comptes.
 
 ---
 
@@ -168,11 +168,22 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 4 vies libres
 
-**🟢 Le plan : 3 équipes ce soir · 1 vie gardée**
+**🟢 Le plan : 4 équipes ce soir**
 
-**85 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
+**86 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (3 équipes)
 
-Équipe 1 · 84 % · résultat cette nuit
+Équipe 1 · 6,8 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 27,1 |
+| Caleb Martin ✨ | mer. 04:30 | 2 | 24,1 |
+| Naji Marshall ✨ | mer. 04:30 | 1,5 | 22,5 |
+| Gui Santos ✨ | mer. 04:30 | 1,5 | 21,8 |
+| Santi Aldama ✨ | mer. 04:30 | 1,5 | 20,4 |
+| | | **8,5** | **115,8** |
+
+Équipe 2 · 84 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -180,30 +191,30 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Yaxel Lendeborg | mer. 04:30 | 3 | 38,9 |
 | Brandin Podziemski | mer. 04:30 | 3 | 34,5 |
 | Daniel Gafford | mer. 04:30 | 3 | 30,2 |
-| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 27,1 |
-| | | **16** | **187,9** |
+| Charles Bassey ✨ | mer. 04:30 | 2 | 27,9 |
+| | | **16** | **188,7** |
 
-Équipe 2 · 4,5 % · résultat cette nuit
+Équipe 3 · 5,9 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
+| Charles Bassey | mer. 04:30 | 2 | 26,6 |
 | Zaccharie Risacher ✨ | mer. 04:30 | 2 | 24,7 |
-| Caleb Martin ✨ | mer. 04:30 | 2 | 24,1 |
-| Gui Santos ✨ | mer. 04:30 | 1,5 | 21,8 |
-| Santi Aldama ✨ | mer. 04:30 | 1,5 | 20,4 |
-| Morez Johnson Jr. | mer. 04:30 | 1,5 | 19,5 |
-| | | **8,5** | **110,4** |
+| Caleb Martin | mer. 04:30 | 2 | 22,9 |
+| Naji Marshall | mer. 04:30 | 1,5 | 21,4 |
+| Gui Santos | mer. 04:30 | 1,5 | 20,8 |
+| | | **9** | **116,4** |
 
-Équipe 3 · 2,3 % · résultat cette nuit
+Équipe 4 · 1,6 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Zaccharie Risacher | mer. 04:30 | 2 | 23,6 |
-| Caleb Martin | mer. 04:30 | 2 | 22,9 |
-| Gui Santos | mer. 04:30 | 1,5 | 20,8 |
+| Naji Marshall | mer. 04:30 | 1,5 | 21,4 |
+| Morez Johnson Jr. | mer. 04:30 | 1,5 | 19,5 |
 | Santi Aldama | mer. 04:30 | 1,5 | 19,4 |
 | Brandon Williams | mer. 04:30 | 1,5 | 19,0 |
-| | | **8,5** | **105,6** |
+| | | **8** | **102,8** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
@@ -211,12 +222,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 84 % |
 | 2 | 🟢 2 équipes | 85 % |
-| 3 | 🟢 1 équipe | 100 % |
+| 3 | 🟢 2 équipes | 99 % |
 | 4 | 🟢 2 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · mardi 22 · 180 pts attendus
+### 👥 Squad · mardi 22 · 181 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
@@ -224,8 +235,8 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Yaxel Lendeborg | mer. 04:30 | 3 | 38,9 |
 | Brandin Podziemski | mer. 04:30 | 3 | 34,5 |
 | Daniel Gafford | mer. 04:30 | 3 | 30,2 |
-| Zaccharie Risacher ✨ | mer. 04:30 | 2 | 27,1 |
-| | | **16** | **180,4** |
+| Charles Bassey ✨ | mer. 04:30 | 2 | 27,9 |
+| | | **16** | **181,1** |
 
 ### 🎯 Défi +7 · Yaxel Lendeborg
 
@@ -236,12 +247,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Gui Santos | 24 | 20,8 | 35 % |
+| Charles Bassey | 30 | 26,6 | 34 % |
 | Zaccharie Risacher | 27 | 23,6 | 32 % |
-| Brandin Podziemski | 39 | 34,5 | 29 % |
 
 </details>
 
-📈 D'ici la fin du set : **33 💎**, 10 485 essences, **26,0 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **33 💎**, 10 239 essences, **27,2 €** espérés · palier 5 : 20 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -258,4 +269,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 4819 cas (338 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 4831 cas (338 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
