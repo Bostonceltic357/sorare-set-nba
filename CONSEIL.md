@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 24 décembre à 20:05** · 13 soirs de match avant la fin du set
+Mis à jour **samedi 26 décembre à 14:32** · 12 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 41 soirs résolus, 1 415 passages annoncés pour 1416 réels · correction appliquée (+0.05 écart-type)
+🎯 Fiabilité des chances : 42 soirs résolus, 1 481 passages annoncés pour 1458 réels · correction appliquée (+0.03 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 4,8 % | 🟡 attendre | 🟢 1 équipe · 79 % |
-| 👥 Squad | 194 pts | 195 pts | 205 pts |
-| 🎯 Défi +7 | Bona · 38 % | Jokić · 38 % | Wembanyama · 39 % |
+| 🔥 Hot Streak | 🟡 attendre | ⚪ tout est en jeu | 🟢 1 équipe · 50 % |
+| 👥 Squad | 194 pts | 193 pts | 210 pts |
+| 🎯 Défi +7 | Kispert · 41 % | Murray · 44 % | Murray · 44 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **jeudi 24 décembre à 20:05** · 13 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 4 libres | 2 | 25,1 € | 19 % |
-| Martin | P5 · 2 libres | 16 | 15,0 € | 13 % |
-| Marie | P2 · 4 libres | 37 | 68,6 € | 39 % |
+| William | P5 · 3 libres + 1 en jeu | 15 | 57,2 € | 33 % |
+| Martin | P5 · 0 libre + 2 en jeu | 25 | 15,5 € | 13 % |
+| Marie | P3 · 3 libres + 1 en jeu | 37 | 70,3 € | 40 % |
 
-Marie porte 63 % de l'espérance en euros des comptes.
+Marie porte 49 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,75 +30,65 @@ Marie porte 63 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 5 (260 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟡 Le plan : rien de plus ce soir**
 
-**4,8 %** de passer le palier avec ce plan · plafond 14 % en jouant tout (4 équipes)
+**30 %** de passer le palier avec ce plan · plafond 30 % en jouant tout (3 équipes)
 
-Équipe 1 · 5,1 % · résultat samedi 26
+Ensuite, si rien n'est passé : dimanche 27 → Wembanyama, Murray, Suggs, Sharpe, Vučević (16 %) ; lundi 28 → Wembanyama, Murray, Sharpe, George, Gordon (12 %) ; jeudi 31 → Wembanyama, Murray, Ball, Sharpe, Sexton (13 %).
 
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Jamal Murray ✨ | sam. 04:30 | 4 | 50,8 |
-| Deni Avdija ✨ | sam. 19:00 | 4 | 49,2 |
-| LaMelo Ball ✨ | sam. 02:00 | 3,5 | 43,2 |
-| Tyrese Maxey ✨ | ven. 23:00 | 3,5 | 40,0 |
-| Nikola Vučević ✨ | dim. 01:00 | 1 | 26,7 |
-| | | **16** | **209,9** |
-
-⚡ Option rapide, tout résolu cette nuit : 3,3 % avec 3 équipes.
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 4,8 % |
-| 2 | 🔵 1 équipe | 9,3 % |
-| 3 | 🔵 1 équipe | 11 % |
-| 4 | 🔵 1 équipe | 9,3 % |
+| 1 | 🟡 attendre | 13 % |
+| 2 | 🟡 attendre | 22 % |
+| 3 | 🟡 attendre | 30 % |
+| 4 | 🟡 attendre | 30 % |
 
 </details>
 
-### 👥 Squad · vendredi 25 · 194 pts attendus
+### 👥 Squad · samedi 26 · 194 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray ✨ | sam. 04:30 | 4 | 50,8 |
-| LaMelo Ball ✨ | sam. 02:00 | 3,5 | 43,2 |
-| Tyrese Maxey ✨ | ven. 23:00 | 3,5 | 40,0 |
-| Aday Mara | sam. 02:00 | 3 | 37,6 |
-| Cameron Johnson ✨ | sam. 04:30 | 2 | 29,3 |
+| Deni Avdija ✨ | sam. 19:00 | 4 | 47,8 |
+| Ausar Thompson ✨ | dim. 02:00 | 3,5 | 40,1 |
+| Naz Reid ✨ | sam. 21:30 | 3 | 39,4 |
+| Brandon Miller ✨ | sam. 21:30 | 3 | 38,3 |
+| Day'Ron Sharpe ✨ | dim. 00:00 | 2,5 | 36,0 |
 | | | **16** | **193,6** |
 
-### 🎯 Défi +7 · Adem Bona
+### 🎯 Défi +7 · Corey Kispert
 
-**38 %** de réussir · objectif **20 pts** (L10 13) · projeté 18,1 · ven. 23:00 @ Los Angeles Lakers
+**41 %** de réussir · objectif **26 pts** (L10 19) · projeté 25,1 · sam. 21:30 vs Charlotte Hornets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kenrich Williams | 28 | 25,9 | 38 % |
-| Aday Mara | 41 | 37,6 | 36 % |
-| Dylan Harper | 35 | 31,9 | 35 % |
+| Nikola Vučević | 25 | 22,0 | 37 % |
+| Jalen Slawson | 20 | 16,8 | 36 % |
+| Keyonte George | 40 | 36,3 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **2 💎**, 1 932 essences, **25,1 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **15 💎**, 5 246 essences, **57,2 €** espérés · palier 5 : 33 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
 | Joueur | ★ | Proj. | Gain espéré |
 | :-- | --: | --: | --: |
-| Victor Wembanyama | 5 | 57,7 | +27,78 € |
 | Luka Dončić | 5 | 50,2 | +6,96 € |
-| Giannis Antetokounmpo | 5 | 46,1 | +0,50 € |
 | Nikola Jokić | 5 | 55,2 | +0,32 € |
 | Alperen Şengün | 4 | 42,8 | +0,10 € |
 | Shai Gilgeous-Alexander | 4,5 | 46,2 | +0,09 € |
 | Cooper Flagg | 4,5 | 42,1 | +0,08 € |
 | Cade Cunningham | 4,5 | 41,2 | +0,02 € |
+| Jalen Brunson | 4 | 41,0 | +0,01 € |
 
 Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 gemmes) · 10 packs bronze ≈ 0,07 € (10 000 essences).
 
@@ -110,49 +100,36 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 5 (260 pts)
 
-❤️ 2 vies libres
+❤️ 0 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 7,2 % en jouant tout (2 équipes)
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 3,2 % |
-| 2 | 🔵 1 équipe | 7,2 % |
-| 3 | 🟡 attendre | 4,1 % |
-| 4 | 🔵 1 équipe | 7,2 % |
-
-</details>
-
-### 👥 Squad · vendredi 25 · 195 pts attendus
+### 👥 Squad · samedi 26 · 193 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray | sam. 04:30 | 4 | 46,2 |
-| LaMelo Ball ✨ | sam. 02:00 | 3,5 | 45,2 |
-| Aday Mara ✨ | sam. 02:00 | 3 | 39,5 |
-| Paul George ✨ | ven. 20:30 | 3 | 36,4 |
-| Dylan Harper ✨ | ven. 18:00 | 2,5 | 35,1 |
-| | | **16** | **195,0** |
+| Deni Avdija ✨ | sam. 19:00 | 4 | 45,7 |
+| Onyeka Okongwu ✨ | sam. 21:30 | 3,5 | 42,0 |
+| Ausar Thompson ✨ | dim. 02:00 | 3,5 | 40,1 |
+| Ja Morant ✨ | sam. 19:00 | 2,5 | 38,0 |
+| Miles Bridges ✨ | dim. 02:00 | 2,5 | 35,0 |
+| | | **16** | **192,8** |
 
-### 🎯 Défi +7 · Nikola Jokić
+### 🎯 Défi +7 · Dejounte Murray
 
-**38 %** de réussir · objectif **53 pts** (L10 46) · projeté 50,2 · sam. 04:30 @ Golden State Warriors
+**44 %** de réussir · objectif **23 pts** (L10 16) · projeté 22,9 · dim. 02:00 @ Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Adem Bona | 20 | 18,1 | 38 % |
-| Kenrich Williams | 28 | 25,9 | 38 % |
-| Aday Mara | 41 | 37,6 | 36 % |
+| Corey Kispert | 26 | 25,1 | 41 % |
+| Nikola Vučević | 25 | 22,0 | 37 % |
+| Jalen Slawson | 20 | 16,8 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **16 💎**, 7 304 essences, **15,0 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **25 💎**, 9 443 essences, **15,5 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -171,62 +148,64 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ## 👤 Marie
 
-### 🔥 Hot Streak · palier 2 (180 pts)
+### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 3 vies gardées**
+**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
 
-**79 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
+**50 %** de passer le palier avec ce plan · plafond 93 % en jouant tout (3 équipes)
 
-Équipe 1 · 79 % · résultat cette nuit
+Équipe 1 · 50 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | ven. 18:00 | 5 | 70,1 |
-| Jamal Murray | sam. 04:30 | 4 | 46,2 |
-| Aday Mara ✨ | sam. 02:00 | 3 | 39,5 |
-| Cameron Johnson ✨ | sam. 04:30 | 2 | 29,3 |
-| Julian Champagnie ✨ | ven. 18:00 | 2 | 27,2 |
-| | | **16** | **212,2** |
+| Cooper Flagg ✨ | dim. 02:00 | 5 | 70,2 |
+| Keyonte George ✨ | sam. 23:00 | 3 | 39,9 |
+| Cameron Boozer ✨ | dim. 04:30 | 3 | 37,7 |
+| Day'Ron Sharpe ✨ | dim. 00:00 | 2,5 | 36,0 |
+| RJ Barrett ✨ | dim. 01:00 | 2,5 | 34,7 |
+| | | **16** | **218,5** |
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 79 % |
-| 2 | 🟢 2 équipes | 90 % |
-| 3 | 🟢 2 équipes | 98 % |
-| 4 | 🟢 3 équipes | 98 % |
+| 1 | 🟢 1 équipe | 50 % |
+| 2 | 🔵 2 équipes | 71 % |
+| 3 | 🔵 2 équipes | 88 % |
+| 4 | 🔵 2 équipes | 92 % |
 
 </details>
 
-### 👥 Squad · vendredi 25 · 205 pts attendus
+### 👥 Squad · samedi 26 · 210 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | ven. 18:00 | 5 | 70,1 |
-| Jamal Murray | sam. 04:30 | 4 | 46,2 |
-| Aday Mara ✨ | sam. 02:00 | 3 | 39,5 |
-| Cameron Johnson ✨ | sam. 04:30 | 2 | 29,3 |
-| Julian Champagnie ✨ | ven. 18:00 | 2 | 27,2 |
-| | | **16** | **205,2** |
+| Cooper Flagg ✨ | dim. 02:00 | 5 | 70,2 |
+| Keyonte George ✨ | sam. 23:00 | 3 | 39,9 |
+| Cameron Boozer ✨ | dim. 04:30 | 3 | 37,7 |
+| Day'Ron Sharpe ✨ | dim. 00:00 | 2,5 | 36,0 |
+| RJ Barrett ✨ | dim. 01:00 | 2,5 | 34,7 |
+| | | **16** | **210,1** |
 
-### 🎯 Défi +7 · Victor Wembanyama
+### 🎯 Défi +7 · Dejounte Murray
 
-**39 %** de réussir · objectif **73 pts** (L10 66) · projeté 70,1 · ven. 18:00 @ New York Knicks
+**44 %** de réussir · objectif **23 pts** (L10 16) · projeté 22,9 · dim. 02:00 @ Dallas Mavericks
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Adem Bona | 20 | 18,1 | 38 % |
-| Kenrich Williams | 28 | 25,9 | 38 % |
-| Aday Mara | 41 | 37,6 | 36 % |
+| Corey Kispert | 26 | 25,1 | 41 % |
+| Nikola Vučević | 25 | 22,0 | 37 % |
+| Jalen Slawson | 20 | 16,8 | 36 % |
 
 </details>
 
-📈 D'ici la fin du set : **37 💎**, 7 932 essences, **68,6 €** espérés · palier 5 : 39 %
+📈 D'ici la fin du set : **37 💎**, 3 008 essences, **70,3 €** espérés · palier 5 : 40 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -241,4 +220,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5069 cas (353 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5137 cas (357 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
