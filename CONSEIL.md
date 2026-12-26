@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 26 décembre à 22:25** · 12 soirs de match avant la fin du set
+Mis à jour **samedi 26 décembre à 23:18** · 12 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 43 soirs résolus, 1 501 passages annoncés pour 1472 réels · correction appliquée (+0.03 écart-type)
 
@@ -9,7 +9,7 @@ Mis à jour **samedi 26 décembre à 22:25** · 12 soirs de match avant la fin d
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
 | 🔥 Hot Streak | 🟡 attendre | ⚪ tout est en jeu | 🟢 1 équipe · 48 % |
-| 👥 Squad | 183 pts | 183 pts | 208 pts |
+| 👥 Squad | 182 pts | 182 pts | 208 pts |
 | 🎯 Défi +7 | Vučević · 37 % | Murray · 44 % | Murray · 44 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -19,8 +19,8 @@ Mis à jour **samedi 26 décembre à 22:25** · 12 soirs de match avant la fin d
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P5 · 3 libres + 1 en jeu | 14 | 55,0 € | 31 % |
-| Martin | P5 · 0 libre + 2 en jeu | 24 | 14,2 € | 12 % |
-| Marie | P3 · 3 libres + 1 en jeu | 37 | 57,4 € | 36 % |
+| Martin | P5 · 0 libre + 2 en jeu | 24 | 15,2 € | 12 % |
+| Marie | P3 · 3 libres + 1 en jeu | 37 | 57,7 € | 36 % |
 
 Marie porte 45 % de l'espérance en euros des comptes.
 
@@ -45,22 +45,22 @@ Ensuite, si rien n'est passé : dimanche 27 → Wembanyama, Murray, Suggs, Black
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟡 attendre | 13 % |
-| 2 | 🟡 attendre | 21 % |
+| 2 | 🟡 attendre | 22 % |
 | 3 | 🟡 attendre | 29 % |
 | 4 | 🟡 attendre | 29 % |
 
 </details>
 
-### 👥 Squad · samedi 26 · 183 pts attendus
+### 👥 Squad · samedi 26 · 182 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
+| Devin Booker | dim. 02:00 | 4 | 40,7 |
 | Cam Spencer ✨ | dim. 04:30 | 3,5 | 39,9 |
 | Zion Williamson ✨ | dim. 00:00 | 3,5 | 39,8 |
-| Ausar Thompson ✨ | dim. 02:00 | 3,5 | 38,9 |
-| Ace Bailey ✨ | sam. 23:00 | 3 | 36,5 |
 | Day'Ron Sharpe ✨ | dim. 00:00 | 2,5 | 35,8 |
-| | | **16** | **183,4** |
+| Miles Bridges ✨ | dim. 02:00 | 2,5 | 33,5 |
+| | | **16** | **182,3** |
 
 ### 🎯 Défi +7 · Nikola Vučević
 
@@ -70,13 +70,13 @@ Ensuite, si rien n'est passé : dimanche 27 → Wembanyama, Murray, Suggs, Black
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jalen Slawson | 20 | 16,9 | 36 % |
-| Keyonte George | 40 | 36,3 | 35 % |
 | Zaccharie Risacher | 28 | 24,4 | 31 % |
+| Brandon Ingram | 34 | 29,3 | 31 % |
+| Aaron Gordon | 27 | 22,7 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **14 💎**, 5 299 essences, **55,0 €** espérés · palier 5 : 31 %
+📈 D'ici la fin du set : **14 💎**, 5 323 essences, **55,0 €** espérés · palier 5 : 31 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -104,16 +104,16 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · samedi 26 · 183 pts attendus
+### 👥 Squad · samedi 26 · 182 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Devin Booker ✨ | dim. 02:00 | 4 | 44,7 |
 | Ausar Thompson ✨ | dim. 02:00 | 3,5 | 38,9 |
-| Keyonte George | sam. 23:00 | 3 | 36,3 |
-| Immanuel Quickley ✨ | dim. 01:00 | 3 | 35,7 |
+| Cam Spencer ✨ | dim. 04:30 | 3,5 | 38,1 |
 | Miles Bridges ✨ | dim. 02:00 | 2,5 | 35,0 |
-| | | **16** | **183,0** |
+| Anthony Black ✨ | dim. 01:00 | 2,5 | 32,5 |
+| | | **16** | **181,8** |
 
 ### 🎯 Défi +7 · Dejounte Murray
 
@@ -124,12 +124,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Nikola Vučević | 25 | 22,1 | 37 % |
-| Jalen Slawson | 20 | 16,9 | 36 % |
-| Keyonte George | 40 | 36,3 | 35 % |
+| Zaccharie Risacher | 28 | 24,4 | 31 % |
+| Brandon Ingram | 34 | 29,3 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **24 💎**, 9 562 essences, **14,2 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **24 💎**, 9 561 essences, **15,2 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -165,7 +165,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Day'Ron Sharpe ✨ | dim. 00:00 | 2,5 | 35,8 |
 | Miles Bridges ✨ | dim. 02:00 | 2,5 | 35,0 |
 | RJ Barrett ✨ | dim. 01:00 | 2,5 | 34,7 |
-| | | **16** | **216,4** |
+| | | **16** | **216,3** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -174,9 +174,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 48 % |
-| 2 | 🔵 2 équipes | 71 % |
-| 3 | 🔵 2 équipes | 88 % |
-| 4 | 🔵 2 équipes | 92 % |
+| 2 | 🔵 2 équipes | 69 % |
+| 3 | 🔵 2 équipes | 87 % |
+| 4 | 🔵 2 équipes | 91 % |
 
 </details>
 
@@ -189,7 +189,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Day'Ron Sharpe ✨ | dim. 00:00 | 2,5 | 35,8 |
 | Miles Bridges ✨ | dim. 02:00 | 2,5 | 35,0 |
 | RJ Barrett ✨ | dim. 01:00 | 2,5 | 34,7 |
-| | | **16** | **208,2** |
+| | | **16** | **208,1** |
 
 ### 🎯 Défi +7 · Dejounte Murray
 
@@ -200,12 +200,12 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Nikola Vučević | 25 | 22,1 | 37 % |
-| Jalen Slawson | 20 | 16,9 | 36 % |
-| Keyonte George | 40 | 36,3 | 35 % |
+| Zaccharie Risacher | 28 | 24,4 | 31 % |
+| Brandon Ingram | 34 | 29,3 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **37 💎**, 3 116 essences, **57,4 €** espérés · palier 5 : 36 %
+📈 D'ici la fin du set : **37 💎**, 2 956 essences, **57,7 €** espérés · palier 5 : 36 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
