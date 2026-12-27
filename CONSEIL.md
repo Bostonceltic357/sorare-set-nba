@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 26 décembre à 23:31** · 12 soirs de match avant la fin du set
+Mis à jour **dimanche 27 décembre à 01:59** · 12 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 43 soirs résolus, 1 501 passages annoncés pour 1472 réels · correction appliquée (+0.03 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **samedi 26 décembre à 23:31** · 12 soirs de match avant la fin d
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | ⚪ tout est en jeu | 🟢 1 équipe · 48 % |
-| 👥 Squad | 182 pts | 182 pts | 208 pts |
-| 🎯 Défi +7 | Vučević · 37 % | Murray · 44 % | Murray · 44 % |
+| 🔥 Hot Streak | 🟡 attendre | ⚪ tout est en jeu | 🟢 1 équipe · 40 % |
+| 👥 Squad | 177 pts | 180 pts | 201 pts |
+| 🎯 Défi +7 | Ingram · 31 % | Murray · 44 % | Murray · 44 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **samedi 26 décembre à 23:31** · 12 soirs de match avant la fin d
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 3 libres + 1 en jeu | 14 | 53,1 € | 31 % |
-| Martin | P5 · 0 libre + 2 en jeu | 24 | 14,5 € | 12 % |
-| Marie | P3 · 3 libres + 1 en jeu | 37 | 57,7 € | 36 % |
+| William | P5 · 3 libres + 1 en jeu | 1 | 39,2 € | 30 % |
+| Martin | P5 · 0 libre + 2 en jeu | 24 | 14,9 € | 12 % |
+| Marie | P3 · 1 libre + 2 en jeu | 34 | 40,6 € | 29 % |
 
-Marie porte 46 % de l'espérance en euros des comptes.
+Marie porte 43 % de l'espérance en euros des comptes.
 
 ---
 
@@ -32,11 +32,11 @@ Marie porte 46 % de l'espérance en euros des comptes.
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir**
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**29 %** de passer le palier avec ce plan · plafond 29 % en jouant tout (3 équipes)
+**21 %** de passer le palier avec ce plan · plafond 26 % en jouant tout (3 équipes)
 
-Ensuite, si rien n'est passé : dimanche 27 → Wembanyama, Murray, Suggs, Black, Vučević (15 %) ; lundi 28 → Wembanyama, Murray, Sharpe, George, Gordon (12 %) ; jeudi 31 → Wembanyama, Murray, Ball, Sharpe, Sexton (12 %).
+Ensuite, si rien n'est passé : lundi 28 → Wembanyama, Antetokounmpo, Murray, Topić, Clifford (14 %) ; jeudi 31 → Wembanyama, Antetokounmpo, Murray, Topić, Clifford (13 %).
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -44,39 +44,39 @@ Ensuite, si rien n'est passé : dimanche 27 → Wembanyama, Murray, Suggs, Black
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 13 % |
-| 2 | 🟡 attendre | 22 % |
-| 3 | 🟡 attendre | 29 % |
-| 4 | 🟡 attendre | 29 % |
+| 1 | 🟡 attendre | 12 % |
+| 2 | 🟡 attendre | 21 % |
+| 3 | 🟡 attendre | 21 % |
+| 4 | 🟡 attendre | 26 % |
 
 </details>
 
-### 👥 Squad · samedi 26 · 182 pts attendus
+### 👥 Squad · samedi 26 · 177 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Devin Booker | dim. 02:00 | 4 | 40,7 |
-| Cam Spencer ✨ | dim. 04:30 | 3,5 | 39,9 |
-| Zion Williamson ✨ | dim. 00:00 | 3,5 | 39,8 |
-| Day'Ron Sharpe ✨ | dim. 00:00 | 2,5 | 35,8 |
+| Cam Spencer ✨ | dim. 04:30 | 3,5 | 40,0 |
+| Ausar Thompson ✨ | dim. 02:00 | 3,5 | 38,9 |
 | Miles Bridges ✨ | dim. 02:00 | 2,5 | 33,5 |
-| | | **16** | **182,3** |
+| Brandon Ingram ✨ | dim. 04:30 | 2,5 | 30,8 |
+| | | **16** | **176,6** |
 
-### 🎯 Défi +7 · Nikola Vučević
+### 🎯 Défi +7 · Brandon Ingram
 
-**37 %** de réussir · objectif **25 pts** (L10 18) · projeté 22,1 · dim. 01:00 vs Toronto Raptors
+**31 %** de réussir · objectif **34 pts** (L10 27) · projeté 29,3 · dim. 04:30 vs Memphis Grizzlies
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Zaccharie Risacher | 28 | 24,4 | 31 % |
-| Brandon Ingram | 34 | 29,3 | 31 % |
 | Aaron Gordon | 27 | 22,7 | 31 % |
+| Max Strus | 26 | 21,9 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **14 💎**, 5 326 essences, **53,1 €** espérés · palier 5 : 31 %
+📈 D'ici la fin du set : **1 💎**, 1 126 essences, **39,2 €** espérés · palier 5 : 30 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -104,16 +104,16 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · samedi 26 · 182 pts attendus
+### 👥 Squad · samedi 26 · 180 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Devin Booker ✨ | dim. 02:00 | 4 | 44,7 |
 | Ausar Thompson ✨ | dim. 02:00 | 3,5 | 38,9 |
-| Cam Spencer ✨ | dim. 04:30 | 3,5 | 38,1 |
+| Cam Spencer ✨ | dim. 04:30 | 3,5 | 38,2 |
 | Miles Bridges ✨ | dim. 02:00 | 2,5 | 35,0 |
-| Anthony Black ✨ | dim. 01:00 | 2,5 | 32,5 |
-| | | **16** | **181,8** |
+| Brandon Ingram ✨ | dim. 04:30 | 2,5 | 30,8 |
+| | | **16** | **180,2** |
 
 ### 🎯 Défi +7 · Dejounte Murray
 
@@ -123,13 +123,13 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nikola Vučević | 25 | 22,1 | 37 % |
-| Zaccharie Risacher | 28 | 24,4 | 31 % |
 | Brandon Ingram | 34 | 29,3 | 31 % |
+| Zaccharie Risacher | 28 | 24,4 | 31 % |
+| Aaron Gordon | 27 | 22,7 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **24 💎**, 9 593 essences, **14,5 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **24 💎**, 9 434 essences, **14,9 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -150,46 +150,46 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🟢 Le plan : 1 équipe ce soir**
 
-**48 %** de passer le palier avec ce plan · plafond 93 % en jouant tout (3 équipes)
+**40 %** de passer le palier avec ce plan · plafond 55 % en jouant tout (1 équipe)
 
-Équipe 1 · 48 % · résultat cette nuit
+Équipe 1 · 40 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Cooper Flagg ✨ | dim. 02:00 | 5 | 70,1 |
 | Ausar Thompson ✨ | dim. 02:00 | 3,5 | 40,7 |
-| Day'Ron Sharpe ✨ | dim. 00:00 | 2,5 | 35,8 |
+| Cam Spencer ✨ | dim. 04:30 | 3,5 | 40,0 |
 | Miles Bridges ✨ | dim. 02:00 | 2,5 | 35,0 |
-| RJ Barrett ✨ | dim. 01:00 | 2,5 | 34,7 |
-| | | **16** | **216,3** |
+| Dejounte Murray ✨ | dim. 02:00 | 1,5 | 24,0 |
+| | | **16** | **209,9** |
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 48 % |
-| 2 | 🔵 2 équipes | 69 % |
-| 3 | 🔵 2 équipes | 87 % |
-| 4 | 🔵 2 équipes | 91 % |
+| 1 | 🟢 1 équipe | 40 % |
+| 2 | 🔵 1 équipe | 63 % |
+| 3 | 🔵 1 équipe | 83 % |
+| 4 | 🔵 1 équipe | 87 % |
 
 </details>
 
-### 👥 Squad · samedi 26 · 208 pts attendus
+### 👥 Squad · samedi 26 · 201 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Cooper Flagg ✨ | dim. 02:00 | 5 | 70,1 |
 | Ausar Thompson ✨ | dim. 02:00 | 3,5 | 40,7 |
-| Day'Ron Sharpe ✨ | dim. 00:00 | 2,5 | 35,8 |
+| Cam Spencer ✨ | dim. 04:30 | 3,5 | 40,0 |
 | Miles Bridges ✨ | dim. 02:00 | 2,5 | 35,0 |
-| RJ Barrett ✨ | dim. 01:00 | 2,5 | 34,7 |
-| | | **16** | **208,1** |
+| Dejounte Murray ✨ | dim. 02:00 | 1,5 | 24,0 |
+| | | **16** | **201,3** |
 
 ### 🎯 Défi +7 · Dejounte Murray
 
@@ -199,13 +199,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nikola Vučević | 25 | 22,1 | 37 % |
-| Zaccharie Risacher | 28 | 24,4 | 31 % |
 | Brandon Ingram | 34 | 29,3 | 31 % |
+| Zaccharie Risacher | 28 | 24,4 | 31 % |
+| Aaron Gordon | 27 | 22,7 | 31 % |
 
 </details>
 
-📈 D'ici la fin du set : **37 💎**, 2 956 essences, **57,7 €** espérés · palier 5 : 36 %
+📈 D'ici la fin du set : **34 💎**, 6 177 essences, **40,6 €** espérés · palier 5 : 29 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -220,4 +220,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5149 cas (358 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5176 cas (361 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
