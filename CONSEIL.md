@@ -1,14 +1,14 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **dimanche 27 décembre à 18:47** · 11 soirs de match avant la fin du set
+Mis à jour **dimanche 27 décembre à 20:55** · 11 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 43 soirs résolus, 1 507 passages annoncés pour 1479 réels · correction appliquée (+0.03 écart-type)
+🎯 Fiabilité des chances : 44 soirs résolus, 1 540 passages annoncés pour 1517 réels · correction appliquée (+0.04 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | ⚪ tout est en jeu | 🟢 1 équipe · 76 % |
+| 🔥 Hot Streak | 🟡 attendre | ⚪ tout est en jeu | 🟢 1 équipe · 65 % |
 | 👥 Squad | 207 pts | 207 pts | 202 pts |
 | 🎯 Défi +7 | Topić · 71 % | Topić · 71 % | Topić · 71 % |
 
@@ -20,9 +20,9 @@ Mis à jour **dimanche 27 décembre à 18:47** · 11 soirs de match avant la fin
 | :-- | :-- | --: | --: | --: |
 | William | P5 · 2 libres + 1 en jeu | 2 | 30,0 € | 23 % |
 | Martin | P5 · 0 libre + 1 en jeu | 24 | 14,1 € | 11 % |
-| Marie | P4 · 4 libres | 27 | 63,0 € | 37 % |
+| Marie | P4 · 3 libres + 1 en jeu | 30 | 58,8 € | 34 % |
 
-Marie porte 59 % de l'espérance en euros des comptes.
+Marie porte 57 % de l'espérance en euros des comptes.
 
 ---
 
@@ -150,33 +150,35 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 4 vies libres
+❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**76 %** de passer le palier avec ce plan · plafond 76 % en jouant tout (4 équipes)
+**65 %** de passer le palier avec ce plan · plafond 68 % en jouant tout (3 équipes)
 
-Équipe 1 · 20 % · résultat cette nuit
+Équipe 1 · 21 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray | lun. 02:00 | 4 | 49,1 |
-| Kel'el Ware ✨ | lun. 00:00 | 3,5 | 42,3 |
-| Keyonte George ✨ | lun. 00:00 | 3 | 40,8 |
-| Jaden McDaniels ✨ | lun. 02:30 | 3 | 40,5 |
-| Jared McCain ✨ | dim. 21:30 | 2,5 | 37,5 |
+| Jamal Murray | lun. 02:00 | 4 | 49,2 |
+| Kel'el Ware ✨ | lun. 00:00 | 3,5 | 42,4 |
+| Keyonte George ✨ | lun. 00:00 | 3 | 40,6 |
+| Jaden McDaniels ✨ | lun. 02:30 | 3 | 40,6 |
+| Jared McCain ✨ | dim. 21:30 | 2,5 | 37,4 |
 | | | **16** | **210,3** |
 
-Ensuite, si rien n'est passé : lundi 28 → Wembanyama, Flagg, McCain, Bridges, Topić (43 %) ; jeudi 31 → Flagg, Murray, Ware, McCain, Topić (37 %) ; samedi 2 → Flagg, Daniels, McDaniels, McCain, Sharpe (32 %).
+Ensuite, si rien n'est passé : lundi 28 → Flagg, Antetokounmpo, McCain, Bridges, Topić (39 %) ; jeudi 31 → Flagg, Murray, Ware, McCain, Topić (38 %).
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 39 % |
-| 2 | 🟢 1 équipe | 52 % |
-| 3 | 🟢 2 équipes | 58 % |
-| 4 | 🟢 2 équipes | 72 % |
+| 1 | 🟢 1 équipe | 21 % |
+| 2 | 🟢 1 équipe | 48 % |
+| 3 | 🟢 2 équipes | 54 % |
+| 4 | 🟢 2 équipes | 70 % |
 
 </details>
 
@@ -184,12 +186,12 @@ Ensuite, si rien n'est passé : lundi 28 → Wembanyama, Flagg, McCain, Bridges,
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray | lun. 02:00 | 4 | 49,1 |
-| LaMelo Ball | lun. 02:30 | 3,5 | 42,8 |
-| Keyonte George ✨ | lun. 00:00 | 3 | 40,8 |
-| Jaden McDaniels ✨ | lun. 02:30 | 3 | 40,5 |
-| Jared McCain ✨ | dim. 21:30 | 2,5 | 37,5 |
-| | | **16** | **202,1** |
+| Jamal Murray | lun. 02:00 | 4 | 49,2 |
+| LaMelo Ball | lun. 02:30 | 3,5 | 43,0 |
+| Keyonte George ✨ | lun. 00:00 | 3 | 40,6 |
+| Jaden McDaniels ✨ | lun. 02:30 | 3 | 40,6 |
+| Jared McCain ✨ | dim. 21:30 | 2,5 | 37,4 |
+| | | **16** | **202,3** |
 
 ### 🎯 Défi +7 · Nikola Topić
 
@@ -199,13 +201,13 @@ Ensuite, si rien n'est passé : lundi 28 → Wembanyama, Flagg, McCain, Bridges,
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Nique Clifford | 20 | 22,0 | 51 % |
-| Carter Bryant | 24 | 24,4 | 46 % |
-| Nikola Vučević | 25 | 24,4 | 43 % |
+| Nique Clifford | 20 | 21,9 | 51 % |
+| Carter Bryant | 24 | 24,5 | 47 % |
+| Luke Kornet | 20 | 20,2 | 46 % |
 
 </details>
 
-📈 D'ici la fin du set : **27 💎**, 2 091 essences, **63,0 €** espérés · palier 5 : 37 %
+📈 D'ici la fin du set : **30 💎**, 3 789 essences, **58,8 €** espérés · palier 5 : 34 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
