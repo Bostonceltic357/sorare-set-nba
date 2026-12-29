@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 29 décembre à 03:03** · 10 soirs de match avant la fin du set
+Mis à jour **mardi 29 décembre à 04:22** · 10 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 45 soirs résolus, 1 609 passages annoncés pour 1566 réels · correction appliquée (+0.03 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **mardi 29 décembre à 03:03** · 10 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 88 % | 🔵 1 équipe · 32 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 88 % | 🔵 1 équipe · 31 % |
 | 👥 Squad | 189 pts | 191 pts | 182 pts |
 | 🎯 Défi +7 | McDaniels · 35 % | McDaniels · 35 % | McDaniels · 35 % |
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 29 décembre à 03:03** · 10 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 2 libres + 1 en jeu | 1 | 24,8 € | 20 % |
-| Martin | P1 · 1 libre + 3 en jeu | 24 | 6,1 € | 5,8 % |
-| Marie | P4 · 2 libres + 1 en jeu | 25 | 41,4 € | 27 % |
+| William | P5 · 2 libres + 1 en jeu | 1 | 22,4 € | 19 % |
+| Martin | P1 · 1 libre + 3 en jeu | 24 | 6,6 € | 6,2 % |
+| Marie | P4 · 2 libres + 1 en jeu | 24 | 40,8 € | 26 % |
 
-Marie porte 57 % de l'espérance en euros des comptes.
+Marie porte 58 % de l'espérance en euros des comptes.
 
 ---
 
@@ -42,8 +42,8 @@ Marie porte 57 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 6,1 % |
-| 2 | 🔵 1 équipe | 11 % |
+| 1 | 🔵 1 équipe | 5,7 % |
+| 2 | 🔵 2 équipes | 7,4 % |
 | 3 | 🔵 1 équipe | 12 % |
 | 4 | 🔵 1 équipe | 16 % |
 
@@ -58,7 +58,7 @@ Marie porte 57 % de l'espérance en euros des comptes.
 | Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,9 |
 | Ayo Dosunmu | mar. 04:30 | 3 | 32,8 |
 | Cameron Johnson ✨ | mar. 04:30 | 2 | 28,5 |
-| | | **16** | **189,2** |
+| | | **16** | **189,3** |
 
 ### 🎯 Défi +7 · Jaden McDaniels
 
@@ -74,7 +74,7 @@ Marie porte 57 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **1 💎**, 844 essences, **24,8 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **1 💎**, 958 essences, **22,4 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -137,7 +137,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Jaden McDaniels ✨ | mar. 04:30 | 3 | 37,1 |
 | Ayo Dosunmu ✨ | mar. 04:30 | 3 | 36,0 |
 | Cameron Johnson ✨ | mar. 04:30 | 2 | 28,5 |
-| | | **16** | **190,7** |
+| | | **16** | **190,8** |
 
 ### 🎯 Défi +7 · Jaden McDaniels
 
@@ -153,7 +153,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **24 💎**, 11 580 essences, **6,1 €** espérés · palier 5 : 5,8 %
+📈 D'ici la fin du set : **24 💎**, 10 748 essences, **6,6 €** espérés · palier 5 : 6,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -178,20 +178,20 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 **🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**32 %** de passer le palier avec ce plan · plafond 56 % en jouant tout (2 équipes)
+**31 %** de passer le palier avec ce plan · plafond 57 % en jouant tout (2 équipes)
 
-Équipe 1 · 35 % · résultat mardi 29
+Équipe 1 · 34 % · résultat mardi 29
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Cooper Flagg ✨ | mer. 02:00 | 5 | 77,8 |
 | Kel'el Ware ✨ | mer. 02:00 | 3 | 42,0 |
 | Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,9 |
-| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 35,2 |
+| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 34,7 |
 | Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 34,2 |
-| | | **16** | **228,1** |
+| | | **16** | **227,5** |
 
-⚡ Option rapide, tout résolu cette nuit : 6,1 % avec 1 équipe.
+⚡ Option rapide, tout résolu cette nuit : 6,0 % avec 1 équipe.
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -199,10 +199,10 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 32 % |
-| 2 | 🔵 1 équipe | 56 % |
-| 3 | 🔵 1 équipe | 63 % |
-| 4 | 🔵 1 équipe | 73 % |
+| 1 | 🔵 1 équipe | 31 % |
+| 2 | 🔵 1 équipe | 57 % |
+| 3 | 🔵 1 équipe | 70 % |
+| 4 | 🔵 2 équipes | 74 % |
 
 </details>
 
@@ -215,7 +215,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,9 |
 | Ayo Dosunmu ✨ | mar. 04:30 | 3 | 34,4 |
 | Cameron Johnson ✨ | mar. 04:30 | 2 | 28,5 |
-| | | **16** | **182,2** |
+| | | **16** | **182,3** |
 
 ### 🎯 Défi +7 · Jaden McDaniels
 
@@ -231,7 +231,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **25 💎**, 2 515 essences, **41,4 €** espérés · palier 5 : 27 %
+📈 D'ici la fin du set : **24 💎**, 2 475 essences, **40,8 €** espérés · palier 5 : 26 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -246,4 +246,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5411 cas (379 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5425 cas (379 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
