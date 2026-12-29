@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 29 décembre à 04:22** · 10 soirs de match avant la fin du set
+Mis à jour **mardi 29 décembre à 04:55** · 10 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 45 soirs résolus, 1 609 passages annoncés pour 1566 réels · correction appliquée (+0.03 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **mardi 29 décembre à 04:22** · 10 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 88 % | 🔵 1 équipe · 31 % |
-| 👥 Squad | 189 pts | 191 pts | 182 pts |
-| 🎯 Défi +7 | McDaniels · 35 % | McDaniels · 35 % | McDaniels · 35 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 94 % | 🟢 1 équipe · 33 % |
+| 👥 Squad | 195 pts | 196 pts | 214 pts |
+| 🎯 Défi +7 | Achiuwa · 40 % | Achiuwa · 40 % | Achiuwa · 40 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,9 +18,9 @@ Mis à jour **mardi 29 décembre à 04:22** · 10 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 2 libres + 1 en jeu | 1 | 22,4 € | 19 % |
-| Martin | P1 · 1 libre + 3 en jeu | 24 | 6,6 € | 6,2 % |
-| Marie | P4 · 2 libres + 1 en jeu | 24 | 40,8 € | 26 % |
+| William | P5 · 2 libres + 1 en jeu | 0 | 21,3 € | 18 % |
+| Martin | P1 · 1 libre + 2 en jeu | 22 | 4,8 € | 4,5 % |
+| Marie | P4 · 2 libres + 1 en jeu | 24 | 35,7 € | 25 % |
 
 Marie porte 58 % de l'espérance en euros des comptes.
 
@@ -34,7 +34,7 @@ Marie porte 58 % de l'espérance en euros des comptes.
 
 **🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 12 % en jouant tout (2 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (2 équipes)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -42,39 +42,39 @@ Marie porte 58 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 5,7 % |
-| 2 | 🔵 2 équipes | 7,4 % |
-| 3 | 🔵 1 équipe | 12 % |
-| 4 | 🔵 1 équipe | 16 % |
+| 1 | 🟡 attendre | 5,1 % |
+| 2 | 🟡 attendre | 6,1 % |
+| 3 | 🟡 attendre | 11 % |
+| 4 | 🟡 attendre | 15 % |
 
 </details>
 
-### 👥 Squad · lundi 28 · 189 pts attendus
+### 👥 Squad · mardi 29 · 195 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray ✨ | mar. 04:30 | 4,5 | 51,4 |
-| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 46,1 |
-| Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,9 |
-| Ayo Dosunmu | mar. 04:30 | 3 | 32,8 |
-| Cameron Johnson ✨ | mar. 04:30 | 2 | 28,5 |
-| | | **16** | **189,3** |
+| Giannis Antetokounmpo ✨ | mer. 02:00 | 5 | 54,4 |
+| Deni Avdija ✨ | mer. 04:00 | 3,5 | 44,7 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 35,2 |
+| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 34,0 |
+| Brayden Burries ✨ | mer. 02:00 | 2,5 | 34,0 |
+| | | **16** | **194,7** |
 
-### 🎯 Défi +7 · Jaden McDaniels
+### 🎯 Défi +7 · Precious Achiuwa
 
-**35 %** de réussir · objectif **39 pts** (L10 32) · projeté 35,3 · mar. 04:30 @ Denver Nuggets
+**40 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,3 · mer. 04:00 vs Philadelphia 76ers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ayo Dosunmu | 37 | 32,8 | 34 % |
-| LaMelo Ball | 46 | 41,9 | 33 % |
-| Kris Dunn | 25 | 21,1 | 31 % |
+| Tyler Bilodeau | 20 | 17,0 | 38 % |
+| Jalen Slawson | 20 | 17,4 | 38 % |
+| Kel'el Ware | 39 | 36,0 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **1 💎**, 958 essences, **22,4 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **0 💎**, 176 essences, **21,3 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -98,62 +98,62 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 1 (150 pts)
 
-❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
+❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**88 %** de passer le palier avec ce plan · plafond 95 % en jouant tout (1 équipe)
+**94 %** de passer le palier avec ce plan · plafond 95 % en jouant tout (1 équipe)
 
-Équipe 1 · 88 % · résultat cette nuit
+Équipe 1 · 95 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | mar. 04:30 | 4,5 | 49,3 |
-| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 48,2 |
-| Jaden McDaniels ✨ | mar. 04:30 | 3 | 37,1 |
-| Ayo Dosunmu ✨ | mar. 04:30 | 3 | 36,0 |
-| Cameron Johnson ✨ | mar. 04:30 | 2 | 28,5 |
-| | | **16** | **199,2** |
+| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 51,2 |
+| Onyeka Okongwu ✨ | mer. 01:00 | 3,5 | 44,7 |
+| Ja Morant ✨ | mer. 04:00 | 3 | 39,5 |
+| Brayden Burries ✨ | mer. 02:00 | 2,5 | 34,0 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 33,6 |
+| | | **16** | **203,0** |
 
-> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 88 % |
-| 2 | 🟢 2 équipes | 92 % |
-| 3 | 🟢 2 équipes | 99 % |
-| 4 | 🟢 2 équipes | 100 % |
+| 1 | 🟢 1 équipe | 94 % |
+| 2 | 🟢 2 équipes | 99 % |
+| 3 | 🟢 2 équipes | 100 % |
+| 4 | 🟢 3 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · lundi 28 · 191 pts attendus
+### 👥 Squad · mardi 29 · 196 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Nikola Jokić | mar. 04:30 | 4,5 | 49,3 |
-| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 48,2 |
-| Jaden McDaniels ✨ | mar. 04:30 | 3 | 37,1 |
-| Ayo Dosunmu ✨ | mar. 04:30 | 3 | 36,0 |
-| Cameron Johnson ✨ | mar. 04:30 | 2 | 28,5 |
-| | | **16** | **190,8** |
+| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 51,2 |
+| Onyeka Okongwu ✨ | mer. 01:00 | 3,5 | 44,7 |
+| Ja Morant ✨ | mer. 04:00 | 3 | 39,5 |
+| Brayden Burries ✨ | mer. 02:00 | 2,5 | 34,0 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 33,6 |
+| | | **16** | **195,6** |
 
-### 🎯 Défi +7 · Jaden McDaniels
+### 🎯 Défi +7 · Precious Achiuwa
 
-**35 %** de réussir · objectif **39 pts** (L10 32) · projeté 35,3 · mar. 04:30 @ Denver Nuggets
+**40 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,3 · mer. 04:00 vs Philadelphia 76ers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ayo Dosunmu | 37 | 32,8 | 34 % |
-| Nikola Jokić | 54 | 49,3 | 33 % |
-| LaMelo Ball | 46 | 41,9 | 33 % |
+| Jalen Slawson | 20 | 17,4 | 38 % |
+| Kel'el Ware | 39 | 36,0 | 37 % |
+| Morez Johnson Jr. | 29 | 26,1 | 35 % |
 
 </details>
 
-📈 D'ici la fin du set : **24 💎**, 10 748 essences, **6,6 €** espérés · palier 5 : 6,2 %
+📈 D'ici la fin du set : **22 💎**, 10 577 essences, **4,8 €** espérés · palier 5 : 4,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -176,22 +176,20 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**31 %** de passer le palier avec ce plan · plafond 57 % en jouant tout (2 équipes)
+**33 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (2 équipes)
 
-Équipe 1 · 34 % · résultat mardi 29
+Équipe 1 · 33 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | mer. 02:00 | 5 | 77,8 |
-| Kel'el Ware ✨ | mer. 02:00 | 3 | 42,0 |
-| Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,9 |
-| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 34,7 |
-| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 34,2 |
-| | | **16** | **227,5** |
-
-⚡ Option rapide, tout résolu cette nuit : 6,0 % avec 1 équipe.
+| Cooper Flagg ✨ | mer. 02:00 | 5 | 77,1 |
+| Bam Adebayo ✨ | mer. 02:00 | 3,5 | 43,0 |
+| Kel'el Ware ✨ | mer. 02:00 | 3 | 41,3 |
+| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 34,0 |
+| Precious Achiuwa ✨ | mer. 04:00 | 2 | 27,6 |
+| | | **16** | **223,1** |
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -199,39 +197,39 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 31 % |
-| 2 | 🔵 1 équipe | 57 % |
+| 1 | 🟢 1 équipe | 33 % |
+| 2 | 🔵 1 équipe | 58 % |
 | 3 | 🔵 1 équipe | 70 % |
-| 4 | 🔵 2 équipes | 74 % |
+| 4 | 🔵 1 équipe | 74 % |
 
 </details>
 
-### 👥 Squad · lundi 28 · 182 pts attendus
+### 👥 Squad · mardi 29 · 214 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray | mar. 04:30 | 4,5 | 46,7 |
-| LaMelo Ball | mar. 04:30 | 3,5 | 41,9 |
-| Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,9 |
-| Ayo Dosunmu ✨ | mar. 04:30 | 3 | 34,4 |
-| Cameron Johnson ✨ | mar. 04:30 | 2 | 28,5 |
-| | | **16** | **182,3** |
+| Cooper Flagg ✨ | mer. 02:00 | 5 | 77,1 |
+| Kel'el Ware ✨ | mer. 02:00 | 3 | 41,3 |
+| Jared McCain ✨ | mer. 02:00 | 3 | 37,0 |
+| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 34,0 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 33,6 |
+| | | **16** | **214,2** |
 
-### 🎯 Défi +7 · Jaden McDaniels
+### 🎯 Défi +7 · Precious Achiuwa
 
-**35 %** de réussir · objectif **39 pts** (L10 32) · projeté 35,3 · mar. 04:30 @ Denver Nuggets
+**40 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,3 · mer. 04:00 vs Philadelphia 76ers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Ayo Dosunmu | 37 | 32,8 | 34 % |
-| LaMelo Ball | 46 | 41,9 | 33 % |
-| Kris Dunn | 25 | 21,1 | 31 % |
+| Tyler Bilodeau | 20 | 17,0 | 38 % |
+| Jalen Slawson | 20 | 17,4 | 38 % |
+| Kel'el Ware | 39 | 36,0 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **24 💎**, 2 475 essences, **40,8 €** espérés · palier 5 : 26 %
+📈 D'ici la fin du set : **24 💎**, 3 012 essences, **35,7 €** espérés · palier 5 : 25 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -246,4 +244,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5425 cas (379 absences au match suivant, hors 2.2 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5440 cas (379 absences au match suivant, hors 2.1 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
