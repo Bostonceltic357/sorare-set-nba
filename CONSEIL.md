@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mardi 29 décembre à 04:55** · 10 soirs de match avant la fin du set
+Mis à jour **mardi 29 décembre à 19:41** · 9 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 45 soirs résolus, 1 609 passages annoncés pour 1566 réels · correction appliquée (+0.03 écart-type)
+🎯 Fiabilité des chances : 46 soirs résolus, 1 611 passages annoncés pour 1571 réels · correction appliquée (+0.03 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 94 % | 🟢 1 équipe · 33 % |
-| 👥 Squad | 195 pts | 196 pts | 214 pts |
-| 🎯 Défi +7 | Achiuwa · 40 % | Achiuwa · 40 % | Achiuwa · 40 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟢 2 équipes · 82 % | 🟢 1 équipe · 34 % |
+| 👥 Squad | 191 pts | 190 pts | 215 pts |
+| 🎯 Défi +7 | Achiuwa · 44 % | Achiuwa · 44 % | Achiuwa · 44 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **mardi 29 décembre à 04:55** · 10 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 2 libres + 1 en jeu | 0 | 21,3 € | 18 % |
-| Martin | P1 · 1 libre + 2 en jeu | 22 | 4,8 € | 4,5 % |
-| Marie | P4 · 2 libres + 1 en jeu | 24 | 35,7 € | 25 % |
+| William | P5 · 2 libres + 1 en jeu | 0 | 20,3 € | 18 % |
+| Martin | P2 · 4 libres | 24 | 7,6 € | 6,6 % |
+| Marie | P4 · 1 libre + 2 en jeu | 28 | 32,9 € | 23 % |
 
-Marie porte 58 % de l'espérance en euros des comptes.
+Marie porte 54 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,7 +34,7 @@ Marie porte 58 % de l'espérance en euros des comptes.
 
 **🟡 Le plan : rien de plus ce soir** · 2 vies gardées
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (2 équipes)
+**< 0,1 %** de passer le palier avec ce plan · plafond 12 % en jouant tout (2 équipes)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -42,39 +42,39 @@ Marie porte 58 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 5,1 % |
-| 2 | 🟡 attendre | 6,1 % |
-| 3 | 🟡 attendre | 11 % |
-| 4 | 🟡 attendre | 15 % |
+| 1 | 🟡 attendre | 5,8 % |
+| 2 | 🟡 attendre | 12 % |
+| 3 | 🟡 attendre | 17 % |
+| 4 | 🟡 attendre | 17 % |
 
 </details>
 
-### 👥 Squad · mardi 29 · 195 pts attendus
+### 👥 Squad · mardi 29 · 191 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Giannis Antetokounmpo ✨ | mer. 02:00 | 5 | 54,4 |
-| Deni Avdija ✨ | mer. 04:00 | 3,5 | 44,7 |
-| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 35,2 |
-| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 34,0 |
-| Brayden Burries ✨ | mer. 02:00 | 2,5 | 34,0 |
-| | | **16** | **194,7** |
+| Tyrese Maxey ✨ | mer. 04:00 | 4 | 44,9 |
+| Deni Avdija ✨ | mer. 04:00 | 3,5 | 42,8 |
+| Bam Adebayo ✨ | mer. 02:00 | 3,5 | 42,8 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 34,8 |
+| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 33,6 |
+| | | **16** | **190,5** |
 
 ### 🎯 Défi +7 · Precious Achiuwa
 
-**40 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,3 · mer. 04:00 vs Philadelphia 76ers
+**44 %** de réussir · objectif **28 pts** (L10 21) · projeté 27,7 · mer. 04:00 vs Philadelphia 76ers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tyler Bilodeau | 20 | 17,0 | 38 % |
-| Jalen Slawson | 20 | 17,4 | 38 % |
-| Kel'el Ware | 39 | 36,0 | 37 % |
+| Jalen Slawson | 20 | 17,5 | 38 % |
+| Tyler Bilodeau | 20 | 16,7 | 37 % |
+| Kel'el Ware | 39 | 35,9 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **0 💎**, 176 essences, **21,3 €** espérés · palier 5 : 18 %
+📈 D'ici la fin du set : **0 💎**, 140 essences, **20,3 €** espérés · palier 5 : 18 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -96,64 +96,73 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ## 👤 Martin
 
-### 🔥 Hot Streak · palier 1 (150 pts)
+### 🔥 Hot Streak · palier 2 (180 pts)
 
-❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
+❤️ 4 vies libres
 
-**🟢 Le plan : 1 équipe ce soir**
+**🟢 Le plan : 2 équipes ce soir · 2 vies gardées**
 
-**94 %** de passer le palier avec ce plan · plafond 95 % en jouant tout (1 équipe)
+**82 %** de passer le palier avec ce plan · plafond 100 % en jouant tout (4 équipes)
 
-Équipe 1 · 95 % · résultat cette nuit
+Équipe 1 · 64 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 51,2 |
-| Onyeka Okongwu ✨ | mer. 01:00 | 3,5 | 44,7 |
-| Ja Morant ✨ | mer. 04:00 | 3 | 39,5 |
-| Brayden Burries ✨ | mer. 02:00 | 2,5 | 34,0 |
-| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 33,6 |
-| | | **16** | **203,0** |
+| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 50,8 |
+| Onyeka Okongwu ✨ | mer. 01:00 | 3,5 | 42,8 |
+| Ja Morant ✨ | mer. 04:00 | 3 | 37,7 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 33,2 |
+| Brayden Burries ✨ | mer. 02:00 | 2,5 | 32,6 |
+| | | **16** | **197,2** |
 
-> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
+Équipe 2 · 52 % · résultat cette nuit
+
+| Joueur | Quand | ★ | Pts |
+| :-- | :-- | --: | --: |
+| Giannis Antetokounmpo | mer. 02:00 | 5 | 51,3 |
+| Deni Avdija ✨ | mer. 04:00 | 3,5 | 40,8 |
+| VJ Edgecombe ✨ | mer. 04:00 | 3 | 36,2 |
+| Tyler Herro ✨ | mer. 02:00 | 2,5 | 31,9 |
+| Precious Achiuwa ✨ | mer. 04:00 | 2 | 29,1 |
+| | | **16** | **189,3** |
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 94 % |
-| 2 | 🟢 2 équipes | 99 % |
-| 3 | 🟢 2 équipes | 100 % |
-| 4 | 🟢 3 équipes | 100 % |
+| 1 | 🟢 1 équipe | 64 % |
+| 2 | 🟢 2 équipes | 82 % |
+| 3 | 🟢 2 équipes | 95 % |
+| 4 | 🟢 3 équipes | 98 % |
 
 </details>
 
-### 👥 Squad · mardi 29 · 196 pts attendus
+### 👥 Squad · mardi 29 · 190 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 51,2 |
-| Onyeka Okongwu ✨ | mer. 01:00 | 3,5 | 44,7 |
-| Ja Morant ✨ | mer. 04:00 | 3 | 39,5 |
-| Brayden Burries ✨ | mer. 02:00 | 2,5 | 34,0 |
-| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 33,6 |
-| | | **16** | **195,6** |
+| Shai Gilgeous-Alexander | mer. 02:00 | 4,5 | 50,8 |
+| Onyeka Okongwu ✨ | mer. 01:00 | 3,5 | 42,8 |
+| Ja Morant ✨ | mer. 04:00 | 3 | 37,7 |
+| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 33,2 |
+| Brayden Burries ✨ | mer. 02:00 | 2,5 | 32,6 |
+| | | **16** | **189,8** |
 
 ### 🎯 Défi +7 · Precious Achiuwa
 
-**40 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,3 · mer. 04:00 vs Philadelphia 76ers
+**44 %** de réussir · objectif **28 pts** (L10 21) · projeté 27,7 · mer. 04:00 vs Philadelphia 76ers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jalen Slawson | 20 | 17,4 | 38 % |
-| Kel'el Ware | 39 | 36,0 | 37 % |
-| Morez Johnson Jr. | 29 | 26,1 | 35 % |
+| Jalen Slawson | 20 | 17,5 | 38 % |
+| Tyler Bilodeau | 20 | 16,7 | 37 % |
+| Kel'el Ware | 39 | 35,9 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **22 💎**, 10 577 essences, **4,8 €** espérés · palier 5 : 4,5 %
+📈 D'ici la fin du set : **24 💎**, 7 776 essences, **7,6 €** espérés · palier 5 : 6,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -174,62 +183,62 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟢 Le plan : 1 équipe ce soir**
 
-**33 %** de passer le palier avec ce plan · plafond 58 % en jouant tout (2 équipes)
+**34 %** de passer le palier avec ce plan · plafond 39 % en jouant tout (1 équipe)
 
-Équipe 1 · 33 % · résultat cette nuit
+Équipe 1 · 34 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | mer. 02:00 | 5 | 77,1 |
-| Bam Adebayo ✨ | mer. 02:00 | 3,5 | 43,0 |
+| Cooper Flagg ✨ | mer. 02:00 | 5 | 77,4 |
+| Bam Adebayo ✨ | mer. 02:00 | 3,5 | 42,8 |
 | Kel'el Ware ✨ | mer. 02:00 | 3 | 41,3 |
-| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 34,0 |
-| Precious Achiuwa ✨ | mer. 04:00 | 2 | 27,6 |
-| | | **16** | **223,1** |
+| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 33,6 |
+| Precious Achiuwa ✨ | mer. 04:00 | 2 | 29,1 |
+| | | **16** | **224,1** |
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 33 % |
-| 2 | 🔵 1 équipe | 58 % |
-| 3 | 🔵 1 équipe | 70 % |
-| 4 | 🔵 1 équipe | 74 % |
+| 1 | 🟢 1 équipe | 34 % |
+| 2 | 🔵 1 équipe | 61 % |
+| 3 | 🔵 1 équipe | 74 % |
+| 4 | 🔵 1 équipe | 78 % |
 
 </details>
 
-### 👥 Squad · mardi 29 · 214 pts attendus
+### 👥 Squad · mardi 29 · 215 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | mer. 02:00 | 5 | 77,1 |
+| Cooper Flagg ✨ | mer. 02:00 | 5 | 77,4 |
+| Bam Adebayo ✨ | mer. 02:00 | 3,5 | 42,8 |
 | Kel'el Ware ✨ | mer. 02:00 | 3 | 41,3 |
-| Jared McCain ✨ | mer. 02:00 | 3 | 37,0 |
-| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 34,0 |
-| Isaiah Hartenstein ✨ | mer. 02:00 | 2,5 | 33,6 |
-| | | **16** | **214,2** |
+| Day'Ron Sharpe ✨ | mer. 04:00 | 2,5 | 33,6 |
+| Precious Achiuwa ✨ | mer. 04:00 | 2 | 29,1 |
+| | | **16** | **214,7** |
 
 ### 🎯 Défi +7 · Precious Achiuwa
 
-**40 %** de réussir · objectif **28 pts** (L10 21) · projeté 26,3 · mer. 04:00 vs Philadelphia 76ers
+**44 %** de réussir · objectif **28 pts** (L10 21) · projeté 27,7 · mer. 04:00 vs Philadelphia 76ers
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Tyler Bilodeau | 20 | 17,0 | 38 % |
-| Jalen Slawson | 20 | 17,4 | 38 % |
-| Kel'el Ware | 39 | 36,0 | 37 % |
+| Jalen Slawson | 20 | 17,5 | 38 % |
+| Tyler Bilodeau | 20 | 16,7 | 37 % |
+| Kel'el Ware | 39 | 35,9 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **24 💎**, 3 012 essences, **35,7 €** espérés · palier 5 : 25 %
+📈 D'ici la fin du set : **28 💎**, 5 370 essences, **32,9 €** espérés · palier 5 : 23 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
@@ -244,4 +253,4 @@ Packs : 1 pack or ≈ 0,37 € (50 gemmes) · 5 packs argent ≈ 0,35 € (50 ge
 
 ---
 
-<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5440 cas (379 absences au match suivant, hors 2.1 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
+<sub>Cartes engagées invisibles pour l'outil · risque d'absence 2,4 % par jour et par joueur (mesuré sur 5467 cas (383 absences au match suivant, hors 2.1 % d'absences surprises déjà comptées)) · gemme comptée 0,02 € · défi +7 : chance de faire au moins L10 + 7 et 20 points, bonus d'édition non compris.</sub>
