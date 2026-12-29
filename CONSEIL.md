@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **lundi 28 décembre à 20:57** · 10 soirs de match avant la fin du set
+Mis à jour **mardi 29 décembre à 00:55** · 10 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 45 soirs résolus, 1 609 passages annoncés pour 1566 réels · correction appliquée (+0.03 écart-type)
 
@@ -8,8 +8,8 @@ Mis à jour **lundi 28 décembre à 20:57** · 10 soirs de match avant la fin du
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 7,1 % | 🟢 1 équipe · 96 % | 🔵 1 équipe · 74 % |
-| 👥 Squad | 200 pts | 204 pts | 196 pts |
+| 🔥 Hot Streak | 🔵 1 équipe · 7,3 % | 🟢 1 équipe · 96 % | 🔵 1 équipe · 52 % |
+| 👥 Squad | 202 pts | 205 pts | 196 pts |
 | 🎯 Défi +7 | Dosunmu · 41 % | Dosunmu · 41 % | Dosunmu · 41 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **lundi 28 décembre à 20:57** · 10 soirs de match avant la fin du
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 2 libres + 1 en jeu | 1 | 25,7 € | 20 % |
-| Martin | P1 · 1 libre + 3 en jeu | 27 | 9,3 € | 8,6 % |
-| Marie | P4 · 3 libres | 26 | 47,2 € | 30 % |
+| William | P5 · 2 libres + 1 en jeu | 1 | 26,4 € | 21 % |
+| Martin | P1 · 1 libre + 3 en jeu | 27 | 9,3 € | 8,3 % |
+| Marie | P4 · 2 libres + 1 en jeu | 29 | 44,1 € | 30 % |
 
-Marie porte 57 % de l'espérance en euros des comptes.
+Marie porte 55 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,20 +34,20 @@ Marie porte 57 % de l'espérance en euros des comptes.
 
 **🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
 
-**7,1 %** de passer le palier avec ce plan · plafond 14 % en jouant tout (2 équipes)
+**7,3 %** de passer le palier avec ce plan · plafond 15 % en jouant tout (2 équipes)
 
-Équipe 1 · 7,6 % · résultat mardi 29
+Équipe 1 · 8,1 % · résultat mardi 29
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Victor Wembanyama ✨ | mer. 02:00 | 5 | 71,7 |
-| Tyrese Maxey ✨ | mer. 04:00 | 3,5 | 45,2 |
-| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 45,0 |
-| Miles Bridges ✨ | mar. 03:00 | 2,5 | 37,0 |
+| Jamal Murray ✨ | mar. 04:30 | 4 | 51,4 |
+| Brandon Miller ✨ | mer. 01:00 | 3 | 40,4 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 36,8 |
 | Nikola Vučević ✨ | mer. 01:00 | 1,5 | 26,6 |
-| | | **16** | **225,5** |
+| | | **16** | **226,9** |
 
-⚡ Option rapide, tout résolu cette nuit : 3,7 % avec 2 équipes.
+⚡ Option rapide, tout résolu cette nuit : 4,2 % avec 2 équipes.
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -55,39 +55,39 @@ Marie porte 57 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 7,1 % |
-| 2 | 🔵 2 équipes | 10,0 % |
-| 3 | 🔵 1 équipe | 14 % |
-| 4 | 🔵 1 équipe | 19 % |
+| 1 | 🔵 1 équipe | 7,3 % |
+| 2 | 🔵 2 équipes | 10 % |
+| 3 | 🔵 1 équipe | 20 % |
+| 4 | 🔵 1 équipe | 20 % |
 
 </details>
 
-### 👥 Squad · lundi 28 · 200 pts attendus
+### 👥 Squad · lundi 28 · 202 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray ✨ | mar. 04:30 | 4 | 50,4 |
-| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 45,0 |
-| Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,6 |
+| Jamal Murray ✨ | mar. 04:30 | 4 | 51,4 |
+| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 46,1 |
+| Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,9 |
 | Yaxel Lendeborg | mar. 03:00 | 3 | 37,3 |
-| Miles Bridges ✨ | mar. 03:00 | 2,5 | 37,0 |
-| | | **16** | **199,9** |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 36,8 |
+| | | **16** | **202,0** |
 
 ### 🎯 Défi +7 · Ayo Dosunmu
 
-**41 %** de réussir · objectif **34 pts** (L10 27) · projeté 32,6 · mar. 04:30 @ Denver Nuggets
+**41 %** de réussir · objectif **34 pts** (L10 27) · projeté 32,8 · mar. 04:30 @ Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
+| Craig Porter Jr. | 20 | 18,4 | 40 % |
 | Paul George | 35 | 32,6 | 38 % |
-| Craig Porter Jr. | 20 | 17,5 | 38 % |
-| Yaxel Lendeborg | 40 | 37,3 | 37 % |
+| Jaden McDaniels | 38 | 35,3 | 37 % |
 
 </details>
 
-📈 D'ici la fin du set : **1 💎**, 888 essences, **25,7 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **1 💎**, 680 essences, **26,4 €** espérés · palier 5 : 21 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -122,11 +122,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jayson Tatum ✨ | mar. 02:00 | 5 | 54,8 |
-| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 47,1 |
-| Miles Bridges ✨ | mar. 03:00 | 2,5 | 38,6 |
+| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 48,2 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 38,5 |
 | Paul George ✨ | mar. 02:00 | 2,5 | 35,9 |
 | RJ Barrett | mar. 01:30 | 2,5 | 34,0 |
-| | | **16** | **210,4** |
+| | | **16** | **211,4** |
 
 > ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -137,36 +137,36 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | 1 | 🟢 1 équipe | 96 % |
 | 2 | 🟢 2 équipes | 100 % |
 | 3 | 🟢 3 équipes | 100 % |
-| 4 | 🔵 4 équipes | 100 % |
+| 4 | 🟢 4 équipes | 100 % |
 
 </details>
 
-### 👥 Squad · lundi 28 · 204 pts attendus
+### 👥 Squad · lundi 28 · 205 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Jayson Tatum ✨ | mar. 02:00 | 5 | 54,8 |
-| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 47,1 |
-| Miles Bridges ✨ | mar. 03:00 | 2,5 | 38,6 |
+| LaMelo Ball ✨ | mar. 04:30 | 3,5 | 48,2 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 38,5 |
+| Ayo Dosunmu ✨ | mar. 04:30 | 2,5 | 36,0 |
 | Paul George ✨ | mar. 02:00 | 2,5 | 35,9 |
-| Ayo Dosunmu ✨ | mar. 04:30 | 2,5 | 35,8 |
-| | | **16** | **203,7** |
+| | | **16** | **204,8** |
 
 ### 🎯 Défi +7 · Ayo Dosunmu
 
-**41 %** de réussir · objectif **34 pts** (L10 27) · projeté 32,6 · mar. 04:30 @ Denver Nuggets
+**41 %** de réussir · objectif **34 pts** (L10 27) · projeté 32,8 · mar. 04:30 @ Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Dejounte Murray | 23 | 21,6 | 41 % |
+| Dejounte Murray | 23 | 21,5 | 40 % |
+| Craig Porter Jr. | 20 | 18,4 | 40 % |
 | Paul George | 35 | 32,6 | 38 % |
-| Craig Porter Jr. | 20 | 17,5 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **27 💎**, 11 160 essences, **9,3 €** espérés · palier 5 : 8,6 %
+📈 D'ici la fin du set : **27 💎**, 11 163 essences, **9,3 €** espérés · palier 5 : 8,3 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -187,35 +187,37 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 3 vies libres
+❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
 
 **🔵 Le plan : 1 équipe ce soir**
 
-**74 %** de passer le palier avec ce plan · plafond 74 % en jouant tout (3 équipes)
+**52 %** de passer le palier avec ce plan · plafond 62 % en jouant tout (2 équipes)
 
-Équipe 1 · 41 % · résultat mardi 29
+Équipe 1 · 43 % · résultat mardi 29
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Cooper Flagg ✨ | mer. 02:00 | 5 | 76,1 |
-| Dyson Daniels ✨ | mer. 01:00 | 3 | 42,0 |
-| Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,6 |
-| Miles Bridges ✨ | mar. 03:00 | 2,5 | 38,6 |
+| Cooper Flagg ✨ | mer. 02:00 | 5 | 77,8 |
+| Dyson Daniels ✨ | mer. 01:00 | 3 | 42,2 |
+| Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,9 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 38,5 |
 | RJ Barrett ✨ | mar. 01:30 | 2,5 | 37,4 |
-| | | **16** | **232,8** |
+| | | **16** | **234,7** |
 
-Ensuite, si rien n'est passé : jeudi 31 → Flagg, Daniels, Mobley, Bridges, Barrett (39 %) ; samedi 2 → Flagg, Daniels, Bridges, Miller, McCain (42 %).
+Ensuite, si rien n'est passé : mardi 29 → Wembanyama, Ware, McCain, Sabonis, Sharpe (20 %).
 
-⚡ Option rapide, tout résolu cette nuit : 20 % avec 3 équipes.
+⚡ Option rapide, tout résolu cette nuit : 20 % avec 2 équipes.
+
+> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 40 % |
-| 2 | 🔵 1 équipe | 48 % |
-| 3 | 🔵 1 équipe | 74 % |
-| 4 | 🔵 1 équipe | 78 % |
+| 1 | 🔵 1 équipe | 42 % |
+| 2 | 🔵 1 équipe | 52 % |
+| 3 | 🔵 1 équipe | 68 % |
+| 4 | 🔵 1 équipe | 79 % |
 
 </details>
 
@@ -223,28 +225,28 @@ Ensuite, si rien n'est passé : jeudi 31 → Flagg, Daniels, Mobley, Bridges, Ba
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jamal Murray | mar. 04:30 | 4 | 45,8 |
-| Devin Booker | mar. 03:00 | 4 | 42,6 |
-| Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,6 |
-| Miles Bridges ✨ | mar. 03:00 | 2,5 | 38,6 |
+| Jamal Murray | mar. 04:30 | 4 | 46,7 |
+| Devin Booker | mar. 03:00 | 4 | 42,5 |
+| Jaden McDaniels ✨ | mar. 04:30 | 3 | 38,9 |
+| Miles Bridges ✨ | mar. 03:00 | 2,5 | 38,5 |
 | RJ Barrett ✨ | mar. 01:30 | 2,5 | 37,4 |
-| | | **16** | **195,5** |
+| | | **16** | **196,2** |
 
 ### 🎯 Défi +7 · Ayo Dosunmu
 
-**41 %** de réussir · objectif **34 pts** (L10 27) · projeté 32,6 · mar. 04:30 @ Denver Nuggets
+**41 %** de réussir · objectif **34 pts** (L10 27) · projeté 32,8 · mar. 04:30 @ Denver Nuggets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Dejounte Murray | 23 | 21,6 | 41 % |
+| Dejounte Murray | 23 | 21,5 | 40 % |
+| Craig Porter Jr. | 20 | 18,4 | 40 % |
 | Paul George | 35 | 32,6 | 38 % |
-| Craig Porter Jr. | 20 | 17,5 | 38 % |
 
 </details>
 
-📈 D'ici la fin du set : **26 💎**, 1 972 essences, **47,2 €** espérés · palier 5 : 30 %
+📈 D'ici la fin du set : **29 💎**, 4 094 essences, **44,1 €** espérés · palier 5 : 30 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
