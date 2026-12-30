@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **mercredi 30 décembre à 01:25** · 9 soirs de match avant la fin du set
+Mis à jour **mercredi 30 décembre à 01:40** · 9 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 46 soirs résolus, 1 633 passages annoncés pour 1591 réels · correction appliquée (+0.03 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **mercredi 30 décembre à 01:25** · 9 soirs de match avant la fin 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🔵 1 équipe · 8,0 % | 🟢 1 équipe · 63 % | 🟢 1 équipe · 42 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 63 % | 🟢 1 équipe · 42 % |
 | 👥 Squad | 207 pts | 189 pts | 223 pts |
 | 🎯 Défi +7 | Achiuwa · 44 % | Achiuwa · 44 % | Achiuwa · 44 % |
 
@@ -18,11 +18,11 @@ Mis à jour **mercredi 30 décembre à 01:25** · 9 soirs de match avant la fin 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 2 libres + 1 en jeu | 3 | 25,9 € | 20 % |
-| Martin | P2 · 1 libre + 3 en jeu | 23 | 7,0 € | 6,3 % |
-| Marie | P4 · 1 libre + 2 en jeu | 29 | 45,5 € | 31 % |
+| William | P5 · 1 libre + 1 en jeu | 21 | 18,7 € | 13 % |
+| Martin | P2 · 1 libre + 3 en jeu | 23 | 5,5 € | 5,5 % |
+| Marie | P4 · 1 libre + 2 en jeu | 29 | 45,1 € | 30 % |
 
-Marie porte 58 % de l'espérance en euros des comptes.
+Marie porte 65 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,24 +30,11 @@ Marie porte 58 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 5 (260 pts)
 
-❤️ 2 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 1 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir · 1 vie gardée**
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**8,0 %** de passer le palier avec ce plan · plafond 17 % en jouant tout (2 équipes)
-
-Équipe 1 · 9,3 % · résultat jeudi 31
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Victor Wembanyama ✨ | mer. 02:00 | 5 | 69,6 |
-| Lauri Markkanen ✨ | jeu. 03:00 | 3 | 41,2 |
-| Evan Mobley ✨ | jeu. 21:00 | 3 | 41,1 |
-| Paul George ✨ | jeu. 02:00 | 2,5 | 38,3 |
-| Ace Bailey ✨ | jeu. 03:00 | 2,5 | 35,0 |
-| | | **16** | **225,3** |
-
-⚡ Option rapide, tout résolu cette nuit : 6,4 % avec 2 équipes.
+**< 0,1 %** de passer le palier avec ce plan · plafond 9,3 % en jouant tout (1 équipe)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -55,7 +42,7 @@ Marie porte 58 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 5,4 % |
+| 1 | 🟢 1 équipe | 5,3 % |
 | 2 | 🔵 1 équipe | 17 % |
 | 3 | 🔵 1 équipe | 22 % |
 | 4 | 🔵 1 équipe | 22 % |
@@ -87,7 +74,7 @@ Marie porte 58 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **3 💎**, 2 471 essences, **25,9 €** espérés · palier 5 : 20 %
+📈 D'ici la fin du set : **21 💎**, 7 160 essences, **18,7 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -115,7 +102,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**63 %** de passer le palier avec ce plan · plafond 78 % en jouant tout (1 équipe)
+**63 %** de passer le palier avec ce plan · plafond 77 % en jouant tout (1 équipe)
 
 Équipe 1 · 63 % · résultat cette nuit
 
@@ -136,7 +123,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 63 % |
 | 2 | 🟢 2 équipes | 83 % |
-| 3 | 🟢 2 équipes | 95 % |
+| 3 | 🟢 2 équipes | 96 % |
 | 4 | 🟢 3 équipes | 97 % |
 
 </details>
@@ -166,7 +153,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **23 💎**, 8 251 essences, **7,0 €** espérés · palier 5 : 6,3 %
+📈 D'ici la fin du set : **23 💎**, 8 259 essences, **5,5 €** espérés · palier 5 : 5,5 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -211,7 +198,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 42 % |
-| 2 | 🔵 1 équipe | 68 % |
+| 2 | 🔵 1 équipe | 69 % |
 | 3 | 🔵 1 équipe | 76 % |
 | 4 | 🔵 1 équipe | 84 % |
 
@@ -242,7 +229,7 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **29 💎**, 4 562 essences, **45,5 €** espérés · palier 5 : 31 %
+📈 D'ici la fin du set : **29 💎**, 4 562 essences, **45,1 €** espérés · palier 5 : 30 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
