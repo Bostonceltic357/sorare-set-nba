@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 31 décembre à 00:55** · 8 soirs de match avant la fin du set
+Mis à jour **jeudi 31 décembre à 01:10** · 8 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 47 soirs résolus, 1 679 passages annoncés pour 1644 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,7 +8,7 @@ Mis à jour **jeudi 31 décembre à 00:55** · 8 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 44 % | 🔵 1 équipe · 34 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 44 % | 🟡 attendre |
 | 👥 Squad | 196 pts | 206 pts | 194 pts |
 | 🎯 Défi +7 | Barrett · 47 % | Murray · 48 % | Murray · 48 % |
 
@@ -18,9 +18,9 @@ Mis à jour **jeudi 31 décembre à 00:55** · 8 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 1 libre + 1 en jeu | 18 | 16,8 € | 13 % |
-| Martin | P3 · 1 libre + 3 en jeu | 23 | 5,7 € | 5,7 % |
-| Marie | P5 · 3 libres + 1 en jeu | 1 | 56,4 € | 33 % |
+| William | P5 · 1 libre + 1 en jeu | 18 | 15,8 € | 12 % |
+| Martin | P3 · 1 libre + 3 en jeu | 23 | 6,4 € | 6,4 % |
+| Marie | P5 · 3 libres + 1 en jeu | 1 | 55,1 € | 33 % |
 
 Marie porte 71 % de l'espérance en euros des comptes.
 
@@ -34,7 +34,7 @@ Marie porte 71 % de l'espérance en euros des comptes.
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 9,1 % en jouant tout (1 équipe)
+**< 0,1 %** de passer le palier avec ce plan · plafond 9,3 % en jouant tout (1 équipe)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -42,7 +42,7 @@ Marie porte 71 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 7,9 % |
+| 1 | 🔵 1 équipe | 7,4 % |
 | 2 | 🔵 1 équipe | 16 % |
 | 3 | 🔵 1 équipe | 23 % |
 | 4 | 🔵 1 équipe | 27 % |
@@ -74,7 +74,7 @@ Marie porte 71 % de l'espérance en euros des comptes.
 
 </details>
 
-📈 D'ici la fin du set : **18 💎**, 6 726 essences, **16,8 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **18 💎**, 6 779 essences, **15,8 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -153,7 +153,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 </details>
 
-📈 D'ici la fin du set : **23 💎**, 5 922 essences, **5,7 €** espérés · palier 5 : 5,7 %
+📈 D'ici la fin du set : **23 💎**, 5 926 essences, **6,4 €** espérés · palier 5 : 6,4 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -176,24 +176,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🔵 Le plan : 1 équipe ce soir**
+**🟡 Le plan : rien de plus ce soir** · 3 vies gardées
 
-**34 %** de passer le palier avec ce plan · plafond 34 % en jouant tout (3 équipes)
-
-Équipe 1 · 11 % · résultat jeudi 31
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Victor Wembanyama | jeu. 19:00 | 5 | 65,1 |
-| Luka Dončić ✨ | ven. 02:00 | 5 | 61,4 |
-| Kel'el Ware ✨ | jeu. 21:00 | 3 | 45,3 |
-| Charles Bassey ✨ | jeu. 04:00 | 1,5 | 27,1 |
-| Dejounte Murray ✨ | jeu. 03:00 | 1,5 | 25,4 |
-| | | **16** | **224,3** |
-
-Ensuite, si rien n'est passé : vendredi 1 → Flagg, Wembanyama, Barrett, George, Graves (17 %) ; samedi 2 → Flagg, Wembanyama, Adebayo, Murray, Graves (17 %).
-
-⚡ Option rapide, tout résolu cette nuit : 2,5 % avec 3 équipes.
+**< 0,1 %** de passer le palier avec ce plan · plafond 34 % en jouant tout (3 équipes)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -204,7 +189,7 @@ Ensuite, si rien n'est passé : vendredi 1 → Flagg, Wembanyama, Barrett, Georg
 | 1 | 🟡 attendre | 15 % |
 | 2 | 🟡 attendre | 27 % |
 | 3 | 🔵 1 équipe | 34 % |
-| 4 | 🔵 1 équipe | 38 % |
+| 4 | 🔵 1 équipe | 37 % |
 
 </details>
 
@@ -233,7 +218,7 @@ Ensuite, si rien n'est passé : vendredi 1 → Flagg, Wembanyama, Barrett, Georg
 
 </details>
 
-📈 D'ici la fin du set : **1 💎**, 612 essences, **56,4 €** espérés · palier 5 : 33 %
+📈 D'ici la fin du set : **1 💎**, 610 essences, **55,1 €** espérés · palier 5 : 33 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
