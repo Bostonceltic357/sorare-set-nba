@@ -1,15 +1,15 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 31 décembre à 09:59** · 8 soirs de match avant la fin du set
+Mis à jour **jeudi 31 décembre à 20:25** · 7 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 47 soirs résolus, 1 679 passages annoncés pour 1644 réels · correction appliquée (+0.04 écart-type)
+🎯 Fiabilité des chances : 48 soirs résolus, 1 723 passages annoncés pour 1699 réels · correction appliquée (+0.04 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 47 % | 🟡 attendre |
-| 👥 Squad | 210 pts | 208 pts | 209 pts |
+| 🔥 Hot Streak | ⚪ tout est en jeu | ⚪ tout est en jeu | 🟡 attendre |
+| 👥 Squad | 203 pts | 209 pts | 207 pts |
 | 🎯 Défi +7 | Murray · 46 % | Murray · 46 % | Murray · 46 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
@@ -18,11 +18,11 @@ Mis à jour **jeudi 31 décembre à 09:59** · 8 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 1 libre | 14 | 13,9 € | 9,2 % |
-| Martin | P3 · 1 libre | 21 | 4,6 € | 4,6 % |
-| Marie | P5 · 3 libres + 1 en jeu | 0 | 44,3 € | 31 % |
+| William | P5 · 0 libre + 1 en jeu | 14 | 19,2 € | 13 % |
+| Martin | P3 · 0 libre + 1 en jeu | 21 | 5,5 € | 5,2 % |
+| Marie | P5 · 3 libres + 1 en jeu | 0 | 51,9 € | 34 % |
 
-Marie porte 70 % de l'espérance en euros des comptes.
+Marie porte 68 % de l'espérance en euros des comptes.
 
 ---
 
@@ -30,33 +30,20 @@ Marie porte 70 % de l'espérance en euros des comptes.
 
 ### 🔥 Hot Streak · palier 5 (260 pts)
 
-❤️ 1 vie libre
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 8,7 % en jouant tout (1 équipe)
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 5,7 % |
-| 2 | 🔵 1 équipe | 16 % |
-| 3 | 🔵 1 équipe | 20 % |
-| 4 | 🔵 1 équipe | 23 % |
-
-</details>
-
-### 👥 Squad · jeudi 31 · 210 pts attendus
+### 👥 Squad · jeudi 31 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama ✨ | jeu. 19:00 | 5 | 65,4 |
+| Jamal Murray ✨ | jeu. 22:00 | 4,5 | 52,4 |
 | LaMelo Ball ✨ | jeu. 22:00 | 3,5 | 45,1 |
+| Evan Mobley ✨ | jeu. 21:00 | 3 | 40,8 |
 | Brayden Burries ✨ | jeu. 21:00 | 2,5 | 36,6 |
-| Day'Ron Sharpe ✨ | ven. 00:00 | 2,5 | 35,7 |
-| Isaiah Hartenstein ✨ | ven. 02:00 | 2,5 | 35,0 |
-| | | **16** | **210,2** |
+| Day'Ron Sharpe ✨ | ven. 00:00 | 2,5 | 35,8 |
+| | | **16** | **203,3** |
 
 ### 🎯 Défi +7 · Dejounte Murray
 
@@ -67,12 +54,12 @@ Marie porte 70 % de l'espérance en euros des comptes.
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Kel'el Ware | 39 | 38,5 | 44 % |
-| Craig Porter Jr. | 20 | 19,5 | 43 % |
+| Craig Porter Jr. | 20 | 19,5 | 44 % |
 | Brayden Burries | 36 | 34,8 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **14 💎**, 6 611 essences, **13,9 €** espérés · palier 5 : 9,2 %
+📈 D'ici la fin du set : **14 💎**, 6 360 essences, **19,2 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -96,44 +83,20 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 3 (210 pts)
 
-❤️ 1 vie libre
+❤️ 0 vie libre · ⏳ 1 équipe déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**⚪ Rien à engager : toutes les vies sont en jeu**
 
-**47 %** de passer le palier avec ce plan · plafond 54 % en jouant tout (1 équipe)
-
-Équipe 1 · 47 % · résultat cette nuit
+### 👥 Squad · jeudi 31 · 209 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Donovan Mitchell ✨ | jeu. 21:00 | 4 | 51,9 |
-| LaMelo Ball ✨ | jeu. 22:00 | 3,5 | 47,2 |
+| LaMelo Ball ✨ | jeu. 22:00 | 3,5 | 47,1 |
 | Evan Mobley ✨ | jeu. 21:00 | 3 | 40,8 |
 | Miles Bridges ✨ | ven. 03:00 | 3 | 39,4 |
 | Brayden Burries ✨ | jeu. 21:00 | 2,5 | 36,6 |
-| | | **16** | **215,9** |
-
-<details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
-
-| Vies | Plan | Chance |
-| :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 47 % |
-| 2 | 🔵 2 équipes | 69 % |
-| 3 | 🔵 3 équipes | 76 % |
-| 4 | 🔵 3 équipes | 86 % |
-
-</details>
-
-### 👥 Squad · jeudi 31 · 208 pts attendus
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Donovan Mitchell ✨ | jeu. 21:00 | 4 | 51,9 |
-| LaMelo Ball ✨ | jeu. 22:00 | 3,5 | 47,2 |
-| Evan Mobley ✨ | jeu. 21:00 | 3 | 40,8 |
-| Miles Bridges ✨ | ven. 03:00 | 3 | 39,4 |
-| Brayden Burries ✨ | jeu. 21:00 | 2,5 | 36,6 |
-| | | **16** | **208,3** |
+| | | **16** | **208,7** |
 
 ### 🎯 Défi +7 · Dejounte Murray
 
@@ -144,12 +107,12 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Kel'el Ware | 39 | 38,5 | 44 % |
-| Craig Porter Jr. | 20 | 19,5 | 43 % |
+| Craig Porter Jr. | 20 | 19,5 | 44 % |
 | Brayden Burries | 36 | 34,8 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **21 💎**, 3 778 essences, **4,6 €** espérés · palier 5 : 4,6 %
+📈 D'ici la fin du set : **21 💎**, 3 741 essences, **5,5 €** espérés · palier 5 : 5,2 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -172,11 +135,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
 
-**🟡 Le plan : rien de plus ce soir** · 2 vies gardées
+**🟡 Le plan : rien de plus ce soir** · 3 vies gardées
 
-**12 %** de passer le palier avec ce plan · plafond 31 % en jouant tout (3 équipes)
-
-Ensuite, si rien n'est passé : vendredi 1 → Flagg, Wembanyama, George, Barrett, Graves (14 %).
+**< 0,1 %** de passer le palier avec ce plan · plafond 27 % en jouant tout (3 équipes)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -184,23 +145,23 @@ Ensuite, si rien n'est passé : vendredi 1 → Flagg, Wembanyama, George, Barret
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 12 % |
-| 2 | 🟡 attendre | 24 % |
-| 3 | 🟢 1 équipe | 30 % |
-| 4 | 🟢 1 équipe | 34 % |
+| 1 | 🔵 1 équipe | 11 % |
+| 2 | 🔵 1 équipe | 21 % |
+| 3 | 🔵 1 équipe | 26 % |
+| 4 | 🔵 1 équipe | 32 % |
 
 </details>
 
-### 👥 Squad · jeudi 31 · 209 pts attendus
+### 👥 Squad · jeudi 31 · 207 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | jeu. 19:00 | 5 | 62,3 |
+| Luka Dončić ✨ | ven. 02:00 | 5 | 60,9 |
 | Kel'el Ware ✨ | jeu. 21:00 | 3 | 44,3 |
 | Miles Bridges ✨ | ven. 03:00 | 3 | 39,4 |
-| Day'Ron Sharpe ✨ | ven. 00:00 | 2,5 | 35,7 |
+| Day'Ron Sharpe ✨ | ven. 00:00 | 2,5 | 35,8 |
 | Brayden Burries | jeu. 21:00 | 2,5 | 34,8 |
-| | | **16** | **208,6** |
+| | | **16** | **207,5** |
 
 ### 🎯 Défi +7 · Dejounte Murray
 
@@ -211,12 +172,12 @@ Ensuite, si rien n'est passé : vendredi 1 → Flagg, Wembanyama, George, Barret
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
 | Kel'el Ware | 39 | 38,5 | 44 % |
-| Craig Porter Jr. | 20 | 19,5 | 43 % |
+| Craig Porter Jr. | 20 | 19,5 | 44 % |
 | Brayden Burries | 36 | 34,8 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **0 💎**, 16 essences, **44,3 €** espérés · palier 5 : 31 %
+📈 D'ici la fin du set : **0 💎**, 12 essences, **51,9 €** espérés · palier 5 : 34 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
