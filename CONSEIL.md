@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **jeudi 31 décembre à 01:10** · 8 soirs de match avant la fin du set
+Mis à jour **jeudi 31 décembre à 02:52** · 8 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 47 soirs résolus, 1 679 passages annoncés pour 1644 réels · correction appliquée (+0.04 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **jeudi 31 décembre à 01:10** · 8 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 44 % | 🟡 attendre |
-| 👥 Squad | 196 pts | 206 pts | 194 pts |
-| 🎯 Défi +7 | Barrett · 47 % | Murray · 48 % | Murray · 48 % |
+| 🔥 Hot Streak | 🟡 attendre | 🟢 1 équipe · 29 % | 🟡 attendre |
+| 👥 Squad | 190 pts | 195 pts | 185 pts |
+| 🎯 Défi +7 | Bassey · 44 % | Murray · 48 % | Murray · 48 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **jeudi 31 décembre à 01:10** · 8 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 1 libre + 1 en jeu | 18 | 15,8 € | 12 % |
-| Martin | P3 · 1 libre + 3 en jeu | 23 | 6,4 € | 6,4 % |
-| Marie | P5 · 3 libres + 1 en jeu | 1 | 55,1 € | 33 % |
+| William | P5 · 1 libre + 1 en jeu | 18 | 14,4 € | 11 % |
+| Martin | P3 · 1 libre + 3 en jeu | 22 | 4,6 € | 4,6 % |
+| Marie | P5 · 3 libres + 1 en jeu | 1 | 58,0 € | 33 % |
 
-Marie porte 71 % de l'espérance en euros des comptes.
+Marie porte 75 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,7 +34,7 @@ Marie porte 71 % de l'espérance en euros des comptes.
 
 **🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**< 0,1 %** de passer le palier avec ce plan · plafond 9,3 % en jouant tout (1 équipe)
+**< 0,1 %** de passer le palier avec ce plan · plafond 9,1 % en jouant tout (1 équipe)
 
 > ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
 
@@ -42,39 +42,39 @@ Marie porte 71 % de l'espérance en euros des comptes.
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 7,4 % |
-| 2 | 🔵 1 équipe | 16 % |
-| 3 | 🔵 1 équipe | 23 % |
-| 4 | 🔵 1 équipe | 27 % |
+| 1 | 🔵 1 équipe | 6,7 % |
+| 2 | 🔵 1 équipe | 15 % |
+| 3 | 🔵 1 équipe | 20 % |
+| 4 | 🔵 1 équipe | 25 % |
 
 </details>
 
-### 👥 Squad · mercredi 30 · 196 pts attendus
+### 👥 Squad · mercredi 30 · 190 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
 | Karl-Anthony Towns | jeu. 03:00 | 4 | 46,0 |
-| Tyrese Maxey ✨ | jeu. 03:00 | 4 | 43,8 |
 | Lauri Markkanen ✨ | jeu. 03:00 | 3 | 40,0 |
-| Paul George ✨ | jeu. 02:00 | 2,5 | 37,8 |
-| RJ Barrett | jeu. 01:30 | 2,5 | 35,4 |
-| | | **16** | **195,7** |
+| Brandin Podziemski ✨ | jeu. 04:00 | 3,5 | 38,3 |
+| Amen Thompson ✨ | jeu. 04:00 | 3 | 37,4 |
+| Ace Bailey ✨ | jeu. 03:00 | 2,5 | 35,3 |
+| | | **16** | **189,8** |
 
-### 🎯 Défi +7 · RJ Barrett
+### 🎯 Défi +7 · Charles Bassey
 
-**47 %** de réussir · objectif **35 pts** (L10 28) · projeté 35,4 · jeu. 01:30 vs Washington Wizards
+**44 %** de réussir · objectif **26 pts** (L10 19) · projeté 25,8 · jeu. 04:00 vs Houston Rockets
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Jamal Shead | 23 | 23,3 | 46 % |
-| Paul George | 36 | 36,0 | 45 % |
-| Charles Bassey | 26 | 25,8 | 44 % |
+| Brandon Williams | 25 | 24,5 | 43 % |
+| Reed Sheppard | 25 | 23,7 | 41 % |
+| Ryan Dunn | 20 | 18,8 | 39 % |
 
 </details>
 
-📈 D'ici la fin du set : **18 💎**, 6 779 essences, **15,8 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **18 💎**, 6 845 essences, **14,4 €** espérés · palier 5 : 11 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -102,18 +102,18 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 **🟢 Le plan : 1 équipe ce soir**
 
-**44 %** de passer le palier avec ce plan · plafond 51 % en jouant tout (1 équipe)
+**29 %** de passer le palier avec ce plan · plafond 50 % en jouant tout (1 équipe)
 
-Équipe 1 · 44 % · résultat cette nuit
+Équipe 1 · 29 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Collin Murray-Boyles ✨ | jeu. 01:30 | 3,5 | 46,8 |
 | Devin Booker ✨ | jeu. 03:00 | 4 | 46,5 |
+| Karl-Anthony Towns | jeu. 03:00 | 4 | 46,0 |
 | Jalen Brunson ✨ | jeu. 03:00 | 3,5 | 44,6 |
-| Paul George ✨ | jeu. 02:00 | 2,5 | 39,6 |
-| RJ Barrett | jeu. 01:30 | 2,5 | 35,4 |
-| | | **16** | **212,9** |
+| Keyonte George ✨ | jeu. 03:00 | 3 | 38,2 |
+| Charles Bassey | jeu. 04:00 | 1,5 | 25,8 |
+| | | **16** | **201,1** |
 
 > ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -121,23 +121,23 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 44 % |
-| 2 | 🟢 2 équipes | 60 % |
-| 3 | 🟢 2 équipes | 80 % |
-| 4 | 🟢 2 équipes | 87 % |
+| 1 | 🟢 1 équipe | 29 % |
+| 2 | 🟢 1 équipe | 64 % |
+| 3 | 🟢 1 équipe | 76 % |
+| 4 | 🟢 2 équipes | 80 % |
 
 </details>
 
-### 👥 Squad · mercredi 30 · 206 pts attendus
+### 👥 Squad · mercredi 30 · 195 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Collin Murray-Boyles ✨ | jeu. 01:30 | 3,5 | 46,8 |
 | Devin Booker ✨ | jeu. 03:00 | 4 | 46,5 |
+| Karl-Anthony Towns | jeu. 03:00 | 4 | 46,0 |
 | Jalen Brunson ✨ | jeu. 03:00 | 3,5 | 44,6 |
-| Paul George ✨ | jeu. 02:00 | 2,5 | 39,6 |
-| RJ Barrett | jeu. 01:30 | 2,5 | 35,4 |
-| | | **16** | **205,7** |
+| Miles Bridges ✨ | jeu. 03:00 | 3 | 38,6 |
+| Charles Bassey | jeu. 04:00 | 1,5 | 25,8 |
+| | | **16** | **194,9** |
 
 ### 🎯 Défi +7 · Dejounte Murray
 
@@ -147,13 +147,13 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| RJ Barrett | 35 | 35,4 | 47 % |
-| Jamal Shead | 23 | 23,3 | 46 % |
-| Paul George | 36 | 36,0 | 45 % |
+| Charles Bassey | 26 | 25,8 | 44 % |
+| Brandon Williams | 25 | 24,5 | 43 % |
+| Reed Sheppard | 25 | 23,7 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **23 💎**, 5 926 essences, **6,4 €** espérés · palier 5 : 6,4 %
+📈 D'ici la fin du set : **22 💎**, 6 939 essences, **4,6 €** espérés · palier 5 : 4,6 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -193,16 +193,16 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 </details>
 
-### 👥 Squad · mercredi 30 · 194 pts attendus
+### 👥 Squad · mercredi 30 · 185 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Jayson Tatum | jeu. 02:00 | 5 | 49,6 |
-| RJ Barrett ✨ | jeu. 01:30 | 2,5 | 38,9 |
+| Jalen Brunson | jeu. 03:00 | 3,5 | 40,5 |
 | Miles Bridges ✨ | jeu. 03:00 | 3 | 38,6 |
+| Keyonte George ✨ | jeu. 03:00 | 3 | 38,2 |
 | Lauri Markkanen ✨ | jeu. 03:00 | 3 | 38,2 |
-| Paul George | jeu. 02:00 | 2,5 | 36,0 |
-| | | **16** | **194,2** |
+| Yaxel Lendeborg | jeu. 04:00 | 3,5 | 37,3 |
+| | | **16** | **185,4** |
 
 ### 🎯 Défi +7 · Dejounte Murray
 
@@ -212,13 +212,13 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| RJ Barrett | 35 | 35,4 | 47 % |
-| Jamal Shead | 23 | 23,3 | 46 % |
-| Paul George | 36 | 36,0 | 45 % |
+| Charles Bassey | 26 | 25,8 | 44 % |
+| Brandon Williams | 25 | 24,5 | 43 % |
+| Reed Sheppard | 25 | 23,7 | 41 % |
 
 </details>
 
-📈 D'ici la fin du set : **1 💎**, 610 essences, **55,1 €** espérés · palier 5 : 33 %
+📈 D'ici la fin du set : **1 💎**, 613 essences, **58,0 €** espérés · palier 5 : 33 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
