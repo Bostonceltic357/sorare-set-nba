@@ -1,16 +1,16 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 1 janvier à 12:03** · 6 soirs de match avant la fin du set
+Mis à jour **vendredi 1 janvier à 22:25** · 6 soirs de match avant la fin du set
 
-🎯 Fiabilité des chances : 49 soirs résolus, 1 759 passages annoncés pour 1759 réels · correction appliquée (+0.05 écart-type)
+🎯 Fiabilité des chances : 49 soirs résolus, 1 781 passages annoncés pour 1788 réels · correction appliquée (+0.06 écart-type)
 
 ## Ce soir en un coup d'œil
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 1 équipe · 15 % | 🟢 1 équipe · 8,2 % |
-| 👥 Squad | 212 pts | 196 pts | 214 pts |
-| 🎯 Défi +7 | Bamba · 48 % | Bamba · 48 % | Bamba · 48 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 1 équipe · 15 % | 🟢 1 équipe · 16 % |
+| 👥 Squad | 212 pts | 196 pts | 228 pts |
+| 🎯 Défi +7 | Bamba · 48 % | Bamba · 48 % | George · 60 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -20,9 +20,9 @@ Mis à jour **vendredi 1 janvier à 12:03** · 6 soirs de match avant la fin du 
 | :-- | :-- | --: | --: | --: |
 | William | P5 · 0 libre + 1 en jeu | 12 | 14,5 € | 11 % |
 | Martin | P4 · 3 libres + 1 en jeu | 17 | 7,4 € | 7,1 % |
-| Marie | P5 · 3 libres | 0 | 38,9 € | 30 % |
+| Marie | P5 · 1 libre + 2 en jeu | 8 | 31,1 € | 19 % |
 
-Marie porte 64 % de l'espérance en euros des comptes.
+Marie porte 59 % de l'espérance en euros des comptes.
 
 ---
 
@@ -159,60 +159,62 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ### 🔥 Hot Streak · palier 5 (260 pts)
 
-❤️ 3 vies libres
+❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🟢 Le plan : 1 équipe ce soir**
 
-**8,2 %** de passer le palier avec ce plan · plafond 26 % en jouant tout (3 équipes)
+**16 %** de passer le palier avec ce plan · plafond 17 % en jouant tout (1 équipe)
 
-Équipe 1 · 8,3 % · résultat cette nuit
+Équipe 1 · 16 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | ven. 23:00 | 5 | 65,6 |
-| Kel'el Ware ✨ | sam. 02:00 | 3 | 42,7 |
-| RJ Barrett ✨ | sam. 01:30 | 2,5 | 38,1 |
-| Keyonte George ✨ | sam. 03:30 | 3 | 38,0 |
-| Paul George | sam. 03:30 | 2,5 | 36,2 |
-| | | **16** | **220,7** |
+| Victor Wembanyama | ven. 23:00 | 5 | 69,7 |
+| Kel'el Ware ✨ | sam. 02:00 | 3 | 46,2 |
+| Paul George | sam. 03:30 | 2,5 | 40,7 |
+| Dylan Harper ✨ | ven. 23:00 | 3 | 40,3 |
+| RJ Barrett ✨ | sam. 01:30 | 2,5 | 38,2 |
+| | | **16** | **235,0** |
+
+> ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 12 % |
-| 2 | 🔵 1 équipe | 20 % |
-| 3 | 🔵 1 équipe | 25 % |
-| 4 | 🔵 2 équipes | 28 % |
+| 1 | 🟢 1 équipe | 16 % |
+| 2 | 🔵 1 équipe | 27 % |
+| 3 | 🔵 2 équipes | 30 % |
+| 4 | 🔵 2 équipes | 35 % |
 
 </details>
 
-### 👥 Squad · vendredi 1 · 214 pts attendus
+### 👥 Squad · vendredi 1 · 228 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | ven. 23:00 | 5 | 65,6 |
-| Kel'el Ware ✨ | sam. 02:00 | 3 | 42,7 |
-| Lauri Markkanen ✨ | sam. 03:30 | 3 | 38,6 |
-| RJ Barrett ✨ | sam. 01:30 | 2,5 | 38,1 |
-| Paul George | sam. 03:30 | 2,5 | 36,2 |
-| | | **16** | **214,4** |
+| Victor Wembanyama | ven. 23:00 | 5 | 69,7 |
+| Kel'el Ware ✨ | sam. 02:00 | 3 | 46,2 |
+| Paul George | sam. 03:30 | 2,5 | 40,7 |
+| Dylan Harper ✨ | ven. 23:00 | 3 | 40,3 |
+| RJ Barrett ✨ | sam. 01:30 | 2,5 | 38,2 |
+| | | **16** | **228,4** |
 
-### 🎯 Défi +7 · Mo Bamba
+### 🎯 Défi +7 · Paul George
 
-**48 %** de réussir · objectif **20 pts** (L10 12) · projeté 20,6 · sam. 03:30 vs Boston Celtics
+**60 %** de réussir · objectif **36 pts** (L10 29) · projeté 40,7 · sam. 03:30 @ Utah Jazz
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Paul George | 36 | 36,2 | 46 % |
-| Kyle Filipowski | 20 | 19,9 | 45 % |
-| RJ Barrett | 35 | 34,7 | 44 % |
+| Kel'el Ware | 39 | 40,2 | 49 % |
+| Mo Bamba | 20 | 20,6 | 48 % |
+| Kyle Filipowski | 20 | 19,8 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **0 💎**, 14 essences, **38,9 €** espérés · palier 5 : 30 %
+📈 D'ici la fin du set : **8 💎**, 5 908 essences, **31,1 €** espérés · palier 5 : 19 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
