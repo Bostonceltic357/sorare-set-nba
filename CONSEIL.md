@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **samedi 2 janvier à 00:55** · 6 soirs de match avant la fin du set
+Mis à jour **samedi 2 janvier à 01:07** · 6 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 49 soirs résolus, 1 781 passages annoncés pour 1788 réels · correction appliquée (+0.06 écart-type)
 
@@ -19,10 +19,10 @@ Mis à jour **samedi 2 janvier à 00:55** · 6 soirs de match avant la fin du se
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
 | William | P5 · 0 libre + 1 en jeu | 6 | 16,8 € | 13 % |
-| Martin | P4 · 1 libre + 3 en jeu | 17 | 3,1 € | 3,1 % |
-| Marie | P5 · 1 libre + 2 en jeu | 6 | 16,8 € | 12 % |
+| Martin | P4 · 1 libre + 3 en jeu | 16 | 2,9 € | 2,9 % |
+| Marie | P5 · 1 libre + 2 en jeu | 6 | 18,2 € | 13 % |
 
-Marie porte 46 % de l'espérance en euros des comptes.
+Marie porte 48 % de l'espérance en euros des comptes.
 
 ---
 
@@ -43,7 +43,7 @@ Marie porte 46 % de l'espérance en euros des comptes.
 | Paul George ✨ | sam. 03:30 | 3 | 42,6 |
 | Lauri Markkanen ✨ | sam. 03:30 | 3 | 40,3 |
 | Tyler Herro ✨ | sam. 02:00 | 2,5 | 34,9 |
-| | | **16** | **199,1** |
+| | | **16** | **199,0** |
 
 ### 🎯 Défi +7 · Mo Bamba
 
@@ -55,11 +55,11 @@ Marie porte 46 % de l'espérance en euros des comptes.
 | :-- | --: | --: | --: |
 | Paul George | 40 | 40,6 | 48 % |
 | Kyle Filipowski | 20 | 19,8 | 45 % |
-| Tyler Herro | 34 | 33,2 | 43 % |
+| Naji Marshall | 24 | 23,7 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **6 💎**, 5 757 essences, **16,8 €** espérés · palier 5 : 13 %
+📈 D'ici la fin du set : **6 💎**, 5 751 essences, **16,8 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -108,7 +108,7 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | :-- | --: |
 | 1 | 🟢 1 équipe | 20 % |
 | 2 | 🔵 1 équipe | 40 % |
-| 3 | 🔵 2 équipes | 48 % |
+| 3 | 🔵 2 équipes | 49 % |
 | 4 | 🔵 3 équipes | 55 % |
 
 </details>
@@ -134,11 +134,11 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 | :-- | --: | --: | --: |
 | Paul George | 40 | 40,6 | 48 % |
 | Kyle Filipowski | 20 | 19,8 | 45 % |
-| Tyler Herro | 34 | 33,2 | 43 % |
+| Naji Marshall | 24 | 23,7 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **17 💎**, 4 898 essences, **3,1 €** espérés · palier 5 : 3,1 %
+📈 D'ici la fin du set : **16 💎**, 5 690 essences, **2,9 €** espérés · palier 5 : 2,9 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -171,10 +171,10 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟡 attendre | 11 % |
-| 2 | 🔵 1 équipe | 18 % |
-| 3 | 🔵 1 équipe | 23 % |
-| 4 | 🔵 2 équipes | 25 % |
+| 1 | 🔵 1 équipe | 11 % |
+| 2 | 🔵 1 équipe | 16 % |
+| 3 | 🔵 2 équipes | 19 % |
+| 4 | 🔵 3 équipes | 21 % |
 
 </details>
 
@@ -199,11 +199,11 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 | :-- | --: | --: | --: |
 | Paul George | 40 | 40,6 | 48 % |
 | Kyle Filipowski | 20 | 19,8 | 45 % |
-| Tyler Herro | 34 | 33,2 | 43 % |
+| Naji Marshall | 24 | 23,7 | 45 % |
 
 </details>
 
-📈 D'ici la fin du set : **6 💎**, 5 890 essences, **16,8 €** espérés · palier 5 : 12 %
+📈 D'ici la fin du set : **6 💎**, 5 841 essences, **18,2 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
