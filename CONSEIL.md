@@ -1,6 +1,6 @@
 # 🏀 Sorare Set NBA
 
-Mis à jour **vendredi 1 janvier à 22:25** · 6 soirs de match avant la fin du set
+Mis à jour **samedi 2 janvier à 00:55** · 6 soirs de match avant la fin du set
 
 🎯 Fiabilité des chances : 49 soirs résolus, 1 781 passages annoncés pour 1788 réels · correction appliquée (+0.06 écart-type)
 
@@ -8,9 +8,9 @@ Mis à jour **vendredi 1 janvier à 22:25** · 6 soirs de match avant la fin du 
 
 | | William | Martin | Marie |
 | :-- | :-- | :-- | :-- |
-| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 1 équipe · 15 % | 🟢 1 équipe · 16 % |
-| 👥 Squad | 212 pts | 196 pts | 228 pts |
-| 🎯 Défi +7 | Bamba · 48 % | Bamba · 48 % | George · 60 % |
+| 🔥 Hot Streak | ⚪ tout est en jeu | 🟢 1 équipe · 20 % | 🟡 attendre |
+| 👥 Squad | 199 pts | 203 pts | 200 pts |
+| 🎯 Défi +7 | Bamba · 48 % | Bamba · 48 % | Bamba · 48 % |
 
 🟢 équipes résolues cette nuit · 🔵 équipe sur plusieurs soirs · 🟡 attendre · ⏳ garder les équipes en jeu · 🟠 changer les équipes en jeu · ✨ édition à bonus
 
@@ -18,11 +18,11 @@ Mis à jour **vendredi 1 janvier à 22:25** · 6 soirs de match avant la fin du 
 
 | Compte | Tableau | 💎 | Euros | Palier 5 |
 | :-- | :-- | --: | --: | --: |
-| William | P5 · 0 libre + 1 en jeu | 12 | 14,5 € | 11 % |
-| Martin | P4 · 3 libres + 1 en jeu | 17 | 7,4 € | 7,1 % |
-| Marie | P5 · 1 libre + 2 en jeu | 8 | 31,1 € | 19 % |
+| William | P5 · 0 libre + 1 en jeu | 6 | 16,8 € | 13 % |
+| Martin | P4 · 1 libre + 3 en jeu | 17 | 3,1 € | 3,1 % |
+| Marie | P5 · 1 libre + 2 en jeu | 6 | 16,8 € | 12 % |
 
-Marie porte 59 % de l'espérance en euros des comptes.
+Marie porte 46 % de l'espérance en euros des comptes.
 
 ---
 
@@ -34,32 +34,32 @@ Marie porte 59 % de l'espérance en euros des comptes.
 
 **⚪ Rien à engager : toutes les vies sont en jeu**
 
-### 👥 Squad · vendredi 1 · 212 pts attendus
+### 👥 Squad · vendredi 1 · 199 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama ✨ | ven. 23:00 | 5 | 68,9 |
-| Lauri Markkanen ✨ | sam. 03:30 | 3 | 40,5 |
-| Paul George ✨ | sam. 03:30 | 2,5 | 38,1 |
-| Kel'el Ware | sam. 02:00 | 3 | 37,1 |
-| RJ Barrett | sam. 01:30 | 2,5 | 34,7 |
-| | | **16** | **212,4** |
+| Tyrese Maxey ✨ | sam. 02:00 | 4 | 45,0 |
+| LeBron James ✨ | sam. 02:00 | 3,5 | 42,7 |
+| Paul George ✨ | sam. 03:30 | 3 | 42,6 |
+| Lauri Markkanen ✨ | sam. 03:30 | 3 | 40,3 |
+| Tyler Herro ✨ | sam. 02:00 | 2,5 | 34,9 |
+| | | **16** | **199,1** |
 
 ### 🎯 Défi +7 · Mo Bamba
 
-**48 %** de réussir · objectif **20 pts** (L10 12) · projeté 20,6 · sam. 03:30 vs Boston Celtics
+**48 %** de réussir · objectif **20 pts** (L10 11) · projeté 20,6 · sam. 03:30 vs Boston Celtics
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Paul George | 36 | 36,2 | 46 % |
-| Kyle Filipowski | 20 | 19,9 | 45 % |
-| RJ Barrett | 35 | 34,7 | 44 % |
+| Paul George | 40 | 40,6 | 48 % |
+| Kyle Filipowski | 20 | 19,8 | 45 % |
+| Tyler Herro | 34 | 33,2 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **12 💎**, 6 000 essences, **14,5 €** espérés · palier 5 : 11 %
+📈 D'ici la fin du set : **6 💎**, 5 757 essences, **16,8 €** espérés · palier 5 : 13 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,028 €</summary>
 
@@ -83,62 +83,62 @@ Packs : 1 pack or ≈ 1,40 € (50 gemmes) · 5 packs argent ≈ 1,08 € (50 ge
 
 ### 🔥 Hot Streak · palier 4 (230 pts)
 
-❤️ 3 vies libres · ⏳ 1 équipe déjà en jeu
+❤️ 1 vie libre · ⏳ 3 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir · 2 vies gardées**
+**🟢 Le plan : 1 équipe ce soir**
 
-**15 %** de passer le palier avec ce plan · plafond 54 % en jouant tout (3 équipes)
+**20 %** de passer le palier avec ce plan · plafond 25 % en jouant tout (1 équipe)
 
-Équipe 1 · 15 % · résultat cette nuit
+Équipe 1 · 20 % · résultat cette nuit
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Collin Murray-Boyles ✨ | sam. 01:30 | 3,5 | 45,6 |
-| Tyrese Maxey | sam. 02:00 | 4 | 40,7 |
-| Paul George ✨ | sam. 03:30 | 2,5 | 39,9 |
-| Lauri Markkanen ✨ | sam. 03:30 | 3 | 38,6 |
-| Keyonte George ✨ | sam. 03:30 | 3 | 38,0 |
-| | | **16** | **202,8** |
+| Collin Murray-Boyles ✨ | sam. 01:30 | 3,5 | 46,0 |
+| Paul George ✨ | sam. 03:30 | 3 | 44,7 |
+| Kel'el Ware | sam. 02:00 | 3,5 | 41,8 |
+| Lauri Markkanen ✨ | sam. 03:30 | 3 | 38,5 |
+| Keyonte George ✨ | sam. 03:30 | 3 | 37,9 |
+| | | **16** | **208,8** |
 
-> ⚠️ 1 équipe en jeu dans Sorare, mais non saisie dans la page : leurs cartes ne sont pas écartées.
+> ⚠️ 3 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
 <details><summary>❤️ Avec un autre nombre de vies (sans équipe en jeu)</summary>
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🔵 1 équipe | 26 % |
-| 2 | 🔵 1 équipe | 43 % |
-| 3 | 🔵 2 équipes | 54 % |
-| 4 | 🔵 2 équipes | 61 % |
+| 1 | 🟢 1 équipe | 20 % |
+| 2 | 🔵 1 équipe | 40 % |
+| 3 | 🔵 2 équipes | 48 % |
+| 4 | 🔵 3 équipes | 55 % |
 
 </details>
 
-### 👥 Squad · vendredi 1 · 196 pts attendus
+### 👥 Squad · vendredi 1 · 203 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Collin Murray-Boyles ✨ | sam. 01:30 | 3,5 | 45,6 |
-| Tyrese Maxey | sam. 02:00 | 4 | 40,7 |
-| Paul George ✨ | sam. 03:30 | 2,5 | 39,9 |
-| Lauri Markkanen ✨ | sam. 03:30 | 3 | 38,6 |
-| Keyonte George ✨ | sam. 03:30 | 3 | 38,0 |
-| | | **16** | **195,5** |
+| Collin Murray-Boyles ✨ | sam. 01:30 | 3,5 | 46,0 |
+| Paul George ✨ | sam. 03:30 | 3 | 44,7 |
+| Kel'el Ware | sam. 02:00 | 3,5 | 41,8 |
+| Lauri Markkanen ✨ | sam. 03:30 | 3 | 38,5 |
+| Derrick White ✨ | sam. 03:30 | 3 | 38,3 |
+| | | **16** | **202,7** |
 
 ### 🎯 Défi +7 · Mo Bamba
 
-**48 %** de réussir · objectif **20 pts** (L10 12) · projeté 20,6 · sam. 03:30 vs Boston Celtics
+**48 %** de réussir · objectif **20 pts** (L10 11) · projeté 20,6 · sam. 03:30 vs Boston Celtics
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Paul George | 36 | 36,2 | 46 % |
-| Kyle Filipowski | 20 | 19,9 | 45 % |
-| RJ Barrett | 35 | 34,7 | 44 % |
+| Paul George | 40 | 40,6 | 48 % |
+| Kyle Filipowski | 20 | 19,8 | 45 % |
+| Tyler Herro | 34 | 33,2 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **17 💎**, 3 664 essences, **7,4 €** espérés · palier 5 : 7,1 %
+📈 D'ici la fin du set : **17 💎**, 4 898 essences, **3,1 €** espérés · palier 5 : 3,1 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,040 €</summary>
 
@@ -161,20 +161,9 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 ❤️ 1 vie libre · ⏳ 2 équipes déjà en jeu
 
-**🟢 Le plan : 1 équipe ce soir**
+**🟡 Le plan : rien de plus ce soir** · 1 vie gardée
 
-**16 %** de passer le palier avec ce plan · plafond 17 % en jouant tout (1 équipe)
-
-Équipe 1 · 16 % · résultat cette nuit
-
-| Joueur | Quand | ★ | Pts |
-| :-- | :-- | --: | --: |
-| Victor Wembanyama | ven. 23:00 | 5 | 69,7 |
-| Kel'el Ware ✨ | sam. 02:00 | 3 | 46,2 |
-| Paul George | sam. 03:30 | 2,5 | 40,7 |
-| Dylan Harper ✨ | ven. 23:00 | 3 | 40,3 |
-| RJ Barrett ✨ | sam. 01:30 | 2,5 | 38,2 |
-| | | **16** | **235,0** |
+**< 0,1 %** de passer le palier avec ce plan · plafond 11 % en jouant tout (1 équipe)
 
 > ⚠️ 2 équipes en jeu dans Sorare, mais non saisies dans la page : leurs cartes ne sont pas écartées.
 
@@ -182,39 +171,39 @@ Packs : 1 pack or ≈ 2,02 € (50 gemmes) · 5 packs argent ≈ 1,56 € (50 ge
 
 | Vies | Plan | Chance |
 | :-- | :-- | --: |
-| 1 | 🟢 1 équipe | 16 % |
-| 2 | 🔵 1 équipe | 27 % |
-| 3 | 🔵 2 équipes | 30 % |
-| 4 | 🔵 2 équipes | 35 % |
+| 1 | 🟡 attendre | 11 % |
+| 2 | 🔵 1 équipe | 18 % |
+| 3 | 🔵 1 équipe | 23 % |
+| 4 | 🔵 2 équipes | 25 % |
 
 </details>
 
-### 👥 Squad · vendredi 1 · 228 pts attendus
+### 👥 Squad · vendredi 1 · 200 pts attendus
 
 | Joueur | Quand | ★ | Pts |
 | :-- | :-- | --: | --: |
-| Victor Wembanyama | ven. 23:00 | 5 | 69,7 |
-| Kel'el Ware ✨ | sam. 02:00 | 3 | 46,2 |
-| Paul George | sam. 03:30 | 2,5 | 40,7 |
-| Dylan Harper ✨ | ven. 23:00 | 3 | 40,3 |
-| RJ Barrett ✨ | sam. 01:30 | 2,5 | 38,2 |
-| | | **16** | **228,4** |
+| Kel'el Ware ✨ | sam. 02:00 | 3,5 | 48,1 |
+| Paul George | sam. 03:30 | 3 | 40,6 |
+| Collin Murray-Boyles ✨ | sam. 01:30 | 3,5 | 40,2 |
+| RJ Barrett ✨ | sam. 01:30 | 3 | 38,6 |
+| Derrick White ✨ | sam. 03:30 | 3 | 38,3 |
+| | | **16** | **199,7** |
 
-### 🎯 Défi +7 · Paul George
+### 🎯 Défi +7 · Mo Bamba
 
-**60 %** de réussir · objectif **36 pts** (L10 29) · projeté 40,7 · sam. 03:30 @ Utah Jazz
+**48 %** de réussir · objectif **20 pts** (L10 11) · projeté 20,6 · sam. 03:30 vs Boston Celtics
 
 <details><summary>Autres candidats</summary>
 
 | Joueur | Objectif | Projeté | Chance |
 | :-- | --: | --: | --: |
-| Kel'el Ware | 39 | 40,2 | 49 % |
-| Mo Bamba | 20 | 20,6 | 48 % |
+| Paul George | 40 | 40,6 | 48 % |
 | Kyle Filipowski | 20 | 19,8 | 45 % |
+| Tyler Herro | 34 | 33,2 | 43 % |
 
 </details>
 
-📈 D'ici la fin du set : **8 💎**, 5 908 essences, **31,1 €** espérés · palier 5 : 19 %
+📈 D'ici la fin du set : **6 💎**, 5 890 essences, **16,8 €** espérés · palier 5 : 12 %
 
 <details><summary>🃏 Cartes qui changeraient la donne · gemme à 0,007 €</summary>
 
